@@ -1,0 +1,223 @@
+{
+  "fullwidth": 7310,
+  "halfwidth": 13,
+  "total": 7323,
+  "n_files": 43,
+  "per_file": {
+    "a-noble-life.md": {
+      "fullwidth": 0,
+      "halfwidth": 1,
+      "total": 1
+    },
+    "a-worthy-life.md": {
+      "fullwidth": 0,
+      "halfwidth": 0,
+      "total": 0
+    },
+    "abbreviations.md": {
+      "fullwidth": 8,
+      "halfwidth": 0,
+      "total": 8
+    },
+    "anumodana.md": {
+      "fullwidth": 13,
+      "halfwidth": 0,
+      "total": 13
+    },
+    "appendix-citta-vinnana-mano.md": {
+      "fullwidth": 6,
+      "halfwidth": 0,
+      "total": 6
+    },
+    "attributes-of-life.md": {
+      "fullwidth": 1,
+      "halfwidth": 0,
+      "total": 1
+    },
+    "authors-postscript.md": {
+      "fullwidth": 44,
+      "halfwidth": 0,
+      "total": 44
+    },
+    "awakened-beings.md": {
+      "fullwidth": 915,
+      "halfwidth": 0,
+      "total": 915
+    },
+    "bibliography.md": {
+      "fullwidth": 19,
+      "halfwidth": 0,
+      "total": 19
+    },
+    "calm-and-insight.md": {
+      "fullwidth": 531,
+      "halfwidth": 0,
+      "total": 531
+    },
+    "copyright.md": {
+      "fullwidth": 0,
+      "halfwidth": 0,
+      "total": 0
+    },
+    "dependent-origination.md": {
+      "fullwidth": 555,
+      "halfwidth": 2,
+      "total": 557
+    },
+    "faith-and-confidence.md": {
+      "fullwidth": 104,
+      "halfwidth": 0,
+      "total": 104
+    },
+    "five-aggregates.md": {
+      "fullwidth": 113,
+      "halfwidth": 0,
+      "total": 113
+    },
+    "foreword-by-ajahn-jayasaro.md": {
+      "fullwidth": 1,
+      "halfwidth": 0,
+      "total": 1
+    },
+    "foreword-by-khun-yongyuth.md": {
+      "fullwidth": 17,
+      "halfwidth": 0,
+      "total": 17
+    },
+    "foreword-by-translator.md": {
+      "fullwidth": 10,
+      "halfwidth": 0,
+      "total": 10
+    },
+    "four-noble-truths.md": {
+      "fullwidth": 145,
+      "halfwidth": 0,
+      "total": 145
+    },
+    "goal-of-life.md": {
+      "fullwidth": 0,
+      "halfwidth": 1,
+      "total": 1
+    },
+    "happiness.md": {
+      "fullwidth": 452,
+      "halfwidth": 0,
+      "total": 452
+    },
+    "index.md": {
+      "fullwidth": 0,
+      "halfwidth": 0,
+      "total": 0
+    },
+    "introduction-to-the-middle-way.md": {
+      "fullwidth": 221,
+      "halfwidth": 0,
+      "total": 221
+    },
+    "introduction.md": {
+      "fullwidth": 44,
+      "halfwidth": 0,
+      "total": 44
+    },
+    "law-of-kamma.md": {
+      "fullwidth": 481,
+      "halfwidth": 0,
+      "total": 481
+    },
+    "middle-teaching.md": {
+      "fullwidth": 0,
+      "halfwidth": 0,
+      "total": 0
+    },
+    "middle-way.md": {
+      "fullwidth": 0,
+      "halfwidth": 0,
+      "total": 0
+    },
+    "nature-of-human-life.md": {
+      "fullwidth": 2,
+      "halfwidth": 0,
+      "total": 2
+    },
+    "nav.md": {
+      "fullwidth": 0,
+      "halfwidth": 0,
+      "total": 0
+    },
+    "nibbana-supreme-peace.md": {
+      "fullwidth": 411,
+      "halfwidth": 0,
+      "total": 411
+    },
+    "p-a-payutto.md": {
+      "fullwidth": 6,
+      "halfwidth": 0,
+      "total": 6
+    },
+    "path-factors-of-concentration.md": {
+      "fullwidth": 706,
+      "halfwidth": 2,
+      "total": 708
+    },
+    "path-factors-of-virtuous-conduct.md": {
+      "fullwidth": 525,
+      "halfwidth": 0,
+      "total": 525
+    },
+    "path-factors-of-wisdom.md": {
+      "fullwidth": 130,
+      "halfwidth": 0,
+      "total": 130
+    },
+    "path-factors.md": {
+      "fullwidth": 0,
+      "halfwidth": 0,
+      "total": 0
+    },
+    "president-of-the-buddhadhamma-foundation.md": {
+      "fullwidth": 3,
+      "halfwidth": 0,
+      "total": 3
+    },
+    "process-of-life.md": {
+      "fullwidth": 2,
+      "halfwidth": 7,
+      "total": 9
+    },
+    "six-sense-spheres.md": {
+      "fullwidth": 203,
+      "halfwidth": 0,
+      "total": 203
+    },
+    "the-buddhist-teachings-on-desire.md": {
+      "fullwidth": 293,
+      "halfwidth": 0,
+      "total": 293
+    },
+    "the-supernatural-and-the-divine.md": {
+      "fullwidth": 230,
+      "halfwidth": 0,
+      "total": 230
+    },
+    "three-characteristics.md": {
+      "fullwidth": 426,
+      "halfwidth": 0,
+      "total": 426
+    },
+    "titlepage.md": {
+      "fullwidth": 0,
+      "halfwidth": 0,
+      "total": 0
+    },
+    "virtuous-friendship.md": {
+      "fullwidth": 220,
+      "halfwidth": 0,
+      "total": 220
+    },
+    "wise-reflection.md": {
+      "fullwidth": 473,
+      "halfwidth": 0,
+      "total": 473
+    }
+  }
+}

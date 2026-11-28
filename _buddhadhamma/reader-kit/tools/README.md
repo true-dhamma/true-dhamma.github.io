@@ -1,3 +1,7 @@
+# Reader-kit 工具
+
+检测口令与现行结构计数见上一级 `reader-workflow.md` 第四节。工具一览见 `KIT-TOOLS-NOTE.md`。下面是模糊定位器的用法说明。
+
 # Markdown 模糊定位器（只读）
 
 `md_fuzzy_locator.py`：将 PDF 粘贴片段定位到原 Markdown 文件及行号，返回按相似度排序的候选和**未经修改的原始 MD 上下文**。Python 3.10+，仅标准库，无需安装依赖。**没有编辑功能，也绝不把命中结果自动应用到书稿。**
@@ -5,17 +9,17 @@
 ## CLI
 
 ```bash
-python3 /workspace/bd-audit/tools/md_fuzzy_locator.py \
+python3 /workspace/true-dhamma/_buddhadhamma/reader-kit/tools/md_fuzzy_locator.py \
   '中道先导：正见
 生起的内在因缘' --label P10 --id M-LOC-01
 
 # 多行片段建议先存为 UTF-8 文件，也可通过标准输入传入
-python3 /workspace/bd-audit/tools/md_fuzzy_locator.py \
+python3 /workspace/true-dhamma/_buddhadhamma/reader-kit/tools/md_fuzzy_locator.py \
   --query-file /workspace/excerpt.txt --pdf-footnotes \
   --label P10 --id M-LOC-02 --top 5 --context 2
 
 # 缩小到某章；JSON 包含原文字符偏移、起止行号、起始列、原始上下文
-python3 /workspace/bd-audit/tools/md_fuzzy_locator.py \
+python3 /workspace/true-dhamma/_buddhadhamma/reader-kit/tools/md_fuzzy_locator.py \
   '真理并不局限于婆罗门与《吠陀》（Veda）的教条，而是客覌和普遍的' \
   --glob awakened-beings.md --json
 ```
@@ -39,7 +43,7 @@ python3 /workspace/bd-audit/tools/md_fuzzy_locator.py \
 ## 测试
 
 ```bash
-cd /workspace/bd-audit/tools
+cd /workspace/true-dhamma/_buddhadhamma/reader-kit/tools
 python3 -m unittest -v test_md_fuzzy_locator.py
 ```
 

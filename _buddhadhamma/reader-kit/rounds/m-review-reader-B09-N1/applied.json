@@ -1,0 +1,123 @@
+[
+ {
+  "id": "B09-N1-0001",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "不顺",
+  "line": 13,
+  "old": "在巴利语中，止（samatha）——音译奢摩他——这个词的意思是“平静”或“寂静”",
+  "new": "在巴利语中，止（samatha）这个词，音译奢摩他，意思是“平静”或“寂静”",
+  "why": "破折号把「止」和「这个词」切开",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0002",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "不顺",
+  "line": 19,
+  "old": "观（vipassanā）——亦称内观，音译毗婆舍那——的意思是“清晰的洞见”。",
+  "new": "观（vipassanā）亦称内观，音译毗婆舍那，意思是“清晰的洞见”。",
+  "why": "破折号把「观」和「的意思是」切开",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0003",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "标点",
+  "line": 26,
+  "old": "译作“殊胜知”、“殊胜成就”或“直接知”。",
+  "new": "译作“殊胜知”“殊胜成就”或“直接知”。",
+  "why": "并列引号成分之间不加顿号",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0004",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "格式",
+  "line": 28,
+  "old": "定是稳固建立的（“安止定”，appanā-samādhi），至少达到初禅。",
+  "new": "定是稳固建立的，即“安止定”（appanā-samādhi），至少达到初禅。",
+  "why": "R12-6：括号内仍有中文「安止定」，改为中文在前、巴利括注",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0005",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "二次翻译腔",
+  "line": 118,
+  "old": "体验他们证悟的“味”（rasa）——即“品质”——时，便可达到这种境界。",
+  "new": "体验他们证悟的“味”（rasa），即“品质”时，便可达到这种境界。",
+  "why": "破折号夹注插在「当……时」中间，改为逗号说明，不割裂",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0006",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "标点",
+  "line": 131,
+  "old": "意为“平静”、“微细”，作为寂静心解脱（santa-cetovimutti）。",
+  "new": "意为“平静”“微细”，作为寂静心解脱（santa-cetovimutti）。",
+  "why": "并列引号成分之间不加顿号",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0007",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "不顺",
+  "line": 133,
+  "old": "“暂时解脱”——心解脱（cetovimutti）、暂时心解脱（sāmāyika-cetovimutti）、解脱（vimutti）或暂时解脱（sāmāyika-vimutti）——也可以有一个非常广泛的定义",
+  "new": "“暂时解脱”，包括心解脱（cetovimutti）、暂时心解脱（sāmāyika-cetovimutti）、解脱（vimutti）或暂时解脱（sāmāyika-vimutti），也可以有一个非常广泛的定义",
+  "why": "破折号把主语和「也可以」切开",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0008",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "不顺",
+  "line": 165,
+  "old": "这种不动心解脱——心解脱（cetovimutti）结合慧解脱（paññāvimutti）——是佛法的精髓和目标：",
+  "new": "这种由心解脱（cetovimutti）与慧解脱（paññāvimutti）相结合的不动心解脱，是佛法的精髓和目标：",
+  "why": "破折号把主语和「是」切开；本行拉丁词不增减",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0009",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "不顺",
+  "line": 388,
+  "old": "和纯观行者（sukkha-vipassaka）——亦称“干观行者”，指在修观前未证得禅那的行者——这些术语都来自义注。",
+  "new": "和纯观行者（sukkha-vipassaka）——亦称“干观行者”，指在修观前未证得禅那的行者。这些术语都来自义注。",
+  "why": "破折号把术语列举和「这些术语都来自义注」切开，改为句号另起",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0010",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "二次翻译腔",
+  "line": 745,
+  "old": "他审察（abhiññā）——“亲知”“注意”——一切；审察一切之后，他完全理解（pariññā）一切。",
+  "new": "他审察（abhiññā）一切，即“亲知”“注意”；审察一切之后，他完全理解（pariññā）一切。",
+  "why": "破折号夹注把动词「审察」和宾语「一切」切开",
+  "count": 1
+ },
+ {
+  "id": "B09-N1-0011",
+  "pass": "B09-N1",
+  "file": "calm-and-insight.md",
+  "cat": "标点",
+  "line": 927,
+  "old": "“禅那”一词可以广义地用于“专注”、“审视”或“思量”。",
+  "new": "“禅那”一词可以广义地用于“专注”“审视”或“思量”。",
+  "why": "并列引号成分之间不加顿号",
+  "count": 1
+ }
+]

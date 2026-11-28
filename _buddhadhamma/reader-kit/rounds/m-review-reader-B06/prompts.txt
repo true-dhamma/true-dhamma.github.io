@@ -1,0 +1,56 @@
+======== 1. 开始 B06 应用轮（涅槃章） ========
+B05 delivery is done (book 0b7aae4, repo HEAD f450128, branch m-review-reader-B05, not pushed). Start B06 (nibbana / supreme peace) now.
+
+Create a new local branch `m-review-reader-B06` from f450128. Commit locally only; never push. Use only the user's package; no web. Text only; no images. Honor all frozen constraints. Latin frozen except the allow-list; register any newly added Latin immediately.
+
+Scope: the entire nibbana chapter as in PROJECT-PLAN.md (typically `_buddhadhamma/` or `book/` file such as `nibbana-supreme-peace.md`; confirm the exact path from the plan). Polish Chinese prose, Buddhist concepts, format and punctuation on the existing Chinese structure. Not 审校, not translation comparison, not 补译 (RB01-1). TH/EN are reference only, to keep the Dhamma meaning from being distorted.
+
+Work at ch3 / B03–B05 quality. Be careful and thorough; no bulk mechanical conversions. Apply ALL accumulated rules (RT15, RT16-1 revised P-001, RT16-2 do not yourself replace English explanation words—register as pending with unique ID and a recommended version, list-head form, same-list sentence-pattern, enumeration punctuation, first-mention glosses, 行/行蕴/造作, 染污, 游方者, 四方游化, 尊者作者, 应修习法/应遍知法/应断除法, 得定者的智慧, 梵文, 渴爱/我慢/见解, 大善见王, 苦蕴大经/苦蕴小经, 「目标」case by case including 证悟道果涅槃 vs 终点, 缘起支 vs 因素 conservatively, 社群 vs 群体 by context, light 文言 only in sutta quotes, no new 文言, R12-6/7, R13-1, R14-1/2/3, RB01-1, RB02-1/2, citation formats, etc.).
+
+Create a 「本批规范增量清单」for B06 in reader-kit/rounds/. Leave P-003 and any previously pending English-replacement items untouched in the book. Note leftover appearances of earlier decided terms if any.
+
+STOP after pass 1. Do not start N-proof, zip/HTML, or B07. Report a Chinese-ready summary: counts by type, key decisions (especially TH/EN checks), new pending items with unique IDs and A/B recommendations (include any English-replaceable candidates), leftover earlier pending appearances, validation, branch and commit hash.
+
+======== 2. B06 N 校第 1 次 ========
+Start N-proof pass 1 for B06 only, then STOP. Do not start pass 2, B07, or zip/HTML. Never push. Do not apply P-003 or other pending English-replacement items.
+
+This is the first proof pass after the application/edit pass, and it is also “the second pass” in the user’s N-proof workflow, so you MUST use the complete reader norms (full reader-style-guide, reader-workflow, glossary, and all accumulated R/RB/RT rules), not a simplified checklist.
+
+Scope is locked: re-read only the spots changed in B06 pass 1 (diff f450128	o 599fcef on branch `m-review-reader-B06`, nibbana-supreme-peace.md, 58 items / 62 places) plus enough surrounding context. Do not widen the scope. Do not invent new book-wide unifications beyond fixing problems introduced or left by the edit pass (translationese, 不顺, 即-chains, bad punctuation, accidental 文言, broken lists, meaning drift, over-applied suffixes). Pay special attention to new wording: 固有的逼迫, 随后的缘起支, 主要环节, 四大种, 社群, 旅程的终点, 佛法的最高目标, the 佛教→佛法 shifts that were made, bracket moves, and first-person removals. Leave L1279 quote from the 安乐 chapter, footnote 6.1 on stress, 常见论／断见 distinctions, and kevala（梵文：kaivalya） as they were left.
+
+Be careful and thorough. Commit locally on the same branch only if you make edits. Sync edit lists into `_buddhadhamma/reader-kit/rounds/` (e.g. m-review-reader-B06-N1). Run the full validation suite if you edited (kramdown 0; footnotes 2120/2120; AIPali/links/hard breaks/list items; latin-allow; DOM vs 599fcef; wenyan_scan).
+
+Report a Chinese-ready stats summary: pass-1 counts by type (include 二次翻译腔, even if 0), examples, validation, commit hash or “no new commit”, and whether a further pass is still needed. Do not build zip/HTML.
+
+======== 3. B06 N 校第 2 次 ========
+Start N-proof pass 2 for B06 only, then STOP. Do not start pass 3, B07, or zip/HTML. Never push. Do not apply P-003 or other pending English-replacement items.
+
+Use the complete reader norms (full reader-style-guide, reader-workflow, glossary, and all accumulated R/RB/RT rules), not a simplified checklist.
+
+Scope is locked: re-read only the 6 spots changed in N1 (diff 599fcef	o 2e22277 on branch `m-review-reader-B06`) plus enough surrounding context: L208 direct apposition without three 「亦即」; L210 「下面列出了一些精选」; L391 「是洁净」 restored; L426 dash for 「喜悦——有爱」; L548 comma before 「相同」; L1381 dashes around 「简称灭尽定」. If a spot is already fine, leave it. Prefer zero edits over unnecessary tweaks. Commit locally only if you actually make changes.
+
+Sync any edit lists into `_buddhadhamma/reader-kit/rounds/` (e.g. m-review-reader-B06-N2). If you edited, run the full validation suite (kramdown 0; footnotes 2120/2120; AIPali/links/hard breaks/list items; latin-allow; DOM vs 2e22277; wenyan_scan).
+
+Report a Chinese-ready stats summary: pass-2 counts by type (include 二次翻译腔, even if 0), examples if any, validation if edited, commit hash or “no new commit”, and whether a further pass is still needed (only if new wording was introduced). Do not build zip/HTML.
+
+======== 4. B06 交付 ========
+N-proof for B06 is finished (pass 2 made 0 edits; pass 2 already used the complete norms and is therefore also pass N). Build the user-facing delivery now from HEAD 2e22277 on branch `m-review-reader-B06`. Commit the N2 note/empty applied.json with the kit sync if not yet committed. Do not start B07. Do not apply P-003 or other pending English-replacement items. Never push.
+
+Delivery folder: `/workspace/buddhadhamma-deliveries/m-review-reader-B06/`
+- `buddhadhamma-latest-complete-md.zip` — latest complete 43 book MD files + latest `_buddhadhamma/reader-kit/` (guides, glossary, pending-items.md, workflow, notes, PROJECT-PLAN, latin-allow, increment.md, rounds/ edit lists and HTML). No images.
+- `m-review-reader-B06-review.html` — dark theme, full context.
+- `SHA256SUMS`
+
+HTML requirements (same standard as B05):
+- Dark, full context around every edit.
+- For every rejected or partly rejected item, quote the original item text verbatim, with the reason and source evidence (e.g. L697 「佛教的最高目标」only changed to 「佛法的最高目标」, not 「证悟道果涅槃」, because the subject is already nibbāna; L699 sutta formula unchanged; L1279 quote from 安乐 deferred; footnote 6.1 stress discussion left; 「关键因素」「区分因素」not changed; 佛教 retentions listed; kevala（梵文：kaivalya）not split; L391 visuddhi／santi repeated brackets kept to preserve Latin token count).
+- The user's original relevant prompts in a collapsed section, collapsed by default.
+- List any book-wide, reader and glossary / latin-allow changes this batch (四大种 applied here; 佛教→佛法 counts 31→10 / 14→35).
+- Unchanged / held items with reasons.
+- Pending items with unique IDs must appear: P-003 still open (recommendation A, not applied). No new P items this batch. Note L1279 deferred to the 安乐 batch.
+- Counts: application/edit pass 58 items / 62 places (用词 28/32, 格式 29, 行文 1) + N1 6 (不顺 6, 二次翻译腔 0) + N2 0 (二次翻译腔 0), by type.
+- After writing the HTML, backfill the commit hash if you make a follow-up commit, and sync the HTML and edit lists into `_buddhadhamma/reader-kit/rounds/`.
+
+Validation must still pass: kramdown 0; footnotes 2120/2120; AIPali/links/hard breaks/list items unchanged vs f450128 baseline; latin-allow; DOM; wenyan_scan.
+
+Report a Chinese-ready delivery summary: paths, sha256, final commit hash, confirmation that zip contains 43 MD + reader-kit and no images, and any caveats. Then STOP and wait; do not start B07.

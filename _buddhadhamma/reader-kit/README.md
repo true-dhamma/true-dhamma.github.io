@@ -1,58 +1,62 @@
-# Reader Agent 交接套件
+# Reader 交接套件
 
-本目录是给**并行 Reader Agent** 的交接套件，用于按中文母语读者视角审校 Buddhadhamma 中文正文。
+本目录是《佛法》（Buddhadhamma）中文**读者润色**的规范、词表、工具与轮次档案。执行者按中文母语读者的视角审校正文：把它当作一部本土的中文上座部佛法书，而不是英－中对照翻译。
 
-## 文档分类维护（t126u）——必须遵守
+全书批次**严格串行**。不要按早期「并行 Reader Agent」的说法同时改不同章。
 
-Reader 批次可以、也应当更新规范文档，但必须**分门别类、同步更新、互不混杂**：
+## 先读什么
 
-1. **术语词表** `glossary-final.csv`  
-   只维护术语、译名、词义边界和不宜混用的近义。不要把长篇句式规则写进词表。
+1. `reader-workflow.md`（最高指示、润校、质检三标准、流程、检测口令、交付约定）——**先读第〇节**
+2. `reader-style-guide.md`（行文规则）
+3. `glossary-final.csv`（**唯一词表**）
+4. `pending-items.md`、`PROJECT-PLAN.md`（本批范围与进度）
+5. `revision-guide.md` 中仍有效的体例（标题冻结、专名、历史已决）；不要把它当作另一套质检
 
-2. **全书总修订指南** `revision-guide.md`  
-   只维护全书各批次总原则、冻结项、体例和待决议。需要指向 reader 规范时写一条索引即可，不要把本套件的行文细则整段搬进去。
+开工提示见 `KICKOFF-PROMPT.md`。不要另写一套与上述文件打架的总规范。
 
-3. **Reader 专有行文／读者体验规范** `reader-style-guide.md`  
-   只维护面向中文读者的行文、节奏、自然度与出版可读性。随真实问题递增追加，不预先堆砌理论条文。
+## 文档分工（t20u）
 
-某条决定既改译名又改句子时：词表写译名，本规范写如何入句，总指南只作索引。三份文档都要在同一轮里更新到彼此不矛盾的状态。
+| 文件 | 职责 |
+|---|---|
+| `reader-workflow.md` | 原则、质检、流程、检测与交付的完整出处 |
+| `reader-style-guide.md` | 行文细则（R12–RT19 等） |
+| `revision-guide.md` | 全书体例与已决事项档案；第三节已改为指向唯一词表 |
+| `glossary-final.csv` | 唯一词表。不要再另建 `glossary-*.csv` |
+| `PROJECT-PLAN.md` | 21 批计划与完成状态；质检只指引 workflow |
+| `pending-items.md` | 待决编号（P- 永不复用） |
+| `reader-notes.md` | 轮次记忆，不是规范权威 |
+| `delivery-policy-current.md` | 当前有效交付约定（t17u） |
+| `manual-review-standing-rules.md` | 更早的人工校对约定；开篇已标明哪些废止 |
 
-## 职责边界（t125u）
+词表只维护术语、译名和边界，不写长篇句式规则。某条既改译名又改句子：词表写译名，style-guide 写如何入句。
 
-- Reader Agent **只审校和修改文字**：Markdown 正文，以及上述三类规范／词表。
-- **不要修改任何配图、图表、SVG 或图片生成脚本。**
-- 审读中若发现某张配图或图表需要修改：记下图号、所在文件与大致位置、建议改动点，在汇报里**单列「图像问题」**，由用户发专门指令交回主 Agent（Buddhadhamma）处理。
-- 本套件与面向用户的交付包 **一律不含图片**，也不含图片生成或 SVG 处理脚本、工具。
+## 只改文字，不改图
 
-## 套件内容（无图）
+- 读者轮次只改 Markdown 正文，以及本套件的规范／词表。
+- 不要修改配图、图表、SVG 或图片脚本。发现配图问题，记录图号与建议，交回主 Agent。
+- 套件与面向用户的交付包都不含图片，也不含绘圆工具。
 
-- `README.md`（本文件）
-- `KICKOFF-PROMPT.md`（启动提示）
-- `reader-style-guide.md`
-- `glossary-final.csv`、`revision-guide.md`、`manual-review-standing-rules.md`、`delivery-policy-current.md` 的副本
-- `tools/`：仅文字／Markdown 校验与定位工具（kramdown 检查、模糊定位、差异渲染等）。**不含**绘圆、SVG、位图处理脚本。
-- `sources/`：与本轮条目相关的英、泰拆段，供对勘；不是全书源稿。
+## 套件内容
 
-书稿正本在仓库 `_buddhadhamma/*.md`（43 个权威章节）。本套件若被放在 `_buddhadhamma/reader-kit/`，`_config.yml` 已将其列入 `exclude:`，不作为书籍章节发布。
+- 上述主文档
+- `tools/`：文字与 Markdown 校验（kramdown、frozen_check、标点门禁、列表句式、文言扫描、DOM 骨架、latin-allow、模糊定位等）。不含绘圆或 SVG 工具。
+- `sources/`：部分英、泰拆段，供法义对勘，不是全书源稿。
+- `rounds/`：各轮改动清单与审阅 HTML 档案。
+
+书稿正本在 `_buddhadhamma/*.md`（43 个章节）。`_config.yml` 已将本目录列入 `exclude:`，不作为书籍章节发布。
 
 ## 工作原则（摘要）
 
-- 目标是可出版的中文佛教文本：自然、顺畅、准确；以泰语原文、巴利、英译为意义依据，经文以巴利为准。
-- 有特别理想且有依据的写法就改；没有把握就写入本轮差异 HTML 和汇报，提出建议，不牵强。
-- 改、不改或只改一部分，都必须在 HTML 里写依据。
-- 冻结项：引文 6275、AIPali 3300、注释 2120、内部链接 4240、硬换行 4131、列表 695，以及 URL、ID、CSS、图片字节。记号批次保护的 141 处／11 组大小写交界、`nibbuta`、P432、未核说话人标记，不得擅自落定。不重开 R027/R039。
-- 本地提交使用既有技术身份：`git -c user.name=bd -c user.email=bd@local`，不改全局配置，不 push。
-- 面向用户的交付：最新完整 43 个书籍 MD 的 zip（仓库相对路径，仅 MD），外加本轮暗色完整语境差异 HTML。不交累计包，不交图片。
+完整条文在 `reader-workflow.md` 第〇节。摘要：
 
-## 启动
+- 先润色、后校对。质检顺序：中文对不对、顺不顺 → TH／EN 法义 → 南传与巴利三藏法义。
+- 逐段逐句读，先段后篇；用最高能力模型，不用 Fast／Flash。
+- 以本书体例为先；法义准确，不要求与英文词句一一对应。
+- RT16-2：可换成中文法义的英文解释词只登记待决，不自行改书。不补译（RB01-1）。
+- 现行结构计数（frozen_check，书稿终稿 7b628af）：脚注 2120／2120，AIPali 3300，内部链接 4325，硬换行 1540，列表项 2485。早期文档里的内链 4240、硬换行 4131、列表 695 等数字已废止。标题、URL、ID、图片、DOM 骨架不变。拉丁词改动须登记 `tools/latin-allow.json`。
+- 本地提交：`git -c user.name=bd -c user.email=bd@local`（或仓库已设的同一身份），不改全局配置，不 push。
+- 面向用户的 zip 按 t17u：`_buddhadhamma/*.md`（43）+ `_buddhadhamma/reader-kit/...`，外加本轮暗色完整语境差异 HTML 与 SHA256SUMS。
 
-先读 `KICKOFF-PROMPT.md`，再读 `reader-style-guide.md`、`revision-guide.md` 的分类原则与冻结项，以及 `glossary-final.csv` 中与本轮相关的条目。不要从零发明另一套总指南。
+## 进度（摘要）
 
-## reader-12 新增
-- `reader-workflow.md`：两遍法工作流程与交付 HTML 必备内容（常设，必读）。
-- `reader-notes.md`：用户偏好与已定决议、待决事项的记忆笔记。
-- `rounds/<轮次>/`：各轮改动清单（p1_*.py、p2_*.py、applied.json）与审阅 HTML 副本。
-
-## reader-13 新增
-- `PROJECT-PLAN.md`：全书读者润色项目计划（21 批，待用户确认）。
-- `tools/frozen_check.py`、`tools/dom_skeleton.rb`：冻结项校验；R027 只报告；拉丁词改动须登记在 `tools/latin-allow.json`。
+B00–B10 以及 t15u／t16u／t19u 已完成（B10 交付见 `PROJECT-PLAN.md` 第十八节）。**未经用户明确指令，不开始 B11。** 开放待决：无（P-005～P-014 均已决并写入）。详见 `PROJECT-PLAN.md`、`pending-items.md`。

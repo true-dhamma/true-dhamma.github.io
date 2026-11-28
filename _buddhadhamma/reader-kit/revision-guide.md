@@ -1,9 +1,12 @@
-# 《佛法》（Buddhadhamma）中文译本修订指南
+# 《佛法》（Buddhadhamma）全书体例与已决事项档案
 
-版本：2026-11-25（G4基础及后续审定；最新m-review-notation-05集成验收完成；五批结束，idle）· 依据：英文版 buddhadhamma.github.io、中文版 true-dhamma `_buddhadhamma/`、术语审计（bd-audit/glossary.md、toc.md）以及用户的审定意见。
-配套文件：`glossary-final.csv`（定稿词表，修订时逐条对照）。
+本文件原为翻译修订指南，现作为**全书体例、标题冻结、专名与历史已决事项**的档案使用。Reader 轮次的最高指示、润校定义、质检三标准和检测口令**只写在** `reader-workflow.md`；行文细则在 `reader-style-guide.md`；**唯一词表**是 `glossary-final.csv`。本文件不再另写一套质检，也不再维护第二份词表。
 
-> 语义审校既有状态（reader02历史记录，非本轮进度）：reader02已完成R007/R008/R012/R018/R020/R022/R043/R034八项限定词义复核。以下历史批次的“全书延伸待审”在这八项上由文末reader02规则及本阶段清单更新；R027/R039所涉佛教/佛法/哲学仍待审。编号02规则不恢复；其他已接受规范不变。
+若本文件某条与 `reader-workflow.md` 第〇节冲突（例如以英－中词句对应或「严格忠实原文用词」为先），以 workflow 为准。
+
+版本附记：体例条文多定于 2026-10 至 11 月各轮用户确认（G4 以降、notation、concepts 等）。t20u（2026-11-28）只调整本文件在套件中的位置与冲突条款，不重开已决专名，不改 43 个书稿 MD。
+
+> 历史备查（reader02，非当前进度）：R007/R008/R012/R018/R020/R022/R043/R034 八项限定词义复核已完成。R027（佛法／佛教）已于 reader-13 按 R13-1 解除计数冻结；R039（哲学）已于 reader-14 按 R14-1 解除。编号02规则不恢复。
 
 
 ---
@@ -49,7 +52,7 @@
 - 括号内再有括注（原名、巴利语、编号等）时，内层用六角括号〔〕，不写成（……（……）……）〔R3-r2〕；英文原书名本身带的半角括号保留。
 - 原文的 `{{id_xxx}}`、`{123}`、脚注 `[\[1\]](#fn-fn1){:id="fr-fn1"}` 以及图片、Markdown 结构都**原样保留**，不改行、不并行。
 - 中文与拉丁字母（英文、巴利文转写）之间加一个半角空格，两侧都加，如“有 attā 和 nirattā”“dukkha 一词”；紧邻全角标点或全角括号时不加，如“（attā）”；出处标识、链接目标、front matter、脚注标记语法内部不动。中文与阿拉伯数字 0–9 相邻时加一个 ASCII 空格，如“第 3 章”“2021 年”“M ii 174 中”。这是本书依 pt96u 采用的排版约定，不宣称是所有中文书的强制规范；本轮取代 G3 旧“数字不加空格”款。连续小数、千分组及范围不拆开。
-- **（v6）不使用全角斜杠“／”**，一律用半角“/”（如 kamma/karma）。
+- **（v6 旧条，t20u 废止）** 曾规定「不使用全角斜杠“／”，一律用半角“/”」。现行本书体例：中文分用、对举用全角「／」（如修学／修行、戒行／定／慧）；半角 “/” 用于出处缩写、URL、以及巴利或拉丁的并列（如 kamma/karma）。
 - **（v6旧条，已由后续统一规则取代）**：旧版曾要求“译注：”；现行脚注及夹注标签一律为“译者注：”，对应英文的 “Trans.:”。需要交代中文/英文译者身份时写在注释正文中，不另造标签。
 - （v6）脚注编号与英文版一一对应：标记、定义、英文脚注三者数量相等，按出现顺序从 1 连续编号；脚注定义只能有一段，不能在 `{: id="fn-fnN"}` 后面再接续文字。英文版的“Note”方框按“标题行 + 引用块（>）”的格式放在正文相应位置，不放进脚注。
 - 删去残留字符 `↩`（nav.md）及非源标的编辑式“#n”编排；不删改冻结的原典卷章标识。
@@ -915,201 +918,13 @@
 | h1 | Copyright | 版权 | 版权 | 保留 |
 
 ---
-## 三、核心词表（定稿译法）
+## 三、词表入口（t20u）
 
-下表给出语境规范，先辨概念、语法角色及所指再选主称，不把允许的语境分用误当任意混称；本轮止观/chanda及乐的规则见m-review-concepts-01节。完整表（含自动抽取的巴利词约 725 条）见 `glossary-final.csv`。“现有译法”中的次数是子串计数，仅供参考。
+全书只有一份词表：`glossary-final.csv`。查阅、增补、废止都在那一个文件里。本文件从前在本节嵌入的「核心词表」大表是该 CSV 的摘录，次数与个别措辞已经漂移（例如 vipassanā 的「毗婆舍那」次数与 CSV 不一致），**不再维护，也不再作为定稿依据**。
 
-| 英文 | 巴利 | 定稿译法 | 现有译法（次数） |
-|---|---|---|---|
-| insight meditation/insight | vipassanā | 观（普通论述）；修观（动作）；观禅（明确方法，与止禅对应）。音译与内观可用于首释、语词分析及特定译名引述；vipassanā-ñāṇa=观智，不泛化到所有ñāṇa〔m-review-concepts-01〕 | 毗婆舍那×118; 观禅×103; 内观×57; 观智×36; 修观×5 |
-| tranquillity meditation/calm | samatha | 止（普通论述）；修止（动作）；止禅（明确方法，与观禅对应）；首现可注音译奢摩他〔m-review-concepts-01〕 | 奢摩他×34; 止禅×42; 止观×10; 寂止×10 |
-| Abhidhamma | abhidhamma | 阿毗达摩（Abhidhamma Piṭaka=论藏） | 阿毗达磨×34; 阿毗达摩×131 |
-| hatred/aversion | dosa | 嗔（G3：统一用“嗔”，不再用“瞋”） | （G3 前）瞋×168; 嗔×101 |
-| mindfulness | sati | 念（sati）：作为心所/道支名称或括注巴利时作“念（sati）”；修习语境（建立/维持/滋养/运用 mindfulness，正念正知）作“正念”〔T1 修订，见 T1 确认事项〕 | 正念×301; 念×1317; 觉知×197; 忆念×44 |
-| clear comprehension | sampajañña | 正知 | 正知×78; 明觉×1 |
-| Commentaries/commentarial | aṭṭhakathā | 义注；Sub-commentary=复注 | 义注×633; 注释×52 |
-| sub-commentary | ṭīkā | 复注 | 复注×68; 疏钞×11 |
-| Pali Canon/Tipiṭaka | tipiṭaka | 《巴利三藏》（Pali Canon；作书名时加书名号，R3/D3）；Tipiṭaka＝三藏；Abhidhamma/Sutta/Vinaya Piṭaka＝论藏/经藏/律藏；不用巴利圣典、巴利经典；专名“巴利圣典协会”（Pali Text Society）保留〔D10〕 | 巴利三藏×233; 巴利圣典×51; 巴利经典×0; 三藏×288 |
-| Pali |  | 巴利语 | 巴利语×201; 巴利文×26 |
-| happiness | sukha | 按语境区分，见 4.1 | 安乐×674; 快乐×595; 幸福×185; 乐×3200 |
-| suffering | dukkha | 苦（dukkha）；physical pain=痛 | 苦×2585; 痛苦×569; 苦难×33 |
-| virtuous friend/good friend | kalyāṇamitta | 善友（章名与正文统一，不用“善知识”） | 善知识×1; 善友×194; 良师益友×1 |
-| faith/confidence | saddhā | 信（saddhā）/信心；不用“信仰”除非指他宗教 | 信心×562; 信仰×152; 信×1554 |
-| wise reflection/wise attention | yoniso-manasikāra | 如理作意（如理思惟只作为释义或一般“如理地思惟法义”，见 T1） | 如理作意×468; 如理思惟×7 |
-| heedfulness | appamāda | 不放逸 | 不放逸×136; 精勤×29; 警觉×33 |
-| wholesome desire | kusala-chanda | 善法欲 | 善法欲×294; 善欲×43; 正当欲求×1 |
-| craving | taṇhā | 渴爱（taṇhā）为默认；缘起支、三爱名、戏论三法等紧凑列举中作“爱”；世间语境用“贪爱”或“贪欲”（见指南 G3-1） | 渴爱×673; 贪爱×263; 爱×1626 |
-| clinging/attachment | upādāna | 取（缘起支）/执取；attachment（一般）=执着 | 执取×249; 取×894; 执着×402 |
-| defilement | kilesa | 烦恼 | 烦恼×467; 杂染×29; 染污×80 |
-| mental impurity/taint | āsava | 漏（āsava） | 漏×239; 诸漏×60; 烦恼漏×1 |
-| concentration | samādhi | 定；同层对举可用戒、定、慧或戒行、禅定、智慧。禅定在此是广义samādhi，不限jhāna；心的功能可称专注，增上心学不机械缩成禅那学〔m-review-concepts-02〕 | 定×3850; 禅定×390; 专注×347; 三摩地×6 |
-| absorption | jhāna | 禅那（jhāna） | 禅那×492; 禅定×390; 入定×9 |
-| meditation | bhāvanā | 禅修；bhāvanā=修习；避免“冥想” | 禅修×258; 修习×723; 打坐×2 |
-| meditation object/meditation technique | kammaṭṭhāna | 业处（kammaṭṭhāna） | 业处×35; 禅修所缘×20 |
-| Path Factors/path factor | maggaṅga | 道支 | 道支×171; 八正道支×12; 道分×4 |
-| Noble Eightfold Path/Eightfold Path | ariya aṭṭhaṅgika magga | 八正道（首次可注“八圣道”） | 八正道×149 |
-| Threefold Training | tisso sikkhā | 三学 | 三学×139 |
-| Four Noble Truths | ariya-sacca | 四圣谛 | 四圣谛×189; 四谛×1 |
-| Dependent Origination | paṭiccasamuppāda | 缘起 | 缘起×430; 缘起法×51; 十二缘起×5; 依缘共起×1 |
-| specific conditionality | idappaccayatā | 此缘性 | 此缘性×9; 特定缘起性×8; 具体缘起法×1 |
-| Three Characteristics | tilakkhaṇa | 三法印；单项可用 无常法印/苦法印/无我法印（指南 4.6） | 三法印×172; 三相×2 |
-| nonself/not-self | anattā | 无我 | 无我×296; 非我×19 |
-| impermanence | anicca | 无常 | 无常×375 |
-| formations/volitional formations | saṅkhāra | 按语境区分，见 4.2 与 G3-4：与无为法/涅槃/一切法对举及解释性语境作“有为法”（可作“行法”）；行蕴、缘起支、身语意行作“行” | 行×6356; 行蕴×108; 有为法×221; 诸行×17; 造作×177 |
-| Five Aggregates | pañcakkhandha | 五蕴 | 五蕴×232 |
-| sense spheres/sense bases | āyatana | 六处（āyatana）；internal sense bases=六内处 | 六处×94; 六入×2; 六根×28; 感官基础×11 |
-| perception | saññā | 想 | 想×1257; 认知×154; 知觉×20 |
-| feeling | vedanā | 受（vedanā） | 受×2372; 感受×301 |
-| consciousness | viññāṇa | 识（viññāṇa） | 识×1632; 心识×127; 意识×135 |
-| volition/intention | cetanā | 技术主称思（cetanā），可释心的意向作用；同一技术定义及连续回指用思。普通目的、打算与意图可自然保留；英语 intention 的词义讨论、saṅkappa/adhippāya 等其他术语不能据字面强套思 | 思×1630; 意图×174; 意志×33 |
-| mental factor | cetasika | 心所 | 心所×158; 心所法×9 |
-| Nibbāna | nibbāna | 涅槃 | 涅槃×803 |
-| arahant | arahant | 阿罗汉；修行人用阿罗汉向，道本身用阿罗汉道，果用阿罗汉果。不把所有magga一律改向〔m-review-concepts-02〕 | 阿罗汉×554 |
-| stream-enterer/stream-entry | sotāpanna | 须陀洹；修行人用须陀洹向，道本身用须陀洹道，果用须陀洹果。首次或有解释需要可括注入流者；词源讨论及入流支保留意译。不把所有magga一律改向〔m-review-concepts-02〕 | 须陀洹×122; 入流者×57; 入流×121; 预流×25 |
-| once-returner | sakadāgāmī | 斯陀含；修行人用斯陀含向，道本身用斯陀含道，果用斯陀含果。首次或有解释需要可括注一来者；词源讨论及入流支保留意译。不把所有magga一律改向〔m-review-concepts-02〕 | 斯陀含×27; 一来者×9; 一来×24 |
-| non-returner | anāgāmī | 阿那含；修行人用阿那含向，道本身用阿那含道，果用阿那含果。首次或有解释需要可括注不还者；词源讨论及入流支保留意译。不把所有magga一律改向〔m-review-concepts-02〕 | 阿那含×29; 不还者×37 |
-| noble disciple | ariya-sāvaka | 圣弟子 | 圣弟子×163; 圣者弟子×2 |
-| noble being/noble one | ariya-puggala | 圣者 | 圣者×195; 圣人×1; 圣贤×1 |
-| trainee | sekha | 有学 | 有学×57; 学人×18; 受训者×4 |
-| monk/bhikkhu | bhikkhu | 比丘；monastic=出家人 | 比丘×1406; 僧侣×28; 僧人×4; 和尚×2 |
-| layperson/householder | gahapati | 居士/在家人 | 居士×306; 在家人×9; 在家众×19 |
-| Sangha/monastic community | saṅgha | 僧团（Saṅgha 作专名可用“僧伽”） | 僧伽×143; 僧团×269; 僧众×4 |
-| Triple Gem | tiratana | 三宝；并列主称佛、法、僧。若法明确指佛陀教法，也可佛陀、佛法、僧伽；法还包括真理与证悟，不为字数一律扩为佛法〔m-review-concepts-02〕 | 三宝×44; 三宝×44 |
-| Buddha-Dhamma/Dhamma | dhamma | Dhamma=法；Buddha-Dhamma=佛法；绝不译作“达摩” | 佛法×740; 法×5649; 达摩×175; 正法×104 |
-| holy life | brahmacariya | 梵行；义释可用崇高的行为/生活。广义包含整个道或中道，不仅是戒行；狭义独身依语境说明〔m-review-concepts-02〕 | 梵行×147; 圣洁生活×3 |
-| psychic powers/supernormal powers | iddhi | 神通（iddhi）；miracle（pāṭihāriya）=神变；六神通中 iddhividhā=神足通（G3-8） | 神通×341; 神变×54 |
-| higher knowledge/direct knowledge | abhiññā | 证智（abhiññā 总称）；指六种/五种具体能力时作“神通”（六神通）；见 4.5 | 神通×341; 胜智×27; 殊胜智×22; 证智×3 |
-| devas/divine beings/gods | deva | 天人（deva）；God（一神教）=上帝/神 | 天人×303; 天神×66; 诸天×3; 神明×3; 神×957 |
-| Indra/Sakka | sakka | 帝释天 | 帝释天×22; 帝释×23; 因陀罗×2 |
-| Brahma | brahmā | 梵天 | 梵天×103; 大梵天×14 |
-| Mara | māra | 魔罗 | 魔罗×36; 摩罗×21 |
-| lovingkindness/loving-kindness | mettā | 慈（mettā）/慈心 | 慈心×82; 慈爱×75; 慈×291 |
-| compassion | karuṇā | 悲（karuṇā）/悲心 | 悲心×55; 悲悯×55; 慈悲×66; 悲×356 |
-| sympathetic joy/appreciative joy | muditā | 喜（muditā）/随喜 | 随喜×24; 喜心×1 |
-| equanimity | upekkhā | 舍（upekkhā） | 舍×778; 平等心×1; 平静×146; 舍心×30 |
-| Divine Abidings/sublime states | brahmavihāra | 四梵住（B10-r2 用户决定；四无量心仅用于 appamaññā） | 四梵住×24; 四无量心×14; 梵住×46 |
-| rapture/joy/delight | pīti | 喜（pīti） | 喜×700; 喜悦×247; 欢喜×55 |
-| tranquillity | passaddhi | 轻安（passaddhi） | 轻安×49; 宁静×28; 平静×146 |
-| one-pointedness | ekaggatā | 心一境性（技术名相；谓语可作专注于一境） | 一境性×41; 心一境性×13; 一心×50 |
-| initial application/applied thought | vitakka | 寻 | 寻×527; 觉×1138 |
-| sustained application/sustained thought | vicāra | 伺 | 伺×47; 观×1043 |
-| hindrances | nīvaraṇa | 盖/五盖 | 五盖×68; 盖×261; 障碍×106 |
-| Factors of Enlightenment/enlightenment factors | bojjhaṅga | 觉支/七觉支 | 七觉支×64; 觉支×153 |
-| Foundations of Mindfulness | satipaṭṭhāna | 四念住（南传通行） | 四念住×80; 念住×137 |
-| mindfulness of breathing | ānāpānasati | 安般念（入出息念） | 安般念×40; 入出息念×8; 观呼吸×1 |
-| Paths to Success/Bases of Success | iddhipāda | 四神足 | 四神足×27; 四如意足×1 |
-| access concentration | upacāra-samādhi | 近行定 | 近行定×38 |
-| attainment concentration | appanā-samādhi | 安止定 | 安止定×49; 根本定×8 |
-| attainment of cessation | nirodha-samāpatti | 灭尽定（全称想受灭尽定） | 灭尽定×68; 想受灭尽定×43; 想受灭定×3 |
-| merit | puñña | **福德**（T1 用户决定，取代 B10-r2“功德”）；make merit 按语境作积累福德/行善积福/修福/行福德之事/做功德（口语、经文俗语）；fruit of merit＝福报；固定词保留：福业、福业事、福行、福田、福尽死、非福；“功德”只用于 guṇa、回向功德/随喜功德、做功德等习语及 Q4 布施功德等标签 | 功德×227; 福德×15; 福×548 |
-| Bases of Merit/meritorious action | puññakiriyāvatthu | 福业事（十福业事；不用“十种功德业处”）〔T1 全书核对〕 | 福业事×5; 功德行×21 |
-| generosity/giving | dāna | 布施 | 布施×282; 慷慨×45; 施舍×2 |
-| moral conduct/virtue/morality | sīla | 戒行（sīla）；具体条目、五戒、戒学作“戒”；泛论伦理、与他宗教比较时用“道德”；人品用“德行”（指南 4.4） | 戒×1332; 戒行×364; 德行×355; 道德×340; 持戒×36 |
-| precepts | sikkhāpada | sikkhāpada=学处；precepts（五戒）=戒 | 戒条×19; 学处×44; 戒律×276 |
-| discipline/Vinaya | vinaya | 律（Vinaya）；Vinaya Piṭaka=律藏 | 律×775; 戒律×276; 律藏×122 |
-| Ten Wholesome Courses of Action | kusala-kammapatha | 十善业道 | 十善业道×31 |
-| Right Livelihood | sammā-ājīva | 正命 | 正命×70 |
-| Right Thought/Right Intention | sammā-saṅkappa | 正思惟 | 正思惟×83; 正思维×1 |
-| thinking/thought |  | 按语义：佛法修习的 reflection/contemplation、saṅkappa、cintā＝思惟；一般 thinking/thought process/way of thinking＝思维/思考；manasikāra＝作意〔T1 用户确认〕；paccavekkhaṇa＝省察，yoniso paṭisaṅkhā＝如理省察〔T1〕 | 思惟×682; 思维×152 |
-| wholesome | kusala | 善（kusala）/善法 | 善法×784; 善的×291; 健全×18 |
-| unwholesome | akusala | 不善 | 不善法×176; 不善×461 |
-| evil/bad | pāpa | 恶（pāpa）；避免“罪”（有基督教色彩） | 罪×55; 恶×762; 恶业×48 |
-| kamma/karma | kamma | 业（kamma）；perform kamma / volitional action（动词）＝造业；不用“思业”“意图行为”泛称一切业〔T2〕 | 业×1552; 业力×10; 因果×204 |
-| result of kamma/kamma-result | vipāka | 异熟/果报；vipāka-citta=异熟心 | 果报×181; 业果×63; 异熟×11; 业报×13 |
-| rebirth | punabbhava | 再生/投生（避免“转世”） | 再生×65; 转世×3; 投生×104 |
-| round of rebirth/cycle | saṁsāra | 轮回 | 轮回×101; 生死轮回×7; 轮回流转×13 |
-| ignorance | avijjā | 无明 | 无明×366; 愚痴×25 |
-| delusion | moha | 痴 | 痴×201; 愚痴×25 |
-| greed | lobha | 贪 | 贪×764; 贪婪×74; 贪欲×143 |
-| sensual desire/sense desire | kāmacchanda | 欲贪（kāmacchanda） | 欲贪×41; 贪欲×143; 感官欲望×46 |
-| sense pleasure/sensual pleasure | kāma-sukha | 欲乐 | 欲乐×354; 感官之乐×107; 感官享乐×129 |
-| conceit | māna | 慢（māna）；“我是”慢=我慢 | 我慢×45; 慢×151 |
-| identity view/personality view | sakkāya-diṭṭhi | 身见（有身见） | 身见×20; 有身见×11; 我见×33 |
-| wrong view | micchā-diṭṭhi | 邪见 | 邪见×111; 错误见解×3 |
-| Right View | sammā-diṭṭhi | 正见 | 正见×394 |
-| Middle Way/Middle Path | majjhimā-paṭipadā | 中道 | 中道×174; 中道修行×6 |
-| Middle Teaching | majjhena-dhammadesanā | 中道法义 | 中道法义×17; 中道教法×12; 中说×6 |
-| virtuous/wholesome way of life |  | 见 toc.md | 贤善生活×5; 健全人生×1 |
-| liberation of mind | cetovimutti | 心解脱 | 心解脱×133 |
-| liberation by wisdom | paññāvimutti | 慧解脱 | 慧解脱×101 |
-| liberated both ways | ubhatobhāga-vimutta | 俱解脱（者） | 俱解脱×38; 俱分解脱×1 |
-| dry-insight practitioner | sukkha-vipassaka | 纯观行者 | 纯观行者×20; 纯观者×3 |
-| wisdom | paññā | 慧（paññā）/智慧；术语组合用“慧” | 智慧×1515; 慧×1925 |
-| knowledge | ñāṇa | 智（ñāṇa） | 智×2183; 知识×425; 智慧×1515 |
-| true knowledge | vijjā | 明（vijjā） | 明×1251; 真知×14; 三明×29 |
-| Supreme Peace |  | 至上寂静 | 至上寂静×7 |
-| designation/concept | paññatti | 概念／概念法；首现可加“（又译“施设”）”（G3-6，取消 B1-r2 的“施设”规则）；书名《人施设论》照旧 | 施设×15; 概念×159; 假名×1 |
-| ultimate truth/ultimate reality | paramattha | 胜义谛/究竟法 | 胜义×30; 究竟实相×3; 究竟义×7 |
-| conventional truth | sammuti-sacca | 世俗谛 | 世俗谛×14 |
-| Laws of Nature/natural laws | niyāma | 自然法则（niyāma）；五种 niyāma=五定律 | 自然法则×170; 尼夜摩×8; 定律×10 |
-| suchness | tathatā | 如是性（名称）／如是（形容）；亦可翻译为“如性”〔R3-r2〕 | 如是性×4 |
-| life-continuum | bhavaṅga | 有分（bhavaṅga） | 有分×18; 有分心×7; 有分识×1; 潜意识×6 |
-| mind-moment | cittakkhaṇa | 心刹那 | 心识刹那×21; 心刹那×16 |
-| mind and matter/mentality-materiality | nāma-rūpa | 名色 | 名色×89; 心物×3 |
-| object/sense object | ārammaṇa | 所缘 | 所缘×450; 对象×287; 目标×530; 六尘×25 |
-| Discourse/Sutta | sutta | 经；具体经名用《……经》 | 经×1588; 经文×311 |
-| verse | gāthā | 偈 | 偈×140; 偈颂×70; 诗偈×7 |
-| Bodhisatta | bodhisatta | 菩萨 | 菩萨×28 |
-| Tathāgata | tathāgata | 如来 | 如来×119 |
-| Blessed One | bhagavā | 世尊 | 世尊×216 |
-| Venerable | āyasmā | 尊者（放在名字前面：尊者舍利弗）；括注不加 Ven.；巴利三藏人名一律译出（G4-1） | 尊者×356; 长老×85; 大德×11 |
-| Sāriputta |  | 尊者舍利弗（Sāriputta） | 舍利弗×92 |
-| Ānanda |  | 尊者阿难（Ānanda）；不用阿难陀/阿难达 | 阿难陀×18; 阿难达×2; 阿难×84 |
-| Moggallāna |  | 尊者摩诃目犍连（Mahā Moggallāna） | 目犍连×14; 摩诃目犍连×9; 大目犍连×2 |
-| Anāthapiṇḍika |  | 给孤独长者（Anāthapiṇḍika） | 给孤独长者×7; 给孤独×7 |
-| Visākhā |  | 毗舍佉（Visākhā） | 毗舍佉×2; 维沙卡×2 |
-| Devadatta |  | 提婆达多 | 提婆达多×8; 提婆达多×8 |
-| Visuddhimagga |  | 《清净道论》 | 清净道论×104 |
-| Milindapañhā/Milinda |  | 《弥兰王问经》 | 弥兰王问经×1; 弥兰陀王问经×2; 弥兰王问×1 |
-| Kālāma Sutta |  | 《卡拉玛经》（Kālāma Sutta）；族人 Kālāma＝卡拉玛人（G10 定；G8“伽蓝”已取代）；目录“迦摩罗经”有误（已改） | 迦摩罗经×0 |
-| refuge / go for refuge | saraṇa | 皈依（全书统一，“归依”已改；B14 D4）；attasaraṇa / attadīpa＝自归依（保留） | 皈依×32; 自归依×1; 自皈依×1（six-sense-spheres 426，待统一） |
-| Dhammapada |  | 《法句经》 | 法句经×25; 法句×25 |
-| Payutto |  | 帕·巴育陀／巴育陀比丘（P. A. Payutto）；僧衔 颂德·帕·菩陀构萨迦利雅 | 巴育陀×26 |
-| Ajahn Jayasaro |  | 阿姜查雅萨罗（Ajahn Jayasaro），不加间隔号 | 阿姜·查雅萨罗×11 |
-| Thai |  | 语言=泰语，版本=泰文版 | 泰文×34; 泰语×72; 泰国×80 |
-| spiritual practice/practice | paṭipatti | 修行；practical application（作标题或指实际运用）=实践应用（指南 1.6）；spiritual（修行义）＝修行〔R1/R2〕 | 修行×1408; 修持×7; 实修×14; 修习×812 |
-| development/cultivation | bhāvanā | bhāvanā=修习；develop wisdom=培育智慧（不用“开发”，指南 4.7） | 培育×587; 开发×53; 培养×288; 修习×723; 发展×341 |
-| Introduction |  | 导论 | 导论×35; 引言×3; 介绍×17; 前言×11 |
-| Appendix |  | 附录一/附录二… | 附录×172 |
-| Paccekabuddha/Silent Buddha | paccekabuddha | 独觉佛（不用“辟支佛”） | 辟支佛×15 |
-| gratification/advantage (of) | assāda | 乐味（assāda）；与过患、出离成组：乐味、过患、出离；happiness 标题已改为“乐味与过患”（T1-r3）；呼应句同步 | 优点×4; 功德×2; 乐味×1; 满足×1 |
-| danger/drawback/disadvantage | ādīnava | 过患（ādīnava）；与乐味、出离成组 | 缺点×6; 过患×4; 危险×1 |
-| escape/release | nissaraṇa | 出离（nissaraṇa）；与乐味、过患成组 | 出离×8; 解脱×2; 摆脱×1 |
-| cessation | nirodha | 一般用“寂灭”；缘起“此灭故彼灭”与灭谛等固定术语用“灭”（灭谛、苦灭、灭尽定、想受灭尽定），见 4.3；不用“尼罗陀” | 灭×10; 苦灭×7; 止息×5; 尼罗陀×3 |
-| supernatural |  | 神通（标题与正文统一）；世间语境用“超自然”（G3-8） | 神通; 超自然 |
-| Gotama | gotama | 乔达摩（人名，保留） | 乔达摩 |
-| Somdet Phra Buddhaghosacariya |  | 颂德·帕·菩陀构萨迦利雅（Somdet Phra Buddhaghosacariya） |  |
-| recollection of past lives | pubbenivāsānussati-ñāṇa | 宿命智（六神通中作“宿命通”） | 宿命智×4; 宿命通×2 |
-| destruction of the taints | āsavakkhaya-ñāṇa | 漏尽智（六神通中作“漏尽通”） | 漏尽智×4; 漏尽通×2 |
-| vayadhammā saṅkhārā, appamādena sampādetha |  | 一切有为法皆是坏灭法，当不放逸以成道业（G4-2，全角逗号） |  |
-| Sāriputta (name) |  | 尊者舍利弗（不留拉丁原名；G3-9/G4-1） |  |
-| Anuruddha |  | 尊者阿那律（Anuruddha） |  |
-| Aṅgulimāla |  | 尊者鸯掘摩罗（Aṅgulimāla） |  |
-| Puṇṇa |  | 尊者富楼那（Puṇṇa） |  |
-| Soṇa (Koḷivisa) |  | 尊者索那（Soṇa） |  |
-| Mahaka |  | 尊者摩诃迦（Mahaka） |  |
-| Koṇḍadhāna |  | 尊者军头波汉（Koṇḍadhāna） |  |
-| Piṇḍola Bhāradvāja |  | 尊者宾头卢·颇罗堕（Piṇḍola Bhāradvāja） |  |
-| Sirimaṇḍa |  | 尊者尸利曼陀（Sirimaṇḍa） |  |
-| Vacchagotta |  | 婆蹉衢多（Vacchagotta）；Aggivacchagotta Sutta=《婆蹉衢多火喻经》（G5，取代“瓦恰葛达”） | 瓦恰葛达×8 |
-| Vajirā (nun) |  | 比丘尼瓦吉拉（Vajirā） |  |
-| Baka Brahmā |  | 婆迦梵天（Baka） |  |
-| Citta (householder) |  | 质多居士（Citta） |  |
-| Mahānāga Thera |  | 尊者摩诃那伽长老（Mahānāga Thera） |  |
-| Pabbhāravāsī-Tissa |  | 长老山窟住帝须（Pabbhāravāsī-Tissa） |  |
-| Bhikkhu Bodhi |  | 菩提比丘（Bhikkhu Bodhi） |  |
-| Bhikkhu Ñāṇamoli |  | 髻智比丘（Bhikkhu Ñāṇamoli） |  |
-| Nyanaponika Thera |  | 长老向智（Nyanaponika Thera） |  |
-| Narada Thera |  | 长老那烂陀（Narada Thera） |  |
-| U Narada |  | 尊者那拉达（U Narada） |  |
-| U Thittila |  | 尊者帝提拉（U Thittila） |  |
-| Thanissaro Bhikkhu |  | 坦尼沙罗比丘（Thanissaro Bhikkhu） |  |
-| Buddhadāsa Bhikkhu |  | 佛使比丘（Buddhadāsa） |  |
-| Parivāra |  | 《附随》（Parivāra） |  |
-| Special Appendix: Citta, Viññāṇa, Mano |  | 附录：心（Citta）、识（Viññāṇa）、意（Mano）（标题例外保留巴利） |  |
-| loka-paññatti (sutta phrase) |  | 世间施设（经文原译保留） |  |
-| pāṭihāriya |  | 神变 |  |
-| aniccā vata saṅkhārā |  | 确实，一切有为法无常，是生灭法。既已生起，便会止息；其止息是究竟之乐。 |  |
+第四节以下仍是需按语境判断的规则（乐、行、灭等），不是第二份词表；其中的译名若与 CSV 不一致，以 CSV 为准，并应在发现时把 CSV 或本节规则改到一致。
+
+人名、地名的已决译法仍以后文「人名与地名译名表（G10/G11）」及 CSV 中 G8／G10/G11 各行为准。
 
 ---
 ## 四、需按语境处理的术语（判定规则）
@@ -1850,7 +1665,7 @@
 - **M028 P1279**：双空格硬换行通常生成br，不生成独立段落。需要Word每一段首行缩进时用空行分段，并在Word段落样式设首行缩进2字符；只对用户指定原名与出生资料处改动，其余硬换行保持。
 - **R1**：用户pt92u已选A，保留“梵行……的重要目标；”后注码；本轮不再列待定。
 
-- **M003 P1150**：同一游行训诫全书五处，共同部分统一为“比丘们，为了多数人的利益，为了多数人的安乐，为了悲悯世间，你们要游行。”两处长引文保留“为了诸天和人类的利益、福祉和安乐”，不删不同引文的额外范围；其它游行叙述不套用。
+- **M003 P1150**：同一训诫全书五处，当时共同部分统一为“比丘们，为了多数人的利益，为了多数人的安乐，为了悲悯世间，你们要游行。”两处长引文保留“为了诸天和人类的利益、福祉和安乐”，不删不同引文的额外范围；其它游行叙述不套用。**〔t15u 已修订：训诫句现行作「你们要四方游化」，见 D-B01-1、RT15-1；不改园林「往返游行」、语源「游行」、冻结 URL。现行规范以 RT15-1 为准，不得再按本条旧句写入「你们要游行」。〕**
 
 ## m-review-format-language-01：中文读者取向与出处指引〔pt94u〕
 
@@ -2171,19 +1986,15 @@ concepts05 的措辞反馈，独立于引用专项
 - 已核实后加的说话人标记用〔佛陀：〕〔舍利弗：〕；巴利常有 etadavoca 叙事，但不等于每轮对话都有“xx：”。未核原文的对话标记本轮保留并列入待核。
 - 认识/认知：认识多指理解、所知或见解；认知多指认知过程或机能。不把所有认识改成认知，也不把知识一律升级为观智。
 
-## 文档分类维护原则与 m-review-reader-03（t126u）
+## 文档分类维护原则（t126u，经 t20u 修订）
 
-术语词表（`glossary-final.csv`）、全书总修订指南（本文件 `revision-guide.md`）与 reader 专有行文/读者体验规范（`reader-style-guide.md`）各司其职，同步更新，互不混杂：
+现行分工见 `reader-workflow.md` 第一节。本文件只保存体例与历史已决，不承担质检闸门，不维护第二词表。`glossary-final.csv` 是唯一词表。
 
-- `glossary-final.csv`：只收术语、译名与词义边界，不写长篇行文规则。
-- `revision-guide.md`：全书各批次总修订原则、冻结项、体例与待决议，不把 reader 的句式品味细则整段搬进来。
-- `reader-style-guide.md`：面向中文读者的行文、节奏、自然度与出版可读性规范，随 reader 批次按实际问题追加。
-
-本轮 reader-03 的具体行文决定见 `reader-style-guide.md`；本文件只记录：在有把握处已按读者视角修订可见中文，不改冻结结构计数，不改图，不把记号批次的待决议（Dhamma/dhamma、nibbuta、P432、未核说话人标记等）擅自落定。R027/R039 仍不重开。
+本轮 reader-03 的具体行文决定见 `reader-style-guide.md`。不改冻结结构计数，不改图，不把记号批次仍开放的待决（Dhamma/dhamma、nibbuta、P432、未核说话人标记等）擅自落定。R027／R039 的计数冻结已解除，按 R13-1、R14-1 判断。
 
 ## m-review-reader-11（第三章重做，基线 1eeb955）
 
-本轮是中文润色，不是审校、对勘或补译：把现有中文当作中文原著，句段结构基本不动，只就地修正中文表达、佛学术语和标点；泰、巴、英仅用来确认不偏离法义。具体行文规则见 `reader-style-guide.md`“第三章重做”一节（第 1–47 条），术语决定已写入 `glossary-final.csv`（标记〔m-review-reader-11 第三章确认〕）。
+本轮是中文润色，不是对照翻译或补译：把现有中文当作中文原著来读。t20u 起，润色阶段在法义无误的前提下允许改句式与说法，使中文顺畅，不再要求「句段结构基本不动」。泰、巴、英用来确认不偏离法义。具体行文规则见 `reader-style-guide.md`“第三章重做”一节（第 1–47 条），术语决定已写入 `glossary-final.csv`（标记〔m-review-reader-11 第三章确认〕）。
 
 适用全书、供后续批次沿用的几条：
 
@@ -2254,3 +2065,15 @@ concepts05 的措辞反馈，独立于引用专项
 
 ## t15u 读者润色增补（指针）
 本书中文读者润色的现行细则以 `_buddhadhamma/reader-kit/reader-style-guide.md` 的 RT15 节和 `reader-workflow.md` 为准，包括：梵文特殊格式、列表「中文概念（pali）：说明」、分号与插入语、专有名词首次括注、染污／污染、四方游化、渴爱・我慢・见解、缘起法／缘起支等。词表见 `glossary-final.csv`。待决编号见 `pending-items.md`。
+
+## t19u 读者润色增补（指针）
+
+本轮（`m-review-reader-fix-t19u`，基线 5c5f3c0）修订写入 `reader-style-guide.md` 的 RT19 节与已修订的 RT15-2、R13-1、RT15-5，以及当时的 `reader-workflow.md` 第十三节。要点：润色为先、一段一句从中文母语佛法读者视角读；修行目标用「终极目标」或「道果涅槃」，废「终点」用于此义；教义与佛教／宗教搭配、不与佛法搭配；过去佛名加「佛」；一代／人类酌去翻译腔；阿毗达摩术语在上下文允许时用阿毗达摩译名（**词条已并入** `glossary-final.csv`，独立文件 `glossary-abhidhamma.csv` 已于 t20u 删除）；精神训练改为修学／修行；正文巴利／梵文转写小写（专名、书名、URL、ID 除外）；嵌套括号用〔〕；禁止方引号「」，交付前脚本检查；禁止英文分号滥用，每遍跑分号计数门禁；破折号不得已才用；避免并…并、而…而叠床。最高指示的完整表述以 t20u 的 `reader-workflow.md` 第〇节为准。
+
+## t20u 套件重整（指针）
+
+本轮只改 reader-kit，不改书稿。最高指示与质检已收入 `reader-workflow.md` 第〇节。唯一词表为 `glossary-final.csv`。本节以上的历史确认事项（目录定稿、专名、G 系列等）仍然有效，除非已被后来规则明确取代（例如 R027／R039 计数解除、全角斜杠体例、reader-11「句段结构基本不动」）。
+
+## t32u 补记
+
+- 英文译者注、英文译者前言等内容可按中文版译法调整或说明；D-B01-4（t16u）「不在英文译者内容中添加中文版说明」的原则已由用户 t32u 废止。见 reader-style-guide RT32-1、pending-items D-B01-4。前言花括号页码那句说明不自动恢复。

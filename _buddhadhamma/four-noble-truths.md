@@ -920,7 +920,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 \[12\] Vism. 497-498；VbhA. 86；PsA. I. 54, 198。这三部文本中的段落完全相同。此处，我只提供这些教义的摘录。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] 例如：[MN 101 / M ii 214-223](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-101-devadaha/){: target="_blank" rel="noopener"}；[AN 3.62 / A i 173](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#1-an-362-三所依处经-titthāyatanasutta){: target="_blank" rel="noopener"}；Vbh. 367-368；J. V. 232-243；J. VI. 206-211；JA. V. 237-241。issaranimmāna-vāda 也被称为 issaranimmita-vāda、issarakaraṇa-vāda 或 issarakutti-vāda。特别是在与 pubbekata-vāda 相关的方面，区分此教义与佛教的业论至关重要，而许多佛教徒似乎并未充分重视这一区分。经文强调了这一区分，若深入研究，将有助于清晰理解佛教的业概念。VbhA. 497 中的义注声称，第一种教义是尼乾陀派（Nigaṇṭhā）的，第二种是婆罗门的，第三种是阿耆毗迦（Ājīvakas）的。在 J. V. 239-241 中，断灭论（uccheda-vāda）作为第四项被加入这份邪说列表。[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] 例如：[MN 101 / M ii 214-223](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-101-devadaha/){: target="_blank" rel="noopener"}；[AN 3.62 / A i 173](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#1-an-362-三所依处经-titthāyatanasutta){: target="_blank" rel="noopener"}；Vbh. 367-368；J. V. 232-243；J. VI. 206-211；JA. V. 237-241。issaranimmāna-vāda 也被称为 issaranimmita-vāda、issarakaraṇa-vāda 或 issarakutti-vāda。特别是在与 pubbekata-vāda 相关的方面，区分此教义与佛教的业论至关重要，而许多佛教徒似乎并未充分重视这一区分。经文强调了这一区分，若深入研究，将有助于清晰理解佛教的业概念。VbhA. 497 中的义注声称，第一种教义是尼乾陀派（nigaṇṭhā）的，第二种是婆罗门的，第三种是阿耆毗迦（Ājīvakas）的。在 J. V. 239-241 中，断灭论（uccheda-vāda）作为第四项被加入这份邪说列表。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
 \[14\] Ps. I. 27；Ps. II. 220。[&nbsp;↩&nbsp;](#fr-fn14)

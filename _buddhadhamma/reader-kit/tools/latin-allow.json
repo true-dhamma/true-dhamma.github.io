@@ -1,143 +1,541 @@
 [
- {
-  "file": "three-characteristics.md",
-  "line": 527,
-  "before": [
-   "Cūḷadukkhakkhandha",
-   "Mahā-",
-   "apāya-dukkha",
-   "saṁsāra-dukkha",
-   "vaṭṭamūlaka-dukkha",
-   "āhārapariyeṭṭhi-dukkha"
-  ],
-  "after": [
-   "Cūḷadukkhakkhandha",
-   "Mahādukkhakkhandha",
-   "Sutta",
-   "Sutta",
-   "apāya-dukkha",
-   "saṁsāra-dukkha",
-   "vaṭṭamūlaka-dukkha",
-   "āhārapariyeṭṭhi-dukkha"
-  ],
-  "round": "m-review-reader-14",
-  "approved_by": "用户 pt12u（K04）",
-  "why": "K04：“《大苦蕴经》《小苦蕴经》〔Mahā- 和 Cūḷadukkhakkhandha〕”改为全书通行的“《X经》（X Sutta）”格式，拉丁词由 Mahā-、Cūḷadukkhakkhandha 变为 Mahādukkhakkhandha Sutta、Cūḷadukkhakkhandha Sutta。"
- },
- {
-  "file": "dependent-origination.md",
-  "line": 1554,
-  "before": [
-   "dhammaṭṭhitatā",
-   "dhammāniyāmatā"
-  ],
-  "after": [
-   "dhammaniyāmatā",
-   "dhammaṭṭhitatā"
-  ],
-  "round": "m-review-reader-fix-t15u",
-  "approved_by": "用户 t15u（B03-1）",
-  "why": "统一为更常见的 dhammaniyāmatā（原 dhammāniyāmatā）。"
- },
- {
-  "file": "dependent-origination.md",
-  "line": 2467,
-  "before": [
-   "dhamma-niyāma",
-   "dhamma-niyāma",
-   "dhammaṭṭhitatā",
-   "dhammaṭṭhiti",
-   "dhammāniyāmatā",
-   "nbsp",
-   "nbsp"
-  ],
-  "after": [
-   "dhamma-niyāma",
-   "dhamma-niyāma",
-   "dhammaniyāmatā",
-   "dhammaṭṭhitatā",
-   "dhammaṭṭhiti",
-   "nbsp",
-   "nbsp"
-  ],
-  "round": "m-review-reader-fix-t15u",
-  "approved_by": "用户 t15u（B03-1）",
-  "why": "同上，脚注 120。"
- },
- {
-  "file": "nature-of-human-life.md",
-  "line": 9,
-  "before": [],
-  "after": [
-   "Samiddhi"
-  ],
-  "round": "m-review-reader-fix-t15u",
-  "approved_by": "用户 t15u（专有名词首次括注）",
-  "why": "本章首次出现「三弥提」，补巴利 Samiddhi。"
- },
- {
-  "file": "five-aggregates.md",
-  "line": 95,
-  "before": [
-   "sati",
-   "sati",
-   "sati",
-   "saññā"
-  ],
-  "after": [
-   "sati",
-   "sati",
-   "sati",
-   "saññā",
-   "Ānanda"
-  ],
-  "round": "m-review-reader-fix-t15u",
-  "approved_by": "用户 t15u（专有名词首次括注）",
-  "why": "本章首次出现「阿难」，补巴利 Ānanda。"
- },
- {
-  "file": "five-aggregates.md",
-  "line": 129,
-  "before": [
-   "bhāvetabba-dhamma",
-   "pariññeyya-dhamma",
-   "paññā",
-   "viññāṇa"
-  ],
-  "after": [
-   "Sāriputta",
-   "bhāvetabba-dhamma",
-   "pariññeyya-dhamma",
-   "paññā",
-   "viññāṇa"
-  ],
-  "round": "m-review-reader-fix-t15u",
-  "approved_by": "用户 t15u（专有名词首次括注）",
-  "why": "本章首次出现「舍利弗」，补巴利 Sāriputta。"
- },
- {
-  "file": "three-characteristics.md",
-  "line": 1648,
-  "before": [],
-  "after": [
-   "Mahāsudassana",
-   "Ānanda"
-  ],
-  "round": "m-review-reader-fix-t15u",
-  "approved_by": "用户 t15u（专有名词首次括注）",
-  "why": "本章首次出现「阿难」「大善见王」，补 Ānanda、Mahāsudassana。中文统作大善见王，拉丁括注与词项不变。"
- },
- {
-  "file": "law-of-kamma.md",
-  "line": 662,
-  "before": [],
-  "after": [
-   "Kosala",
-   "Pasenadi",
-   "Ānanda"
-  ],
-  "round": "m-review-reader-B04",
-  "approved_by": "规范 RT15-8（专有名词首次括注）",
-  "why": "业章上半首次出现「拘萨罗国」「波斯匿王」「阿难」，补 Kosala、Pasenadi、Ānanda。"
- }
+  {
+    "file": "three-characteristics.md",
+    "line": 527,
+    "before": [
+      "Cūḷadukkhakkhandha",
+      "Mahā-",
+      "apāya-dukkha",
+      "saṁsāra-dukkha",
+      "vaṭṭamūlaka-dukkha",
+      "āhārapariyeṭṭhi-dukkha"
+    ],
+    "after": [
+      "Cūḷadukkhakkhandha",
+      "Mahādukkhakkhandha",
+      "Sutta",
+      "Sutta",
+      "apāya-dukkha",
+      "saṁsāra-dukkha",
+      "vaṭṭamūlaka-dukkha",
+      "āhārapariyeṭṭhi-dukkha"
+    ],
+    "round": "m-review-reader-14",
+    "approved_by": "用户 pt12u（K04）",
+    "why": "K04：“《大苦蕴经》《小苦蕴经》〔Mahā- 和 Cūḷadukkhakkhandha〕”改为全书通行的“《X经》（X Sutta）”格式，拉丁词由 Mahā-、Cūḷadukkhakkhandha 变为 Mahādukkhakkhandha Sutta、Cūḷadukkhakkhandha Sutta。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 1554,
+    "before": [
+      "dhammaṭṭhitatā",
+      "dhammāniyāmatā"
+    ],
+    "after": [
+      "dhammaniyāmatā",
+      "dhammaṭṭhitatā"
+    ],
+    "round": "m-review-reader-fix-t15u",
+    "approved_by": "用户 t15u（B03-1）",
+    "why": "统一为更常见的 dhammaniyāmatā（原 dhammāniyāmatā）。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 2467,
+    "before": [
+      "dhamma-niyāma",
+      "dhamma-niyāma",
+      "dhammaṭṭhitatā",
+      "dhammaṭṭhiti",
+      "dhammāniyāmatā",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "dhamma-niyāma",
+      "dhamma-niyāma",
+      "dhammaniyāmatā",
+      "dhammaṭṭhitatā",
+      "dhammaṭṭhiti",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "m-review-reader-fix-t15u",
+    "approved_by": "用户 t15u（B03-1）",
+    "why": "同上，脚注 120。"
+  },
+  {
+    "file": "nature-of-human-life.md",
+    "line": 9,
+    "before": [],
+    "after": [
+      "Samiddhi"
+    ],
+    "round": "m-review-reader-fix-t15u",
+    "approved_by": "用户 t15u（专有名词首次括注）",
+    "why": "本章首次出现「三弥提」，补巴利 Samiddhi。"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 95,
+    "before": [
+      "sati",
+      "sati",
+      "sati",
+      "saññā"
+    ],
+    "after": [
+      "sati",
+      "sati",
+      "sati",
+      "saññā",
+      "Ānanda"
+    ],
+    "round": "m-review-reader-fix-t15u",
+    "approved_by": "用户 t15u（专有名词首次括注）",
+    "why": "本章首次出现「阿难」，补巴利 Ānanda。"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 129,
+    "before": [
+      "bhāvetabba-dhamma",
+      "pariññeyya-dhamma",
+      "paññā",
+      "viññāṇa"
+    ],
+    "after": [
+      "Sāriputta",
+      "bhāvetabba-dhamma",
+      "pariññeyya-dhamma",
+      "paññā",
+      "viññāṇa"
+    ],
+    "round": "m-review-reader-fix-t15u",
+    "approved_by": "用户 t15u（专有名词首次括注）",
+    "why": "本章首次出现「舍利弗」，补巴利 Sāriputta。"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 1648,
+    "before": [],
+    "after": [
+      "Mahāsudassana",
+      "Ānanda"
+    ],
+    "round": "m-review-reader-fix-t15u",
+    "approved_by": "用户 t15u（专有名词首次括注）",
+    "why": "本章首次出现「阿难」「大善见王」，补 Ānanda、Mahāsudassana。中文统作大善见王，拉丁括注与词项不变。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 662,
+    "before": [],
+    "after": [
+      "Kosala",
+      "Pasenadi",
+      "Ānanda"
+    ],
+    "round": "m-review-reader-B04",
+    "approved_by": "规范 RT15-8（专有名词首次括注）",
+    "why": "业章上半首次出现「拘萨罗国」「波斯匿王」「阿难」，补 Kosala、Pasenadi、Ānanda。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1581,
+    "before": [
+      "Kakusandha",
+      "Konāgamana",
+      "Kassapa"
+    ],
+    "after": [
+      "Kakusandha",
+      "Konāgamana",
+      "Kassapa",
+      "Sāriputta"
+    ],
+    "round": "m-review-reader-B05",
+    "approved_by": "规范 RT15-8（专有名词首次括注）",
+    "why": "业章正文首次出现「舍利弗」，补 Sāriputta。L381 仅在链接中出现，不计入正文括注。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 478,
+    "before": [
+      "ariya-vinaya"
+    ],
+    "after": [
+      "ariya-vinaya",
+      "Ānanda"
+    ],
+    "round": "m-review-reader-B07",
+    "approved_by": "规范 RT15-8（专有名词首次括注）",
+    "why": "本章正文首次出现「阿难」，补巴利 Ānanda。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 535,
+    "before": [
+      "Jetavana",
+      "Uyyānaṁ",
+      "Veḷuvanaṁ",
+      "kuṭī",
+      "uyyāna",
+      "vana",
+      "ārāma"
+    ],
+    "after": [
+      "Bimbisāra",
+      "Jetavana",
+      "Uyyānaṁ",
+      "Veḷuvanaṁ",
+      "kuṭī",
+      "uyyāna",
+      "vana",
+      "ārāma"
+    ],
+    "round": "m-review-reader-B07",
+    "approved_by": "规范 RT15-8（专有名词首次括注）",
+    "why": "本章首次出现「频婆娑罗王」，补巴利 Bimbisāra。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 919,
+    "before": [
+      "Dhammacetiya",
+      "Sutta",
+      "dhamma-cetiya"
+    ],
+    "after": [
+      "Dhammacetiya",
+      "Kosala",
+      "Pasenadi",
+      "Sutta",
+      "dhamma-cetiya"
+    ],
+    "round": "m-review-reader-B07",
+    "approved_by": "规范 RT15-8（专有名词首次括注）",
+    "why": "本章首次出现「拘萨罗国」「波斯匿王」，补 Kosala、Pasenadi。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 34,
+    "before": [
+      "Kṣatriyaḥ",
+      "Vaishya",
+      "anariya",
+      "ariya",
+      "ariya",
+      "ariya",
+      "brāhmaṇa",
+      "ārya",
+      "Śūdra"
+    ],
+    "after": [
+      "anariya",
+      "ariya",
+      "ariya",
+      "ariya",
+      "brāhmaṇa",
+      "kṣatriya",
+      "vaiśya",
+      "ārya",
+      "śūdra"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（B06-14）",
+    "why": "种姓名正文小写：Śūdra→śūdra，Kṣatriyaḥ→kṣatriya，Vaishya→vaiśya。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 1822,
+    "before": [
+      "I",
+      "diṭṭhi",
+      "me",
+      "mine",
+      "mine",
+      "mine",
+      "māna"
+    ],
+    "after": [],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（P-003）",
+    "why": "采用用户提供的 P-003 中文稿，去掉该段中的英语 me/mine/I 及原稿中的 diṭṭhi、māna 括注。"
+  },
+  {
+    "file": "four-noble-truths.md",
+    "line": 923,
+    "before": [
+      "A",
+      "AN",
+      "J",
+      "J",
+      "J",
+      "JA",
+      "M",
+      "MN",
+      "Nigaṇṭhā",
+      "V",
+      "V",
+      "V",
+      "VI",
+      "Vbh",
+      "VbhA",
+      "i",
+      "ii",
+      "issarakaraṇa-vāda",
+      "issarakutti-vāda",
+      "issaranimmita-vāda",
+      "issaranimmāna-vāda",
+      "nbsp",
+      "nbsp",
+      "pubbekata-vāda",
+      "uccheda-vāda",
+      "Ājīvakas"
+    ],
+    "after": [
+      "A",
+      "AN",
+      "J",
+      "J",
+      "J",
+      "JA",
+      "M",
+      "MN",
+      "V",
+      "V",
+      "V",
+      "VI",
+      "Vbh",
+      "VbhA",
+      "i",
+      "ii",
+      "issarakaraṇa-vāda",
+      "issarakutti-vāda",
+      "issaranimmita-vāda",
+      "issaranimmāna-vāda",
+      "nbsp",
+      "nbsp",
+      "nigaṇṭhā",
+      "pubbekata-vāda",
+      "uccheda-vāda",
+      "Ājīvakas"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（拉丁小写）",
+    "why": "Nigaṇṭhā→nigaṇṭhā。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 1172,
+    "before": [
+      "Nigaṇṭhā"
+    ],
+    "after": [
+      "nigaṇṭhā"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（拉丁小写）",
+    "why": "Nigaṇṭhā→nigaṇṭhā。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 1700,
+    "before": [
+      "Nigaṇṭhā"
+    ],
+    "after": [
+      "nigaṇṭhā"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（拉丁小写）",
+    "why": "Nigaṇṭhā→nigaṇṭhā。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 2677,
+    "before": [
+      "M",
+      "MN",
+      "Nigaṇṭhā",
+      "i",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "M",
+      "MN",
+      "i",
+      "nbsp",
+      "nbsp",
+      "nigaṇṭhā"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（拉丁小写）",
+    "why": "Nigaṇṭhā→nigaṇṭhā。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 2683,
+    "before": [
+      "Nigaṇṭhā",
+      "atta-kilamathānuyoga",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "atta-kilamathānuyoga",
+      "nbsp",
+      "nbsp",
+      "nigaṇṭhā"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（拉丁小写）",
+    "why": "Nigaṇṭhā→nigaṇṭhā。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1067,
+    "before": [
+      "Nigaṇṭhā"
+    ],
+    "after": [
+      "nigaṇṭhā"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（拉丁小写）",
+    "why": "Nigaṇṭhā→nigaṇṭhā。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1854,
+    "before": [
+      "ahosi-kamma",
+      "javana-cetanā",
+      "javana-citta",
+      "javana-citta",
+      "javana-vīthi"
+    ],
+    "after": [
+      "ahosi-kamma",
+      "javana-cetanā",
+      "javana-citta",
+      "javana-vīthi"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（B05-7）",
+    "why": "阿毗达摩段落改用中文译名，减少一处重复的 javana-citta 裸词。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1858,
+    "before": [
+      "ahosi-kamma",
+      "javana-citta",
+      "javana-citta",
+      "javana-vīthi"
+    ],
+    "after": [
+      "ahosi-kamma",
+      "javana-citta",
+      "javana-vīthi"
+    ],
+    "round": "m-review-reader-fix-t19u",
+    "approved_by": "用户 t19u（B05-7）",
+    "why": "同上，减少一处重复的 javana-citta 裸词。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 13,
+    "before": [
+      "Nibbāna",
+      "magga",
+      "phala"
+    ],
+    "after": [
+      "magga",
+      "nibbāna",
+      "phala"
+    ],
+    "round": "m-review-reader-B07-t25u",
+    "approved_by": "规范 RT19-8（用户 t19u 已确立正文拉丁词小写）",
+    "why": "导论行文中的术语 nibbāna 由大写改为小写，专名与经题未改。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2370,
+    "before": [
+      "Nibbāna",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "nbsp",
+      "nbsp",
+      "nibbāna"
+    ],
+    "round": "m-review-reader-B08-t25u",
+    "approved_by": "规范 RT19-8（用户 t19u 已确立正文拉丁词小写）",
+    "why": "脚注行文中的术语 nibbāna 由大写改为小写，专名与经题未改。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2652,
+    "before": [
+      "M",
+      "MN",
+      "Nibbāna",
+      "i",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "M",
+      "MN",
+      "i",
+      "nbsp",
+      "nbsp",
+      "nibbāna"
+    ],
+    "round": "m-review-reader-B08-t25u",
+    "approved_by": "规范 RT19-8（用户 t19u 已确立正文拉丁词小写）",
+    "why": "脚注行文中的术语 nibbāna 由大写改为小写，专名与经题、URL、ID 未改。"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 192,
+    "before": [
+      "Nibbāna",
+      "nissaraṇa-vimutti",
+      "vimutti"
+    ],
+    "after": [
+      "nibbāna",
+      "nissaraṇa-vimutti",
+      "vimutti"
+    ],
+    "round": "m-review-reader-B09-t25u",
+    "approved_by": "规范 RT19-8（用户 t19u 已确立正文拉丁词小写）",
+    "why": "正文术语 nibbāna 由大写改为小写，并去掉与中文重复的括注写法；专名与经题未改。"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 1375,
+    "before": [
+      "formations",
+      "nbsp",
+      "nbsp",
+      "of",
+      "striving",
+      "volitional"
+    ],
+    "after": [
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "m-review-reader-B09-t25u",
+    "approved_by": "用户 t21u 决定 P-004 建议 A，t25u B09 指示写入",
+    "why": "脚注〔105〕英语解释语 volitional formations of striving 改为已决中文表述「勤行」（精勤的造作）。"
+  }
 ]

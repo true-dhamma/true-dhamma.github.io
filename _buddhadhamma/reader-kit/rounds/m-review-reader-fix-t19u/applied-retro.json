@@ -1,0 +1,208 @@
+{
+  "applied": [
+    {
+      "file": "nibbana-supreme-peace.md",
+      "item": "B06-23e",
+      "type": "格式",
+      "note": "禁止方引号"
+    },
+    {
+      "file": "nibbana-supreme-peace.md",
+      "item": "B06-8b",
+      "type": "用词",
+      "note": "目标→终极目标"
+    },
+    {
+      "file": "nibbana-supreme-peace.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": "兼改最高目标→终极目标"
+    },
+    {
+      "file": "awakened-beings.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "happiness.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "happiness.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": "同时去掉此处破折号"
+    },
+    {
+      "file": "happiness.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": "去掉破折号，避免佛法+教义"
+    },
+    {
+      "file": "law-of-kamma.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "path-factors-of-virtuous-conduct.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "six-sense-spheres.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "six-sense-spheres.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "the-buddhist-teachings-on-desire.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "the-supernatural-and-the-divine.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "wise-reflection.md",
+      "item": "R13-1r",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "wise-reflection.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "wise-reflection.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "path-factors-of-wisdom.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    },
+    {
+      "file": "path-factors-of-wisdom.md",
+      "item": "精神训练",
+      "type": "用词",
+      "note": ""
+    }
+  ],
+  "errors": [],
+  "xinchana": [
+    {
+      "file": "calm-and-insight.md",
+      "n": 11
+    },
+    {
+      "file": "dependent-origination.md",
+      "n": 2
+    }
+  ],
+  "left_jingshen": [
+    "path-factors-of-virtuous-conduct.md:243"
+  ],
+  "left_jiaoyi": [
+    "four-noble-truths.md:887|\\[1\\] 另请参见：[AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-"
+  ],
+  "corners": []
+}

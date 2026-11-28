@@ -1,0 +1,86 @@
+[
+  {
+    "id": "PW-01",
+    "file": "calm-and-insight.md",
+    "line": 26,
+    "lines": [
+      26
+    ],
+    "cat": "待决写入",
+    "reason": "P-005 按用户 t32u 决定写入（建议 A）。",
+    "old": "> 译者注：本注出自英文译者。abhiññā 这个术语在不同语境中使用。一般来说，它意为“殊胜知”。共有六种殊胜知。前五种（上面列出的）是世间之知；第六种漏尽智（āsavakkhaya-ñāṇa）则是出世间之知。在本章中，当指前五种时，译作“神通”；当指全部六种时，译作“殊胜知”“殊胜成就”或“直接知”。",
+    "new": "> 译者注：本注出自英文译者。abhiññā 这个术语在不同语境中使用，共有六种：前五种即上文所列，属于世间；第六种漏尽智（āsavakkhaya-ñāṇa）则属于出世间。中文版把这六种总称为“证智”；指前五种世间的时，又称“神通”。"
+  },
+  {
+    "id": "PW-02",
+    "file": "calm-and-insight.md",
+    "line": 745,
+    "lines": [
+      745
+    ],
+    "cat": "待决写入",
+    "reason": "P-006 按用户 t32u 决定写入（建议 A）。",
+    "old": "他审察（abhiññā）一切，即“亲知”“注意”；审察一切之后，他完全理解（pariññā）一切。",
+    "new": "他证知（abhiññā）一切；证知一切之后，他完全理解（pariññā）一切。"
+  },
+  {
+    "id": "PW-03",
+    "file": "calm-and-insight.md",
+    "line": 1420,
+    "lines": [
+      1420
+    ],
+    "cat": "待决写入",
+    "reason": "P-006 按用户 t32u 决定写入（建议 A）。",
+    "old": "\\[120\\] abhiññā：“特殊”知，“个人”知；通过直接经验而得的知；pariññā：",
+    "new": "\\[120\\] abhiññā：证知，以亲身体验而得的知；pariññā："
+  },
+  {
+    "id": "PW-04",
+    "file": "calm-and-insight.md",
+    "line": 767,
+    "lines": [
+      767
+    ],
+    "cat": "待决写入",
+    "reason": "P-007 按用户 t32u 决定写入（建议 A）。",
+    "old": "表明自我身份、我见（sakkāya-diṭṭhi）以及其他邪见",
+    "new": "表明有身见（sakkāya-diṭṭhi）以及其他邪见"
+  },
+  {
+    "id": "PW-05",
+    "file": "calm-and-insight.md",
+    "line": 967,
+    "lines": [
+      967
+    ],
+    "cat": "待决写入",
+    "reason": "P-008 按用户 t32u 决定写入（建议 A）。",
+    "old": "要省察禅那的方面（jhāna-dhamma）、与禅那相关的事物（jhānasampayutta-dhamma）、等至的方面（samāpatti-dhamma）、与禅定相关的事物（samāpattisampayutta-dhamma）、",
+    "new": "要省察禅那法（jhāna-dhamma）、禅那相应法（jhānasampayutta-dhamma）、等至法（samāpatti-dhamma）、等至相应法（samāpattisampayutta-dhamma）、"
+  },
+  {
+    "id": "PW-06",
+    "file": "calm-and-insight.md",
+    "line": 1063,
+    "lines": [
+      1063
+    ],
+    "cat": "待决写入",
+    "reason": "P-009 按用户 t32u 决定写入（建议 C）。",
+    "old": "\\[1\\] 禅那（jhāna）：禅定吸收；专注吸收。参见附录一。",
+    "new": "\\[1\\] 禅那（jhāna）：又译静虑，指心专一安止的定境。参见附录一。"
+  },
+  {
+    "id": "PW-07",
+    "file": "calm-and-insight.md",
+    "line": 161,
+    "lines": [
+      161
+    ],
+    "cat": "待决写入",
+    "reason": "P-010 按用户 t32u 决定写入（建议 A）。",
+    "old": "但不以自己的这些美德自赞，也不以此威吓他人。",
+    "new": "但不以自己的这些美德自赞，也不以此轻视他人。"
+  }
+]

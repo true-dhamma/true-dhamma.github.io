@@ -1,6 +1,13 @@
 # 人工校对后续轮次约定
 
+> **t20u 定位：** 本文件记录 2026-11-18 前后、reader 全书批次之前的人工校对约定。它不是 Reader 轮次的质检权威。现行润校与质检只在 `reader-workflow.md`。
+>
+> **已废止、不得再执行的条款：** 第 7 条「未专门要求则不再比对泰语」（校对必须核 TH／EN 法义）；第 13 条里把「最小编辑」当作总体方针（润色阶段在法义无误时可以改句式和说法）；以提交 `aaa585d` 或 `/workspace/bd-audit/tools/` 为现行工具路径和冻结基线（现行工具在 `reader-kit/tools/`，结构计数见 `reader-workflow.md` 第四节）。
+>
+> **仍然有效：** 用户的页码标记与问题编号并列保存；带问号的意见要判断，不是机械命令；不要按模糊匹配自动改书；专名与概念统一时保留语境弹性；本地 `git -c user.name=bd -c user.email=bd@local` 提交、绝不 push；不擅自改未经授权的范围。
+
 来源：用户 2026-11-18（Asia/Shanghai）指示；本文件只记录规则，不开启新的书稿修改轮次。
+
 
 1. thai-review 系列已完成；后续按 `m-review-xxx-01` 命名，m=人工校对，xxx=专项名称，后缀逐轮递增。
 2. 用户的 `P10` 等标记是其自导 PDF 页号，不是 MD 页码；记录、修正报告保留该标记，同时保留自己的问题/解决编号，二者并列。
@@ -8,12 +15,12 @@
 4. PDF 粘贴文本可能无 URL、有断行/空行及脚注噪声，先用只读定位工具找原文并人工核对上下文，禁止按模糊匹配自动改书。
 5. 例子并不穷尽问题；在同一已授权专项内检查全书类似情况，不扩展到未授权的新专项。
 6. 专名、概念、翻译统一时，按上下文酌情调整 glossary 和指南，保留语境弹性，不制定僵硬的一刀切规则。
-7. 未专门要求则不再比对泰语。
+7. （t20u 废止）原条「未专门要求则不再比对泰语」。Reader 校对必须核 TH／EN 法义，见 reader-workflow 第〇节。
 8. 持续落盘进度、逐项决定和交付物，便于中断恢复。
-9. 既有底线继续：最小编辑；本地 `git -c user.name=bd -c user.email=bd@local` 提交，绝不 push；脚注2120、kramdown0警告；经号/AIPali/图片与 aaa585d 一致；行尾两空格不动；暗色 HTML 无 git 补丁；变动文件 zip 保留仓库路径；编号给出决定及建议。
+9. 既有底线（t20u 修订）：本地 `git -c user.name=bd -c user.email=bd@local` 提交，绝不 push；脚注 2120、kramdown 0 警告；行尾两空格（硬换行）不动，除非用户明确授权某几处；暗色 HTML 无 git 补丁；zip 保留仓库相对路径（现行 t17u 布局见 reader-workflow）；编号给出决定及建议。结构计数与工具路径以 reader-workflow 第四节为准，不再绑定 aaa585d。所谓「最小编辑」不再作为 Reader 润色的总方针。
 10. ch15 已定稿：`中道先导：正见生起的内在因缘`；已核实现有 `_buddhadhamma/wise-reflection.md:7` 正确，本次不再改。
 
-工具：`/workspace/bd-audit/tools/md_fuzzy_locator.py`，说明 `/workspace/bd-audit/tools/README.md`。
+工具：`_buddhadhamma/reader-kit/tools/md_fuzzy_locator.py`，说明同目录 `README.md`。（旧路径 `/workspace/bd-audit/tools/` 已废止。）
 
 授权纠正（历史已解决）：footnote-fix-03原明确授权仅4.1和4.2，84项；旧执行者另改4.3 R1，当时不能视沉默为批准。后续用户pt92u明确选择A保留现位置，m-review-language-02 M002已关闭该待定；不再重复请求选择。
 
