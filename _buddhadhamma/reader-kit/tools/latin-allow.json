@@ -1,1 +1,143 @@
-[]
+[
+ {
+  "file": "three-characteristics.md",
+  "line": 527,
+  "before": [
+   "Cūḷadukkhakkhandha",
+   "Mahā-",
+   "apāya-dukkha",
+   "saṁsāra-dukkha",
+   "vaṭṭamūlaka-dukkha",
+   "āhārapariyeṭṭhi-dukkha"
+  ],
+  "after": [
+   "Cūḷadukkhakkhandha",
+   "Mahādukkhakkhandha",
+   "Sutta",
+   "Sutta",
+   "apāya-dukkha",
+   "saṁsāra-dukkha",
+   "vaṭṭamūlaka-dukkha",
+   "āhārapariyeṭṭhi-dukkha"
+  ],
+  "round": "m-review-reader-14",
+  "approved_by": "用户 pt12u（K04）",
+  "why": "K04：“《大苦蕴经》《小苦蕴经》〔Mahā- 和 Cūḷadukkhakkhandha〕”改为全书通行的“《X经》（X Sutta）”格式，拉丁词由 Mahā-、Cūḷadukkhakkhandha 变为 Mahādukkhakkhandha Sutta、Cūḷadukkhakkhandha Sutta。"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1554,
+  "before": [
+   "dhammaṭṭhitatā",
+   "dhammāniyāmatā"
+  ],
+  "after": [
+   "dhammaniyāmatā",
+   "dhammaṭṭhitatā"
+  ],
+  "round": "m-review-reader-fix-t15u",
+  "approved_by": "用户 t15u（B03-1）",
+  "why": "统一为更常见的 dhammaniyāmatā（原 dhammāniyāmatā）。"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2467,
+  "before": [
+   "dhamma-niyāma",
+   "dhamma-niyāma",
+   "dhammaṭṭhitatā",
+   "dhammaṭṭhiti",
+   "dhammāniyāmatā",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "dhamma-niyāma",
+   "dhamma-niyāma",
+   "dhammaniyāmatā",
+   "dhammaṭṭhitatā",
+   "dhammaṭṭhiti",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "m-review-reader-fix-t15u",
+  "approved_by": "用户 t15u（B03-1）",
+  "why": "同上，脚注 120。"
+ },
+ {
+  "file": "nature-of-human-life.md",
+  "line": 9,
+  "before": [],
+  "after": [
+   "Samiddhi"
+  ],
+  "round": "m-review-reader-fix-t15u",
+  "approved_by": "用户 t15u（专有名词首次括注）",
+  "why": "本章首次出现「三弥提」，补巴利 Samiddhi。"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 95,
+  "before": [
+   "sati",
+   "sati",
+   "sati",
+   "saññā"
+  ],
+  "after": [
+   "sati",
+   "sati",
+   "sati",
+   "saññā",
+   "Ānanda"
+  ],
+  "round": "m-review-reader-fix-t15u",
+  "approved_by": "用户 t15u（专有名词首次括注）",
+  "why": "本章首次出现「阿难」，补巴利 Ānanda。"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 129,
+  "before": [
+   "bhāvetabba-dhamma",
+   "pariññeyya-dhamma",
+   "paññā",
+   "viññāṇa"
+  ],
+  "after": [
+   "Sāriputta",
+   "bhāvetabba-dhamma",
+   "pariññeyya-dhamma",
+   "paññā",
+   "viññāṇa"
+  ],
+  "round": "m-review-reader-fix-t15u",
+  "approved_by": "用户 t15u（专有名词首次括注）",
+  "why": "本章首次出现「舍利弗」，补巴利 Sāriputta。"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1648,
+  "before": [],
+  "after": [
+   "Mahāsudassana",
+   "Ānanda"
+  ],
+  "round": "m-review-reader-fix-t15u",
+  "approved_by": "用户 t15u（专有名词首次括注）",
+  "why": "本章首次出现「阿难」「大善见王」，补 Ānanda、Mahāsudassana。中文统作大善见王，拉丁括注与词项不变。"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 662,
+  "before": [],
+  "after": [
+   "Kosala",
+   "Pasenadi",
+   "Ānanda"
+  ],
+  "round": "m-review-reader-B04",
+  "approved_by": "规范 RT15-8（专有名词首次括注）",
+  "why": "业章上半首次出现「拘萨罗国」「波斯匿王」「阿难」，补 Kosala、Pasenadi、Ānanda。"
+ }
+]

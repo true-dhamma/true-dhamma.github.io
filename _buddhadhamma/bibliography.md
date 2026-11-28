@@ -44,17 +44,17 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
     *   《自说经：感兴之偈》（Udāna: Verses of Uplift）（收录于《巴利三藏小部集》〔Minor Anthologies of the Pali Canon〕，第二部分），F.L. Woodward 译（牛津：巴利圣典协会）。
     
-    *   《自说经》（Udāna），P. Masefield 译，1994，与《如是语经》（Itivuttaka）一同出版（牛津：巴利圣典协会 2013）。
+    *   《自说经》（Udāna），P. Masefield 译，1994，与《如是语》（Itivuttaka）一同出版（牛津：巴利圣典协会 2013）。
     
-    *   《自说经和如是语经》（The Udana and the Itivuttaka），John D. Ireland 译（康提：佛教出版社，1998）。
+    *   《自说经和如是语》（The Udana and the Itivuttaka），John D. Ireland 译（康提：佛教出版社，1998）。
     
-*   《如是语经》（Itivuttaka）
+*   《如是语》（Itivuttaka）
     
-    *   《如是语经》（Itivuttaka），P. Masefield 译，1994，与《自说经》（Udāna）一同出版（牛津：巴利圣典协会 2013）。
+    *   《如是语》（Itivuttaka），P. Masefield 译，1994，与《自说经》（Udāna）一同出版（牛津：巴利圣典协会 2013）。
     
-    *   《自说经和如是语经》（The Udana and the Itivuttaka），John D. Ireland 译（康提：佛教出版社，1998）。
+    *   《自说经和如是语》（The Udana and the Itivuttaka），John D. Ireland 译（康提：佛教出版社，1998）。
     
-    *   《如是语经：佛陀如是说》（Itivuttaka: This Was Said by the Buddha），坦尼沙罗比丘（Thanissaro Bhikkhu）译（马萨诸塞州巴雷：Dhamma Dana Publications，2001）。
+    *   《如是语：佛陀如是说》（Itivuttaka: This Was Said by the Buddha），坦尼沙罗比丘（Thanissaro Bhikkhu）译（马萨诸塞州巴雷：Dhamma Dana Publications，2001）。
     
 *   《经集》（Suttanipāta）
     
@@ -169,7 +169,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
 *   《自说经》（Udāna）：义注标题：《胜义灯》（Paramatthadīpanī Udānavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。《自说经义注》（Udāna Commentary），P. Masefield 译，2 卷（牛津：巴利圣典协会，1994, 1995）。
     
-*   《如是语经》（Itivuttaka）：义注标题：《胜义灯》（Paramatthadīpanī Itivuttakavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。《如是语经义注》（The Commentary on the Itivuttaka），Peter Masefield 译，2 卷（牛津：巴利圣典协会，2008-2009）。
+*   《如是语》（Itivuttaka）：义注标题：《胜义灯》（Paramatthadīpanī Itivuttakavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。《如是语义注》（The Commentary on the Itivuttaka），Peter Masefield 译，2 卷（牛津：巴利圣典协会，2008-2009）。
     
 *   《经集》（Suttanipāta）：义注标题：《胜义之光》（Paramatthajotikā Suttanipātavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由觉音阿阇梨尊者撰写）。英文译本：未知。
     

@@ -630,7 +630,7 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 
 kamma-saddhā 和 vipāka-saddhā 源自关于业的教义，这些教义通常与邪见（micchā-diṭṭhi）和正见（sammā-diṭṭhi）相关联，[\[34\]](#fn-fn34){:id="fr-fn34"}但这些特定术语并未出现在《巴利三藏》中。即使是“相信业”这个表达，作为优婆塞五法（upāsaka-dhamma）之一，也是从 kammaṁ pacceti 翻译而来，意为专注于通过行动取得成就而非依赖运气。这个主题反映了佛教思想和传统在后期，即后经典时代的演变。
 
-\[1\] 译者注：saddhā 源自巴利语动词 saddahati：“托付于心”（源自梵语词根 ṡrad——被认为与 hṛid——“心”——和 dhā——“放置”相关联；英语 heart〔心、心脏〕和 cardiac〔心脏的〕在词源上与词根 ṡrad 有关）。请注意，在《佛法》泰文版中，本章被纳入“善友”一章。[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 译者注：saddhā 源自巴利语动词 saddahati：“托付于心”（源自梵文词根 ṡrad——被认为与 hṛid——“心”——和 dhā——“放置”相关联；英语 heart〔心、心脏〕和 cardiac〔心脏的〕在词源上与词根 ṡrad 有关）。请注意，在《佛法》泰文版中，本章被纳入“善友”一章。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
 \[2\] 关于戒行对信心的依赖，请参见：Vism. 511；VismṬ.: Indriyasaccaniddesavaṇṇanā, Magganiddesakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn2)

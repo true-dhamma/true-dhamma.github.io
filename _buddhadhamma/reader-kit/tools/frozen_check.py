@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Reader 批次冻结项校验：比较 base(git rev) 与工作区 43MD。只读。
 用法: frozen_check.py <repo> <base-rev> [--allow latin-allow.json]
-R027（佛法/佛教/哲学计数）自 m-review-reader-13 起不再强制，只报告。
+R027（佛法/佛教计数）自 m-review-reader-13、R039/K4（哲学计数）自 m-review-reader-14 起均不再强制，只报告。
 拉丁词冻结仍强制；经用户批准的拉丁词改动登记在 latin-allow.json：
-  [{"file":"x.md","line":N,"before":[...sorted tokens],"after":[...]}]"""
+  [{"file":"x.md","line":N,"before":[...sorted tokens],"after":[...],"round":"...","why":"..."}]"""
 import re,subprocess,sys,collections,json,os
 repo,base=sys.argv[1],sys.argv[2]
 ALLOW=[]
@@ -53,5 +53,5 @@ for f in files:
                     else: d.append(i+1)
                 if d: bad.append((f,k,d[:10]))
             else: bad.append((f,k,str(mb[k])[:80] if not isinstance(mb[k],list) else f'len {len(mb[k])}->{len(mw[k])}'))
-print(json.dumps({'base':base,'files':len(files),'changed':changed,'totals':tot,'violations':bad,'latin_allowed':allowed,'r027_report_only':r027},ensure_ascii=False,indent=1))
+print(json.dumps({'base':base,'files':len(files),'changed':changed,'totals':tot,'violations':bad,'latin_allowed':allowed,'r027_r039_report_only':r027},ensure_ascii=False,indent=1))
 sys.exit(1 if bad else 0)

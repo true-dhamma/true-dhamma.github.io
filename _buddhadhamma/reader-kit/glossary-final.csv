@@ -263,7 +263,7 @@ pali-auto,,sikkhā,三学（自动·最高频，修订时复核）,三学×6; �
 pali-auto,,asekha,无学（自动·最高频，修订时复核）,无学×4; 无学人×2; 具备专业技能×1; 不受训者×1
 pali-auto,,bhāvitatta,修行圆满者（自动·最高频，修订时复核）,修行圆满者×5; 修行圆满×1; 已修习者×1
 pali-auto,,adhicitta,增上心（自动·最高频，修订时复核）,增上心×5; 增上心学×3
-pali-auto,,dvāra,门（自动·最高频，修订时复核）,门×8
+pali-auto,,dvāra,根门（柔性统一，倾向「根门」；意门、业门等已有专名保持）〔t15u〕,门×8
 pali-auto,,nevasaññānāsaññāyatana,非想非非想处（自动·最高频，修订时复核）,非想非非想处×1; 无所有处×1
 pali-auto,,mahā moggallāna,尊者摩诃目犍连,摩诃目犍连×5
 pali-auto,,sārāṇīya-dhamma,德行（自动·最高频，修订时复核）,德行×4; 敬法×3; 合增上法×1
@@ -1111,7 +1111,7 @@ style:m-review-notation-02,causal-chain presentation,,同链中文节点（完�
 style:m-review-notation-02,dictionary and linguistic exceptions,,仅实际原词同义/译法、词源、构词、语法分析及整句引文可巴利先行；普通业类/来源次第/禅修环节不豁免，中文定义另段也须纳入。,pt120u补查纠正原过宽词目例外；保留全部原词形及否定义范围。
 manual:m-review-notation-02,things to be fully understood,pariññeyya-dhamma,应遍知法；依句法可作应遍知之法/应遍知的法。,核第十九章265/278行，与第二章254/256行承接；优先于旧自动最高频建议，非新译。
 manual:m-review-notation-02,things to be abandoned,pahātabba-dhamma,应断除法；依句法保留应舍弃/断除的法。,核第十九章267/280行，与第二章256行承接；非新译。
-manual:m-review-notation-02,things to be developed,bhāvetabba-dhamma,应修习法；依句法可作应培育之法/应修习的法。,核第十九章271/284行，与第二章256/258/337行承接；优先于旧自动“法”猜词，不全书强换。
+manual:m-review-notation-02,things to be developed,bhāvetabba-dhamma,应修习法（全书标准；与应遍知法、应断除法并列）。,t15u：定为全书标准，不再作“应培育之法”。
 manual-notation03,Chinese editorial supplement brackets,,中文已有编辑/摘引增补可用〔〕，是本书体例而非GB强制；普通（）及真实Latin原文/版本装置分开；不新造来源身份。,notation03 implemented
 manual-notation03,translator-note label,,标签恒为译者注：；英文/中文译者身份必要时放注释正文，作者回应不冒称译者注。,notation03 implemented
 manual-notation03,standalone versus interposed translator note,,整则独立脚注译者注不套外括号；作者注/正文中插注可〔译者注：〕，已有内〔〕时保留外（）避免同形嵌套。,notation03 implemented
@@ -1155,7 +1155,21 @@ reader-12,to see/penetrate the three characteristics,—,彻见三法印（证�
 reader-12,creation by a supreme god (doctrine),issaranimmita-vāda,神意因论（与业章一致；不作“有神论的决定论”）〔m-review-reader-12 用户决定〕,
 reader-12,heedfulness,appamāda; pamāda,不放逸（appamāda）、放逸（pamāda）：中文在前，巴利括注，不加引号〔m-review-reader-12 用户决定〕,
 reader-12,virtuous worldling,kalyāṇa-puthujjana,贤善凡夫〔m-review-reader-12 用户确认〕,
-reader-12,three kinds of self-centred defilement (heads),"taṇhā, māna, diṭṭhi",列表词头作渴爱、我慢、见；首次可补“汉译习称‘爱、慢、见’”；不单用“爱”“慢”作词头〔m-review-reader-12 用户决定〕,
+reader-12,three kinds of self-centred defilement (heads),"taṇhā, māna, diṭṭhi",列表词头及并列统作渴爱、我慢、见解；可补“旧译或习称‘爱、慢、见’”；复合词如常见、断见保持既有规范；不单用“爱”“慢”作词头〔t15u 修订〕,
 reader-13,Buddhadhamma / Buddhist teaching,buddha-dhamma; (TH) พุทธธรรม / พระพุทธศาสนา,佛法（优先）；佛教只用于宗教、历史、群体义（佛教徒、佛教界）；逐处对照泰文〔m-review-reader-13 用户决定，R027 解除〕,
 reader-13,"extinguished, cooled",nibbuta,寂灭（不作“涅槃”；nibbāna 才是涅槃）〔m-review-reader-13 用户决定 K06〕,
 reader-13,suffering of the round of rebirth,saṁsāra-dukkha,轮回之苦（正文用词无误；泰文字母版《小义释》误作此形处应为 saṅkhāra-dukkha 行苦）〔m-review-reader-13 D03 复核〕,
+reader-14,philosophy / philosopher,,哲学／哲学家：只在泰文有 ปรัชญา、确指哲学学科或哲学家、学位、系名、书名时用；泰文 นักปราชญ์、เจ้าลัทธิ 作思想家、宗教领袖〔R14-1〕,
+reader-14,Lokāyata brahmin,lokāyatika,顺世派婆罗门（不作“婆罗门哲学家”）〔R14-1〕,
+reader-14,Mahādukkhakkhandha / Cūḷadukkhakkhandha Sutta,Mahādukkhakkhandha Sutta; Cūḷadukkhakkhandha Sutta,《苦蕴大经》（Mahādukkhakkhandha Sutta）；《苦蕴小经》（Cūḷadukkhakkhandha Sutta）〔K04 经名格式；t15u 改用《苦蕴大经》《苦蕴小经》〕,
+reader-B01,Itivuttaka Aṭṭhakathā,ItA.,《如是语义注》（与《如是语》统一；一般不加「经」）〔t15u〕,
+reader-B01,The Three Signs: Anicca Dukkha and Anattā in the Buddha’s Teachings,,《三法印：佛陀教导中的无常、苦与无我》（随喜文与英文译者前言统一）,
+reader-B01,Good Evil and Beyond: Kamma in the Buddha’s Teaching,,《善、恶与超越：佛陀教导中的业》,
+reader-t15u,caratha cārikaṁ (exhortation),caratha bhikkhave cārikaṁ,四方游化（训诫套语全书统一；非园林「往返游行」、非语源「游行」、不改冻结 URL「正游行经」）〔t15u〕,
+reader-t15u,wanderer,paribbājaka,游方者（不用「游方僧」）〔t15u〕,
+reader-t15u,wisdom of one who has attained samādhi,samāpannassa-paññā,得定者的智慧〔t15u；不用「成就者／入定者的智慧」〕,
+reader-t15u,Sanskrit (language label),,与泰文、英文、中文并列时用「梵文」不用「梵语」；特殊格式统作「巴利，梵文：…」（结构不拆）〔t15u〕,
+reader-t15u,mental defilement (āsava/kilesa),āsava; kilesa,心法语境用「染污」不用「污染」（以免像环境污染）；环境、河流等物理义仍用「污染」〔t15u〕,
+reader-t15u,stream-entry fruit verse,sotāpattiphala,标准偈作「都比不上须陀洹（入流果）。」（不改得更白话）〔t15u〕,
+reader-t15u,author honorific in prefaces,,尊者作者（不用「尊贵的作者」「尊敬的作者」）〔t15u〕,
+reader-t15u,Itivuttaka,Iti; It.,《如是语》（一般不加「经」）〔t15u〕,

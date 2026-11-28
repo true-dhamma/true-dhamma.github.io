@@ -462,7 +462,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 尽管我们可能已经思考过这些对涅槃的解释，但如果我们没有修行并达到这种境界，我们应该记住，所有关于涅槃的观念都可与盲人摸象后形成的图像相提并论。《巴利三藏》中的故事简述如下：
 
-有一次，在舍卫城（Sāvatthī）中，大量各种教派的沙门、游方僧和婆罗门，各自坚持自己的信仰和教义是唯一的真理，同时驳斥他人的。这引起了争吵：“真理是这样的，不是那样的；真理不是那样的，是这样的。”对此，佛陀讲述了以下故事：
+有一次，在舍卫城（Sāvatthī）中，大量各种教派的沙门、游方者和婆罗门，各自坚持自己的信仰和教义是唯一的真理，同时驳斥他人的。这引起了争吵：“真理是这样的，不是那样的；真理不是那样的，是这样的。”对此，佛陀讲述了以下故事：
 
 从前，舍卫城的一位国王命令他的顾问们召集城中所有天生失明的人，并让他们接触一头大象。顾问们让一群盲人摸大象的头部；让另一群盲人摸大象的耳朵。他们让另一群人摸象牙，摸象鼻，摸象腹，摸象腿，摸象背，摸象尾，摸象尾尖，每次都告诉他们这就是大象。然后他们告诉国王，盲人们已经熟悉了大象。国王来到盲人的聚会，问他们：“你们看到大象了吗？”他们回答说：“我们看到了，陛下。”国王进一步询问：“既然你们说看到了大象，那请向我描述一下。”
 
@@ -480,7 +480,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 迄今为止的讨论都集中在涅槃作为一种绝对和超越的特质。然而，可以区分不同种类的涅槃。
 
-本质上，涅槃只有一个；它被分为不同的类别是为了描述与涅槃接触者的特性，或者描述涅槃本身的各种属性。[\[37\]](#fn-fn37){:id="fr-fn37"}《如是语经》（Itivuttaka）中广为人知的涅槃划分是两种“涅槃界”（nibbāna-dhātu）：[\[38\]](#fn-fn38){:id="fr-fn38"}
+本质上，涅槃只有一个；它被分为不同的类别是为了描述与涅槃接触者的特性，或者描述涅槃本身的各种属性。[\[37\]](#fn-fn37){:id="fr-fn37"}《如是语》（Itivuttaka）中广为人知的涅槃划分是两种“涅槃界”（nibbāna-dhātu）：[\[38\]](#fn-fn38){:id="fr-fn38"}
 
 1.  有余依涅槃界（sa-upādisesa-nibbānadhātu）：尚有 upādi（“燃料”）剩余的涅槃。
     
@@ -494,7 +494,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 2.  无余依涅槃界（anupādisesa-nibbānadhātu）：脱离五蕴的涅槃。[\[40\]](#fn-fn40){:id="fr-fn40"}
     
 
-以下是《如是语经》中出现这两个术语的段落：
+以下是《如是语》中出现这两个术语的段落：
 
 > 世尊、阿罗汉、正等正觉者如此说，我曾闻：“比丘们，有两种涅槃界，即有余依涅槃界和无余依涅槃界。
 >
@@ -549,7 +549,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 在大多数情况下，经由五根的认知和与外部世界的接触在死亡时清晰明确地止息。[\[49\]](#fn-fn49){:id="fr-fn49"}随着感官接触在死亡时的彻底终止，阿罗汉证悟涅槃的不可分割方面，即无余依涅槃。通俗地说，“无余依涅槃”一词被用作形容阿罗汉死亡的表达。从一个表示特质的词，无余依涅槃逐渐指代一个行动或事件。在经文中其他地方找到这个词时，它指的是佛陀或阿罗汉的般涅槃。
 
-至于“有余依涅槃”这个词，在三藏中它不用于描述一个事件，并且只出现在《如是语经》的这一处段落中。有余依涅槃有许多同义词被频繁使用。[\[50\]](#fn-fn50){:id="fr-fn50"}
+至于“有余依涅槃”这个词，在三藏中它不用于描述一个事件，并且只出现在《如是语》的这一处段落中。有余依涅槃有许多同义词被频繁使用。[\[50\]](#fn-fn50){:id="fr-fn50"}
 
 在三藏中，有许多段落单独使用“无余依涅槃界”（anupādisesa-nibbānadhātu）这个词。例如，佛陀将法与律比作海洋的奇迹：
 
@@ -788,13 +788,13 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 一个学生如果认为她的老师会批评和惩罚她，一想到见到老师就会颤抖，而如果她知道老师是仁慈的，她就会感到快乐和自在。那些视他人为敌人的人和视他人为朋友的人会有不同的行为。有人若找到一张显示隐藏钻石位置的地图，可能会为了那宝藏冒生命危险甚至杀害他人，另一个人却可能不太放在心上。渴望愉悦的色、味、香、声、触的人往往会沉迷于这些事物。如果他们相信他们可以真正拥有这些物品，那么他们的快乐就取决于它们的获取。
 
-相反，完全觉悟者如实了知世间，他们看不到任何可以真正拥有或控制的东西，他们超越了对愉悦感受的追求，他们认识到如何与真理和谐相处。他们不渴望感官印象。因此，对自己与世间的关系有了新的理解，包括物质财产、他人、自然乃至自己的生命。身在世间，却不被世间束缚或污染。
+相反，完全觉悟者如实了知世间，他们看不到任何可以真正拥有或控制的东西，他们超越了对愉悦感受的追求，他们认识到如何与真理和谐相处。他们不渴望感官印象。因此，对自己与世间的关系有了新的理解，包括物质财产、他人、自然乃至自己的生命。身在世间，却不被世间束缚或染污。
 
 这种解脱和内在转变难以描述，因此经典用譬喻来解释，例如：从疾病中康复、清醒过来、凉爽下来、清除垃圾、摆脱陷阱或锁链，以及渡过水域到达安全港湾。
 
 许多这些譬喻描绘了从原始的纠缠、不便、束缚和挣扎中解脱出来的快乐。从这些束缚中解脱，达到自由和安全的状态就是涅槃。觉悟者可以随意行动，无需担心自我保护。上述某些譬喻也可以用于其他精神成就；区别在于，例如，禅那只提供暂时的结果。
 
-在每一个时期，至少有少部分人会寻求生命的意义和终极目标，超越仅仅出生、寻求欲乐和死亡。有时物质困难或为生存而挣扎会导致他们暂时忽略或中断他们的探寻，但当情况允许且只要疑惑存在，人们就会关注这些事情。因此，任何仅仅满足物质舒适而不能满足人们精神需求的信条或哲学都是不完整且无法提供足够的满足。用佛教术语来说，仅仅回应“现法利益”（diṭṭhadhammikattha）是不够的；还必须关注“后世利益”（samparāyikattha；此处也含精神层面的深远利益）和“究竟利益”（paramattha）。[\[83\]](#fn-fn83){:id="fr-fn83"}关于涅槃和其他精神成就的教导满足了这一要求。然而，一些禅定成就虽超乎日常经验，仍非究竟目标，也就是说，人们被鼓励达到涅槃的最终阶段，即最高的利益和真正的圆满。
+在每一个时期，至少有少部分人会寻求生命的意义和终极目标，超越仅仅出生、寻求欲乐和死亡。有时物质困难或为生存而挣扎会导致他们暂时忽略或中断他们的探寻，但当情况允许且只要疑惑存在，人们就会关注这些事情。因此，任何只顾物质舒适、却不能满足人们精神需求的主义或意识形态，都是不完整的，也无法给人真正的满足。用佛教术语来说，仅仅回应“现法利益”（diṭṭhadhammikattha）是不够的；还必须关注“后世利益”（samparāyikattha；此处也含精神层面的深远利益）和“究竟利益”（paramattha）。[\[83\]](#fn-fn83){:id="fr-fn83"}关于涅槃和其他精神成就的教导满足了这一要求。然而，一些禅定成就虽超乎日常经验，仍非究竟目标，也就是说，人们被鼓励达到涅槃的最终阶段，即最高的利益和真正的圆满。
 
 ## 关于涅槃的常见误解
 
@@ -968,7 +968,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 执取自我见（attavādupādāna）是一种关键的烦恼，被列为四种执取（upādāna）之一，为完全觉悟者（阿罗汉）彻底舍弃。那些对自我见毫无执取，不认同任何事物为自我的人，根据定义，就是阿罗汉。那些证得涅槃——完全觉悟的阿罗汉——不将任何事物据为自我。即使对于涅槃本身，他们也不认为它是自我。
 
-那些仍然执取自我见，或仍然认为某物作为“自我”存在的人，仍然被烦恼所污染；他们缺乏“真实正见”；他们尚未亲证涅槃，即无为法。无论这些人相信什么为“自我”，即使是涅槃，由于他们尚未直接证得涅槃，他们的智见仍然局限于有为世界。因此，无论他们创造出何种自我概念，即使他们将涅槃等同于自我，这仍然与有为法相关联并受其束缚；他们仍然在五蕴的领域中打转。如果他们声称涅槃是自我，他们就是在执取涅槃的一个心智形象或概念，而这类概念是心理造作（saṅkhāra），属于五蕴的一部分。
+那些仍然执取自我见，或仍然认为某物作为“自我”存在的人，仍然被烦恼所染污；他们缺乏“真实正见”；他们尚未亲证涅槃，即无为法。无论这些人相信什么为“自我”，即使是涅槃，由于他们尚未直接证得涅槃，他们的智见仍然局限于有为世界。因此，无论他们创造出何种自我概念，即使他们将涅槃等同于自我，这仍然与有为法相关联并受其束缚；他们仍然在五蕴的领域中打转。如果他们声称涅槃是自我，他们就是在执取涅槃的一个心智形象或概念，而这类概念是心理造作（saṅkhāra），属于五蕴的一部分。
 
 总结佛陀的话：
 
@@ -1306,7 +1306,7 @@ anupādā-parinibbāna 是一个重要的指代涅槃的术语；它总是独立
 \[24\] 来自许多来源，重要的有：[SN 43.1–44 / S iv 359-373](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-43-asankhata/sn-43-asankhata/#11-sn-431-身经-kāyagatāsatisutta){: target="_blank" rel="noopener"}；[MN 26 / M i 173](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[SN 36.6 / S iv 210](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-36-vedana/sn-36-vedana/#16-sn-366-箭经-sallasutta){: target="_blank" rel="noopener"}；[AN 4.255 / A ii 247-248](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-254-263-abhinna/#2-an-4255-寻求经-pariyesanāsutta){: target="_blank" rel="noopener"}；[Ud 8.1–4 / Ud 80-81](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-08-pataligamiya/#1-ud-81-涅槃一-paṭhamanibbānapaṭisaṃyuttasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
-\[25\] kevala（梵语：kaivalya）是一个表达耆那教最终目标的词。在佛教《巴利三藏》中，这个词不直接指代涅槃，而是指已亲证涅槃者，例如 kevalī 或 kebalī。在许多地方，例如：[MN 91 / M ii 144](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[SN 7.8 / S i 167](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-07-brahmana/sn-07-brahmana/#18-sn-78-拜火经-aggikasutta){: target="_blank" rel="noopener"}；[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 10.12 / A v 16](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#2-an-1012-五分-pañcaṅgasutta){: target="_blank" rel="noopener"}；[Snp 31 / Sn 88](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#31-snp-31-摩伽经-māghasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn25)
+\[25\] kevala（梵文：kaivalya）是一个表达耆那教最终目标的词。在佛教《巴利三藏》中，这个词不直接指代涅槃，而是指已亲证涅槃者，例如 kevalī 或 kebalī。在许多地方，例如：[MN 91 / M ii 144](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[SN 7.8 / S i 167](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-07-brahmana/sn-07-brahmana/#18-sn-78-拜火经-aggikasutta){: target="_blank" rel="noopener"}；[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 10.12 / A v 16](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#2-an-1012-五分-pañcaṅgasutta){: target="_blank" rel="noopener"}；[Snp 31 / Sn 88](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#31-snp-31-摩伽经-māghasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
 \[26\] 此事在《弥兰王问经》（Milindapañhā）中讨论：Book IV, Sattamo vaggo, no. 8: Nibbānassa Atthibhāvapañho（困境 65）。〔译者注：本注出自英文译者。此段落从原文第 341-342 页提前。〕[&nbsp;↩&nbsp;](#fr-fn26)

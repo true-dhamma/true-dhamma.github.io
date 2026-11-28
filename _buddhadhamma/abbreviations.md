@@ -33,7 +33,7 @@ title: 缩写 | 佛法 | Buddhadhamma
 |  | DhtkA. | 《界论义注》（Dhātukathā Aṭṭhakathā）（Paramatthadīpanī） |
 |  | _Dhs._ | 《法集论》（Dhammasaṅgaṇī）（《阿毗达摩》） |
 |  | DhsA. | 《法集论义注》（Dhammasaṅgaṇī Aṭṭhakathā）（Aṭṭhasālinī） |
-| _Iti_ | _It._ | 《如是语经》（Itivuttaka）（《小部》） |
+| _Iti_ | _It._ | 《如是语》（Itivuttaka）（《小部》） |
 |  | ItA. | 《如是语义注》（Itivuttaka Aṭṭhakathā）（Paramatthadīpanī） |
 |  | J. | 《本生经》（Jātaka） |
 |  | JA. | 《本生经义注》（Jātaka Aṭṭhakathā） |

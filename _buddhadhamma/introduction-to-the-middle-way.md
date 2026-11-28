@@ -80,10 +80,10 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 > 我赞许正道，无论是居士还是出家者。无论是居士还是出家者，如果修行正确，因为采取了正确之道的修行方式，他就证得善的正道。什么是正道？它就是：正见……正定。[\[2\]](#fn-fn2){:id="fr-fn2"}  
 > [SN 45.24 / S v 18-19](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-21-30-micchatta/#4-sn-4524-第二道经-dutiyapaṭipadāsutta){: target="_blank" rel="noopener"}, Dutiyapaṭipadā Sutta
 >
-> 比丘们，正如恒河之水流向、倾斜、倾向于大海，同样地，修习和培育八正道的比丘，也渴望、倾斜、倾向于涅槃。  
+> 比丘们，正如恒河之水向海流、向海倾、向海注，同样地，修习和培育八正道的比丘，向涅槃流、向涅槃倾、向涅槃注。  
 > [SN 45.133 / S v 41](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#66-sn-45133-138-涅槃海之一至六-paṭhamasamuddaninnasutta-chaṭṭhasamuddaninnasutta){: target="_blank" rel="noopener"}, Paṭhamasamuddaninna Sutta
 >
-> 乔达摩大师，正如恒河之水流向、倾斜、倾向于并融入大海，同样地，乔达摩大师的会众，无论是出家者还是居士，都渴望、倾斜、倾向于并融入涅槃。  
+> 乔达摩大师，正如恒河之水向海流、向海倾、向海注，并汇入大海，同样地，乔达摩大师的会众，无论是出家者还是居士，都向涅槃流、向涅槃倾、向涅槃注，并汇入涅槃。  
 > [MN 73 / M i 493-494](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-073-mahavaccha/){: target="_blank" rel="noopener"}, Mahāvaccha Sutta
 
 这些关于正确和错误修行的段落揭示了佛陀有意让中道适用于所有人，包括出家者和居士；它是一项由每个人——比丘和居士——都能实证和圆满的教法。
@@ -166,7 +166,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 
 ### 作为梵行的道
 
-> 比丘们，为了多数人的利益，为了多数人的安乐，为了悲悯世间，为了人天众生的利益、福祉和安乐，你们要游行……你们应该宣说正法……你们应该弘扬梵行。  
+> 比丘们，为了多数人的利益，为了多数人的安乐，为了悲悯世间，为了人天众生的利益、福祉和安乐，你们要四方游化……你们应该宣说正法……你们应该弘扬梵行。  
 > [MV 1 / Vin i 20-21](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, Mahākhandhaka
 >
 > “梵行，梵行。贤友，何谓梵行？谁是梵行的追随者？梵行的最终目标是什么？”
@@ -745,7 +745,7 @@ sikkhā 一词可以翻译为“训练”、“研究”、“纪律”、“认
 
 ### 道之始末
 
-正见（sammā-diṭṭhi），即正确的见解。在世间层面，这指的是根据法（Dhamma）的教导看事物。在出世间层面，这指的是直接根据真相看事物：根据实相或缘起法则。[\[35\]](#fn-fn35){:id="fr-fn35"}按照佛法教导看事物，甚至相信事物，例如相信行善会得善报，作恶会得恶报，就足以开始佛法修习。有了这样的见解和信念，便为修习做好了准备，并开始了戒行的第一阶段训练。
+正见（sammā-diṭṭhi），即正确的见解。在世间层面，这指的是根据法（Dhamma）的教导看事物。在出世间层面，这指的是直接根据真相看事物：根据实相或缘起法。[\[35\]](#fn-fn35){:id="fr-fn35"}按照佛法教导看事物，甚至相信事物，例如相信行善会得善报，作恶会得恶报，就足以开始佛法修习。有了这样的见解和信念，便为修习做好了准备，并开始了戒行的第一阶段训练。
 
 然而，只拥有这个层次正见的人，往往非常重视戒行修习，而通常不会进展到定和慧的阶段。在经文中，世间正见常在法行（dhamma-cariyā）和十善业道（kusala-kammapatha）的教导中呈现，这些是在日常生活中修习八正道的方式。
 

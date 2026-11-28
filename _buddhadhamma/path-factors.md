@@ -4,7 +4,7 @@ title: 第七篇：道支 | 佛法 | Buddhadhamma
 
 # 第七篇：道支
 
-> 比丘们，正如恒河奔流，趋向、倾斜、倾向于海洋，同样地，一位修习和培育八正道的比丘，也趋向、倾斜、倾向于涅槃。
+> 比丘们，正如恒河向海流、向海倾、向海注，同样，修习、勤修八正道的比丘，向涅槃流、向涅槃倾、向涅槃注。
 >
 > Seyyathāpi bhikkhave gaṅgā nadī  
 > Samuddaninnā samuddapoṇā samuddapabbhārā  
