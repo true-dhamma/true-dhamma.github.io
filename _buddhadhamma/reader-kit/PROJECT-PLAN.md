@@ -176,3 +176,11 @@
 - N1：范围 582d845 改动 225 行 + t32u 写入 7 处；改 13 处／12 行（不顺 8、概念统一 3、标点 2），含脚注〔5〕按 t32u 体例重定；新开 P-014。需 N2。
 - N2：范围 ecfa818 改动 12 行；0 处，N 校结束（N=2）。t33u 规范 RT33-1 写入。P-011～P-014 待用户决定，写入后再打包。
 - t34u：P-011 C 思路、P-012 A、P-013 B、P-014 A 写入；RT34-1（「之」不属于要避讳的文言）写入规范与 wenyan_scan，回看恢复 3 处；校对 N1 0 处。交付目录 `/workspace/buddhadhamma-deliveries/m-review-reader-B10-t25u/`。不开 B11。
+
+## 十九、t25u B11 重读（完成，已交付；之后暂停）
+
+- 分支 `m-review-reader-B11-t25u`，从 `fca01b1` 拉出。应用遍 `3a1c1e6`：`the-buddhist-teachings-on-desire.md` 487 处（二次翻译腔 277、体例 83、不顺 60、概念统一 23、用词 19、列表 16、标点 9）；RT35-1 写入规范；登记 P-015。
+- t37u 续做（断点在 3a1c1e6 之后）：N1 15 处（概念统一 6、不顺 5、二次翻译腔 2、标点 2，`cc6b611`）；N2 0 处，N 校结束（N=2）。
+- RT35-1 回看 B00–B10（及 B11 应用遍）：保留恢复自然「，即」4 处（calm-and-insight 2、the-buddhist-teachings-on-desire 2）。dependent-origination L475 的 RJ-05 曾改回逗号，交付前撤回，退回用户 t15u 的双破折号。看过未恢复的列在 increment.md。
+- t38u：P-015 采用建议 B，写入 L446「向往真理」「向往善」；锁定范围校对 0 处。当前无开放待决。交付目录 `/workspace/buddhadhamma-deliveries/m-review-reader-B11-t25u/`。
+- 暂停：t36u「做完这批就停下来，我人工看，预计下周再继续。」；t37u 用户同意交付后停下，之后会发来新的 Reader 子任务系列（属于 B 系列的新子任务批次）。**不开 B12**，只在本地提交，从不推送。

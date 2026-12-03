@@ -59,4 +59,4 @@
 
 ## 进度（摘要）
 
-B00–B10 以及 t15u／t16u／t19u 已完成（B10 交付见 `PROJECT-PLAN.md` 第十八节）。**未经用户明确指令，不开始 B11。** 开放待决：无（P-005～P-014 均已决并写入）。详见 `PROJECT-PLAN.md`、`pending-items.md`。
+B00–B11 以及 t15u／t16u／t19u 已完成（B11 交付见 `PROJECT-PLAN.md` 第十九节）。B11 后暂停，等用户人工复核和新的 Reader 子任务系列；**未经用户明确指令，不开始 B12。** 开放待决：无（P-015 已于 t38u 按建议 B 写入）。详见 `PROJECT-PLAN.md`、`pending-items.md`。

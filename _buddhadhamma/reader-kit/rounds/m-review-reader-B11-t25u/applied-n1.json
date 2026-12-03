@@ -1,0 +1,182 @@
+[
+  {
+    "id": "B11-N1-001",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 41,
+    "lines": [
+      41
+    ],
+    "cat": "不顺",
+    "reason": "「凡是合眼、耳、舌、意等心意的」，「心意」与「意」重复，读来拗口。",
+    "old": "欲求是什么？从最基本的层面说，欲求源于喜欢和不喜欢。凡是合眼、耳、舌、意等心意的，人都想得到并受用；凡是令感官不快的，人都想摆脱或除去。思就根据这些喜欢和不喜欢做决定。这种以喜欢和厌恶为基础的欲求，称为“渴爱”（taṇhā）。",
+    "new": "欲求是什么？从最基本的层面说，欲求源于喜欢和不喜欢。凡是眼、耳、舌、意等觉得合意的，人都想得到并受用；凡是令感官不快的，人都想摆脱或除去。思就根据这些喜欢和不喜欢做决定。这种以喜欢和厌恶为基础的欲求，称为“渴爱”（taṇhā）。"
+  },
+  {
+    "id": "B11-N1-002",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 67,
+    "lines": [
+      67
+    ],
+    "cat": "不顺",
+    "reason": "「推动力去促动思，去推动……」重复。",
+    "old": "看起来，没有渴爱的诱惑，就没有别的推动力去促动思，去推动依对周围环境的了解而提出的行动，生命的运作因此受阻。",
+    "new": "看起来，没有渴爱的诱惑，就没有别的力量推动思，去执行依对周围环境的了解而提出的行动，生命的运作因此受阻。"
+  },
+  {
+    "id": "B11-N1-003",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 108,
+    "lines": [
+      108
+    ],
+    "cat": "标点",
+    "reason": "「、或」顿号与「或」重复。",
+    "old": "不过，很多时候人不是采取行动，而是停顿、犹豫或止步。这种犹豫、被动或不行动本身也是一种行动，而且可能是很有力的行动。后面会说明，渴爱（taṇhā）促使人行动，是把行动当作得到感官享受、或维持自己珍视的“自我”感所必需的手段。这里的“行动”也包括不行动。",
+    "new": "不过，很多时候人不是采取行动，而是停顿、犹豫或止步。这种犹豫、被动或不行动本身也是一种行动，而且可能是很有力的行动。后面会说明，渴爱（taṇhā）促使人行动，是把行动当作得到感官享受或维持自己珍视的“自我”感所必需的手段。这里的“行动”也包括不行动。"
+  },
+  {
+    "id": "B11-N1-004",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 132,
+    "lines": [
+      132
+    ],
+    "cat": "二次翻译腔",
+    "reason": "「她看到屋子里面，希望它干净」直译 sees the interior of a house；后句「希望它干净」重复。",
+    "old": "林雅具有善法欲。她看到屋子里面，希望它干净，也就是希望这个住处处于完好的状态。屋子脏了，她就希望它干净，于是拿起扫帚扫地。扫地是她所期望结果的原因，干净的空间是扫地的直接结果；她从这两者中都得到喜悦和满足。",
+    "new": "林雅具有善法欲。她看着屋里，希望屋子干净，也就是希望这个住处处于完好的状态。屋子脏了，她就想把它弄干净，于是拿起扫帚扫地。扫地是她所期望结果的原因，干净的空间是扫地的直接结果；她从这两者中都得到喜悦和满足。"
+  },
+  {
+    "id": "B11-N1-006",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 174,
+    "lines": [
+      174
+    ],
+    "cat": "概念统一",
+    "reason": "kusala-chanda 统一作「爱乐善法」（L416、L418 定义处），dhamma-chanda 作「爱真理」（L422 定义处）；前后括注同一巴利词，中文不再各异。",
+    "old": "3.  欲求善法（kusaladhamma-chanda）：对真理的善法欲。常略作 kusala-chanda，意为爱善法、向善的志向；或 dhamma-chanda，意为爱真理、向真理的志向。",
+    "new": "3.  欲求善法（kusaladhamma-chanda）：对真理的善法欲。常略作 kusala-chanda，意为爱乐善法、向善的志向；或 dhamma-chanda，意为爱真理、向真理的志向。"
+  },
+  {
+    "id": "B11-N1-007",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 288,
+    "lines": [
+      288
+    ],
+    "cat": "概念统一",
+    "reason": "kusala-chanda 统一作「爱乐善法」（L416、L418 定义处），dhamma-chanda 作「爱真理」（L422 定义处）；前后括注同一巴利词，中文不再各异。",
+    "old": "许多解释这十个因素的复注书明确指出，善法以欲为根源（chandamūlakā kusalā dhammā）：善法欲（chanda）是善法的来源。其中一部复注把这种欲具体定义为“欲求行动”（kattukamyatā-chanda），它包含欲求善法（kusaladhamma-chanda），其中又包括爱善（kusala-chanda）和爱真理（dhamma-chanda）。[\\[32\\]](#fn-fn32){:id=\"fr-fn32\"}",
+    "new": "许多解释这十个因素的复注书明确指出，善法以欲为根源（chandamūlakā kusalā dhammā）：善法欲（chanda）是善法的来源。其中一部复注把这种欲具体定义为“欲求行动”（kattukamyatā-chanda），它包含欲求善法（kusaladhamma-chanda），其中又包括爱乐善法（kusala-chanda）和爱真理（dhamma-chanda）。[\\[32\\]](#fn-fn32){:id=\"fr-fn32\"}"
+  },
+  {
+    "id": "B11-N1-005",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 386,
+    "lines": [
+      386
+    ],
+    "cat": "标点",
+    "reason": "两个括号紧连，参见括注移到句末。",
+    "old": "根据佛法关于因缘过程（paccayākāra）的教导，渴爱导致“寻求”（pariyesanā、esanā）（参见附注 10.4“渴爱与寻求”）：寻求获得所渴望的所缘，寻求又导致获得。获得所渴望的所缘，标志着这一因缘过程的一个阶段告一段落。",
+    "new": "根据佛法关于因缘过程（paccayākāra）的教导，渴爱导致“寻求”（pariyesanā、esanā）：寻求获得所渴望的所缘，寻求又导致获得（参见附注 10.4“渴爱与寻求”）。获得所渴望的所缘，标志着这一因缘过程的一个阶段告一段落。"
+  },
+  {
+    "id": "B11-N1-008",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 416,
+    "lines": [
+      416
+    ],
+    "cat": "概念统一",
+    "reason": "kusala-chanda 统一作「爱乐善法」（L416、L418 定义处），dhamma-chanda 作「爱真理」（L422 定义处）；前后括注同一巴利词，中文不再各异。",
+    "old": "现在回到“chanda”这个术语。我们已把它定义为对善法的欲求（kusaladhamma-chanda）、爱乐善法（kusala-chanda）或爱乐真理（dhamma-chanda）。",
+    "new": "现在回到“chanda”这个术语。我们已把它定义为对善法的欲求（kusaladhamma-chanda）、爱乐善法（kusala-chanda）或爱真理（dhamma-chanda）。"
+  },
+  {
+    "id": "B11-N1-009",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 452,
+    "lines": [
+      452
+    ],
+    "cat": "概念统一",
+    "reason": "kusala-chanda 统一作「爱乐善法」（L416、L418 定义处），dhamma-chanda 作「爱真理」（L422 定义处）；前后括注同一巴利词，中文不再各异。",
+    "old": "因此，行欲是善法欲或爱真理的一个特质。甚至可以说，chanda 一词是 kattukamyatā 的同义词：行欲就是善法欲。经文提到善法欲（kusala-chanda）或爱真理（dhamma-chanda）时，往往最后会归结说 chanda 等同于行欲（kattukamyatā-chanda）。",
+    "new": "因此，行欲是善法欲或爱真理的一个特质。甚至可以说，chanda 一词是 kattukamyatā 的同义词：行欲就是善法欲。经文提到爱乐善法（kusala-chanda）或爱真理（dhamma-chanda）时，往往最后会归结说 chanda 等同于行欲（kattukamyatā-chanda）。"
+  },
+  {
+    "id": "B11-N1-010",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 500,
+    "lines": [
+      500
+    ],
+    "cat": "概念统一",
+    "reason": "kusala-chanda 统一作「爱乐善法」（L416、L418 定义处），dhamma-chanda 作「爱真理」（L422 定义处）；前后括注同一巴利词，中文不再各异。",
+    "old": "从这个意义上说，善法欲导致行动，也导致行欲。这有助于解释，为什么第二种欲求行欲（kattukamyatā-chanda）被等同于欲求德行（kusala-chanda）或欲求真理（dhamma-chanda）。[\\[43\\]](#fn-fn43){:id=\"fr-fn43\"}",
+    "new": "从这个意义上说，善法欲导致行动，也导致行欲。这有助于解释，为什么第二种欲，也就是欲求行动（kattukamyatā-chanda），会被等同于爱乐善法（kusala-chanda）或爱真理（dhamma-chanda）。[\\[43\\]](#fn-fn43){:id=\"fr-fn43\"}"
+  },
+  {
+    "id": "B11-N1-011",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 500,
+    "lines": [
+      500
+    ],
+    "cat": "不顺",
+    "reason": "「第二种欲求行欲」两个名称叠在一起。",
+    "old": "从这个意义上说，善法欲导致行动，也导致行欲。这有助于解释，为什么第二种欲求行欲（kattukamyatā-chanda）被等同于欲求德行（kusala-chanda）或欲求真理（dhamma-chanda）。[\\[43\\]](#fn-fn43){:id=\"fr-fn43\"}",
+    "new": "从这个意义上说，善法欲导致行动，也导致行欲。这有助于解释，为什么第二种欲，也就是欲求行动（kattukamyatā-chanda），会被等同于爱乐善法（kusala-chanda）或爱真理（dhamma-chanda）。[\\[43\\]](#fn-fn43){:id=\"fr-fn43\"}"
+  },
+  {
+    "id": "B11-N1-012",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 883,
+    "lines": [
+      883
+    ],
+    "cat": "不顺",
+    "reason": "「是一种行动的准备和热忱，去寻求……」漏了 EN to act，且「寻求」在本章是渴爱一方的术语（pariyesanā），用于善法欲易混。",
+    "old": "由此可以看出善法欲（chanda）和渴爱的区别：善法欲与行动直接相关，是一种行动的准备和热忱，去寻求被认为有益、可欲的对象。",
+    "new": "由此可以看出善法欲（chanda）和渴爱的区别：善法欲与行动直接相关，是一种去行动、去争取被认为有益而可欲之对象的准备和热忱。"
+  },
+  {
+    "id": "B11-N1-013",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 1047,
+    "lines": [
+      1047
+    ],
+    "cat": "不顺",
+    "reason": "相邻两句都以「在这方面」起头。",
+    "old": "在这方面，佛陀是首要的。佛陀不但是仍在修行者的向导，还引导觉悟者为多数人行善。在这方面，佛陀孜孜不倦，因为他是真正的“自在者”（issara-jana），真正的“解脱者”（serī-jana）。佛陀不受任何内在渴爱的阻碍，充满善法欲，能够尽其所能地行动。",
+    "new": "在这方面，佛陀是首要的。佛陀不但是仍在修行者的向导，还引导觉悟者为多数人行善。佛陀为此孜孜不倦，因为他是真正的“自在者”（issara-jana），真正的“解脱者”（serī-jana）。佛陀不受任何内在渴爱的阻碍，充满善法欲，能够尽其所能地行动。"
+  },
+  {
+    "id": "B11-N1-014",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 1104,
+    "lines": [
+      1104
+    ],
+    "cat": "概念统一",
+    "reason": "dhamma-chanda 依 L422 定义作「爱真理」；同段「热爱真相」「对真理的热爱」两种说法并存。",
+    "old": "渴爱使人不讲究做事的方法，不择手段，甚至用不正当的手段达成目的。然而，热爱真相的人既有关于方法的智慧，也有良知：方法必须合乎佛法。因此，对真理的热爱（dhamma-chanda）需要非凡的正念和智慧。",
+    "new": "渴爱使人不讲究做事的方法，不择手段，甚至用不正当的手段达成目的。然而，爱真理的人既懂得方法，也有良知：方法必须合乎佛法。因此，爱真理（dhamma-chanda）需要非凡的正念和智慧。"
+  },
+  {
+    "id": "B11-N1-015",
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 1104,
+    "lines": [
+      1104
+    ],
+    "cat": "二次翻译腔",
+    "reason": "「有关于方法的智慧」直译 wisdom regarding methods。",
+    "old": "渴爱使人不讲究做事的方法，不择手段，甚至用不正当的手段达成目的。然而，热爱真相的人既有关于方法的智慧，也有良知：方法必须合乎佛法。因此，对真理的热爱（dhamma-chanda）需要非凡的正念和智慧。",
+    "new": "渴爱使人不讲究做事的方法，不择手段，甚至用不正当的手段达成目的。然而，爱真理的人既懂得方法，也有良知：方法必须合乎佛法。因此，爱真理（dhamma-chanda）需要非凡的正念和智慧。"
+  }
+]
