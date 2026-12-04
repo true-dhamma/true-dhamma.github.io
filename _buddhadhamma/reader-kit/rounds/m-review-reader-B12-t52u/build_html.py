@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""B12 暗色完整语境审阅 HTML（t45u 左右对照；t48u 四视角；N 校未改只标明）。
+第一组：起点 cd304e2 → 应用遍 e89d634。
+其后 N1（9e19403）：改了则另列一组；未改只标「N1 校未改」。
+N2（1e959a6）书稿与 N1 相同，一律标「N2 校未改」。
+收束修正（19c3d8b）：L599「相反，喜欢」缺主语，改为「不再……而是喜欢」；锁定校对（5fa4f3b）0 处，标「锁定校对未改」。
+用法: build_html.py <输出 html>
+"""
+from __future__ import annotations
+import json, re, subprocess, sys
+from pathlib import Path
+from html import escape as esc
+
+KIT = Path("/workspace/true-dhamma/_buddhadhamma/reader-kit")
+sys.path.insert(0, str(KIT / "tools"))
+from render_review_diff import CSS, render_pair, strip_generated
+
+REPO = "/workspace/true-dhamma"
+ROUND = KIT / "rounds/m-review-reader-B12-t52u"
+START, APP, N1, N2 = "cd304e2", "e89d634", "9e19403", "1e959a6"
+WRAP, WRAP_N = "19c3d8b", "5fa4f3b"
+FILE, PATH = "happiness.md", "_buddhadhamma/happiness.md"
+CAT_COLS = ["二次翻译腔", "不顺", "体例", "用词", "其他"]
+
+def git_show(rev, path=PATH):
+    return subprocess.run(
+        ["git", "-C", REPO, "show", f"{rev}:{path}"],
+        capture_output=True, text=True, check=True,
+    ).stdout.splitlines()
+
+def para_spans(lines):
+    # lines may contain a trailing empty from split("\n")
+    if lines and lines[-1] == "":
+        body = lines[:-1]
+        trailing = True
+    else:
+        body, trailing = lines, False
+    i, e = 0, len(body)
+    while i < e:
+        a = i
+        while i < e and body[i].strip():
+            i += 1
+        while i < e and not body[i].strip():
+            i += 1
+        yield a, i - 1
+
+def cap_lines(a, b):
+    return f"第 {a+1} 行" if a == b else f"第 {a+1}–{b+1} 行"
+
+def load_json(n):
+    return json.loads((ROUND / n).read_text(encoding="utf-8"))
+
+APPLIED = load_json("applied.json")
+N1REC = load_json("applied-n1.json")
+N2REC = load_json("applied-n2.json")
+WRAPREC = load_json("applied-l599.json")
+WRAPNREC = load_json("applied-l599-n1.json")
+
+def recs_in_span(recs, a, b, changed_only=None):
+    out = []
+    for e in recs:
+        ln = int(str(e["line"]).lstrip("L"))
+        if a + 1 <= ln <= b + 1:
+            if changed_only is None or bool(e.get("changed", True)) == changed_only:
+                out.append(e)
+    return out
+
+def side(label, html_):
+    return f'<div><div class="lab">{esc(label)}</div><div class="text">{html_}</div></div>'
+
+def pair(bl, br, before, after):
+    left, right, info = render_pair(before, after)
+    assert strip_generated(left) == before and strip_generated(right) == after
+    if before != after and info["mode"] not in ("character-diff", "plain-full-block-large"):
+        raise SystemExit(f"unexpected diff mode {info} for {bl}")
+    return f'<div class="pair">{side(bl, left)}{side(br, right)}</div>', info["mode"]
+
+def four_view(e, title):
+    rows = [
+        ("TH／Pali", e.get("th_pali") or ""),
+        ("EN", e.get("en") or ""),
+        ("reader 规范与全书规范", e.get("norms") or ""),
+        ("CN 母语读者视角（最高原则）", e.get("cn_reader") or ""),
+    ]
+    extra = ""
+    if e.get("footnote_alignment"):
+        extra = f'<div class="meta">脚注对齐（T40-12）：{esc(e["footnote_alignment"])}</div>'
+    if e.get("scope"):
+        extra += f'<div class="meta">范围：{esc(e["scope"])}</div>'
+    return (
+        f'<div class="fv"><div class="fv-h">{esc(title)}</div><table class="fvt">'
+        + "".join(f'<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in rows)
+        + "</table></div>" + extra
+    )
+
+def join_para(lines, a, b):
+    return "\n".join(lines[a:b+1])
+
+PROMPT = (ROUND / "user-prompt.md").read_text(encoding="utf-8")
+style = (
+    "body{background:#0f1115;color:#e6e6e6;font:15px/1.75 \"Noto Sans CJK SC\",\"PingFang SC\",sans-serif;margin:0 auto;max-width:1400px;padding:24px}"
+    "h1,h2,h3{color:#9cdcfe}h1{font-size:22px}h2{font-size:18px}h3{font-size:15px;margin:0 0 8px}"
+    "article,section{border:1px solid #2d3340;border-radius:8px;margin:18px 0;padding:12px 16px;background:#161a22}"
+    "details{border:1px solid #2d3340;border-radius:8px;margin:18px 0;padding:8px 16px;background:#161a22}"
+    "summary{cursor:pointer;color:#9cdcfe;font-weight:600}"
+    "details.same{background:#12151c;border-color:#252a33;margin:8px 0;padding:6px 16px}"
+    "details.same summary{color:#8a94a6;font-weight:400}"
+    "details.prompt{margin:18px 0}"
+    ".pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}"
+    ".text{white-space:pre-wrap;background:#0b0d12;border:1px solid #2a2f3a;border-radius:6px;padding:10px;overflow-wrap:anywhere}"
+    ".dim{color:#b0b4bc}.lab{color:#8aa;font-size:12px;margin-bottom:4px}"
+    ".meta{color:#9aa3b2;font-size:13px;margin:0 0 8px}"
+    ".grp{margin:10px 0 0}.grp-h{color:#c8d0dc;font-size:13px;font-weight:600;margin:0 0 4px}"
+    ".unch{color:#8a94a6;font-size:13px;margin:8px 0 0;padding:3px 10px;border-left:3px solid #2d3340}"
+    ".fv{margin:10px 0 0}.fv-h{color:#d7ba7d;font-size:13px;font-weight:600;margin:0 0 4px}"
+    "table.fvt th{width:11em;text-align:left;white-space:nowrap;vertical-align:top}table.fvt td{text-align:left}"
+    "ul{padding-left:20px}li{margin:6px 0}code{color:#ce9178}"
+    "table{border-collapse:collapse;margin:10px 0}td,th{border:1px solid #2c313a;padding:4px 8px;vertical-align:top}"
+    "th{background:#1b2028;color:#c8d0dc}td.num{text-align:right}"
+    "pre.prompt{white-space:pre-wrap;background:#0b0d12;border:1px solid #2a2f3a;border-radius:6px;padding:12px;color:#c8c8c8}"
+    + CSS
+)
+
+def cat_count(recs, changed_only=True):
+    d = {k: 0 for k in CAT_COLS}
+    n = 0
+    for e in recs:
+        if changed_only and e.get("changed") is False:
+            continue
+        if changed_only is False:
+            continue
+        n += 1
+        c = e.get("cat") or "其他"
+        d[c if c in d else "其他"] += 1
+    return n, d
+
+def cat_row(label, n, cats):
+    return f'<tr><td>{esc(label)}</td><td class="num">{n}</td>' + "".join(f'<td class="num">{cats[x]}</td>' for x in CAT_COLS) + "</tr>"
+
+APP_N, APP_CATS = cat_count(APPLIED, True)
+N1_N, N1_CATS = cat_count([e for e in N1REC if e.get("changed")], True)
+N2_N, N2_CATS = 0, {k: 0 for k in CAT_COLS}
+
+lines_s = git_show(START)
+lines_a = git_show(APP)
+lines_n1 = git_show(N1)
+lines_n2 = git_show(N2)
+lines_w = git_show(WRAP)
+lines_wn = git_show(WRAP_N)
+assert lines_n1 == lines_n2
+assert lines_w == lines_wn
+assert len(lines_s) == len(lines_a) == len(lines_n1) == len(lines_w)
+cs, ca, cn1, cw = lines_s, lines_a, lines_n1, lines_w
+print("line count", len(cs))
+
+tot_chg = tot_same = n1_chg_paras = wrap_chg_paras = 0
+plain_modes = []
+blocks = []
+
+for a, b in para_spans(cs):
+    before = join_para(cs, a, b)
+    after_app = join_para(ca, a, b)
+    after_n1 = join_para(cn1, a, b)
+    after_wrap = join_para(cw, a, b)
+    cap = cap_lines(a, b)
+    if before == after_app:
+        tot_same += 1
+        blocks.append(
+            f'<details class="same"><summary>未改　{esc(FILE)}　{cap}</summary>'
+            f'<div class="text dim">{esc(before)}</div></details>'
+        )
+        continue
+    tot_chg += 1
+    app_recs = recs_in_span(APPLIED, a, b)
+    html_pair, mode = pair("起点 cd304e2", "应用遍 e89d634", before, after_app)
+    if mode == "plain-full-block-large":
+        plain_modes.append(f"{FILE} {cap}")
+    ids = "、".join(e["id"] for e in app_recs) or "（段落有差异）"
+    cats = "、".join(sorted({e.get("cat") or "?" for e in app_recs}))
+    fv = "".join(four_view(e, f"{e['id']}　{e.get('cat') or ''}") for e in app_recs)
+    body = (
+        f'<article id="p-{a+1}"><h3>{esc(FILE)}　{cap}　{esc(ids)}　{esc(cats)}</h3>'
+        f'<div class="grp"><div class="grp-h">应用遍</div>{html_pair}{fv}</div>'
+    )
+    if after_app != after_n1:
+        n1_chg_paras += 1
+        n1_recs = recs_in_span(N1REC, a, b, changed_only=True)
+        p2, mode2 = pair("N1 前（应用遍 e89d634）", "N1 9e19403", after_app, after_n1)
+        if mode2 == "plain-full-block-large":
+            plain_modes.append(f"{FILE} {cap} N1")
+        fv1 = "".join(four_view(e, f"{e['id']}　{e.get('cat') or ''}") for e in n1_recs)
+        body += f'<div class="grp"><div class="grp-h">N1</div>{p2}{fv1}</div>'
+        body += '<p class="unch">N2 校未改</p>'
+    else:
+        body += '<p class="unch">N1 校未改</p><p class="unch">N2 校未改</p>'
+    if after_n1 != after_wrap:
+        wrap_chg_paras += 1
+        wrap_recs = recs_in_span(WRAPREC, a, b)
+        p3, mode3 = pair("收束修正前（N1／N2 1e959a6）", "收束修正 19c3d8b", after_n1, after_wrap)
+        if mode3 == "plain-full-block-large":
+            plain_modes.append(f"{FILE} {cap} 收束修正")
+        fv3 = "".join(four_view(e, f"{e['id']}　{e.get('cat') or ''}") for e in wrap_recs)
+        body += f'<div class="grp"><div class="grp-h">收束修正（L599）</div>{p3}{fv3}</div>'
+        body += '<p class="unch">锁定校对未改</p>'
+    body += "</article>"
+    blocks.append(body)
+
+assert tot_chg == 32, tot_chg
+assert n1_chg_paras == 10, n1_chg_paras
+assert wrap_chg_paras == 1, wrap_chg_paras
+
+summary = f"""<h1>m-review-reader-B12-t52u：happiness.md 第 1–1394 行（乐，应用遍与 N 校）</h1>
+<section>
+<p>分支 <code>m-review-reader-B12-t52u</code>。起点 <code>{START}</code>（S6 交付终点）。应用遍 <code>{APP}</code>。N1 <code>{N1}</code>。N2 <code>{N2}</code>（书稿与 N1 相同）。收束修正 <code>{WRAP}</code>（L599）。锁定校对 <code>{WRAP_N}</code>（0 处）。范围：<code>happiness.md</code> 第 1–1394 行；其后至章末为 B13 范围，本批未改，作未改段落折叠。开放待决为空。</p>
+<p>版式按 t45u：左 before、右 after，两侧着色。第一组是起点对应用遍。N 校未改只标「Nx 校未改」；改了再列一组。改动段下附四视角（t48u）。未改段落与用户原话默认折叠。</p>
+<table>
+<tr><th>遍次</th><th>处／段</th>{''.join(f'<th>{esc(c)}</th>' for c in CAT_COLS)}</tr>
+{cat_row(f'应用遍（{APP}）', APP_N, APP_CATS)}
+{cat_row(f'N1（{N1}）', N1_N, N1_CATS)}
+{cat_row(f'N2（{N2}）', N2_N, N2_CATS)}
+{cat_row(f'收束修正（{WRAP}）', 1, {"二次翻译腔": 0, "不顺": 1, "体例": 0, "用词": 0, "其他": 0})}
+{cat_row(f'锁定校对（{WRAP_N}）', 0, {k: 0 for k in CAT_COLS})}
+</table>
+<p>应用遍 32 处（32 段）：二次翻译腔 8，体例 11，不顺 6，用词 7。N1：10 处（10 段），二次翻译腔 3，不顺 7。N2：0 处。收束修正：L599 1 处（不顺 1），将 N1 引入的缺主语「相反，喜欢」改为「不再……而是喜欢」。锁定校对：0 处。分号 7297→7296（应用遍）→7294（N1），收束修正未再改分号。方引号 0。冻结结构无违规。</p>
+</section>
+<details class="prompt"><summary>用户原话（默认折叠）</summary><pre class="prompt">{esc(PROMPT)}</pre></details>
+<section>
+<h2>目录</h2>
+<p>合计：改动段落 {tot_chg}，未改段落 {tot_same}。应用遍改了 {tot_chg} 段，N1 改了 {n1_chg_paras} 段，N2 改了 0 段，收束修正改了 {wrap_chg_paras} 段，锁定校对改了 0 段。</p>
+</section>
+"""
+
+warn = ""
+if plain_modes:
+    warn = "<section><h2>计数核对警告</h2><p>下列段落因过长未做字符级着色，仍是完整左右对照：" + esc("、".join(plain_modes)) + "</p></section>"
+
+doc = (
+    '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
+    f'<title>m-review-reader-B12-t52u 应用遍与 N 校对照</title><style>{style}</style></head><body>'
+    + summary + warn + "\n".join(blocks) + "</body></html>\n"
+)
+out = Path(sys.argv[1])
+out.write_text(doc, encoding="utf-8")
+print("ok", out, out.stat().st_size, "changed", tot_chg, "same", tot_same, "n1_paras", n1_chg_paras, "plain", plain_modes)

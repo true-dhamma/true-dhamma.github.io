@@ -1,0 +1,132 @@
+{
+ "base": "7b628af",
+ "files": 43,
+ "changed": [
+  "appendix-citta-vinnana-mano.md",
+  "authors-postscript.md",
+  "awakened-beings.md",
+  "calm-and-insight.md",
+  "dependent-origination.md",
+  "faith-and-confidence.md",
+  "five-aggregates.md",
+  "four-noble-truths.md",
+  "happiness.md",
+  "introduction-to-the-middle-way.md",
+  "introduction.md",
+  "law-of-kamma.md",
+  "nibbana-supreme-peace.md",
+  "p-a-payutto.md",
+  "path-factors-of-concentration.md",
+  "path-factors-of-virtuous-conduct.md",
+  "path-factors-of-wisdom.md",
+  "six-sense-spheres.md",
+  "the-buddhist-teachings-on-desire.md",
+  "the-supernatural-and-the-divine.md",
+  "three-characteristics.md",
+  "virtuous-friendship.md",
+  "wise-reflection.md"
+ ],
+ "totals": {
+  "fn_ref": 2120,
+  "fn_def": 2120,
+  "aipali": 3300,
+  "internal_links": 4325,
+  "hard_breaks": 1540,
+  "list_items": 2485
+ },
+ "violations": [
+  [
+   "calm-and-insight.md",
+   "list_markers",
+   "len 75->75"
+  ]
+ ],
+ "latin_allowed": [
+  [
+   "awakened-beings.md",
+   13
+  ],
+  [
+   "awakened-beings.md",
+   1034
+  ],
+  [
+   "awakened-beings.md",
+   2370
+  ],
+  [
+   "awakened-beings.md",
+   2652
+  ],
+  [
+   "calm-and-insight.md",
+   17
+  ],
+  [
+   "calm-and-insight.md",
+   192
+  ],
+  [
+   "calm-and-insight.md",
+   1014
+  ],
+  [
+   "calm-and-insight.md",
+   1375
+  ],
+  [
+   "path-factors-of-virtuous-conduct.md",
+   1135
+  ]
+ ],
+ "r027_r039_report_only": {
+  "awakened-beings.md": {
+   "base": {
+    "佛教": 31,
+    "佛法": 46,
+    "哲学": 1
+   },
+   "now": {
+    "佛教": 31,
+    "佛法": 48,
+    "哲学": 1
+   }
+  },
+  "calm-and-insight.md": {
+   "base": {
+    "佛教": 2,
+    "佛法": 17,
+    "哲学": 1
+   },
+   "now": {
+    "佛教": 2,
+    "佛法": 15,
+    "哲学": 1
+   }
+  },
+  "the-buddhist-teachings-on-desire.md": {
+   "base": {
+    "佛教": 26,
+    "佛法": 26,
+    "哲学": 0
+   },
+   "now": {
+    "佛教": 12,
+    "佛法": 40,
+    "哲学": 0
+   }
+  },
+  "the-supernatural-and-the-divine.md": {
+   "base": {
+    "佛教": 87,
+    "佛法": 24,
+    "哲学": 1
+   },
+   "now": {
+    "佛教": 31,
+    "佛法": 76,
+    "哲学": 1
+   }
+  }
+ }
+}

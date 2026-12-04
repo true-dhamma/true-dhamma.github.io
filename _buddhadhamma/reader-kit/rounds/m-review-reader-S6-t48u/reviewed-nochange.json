@@ -1,0 +1,107 @@
+{
+ "round": "m-review-reader-S6-t48u",
+ "pass_": "补充遍",
+ "reviewed_no_change": [
+  {
+   "id": "NC-01",
+   "file": "six-sense-spheres.md",
+   "line": 271,
+   "cat": "T40-11",
+   "cand": "识包括颜色在内的色、声、香、味和触（phoṭṭhabba）",
+   "conclusion": "不改（保留 phoṭṭhabba）。",
+   "th_pali": "泰文 02-six-sense-spheres.txt L498–499：「ความรู้ (ที่ได้) ทางปัญจทวาร … คือ ความรู้รูป (สี) เสียง กลิ่น รส และโผฏฐัพพะ (สิ่งต้องกายทั้งหลาย ซึ่งสรุปลงได้ใน ปฐวี-…)」——泰文同样只给第五项“触”加释义（สิ่งต้องกาย），前四项不加。",
+   "en": "EN E125：'…forms (including colours), sounds, odours, tastes, and tangibles ( phoṭṭhabba ; …)'——EN 也只注第五项。",
+   "norms": "T40-11 例外：主动辨义的核心词。本段 L262–267 刚用过“触（phassa）”，CN 单字“触”同时对应 phassa（根境识和合的触）与 phoṭṭhabba（所触境），这里必须标出是后者。",
+   "cn_reader": "读者刚读到“触（phassa）”，紧接着又见“触”，没有括注会混为一谈；括注是帮读者分辨，不是打断节奏。"
+  },
+  {
+   "id": "NC-02",
+   "file": "awakened-beings.md",
+   "line": 2415,
+   "cat": "二次翻译腔/T40-12",
+   "cand": "脚注 56“只理解为‘肮脏’或‘令人恶心’”（S6-15 已把“令人厌恶”改为“令人恶心”）",
+   "conclusion": "不改回，保留“令人恶心”。",
+   "th_pali": "泰文 06-nibbana-supreme-peace.txt L1357：「คำว่า “ปฏิกูล” ไม่พึงมองความหมายแคบๆ อย่างที่มักเข้าใจทำนองว่าสกปรก …」——泰文只举“肮脏”。",
+   "en": "EN FN56：'…narrowly as ’dirty’ or ’disgusting’'。",
+   "norms": "T40-12 对齐后译名为“可厌”；“令人恶心”不是超出对齐范围的润色，而是避免同义反复的必要连带改动。",
+   "cn_reader": "“可厌……只理解为‘肮脏’或‘令人厌恶’”是同义反复，读者会觉得在说废话；“令人恶心”与 disgusting 一致，句意清楚。"
+  },
+  {
+   "id": "NC-03",
+   "file": "path-factors-of-wisdom.md",
+   "line": 327,
+   "cat": "T40-11",
+   "cand": "思（takka）、寻（vitakka）、意图（saṅkappa）、专注思惟（appanā）、坚固思惟（byappanā）、专注注意、语行（vacī-saṅkhāra）",
+   "conclusion": "不改：不补“专注注意”的巴利。",
+   "th_pali": "泰文 14-path-factors-of-wisdom.txt L608–609：「…ความตรึก (ตักกะ) ความนึกคิด (วิตักกะ) ความดําริ (สังกัปป์) ความคิดแนบแน่ว (อัปปนา) ความคิดปักแน่นแฟ้น (พยัปปนา) ความเอาใจจดจ่อลง วจีสังขาร …」——泰文同样在“专注注意”（ความเอาใจจดจ่อลง）处不附巴利。",
+   "en": "EN E167：'…firmly established thought ( byappanā ), focused attention, and the prerequisites for speech ( vacī-saṅkhāra )'——EN 同样不注。",
+   "norms": "T40-11 原则上应补，但补的巴利（cetaso abhiniropanā）泰文、EN 都没有，要从 VRI 新引入；作者本人在此不给，属作者版式。记录在案，不在润校中新增。",
+   "cn_reader": "七项里一项不带括注，略有不对称；但“专注注意”汉语意思自明，读者不会误读。"
+  },
+  {
+   "id": "NC-04",
+   "file": "calm-and-insight.md",
+   "line": 871,
+   "cat": "T40-11",
+   "cand": "十二处（āyatana）、十二缘起支（paṭiccasamuppāda）、三有（bhava）、四禅那、四无量心（appamaññā）",
+   "conclusion": "不改。",
+   "th_pali": "泰文 09-principles-attaining-nibbana.txt L1553：「…แล้วพิจารณาข้อธรรมอื่นๆ เช่น ในหมวดอายตนะ ๑๒ ปฏิจจสมุป-…」——泰文以转写名列举，不附巴利。",
+   "en": "EN E435 同段只给部分项括注。",
+   "norms": "T40-11 例外：“禅那”本身就是 jhāna 的音译，括注多余。",
+   "cn_reader": "“四禅那（jhāna）”等于重复同一个音，读者不需要。"
+  },
+  {
+   "id": "NC-05",
+   "file": "calm-and-insight.md",
+   "line": 506,
+   "cat": "T40-11",
+   "cand": "天耳通、他心通、宿命通、天眼通（cutūpapāta-ñāṇa）",
+   "conclusion": "不改（P-018 已决）。",
+   "th_pali": "泰文 09-principles-attaining-nibbana.txt L536：「…แต่ก็ไม่สามารถแสดงฤทธิ์ต่างๆ ไม่มีทิพยโสต ไม่มีเจโตปริยญาณ…」——泰文用转写名，不附巴利。",
+   "en": "EN E244：'…the divine ear, telepathy, recollection of past lives, the divine eye ( cutūpapāta-ñāṇa )…'。",
+   "norms": "P-018 已由用户决定保留；“天眼通”的巴利 cutūpapāta-ñāṇa 与通常的 dibbacakkhu 不同，属主动辨义。",
+   "cn_reader": "括注告诉读者这里的“天眼通”是“生死智”这一说法，有用。"
+  },
+  {
+   "id": "NC-06",
+   "file": "the-buddhist-teachings-on-desire.md",
+   "line": 360,
+   "cat": "T40-11",
+   "cand": "六内处、六外处、六识、六触、六受、六想、六思、六爱、六寻（vitakka）",
+   "conclusion": "不改。",
+   "th_pali": "泰文 21-the-buddhist-teachings-on-desire.txt L608–609：「…อายตนะภายใน ๖ อารมณ์ ๖ วิญญาณ ๖ สัมผัส ๖ เวทนา ๖ สัญญา ๖ สัญเจตนา ๖ ตัณหา ๖ วิตก ๖ และวิจาร ๖」。",
+   "en": "EN 同处给 vitakka 括注。",
+   "norms": "T40-11 例外：罕见单字词“寻”。",
+   "cn_reader": "单字“寻”在汉语里很容易读成“寻找”，括注帮读者认出术语。"
+  },
+  {
+   "id": "NC-07",
+   "file": "four-noble-truths.md",
+   "line": 175,
+   "cat": "T40-11",
+   "cand": "一切行止息、舍弃一切依（upadhi）、渴爱尽、离贪、灭、涅槃",
+   "conclusion": "不改。",
+   "th_pali": "泰文 17-four-noble-truths.txt L296：「…แห่งสังขารทั้งปวง ความสลัดอุปธิทั้งปวง ความสิ้นตัณหา วิราคะ นิโรธ นิพพาน”」。",
+   "en": "EN 同处只注 upadhi。",
+   "norms": "T40-11 例外：罕见单字词“依”。",
+   "cn_reader": "“舍弃一切依”的“依”不加括注几乎读不懂。"
+  },
+  {
+   "id": "NC-08",
+   "file": "dependent-origination.md",
+   "line": 2494,
+   "cat": "T40-12",
+   "cand": "脚注 129“清净者”与锚点偈颂“清净……的人”",
+   "conclusion": "改回基线（见 S6-29 补充遍改回），不再列为待改。",
+   "th_pali": "泰文 04-dependent-origination.txt L2700、L2726：วิสุทธชน（清净之人）。",
+   "en": "EN FN129 'purified one'。",
+   "norms": "T40-12：名词对名词。",
+   "cn_reader": "“清净者”与“清净……的人”同为名词。"
+  }
+ ],
+ "batch_conclusions": [
+  "T40-11 扫描器 172 个候选（cand11 133 + cand11d 新增 39）逐条看过：其余候选为整组已注、括注挂在整组或谓语上（如 dependent-origination L351、L470 愁悲苦忧恼整串巴利）、非正式并列（happiness L1764“欲乐（kāma-sukha）、社会层面的乐和修行培育中的乐”后两项是描述而非名目）、辨义（six-sense-spheres L168“思量（vitakka）”是非常规译名需查对；awakened-beings L2107“命（jīva）”为外道学说专名）、音译核心词（six-sense-spheres L448“涅槃”）、或 P-018 已决项，均不改。",
+  "T40-12 旧模式候选 187 个（sel12）逐条看过：除上列已改者外，其余为另译／字面义／英文释义（如“也可译为……”“字面意思是……”“作者附用的英语……”）、引用其他章节标题、脚注说明与正文分工不同（supernatural fn50 明说正文改用“责任”）、或引语已与正文一致（如 law-of-kamma fn84、fn11），均不改。",
+  "补充的锚点检查（scan12g.py，全书 43 个顶层 MD 的全部脚注）：A 类——脚注里“汉译（巴利）”的汉译，与锚点前 12 行至后 4 行内同一巴利词的汉译不同（78 条）；B 类——脚注在“译为／此处的／这里的／指的是”等语境中引用、但全章正文找不到的引号词，排除“也可译／字面／英文”等另译语境（63 条）。逐条对照锚点正文判断后，本遍新改 21 处（S6-35～S6-44、S6-46～S6-56）。不改的典型：awakened-beings fn229（“不可能之处”是义注概括，正文是“六种不可能”的引文）、happiness fn50（威仪相成套列表）、three-characteristics fn5（英译者第一人称说明英文译法）、dependent-origination fn65、virtuous-friendship fn39（明说“英译本中的……”）、calm-and-insight fn137（髻智比丘英译，与正文并列说明）、wise-reflection fn20（给出其他名称）、path-factors-of-wisdom fn8（给出义注名称）。"
+ ]
+}

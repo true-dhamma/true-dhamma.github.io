@@ -1,0 +1,223 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>m-review-reader-S1-t42u 规范增补审阅</title><style>body{background:#14161a;color:#d8dde6;font:15px/1.7 "Noto Sans CJK SC","PingFang SC",sans-serif;max-width:1500px;margin:auto;padding:20px}
+a{color:#7fb4ff}h1,h2,h3{color:#f0f3f8}pre{white-space:pre-wrap;background:#1d2026;padding:12px;border-radius:6px}
+table.diff{width:100%;border-collapse:collapse;margin:10px 0 24px;table-layout:fixed;font-size:13.5px}
+table.diff td,table.diff th{border:1px solid #2c313a;padding:3px 6px;vertical-align:top;word-break:break-all;white-space:pre-wrap}
+td.ln{width:46px;color:#6c7480;text-align:right}th{background:#22262e}
+tr.ctx td{color:#8a929e}td.del{background:#3a1f22}td.add{background:#1d3324}tr.lab td{background:#2a2f3a;color:#ffd479;font-weight:bold}
+details{margin:8px 0}summary{cursor:pointer;color:#ffd479}.box{background:#1d2026;border-left:4px solid #ffd479;padding:10px 14px;margin:12px 0}.diff-del{background:#702f3a;color:#ffe5e9;text-decoration:line-through}.diff-ins{background:#174f3c;color:#d8ffea;text-decoration:underline}</style></head><body>
+<h1>m-review-reader-S1-t42u：P-016 已决＋暂停机制（S1 增补）</h1>
+<div class="box"><b>书稿未改。</b>43 个顶层书稿 MD（含 nav.md）相对 c3df89a 无差异，本页不铺开书稿全文。本步只改 <code>_buddhadhamma/reader-kit/</code> 的规范、流程、计划、待决与轮次档案。分支 <code>m-review-reader-S1-t40u</code>（在 S1 同一分支上继续），基线 c3df89a，规范提交 7c735ef。只在本地提交，未推送。<b>不开 S2，不开 B12。</b></div>
+<details><summary>用户本轮原始 prompt（t42u，默认收起）</summary><pre># 用户本轮原话（t42u）
+
+不按推荐
+
+（MN 13；AN 9.34）属于学术引用，遵循的是CY/T 121—2015，`两个巴利异名并列（pubbekatahetu-vāda；pubbekata-vāda）`不是同一类问题，它应该属于“英文标点腔”问题，应当遵循GB/T 15834—2011。
+
+`括号内若干个纯巴利/拉丁词并列`问题，例`中文（pubbekatahetu-vāda；pubbekata-vāda）`：
+* 用“或”：仅限 2 个词，且两者互为同一概念的等价异名、拼写变体或全称与简称（二选一皆可），例如 `生灭智（udayabbayānupassanā-ñāṇa 或 udayabbaya-ñāṇa）（pubbekatahetu-vāda 或 pubbekata-vāda）`。
+* 用顿号（、）：① 凡 3 个及以上的巴利/拉丁词并列（即便互为异名或近义变体），一律用顿号，例如 `暂时解脱（sāmāyika-vimutti、sāmāyika-cetovimutti、sāmāyika-vimokkha）`；② 2 个词并非等价替身，而是并列列举不同概念或不同词性词例时，亦用顿号（如 `（kāma-taṇhā、bhava-taṇhā）（abhirama、abhirata）`）。
+
+上述遵循CY/T 123—2015（第 6.1、6.2 条）并参照 CY/T 154—2017（第 5.5.2 条）。同时：
+
+* 为了统一：不用“和”“/”分隔
+* 为了不`中文（pali，中文短介绍）`混淆：不用“，”分隔
+* 为了避免英文标点腔：不用“；”分隔，**用“；”属于英文标点腔**
+
+此外，跨语种对照写`中文（yañña；梵语：yajña）`格式，此格式实际意思上`巴利语：yañña；梵语：yajña`的简化写法，因此符合 GB/T 15834—2011。
+
+---
+
+另外你现在项目暂停机制很好：有待决则输出完整包（如适合输出）并停下来，没待决就输出完整包自动继续。后续B、S都按这个机制运行。
+</pre></details>
+<h2>一、待决事项</h2><div class="box"><b>无开放待决。</b>P-016 已决（t42u），见下节。本步未新开 P- 号。</div>
+<h2>二、已决：P-016 括号内纯巴利／拉丁词并列（用户 t42u 决定全文）</h2>
+<pre>### P-016 括号里纯原文异名并列：分号还是逗号（t40u S1 新开；**已决（t42u）**）
+
+**用户 t42u 原话（要点）**：『不按推荐』。`（MN 13；AN 9.34）` 属于学术引用，遵循 CY/T 121—2015；`两个巴利异名并列（pubbekatahetu-vāda；pubbekata-vāda）` 不是同一类问题，属于「英文标点腔」，应当遵循 GB/T 15834—2011。全文见 `rounds/m-review-reader-S1-t42u/user-prompt.md`。即：**不取建议 A（纯原文并列沿用分号），也不取建议 B（括号里一律逗号）**，按用户自拟的第三种规则。
+
+**用户决定的规则全文**（`括号内若干个纯巴利/拉丁词并列` 问题，例 `中文（pubbekatahetu-vāda；pubbekata-vāda）`）：
+- 用「或」：仅限 2 个词，且两者互为同一概念的等价异名、拼写变体或全称与简称（二选一皆可），例如 `生灭智（udayabbayānupassanā-ñāṇa 或 udayabbaya-ñāṇa）（pubbekatahetu-vāda 或 pubbekata-vāda）`。
+- 用顿号（、）：① 凡 3 个及以上的巴利／拉丁词并列（即便互为异名或近义变体），一律用顿号，例如 `暂时解脱（sāmāyika-vimutti、sāmāyika-cetovimutti、sāmāyika-vimokkha）`；② 2 个词并非等价替身，而是并列列举不同概念或不同词性词例时，亦用顿号（如 `（kāma-taṇhā、bhava-taṇhā）（abhirama、abhirata）`）。
+- 上述遵循 CY/T 123—2015（第 6.1、6.2 条）并参照 CY/T 154—2017（第 5.5.2 条）。同时：为了统一，不用「和」「/」分隔；为了不与 `中文（pali，中文短介绍）` 混淆，不用「，」分隔；为了避免英文标点腔，不用「；」分隔，**用「；」属于英文标点腔**。
+- 跨语种对照写 `中文（yañña；梵语：yajña）`，此格式实际意思上是 `巴利语：yañña；梵语：yajña` 的简化写法，因此符合 GB/T 15834—2011（分号照旧）。
+
+**写入位置**：全书条文 `revision-guide.md` 1.7 **T40-14**；T40-1、T40-3、T40-9、notation-03 第 5 条、style-guide R12-6 已改为指向 T40-14。**不改书稿**；书稿回看在 S3。
+
+</pre>
+<h3>revision-guide 1.7 新增条文 T40-14（全文）</h3><pre>#### T40-14 括号内纯巴利／拉丁词并列（t42u，P-016 已决）
+用户 t42u 原话（节录要点；全文见 `rounds/m-review-reader-S1-t42u/user-prompt.md`）：不按推荐（不取建议 A，也不取建议 B「括号里一律逗号」）。`（MN 13；AN 9.34）` 属于学术引用，遵循 CY/T 121—2015；`两个巴利异名并列（pubbekatahetu-vāda；pubbekata-vāda）` 不是同一类问题，属于「英文标点腔」，应当遵循 GB/T 15834—2011。
+
+- **范围**：括号内**若干个纯巴利／拉丁词**并列（括号里只有原文词，没有中文短介绍、没有语言标签、不是文献出处）。问题例（旧写法，不再用）：`中文（pubbekatahetu-vāda；pubbekata-vāda）`。
+- **用「或」**：仅限 **2 个词**，且两者互为同一概念的等价异名、拼写变体或全称与简称（二选一皆可）。「或」前后各加一个半角空格（照用户例子）。例：`生灭智（udayabbayānupassanā-ñāṇa 或 udayabbaya-ñāṇa）（pubbekatahetu-vāda 或 pubbekata-vāda）`。
+- **用顿号（、）**：
+  - ① 凡 **3 个及以上**的巴利／拉丁词并列（即便互为异名或近义变体），一律用顿号。例：`暂时解脱（sāmāyika-vimutti、sāmāyika-cetovimutti、sāmāyika-vimokkha）`。
+  - ② **恰好 2 个词但并非等价替身**，而是并列列举不同概念或不同词性词例时，亦用顿号。例：`（kāma-taṇhā、bhava-taṇhā）（abhirama、abhirata）`。
+- **不用的分隔符**：
+  - 不用「和」「/」分隔（为了统一；全角「／」在括号内纯拉丁并列里同样按斜线处理，不用）；
+  - 不用「，」分隔（为了不与 T40-1 的 `中文（pali，中文短介绍）` 混淆）；
+  - 不用「；」分隔（为了避免英文标点腔；**括号内纯巴利／拉丁词之间用「；」属于英文标点腔**）。
+- **依据（按用户所写）**：纯巴利／拉丁词并列遵循 CY/T 123—2015 第 6.1、6.2 条，并参照 CY/T 154—2017 第 5.5.2 条；整体对照 GB/T 15834—2011。这些标准的条文正文不在此另写。
+- **不受本条约束、分号照旧的两类**（不要和纯巴利异名并列当成同一类）：
+  - **学术引用／文献出处并列**：`（MN 13；AN 9.34）`，遵循 CY/T 121—2015。
+  - **跨语种对照写语言标签**：`中文（yañña；梵语：yajña）`。这是 `巴利语：yañña；梵语：yajña` 的简化写法，因此符合 GB/T 15834—2011。语言标签用「梵语」，不用「梵文」（T40-13）。只有带语言标签的这种写法属本类；未带语言标签的纯拉丁词并列，仍按本条「或」／顿号。
+- **与相邻条文的关系**：
+  - T40-1：`中文（pali，中文短介绍）中文` 里的逗号是 T40-1 专用；纯拉丁并列因此不用逗号。
+  - T40-3：分号三类用法是中文行文里分句之间的分号；本条是括号内纯拉丁词之间的分隔符，二者不是同一件事。
+  - T40-4：并列**引号**成分之间不加顿号；本条的顿号用于括号内**未加引号**的拉丁词之间。二者不冲突，不合并。
+  - R12-6「中文行文不用“和/或”，写‘A、B，或二者兼有’」：禁的是「和/或」这种斜线写法，不是禁「或」字；括号内两个等价巴利异名用「或」，见本条。
+  - 相邻两括号合并（notation-03 第 5 条）：合并后若成纯拉丁并列，同样按本条选用「或」或顿号。
+- **落实**：全书回看在 **S3**（标点与句式回看），S1／t42u 不改书稿。S3 只改括号内纯拉丁并列的分隔符，词形、词序、大小写、数量一律不动（拉丁词冻结）；是否「等价异名」拿不准时，按 EN／TH 与巴利原文判断，仍拿不准时登记待决，不擅自归类。
+
+</pre>
+<h2>三、本次规范增量：新增／修订／废止</h2><pre># 规范对照（t42u：新增／修订／废止）
+
+基线 c3df89a（t40u S1 末提交）。只改 reader-kit；43 个顶层书稿 MD 无改动。
+
+## 新增
+| 文件 | 条目 | 要点 | 归属 |
+|---|---|---|---|
+| revision-guide.md | 1.7 T40-14 | 括号内纯巴利／拉丁词并列：2 个且互为同一概念的等价异名、拼写变体或全称与简称 → 「或」（前后空格）；3 个及以上（即便互为异名或近义变体）、或恰好 2 个但非等价替身（不同概念／不同词性词例）→ 顿号；不用「和」「/」「，」「；」；用「；」属英文标点腔。依据 CY/T 123—2015 第 6.1、6.2 条，参照 CY/T 154—2017 第 5.5.2 条，整体对照 GB/T 15834—2011。用户全部例子原样写入 | 全书（S3 落实） |
+| revision-guide.md | 1.7 T40-9 增一条 | 括号内纯巴利／拉丁词之间用分号：英文标点腔，按 T40-14 改 | 全书 |
+| workflow 第九节、PROJECT-PLAN 第二十节 | 暂停机制（t42u） | 有开放待决：输出完整包（如适合输出）并停下；无开放待决：输出完整包并自动继续；S、B 一体适用；S1–S6 完成前不开 B12 | 流程 |
+
+## 修订
+| 文件 | 条目 | 修订 |
+|---|---|---|
+| pending-items.md | P-016 | 「开放」→「已决（t42u）」，写明用户决定全文；原条（含原建议 A／B、推荐）保留为历史并标「用户 t42u 已否决」 |
+| revision-guide.md | T40-1 | 「纯原文异名并列见 P-016」→ 纯拉丁并列不在本条，按 T40-14 |
+| revision-guide.md | T40-3 | 「括号里只有两个巴利异名、中间用分号的，见 P-016」→ 分号三类各自结论（出处并列、带标签跨语种对照照旧；纯拉丁并列按 T40-14）；「多语种术语并列」限为「带语言标签」 |
+| revision-guide.md | notation-03 第 5 条 | 「见 P-016」→ 合并后纯拉丁并列按 T40-14 |
+| reader-style-guide.md | R12-6 | 旧例（pubbekatahetu-vāda；pubbekata-vāda）原文保留，标明已由 t42u 修订，现行例为「或」写法，指向 T40-14；「和/或」一条补说明（禁斜线写法，不禁「或」字） |
+| reader-style-guide.md | RT15-5 | 例「营养物质（āhāra-rūpa，又称营养精髓／ojā）」标注：含中文，不属 T40-14，S3 按 T40-1 核 |
+| reader-style-guide.md | T40 指针 | 增 T40-14；T40-9「七类」→「八类」 |
+| reader-workflow.md | 第九节、第一节第 1 点、第八节自查清单 | 停点改由有无开放待决决定；自查清单增 T40-14 |
+| PROJECT-PLAN.md／README.md／reader-notes.md | 状态 | P-016 由开放改已决；S3 增列 T40-14 |
+
+## 废止
+| 被废止 | 说明 |
+|---|---|
+| P-016「开放」状态与「确认前按 A 执行」 | 用户 t42u 不按推荐 A，也不取建议 B |
+| R12-6 旧例「两个巴利异名可以并列（pubbekatahetu-vāda；pubbekata-vāda）」作为现行写法 | 仅作历史例保留并标注；现行为「或」写法 |
+| 「每步单独交付、做完停下等用户」「未经用户明确指令，不开始下一批」「然后停下等待下一批指令」 | 由 t42u 暂停机制替代；「S1–S6 完成之前不开 B12」保留 |
+</pre>
+<h3>增量清单</h3><pre># 本批规范增量清单（m-review-reader-S1-t42u）
+回溯范围：本步不改书稿、不回溯。全书回看在 S3。基线 c3df89a（同一分支 m-review-reader-S1-t40u 上继续）。
+- [x] P-016 已决（t42u）：pending-items 由「开放」移到「已决（t42u）」，写明用户全文规则；开放待决：无
+- [ ] T40-14 括号内纯巴利／拉丁词并列：2 个等价异名用「或」，3 个及以上或 2 个非等价词用顿号；不用「和」「/」「，」「；」；学术引用与带语言标签的跨语种对照分号照旧 — S3
+- [x] T40-1、T40-3、T40-9、notation-03 第 5 条：P-016 指针改为 T40-14／已决
+- [x] T40-9 增一条：括号内纯巴利／拉丁词之间用分号属英文标点腔
+- [x] style-guide R12-6：旧例标注已由 t42u 修订；补一句「禁和/或，不禁或字」；T40 指针增 T40-14
+- [x] 暂停机制（t42u）：workflow 第九节、PROJECT-PLAN 第二十节；应用遍与 N 校间「每次只发统计」不变；S1–S6 完成前不开 B12
+</pre>
+<h2>四、暂停机制（t42u）</h2>
+<h3>reader-workflow 第九节（现行）</h3><pre>## 九、项目节奏
+
+- 全书 21 批，见 `PROJECT-PLAN.md`。严格一批一批做。B00–B11 以及 t15u／t16u／t19u 已完成；B11 已交付并暂停（t36u／t37u）。t40u 起先做 reader 子批次 S1–S6（见 `PROJECT-PLAN.md` 第二十节），每步单独交付。**S1–S6 全部完成之前不开 B12。**
+- **步与步之间是否停，看有没有开放待决（t42u 修订，取代此前「每步单独交付、做完停下等用户」「未经用户明确指令，不开始下一批」「然后停下等待下一批指令」的写法）。** 用户 t42u 原话：『有待决则输出完整包（如适合输出）并停下来，没待决就输出完整包自动继续。后续B、S都按这个机制运行。』写法如下：
+  1. 每个 S 步、每个 B 批交付时，先看 `pending-items.md`「开放」栏。
+  2. **有开放待决**：输出完整包（如适合输出）并**停下**，等用户决定。待决须按模板写全（现文、A／B 全文、推荐和理由），汇报时直接列出，不只给编号。
+  3. **没有开放待决**：输出完整包，**自动继续**计划中的下一步，不等用户另发指令。
+  4. 「完整包」指 43 个顶层 MD ＋ reader-kit 的 zip、暗色审阅 HTML、SHA256SUMS（见第六节、delivery-policy-current.md）；「如适合输出」的情形（例如某步没有可交付变化）在报告里写明理由，不因此省略待决的列出。
+  5. 适用范围是 S 步和 B 批两类，下一步按 `PROJECT-PLAN.md` 的顺序：S1→S2→…→S6，**S6 之后回到 B 批次（B12 起）**，回到 B 批次后同样按有无开放待决决定停或自动继续。S1–S6 完成之前仍不开 B12；t36u「B11 后暂停、用户明确说继续才开 B12」与 t40u「S1–S6 做完后停下等用户」的停点，由本机制替代：S6 完成时若无开放待决，即自动进入 B12，有开放待决则停。
+  6. 用户另发的明确停止、暂停或改序指令，优先于本机制；遇到无法按用户原文写清的真冲突，仍按「新开 P- 号并停下」处理。
+  7. **不变**：同一批内应用遍、N 校之间「每做完一次只发统计」的流程不变（见第二节）；本机制只管步与步、批与批之间的停与继续。
+- 每批：应用遍 → N 校 → 全部结束后才交付文件包；之后按上条（有待决停，无待决自动继续）。
+- 待决事项使用持久编号（`pending-items.md`，P-001 起，永不复用），每条附说明、A／B，以及「推荐：X」和理由；推荐可以是新拟的 C（t31u，用户原话：『P-这些，除了建议AB外，发给你推敲后，推荐的选项』）。推荐只是建议，用户确认之前不得写入书稿。规范汇总每批都发，不攒。
+- 需要全书统一的特定译法，发现后立即全书统一，并写入唯一词表；不要留到后面批次，也不要另开一份词表文件。
+
+</pre>
+<h3>PROJECT-PLAN「暂停机制」小节</h3><pre>### 暂停机制（t42u 修订；S 步与 B 批一体适用）
+- 用户 t42u：『有待决则输出完整包（如适合输出）并停下来，没待决就输出完整包自动继续。后续B、S都按这个机制运行。』
+- 每个 S 步、每个 B 批交付时：`pending-items.md`「开放」栏**有待决**→输出完整包（如适合输出）并停下，等用户；**没有待决**→输出完整包并自动继续下一步。不再「每步都停下等用户」。全文写在 `reader-workflow.md` 第九节。
+- 顺序不变：S1→S2→…→S6；**S1–S6 完成之前不开 B12**；S6 之后回到 B 批次（B12 起），同样按有无开放待决决定停或自动继续。因此 t40u「做完 S1–S6 后停下等用户」「B11 后暂停、用户明确说继续才开 B12」的停点，由本机制替代（S6 若无开放待决，即自动进 B12；有则停）。用户另发的停止／暂停指令优先。
+- 不变：应用遍与 N 校之间「每做完一次只发统计」的流程。
+
+</pre>
+<div class="box">写法说明：t36u「B11 后暂停、用户明确说继续才开 B12」与 t40u「S1–S6 做完后停下等用户」的停点，按 t42u「后续B、S都按这个机制运行」由本机制替代；<b>S1–S6 完成之前仍不开 B12</b>；S6 完成时若无开放待决即自动进 B12，有开放待决则停。应用遍与 N 校之间「每做完一次只发统计」的流程不变。未新开 P- 号。</div>
+<h2>五、对照用户原文的锁定范围校对</h2><pre>逐条核对 T40-14／P-016 决定文与用户 t42u 原文：
+- 范围「括号内若干个纯巴利/拉丁词并列」、问题例、「或」仅限 2 个等价异名／拼写变体／全称与简称、「或」前后空格、顿号 ①②、三个例子、CY/T 123—2015 第 6.1、6.2 条、CY/T 154—2017 第 5.5.2 条、不用「和」「/」「，」「；」及三条理由、「（MN 13；AN 9.34）」遵循 CY/T 121—2015、「中文（yañña；梵语：yajña）」符合 GB/T 15834—2011 均已写入且措辞一致。
+- 校对轮次：第 1 轮逐条对照，发现 notation-03 第 5 条出现〔〕嵌套、T40-3 的「分三类」与原有「三类用法」名称撞车，已改；第 2 轮复核 T40-1／T40-3／T40-9／notation-03／R12-6 指针均不再指向开放 P-016；第 3 轮核对暂停机制措辞与用户原话、与「S1–S6 完成之前不开 B12」不冲突；无新问题，共 3 轮（上限 4）。
+- 对用户原文的两处解读（均在 T40-14 里写明，未新开待决）：(a) 「/」同样适用于全角「／」（括号内纯拉丁并列）；(b) 「跨语种对照」以带语言标签（`梵语：`）的写法为准，未带语言标签的纯拉丁词并列仍按「或」／顿号。
+- 与其他条文的碰撞回看：R12-6「禁和/或」（只禁斜线写法，不禁「或」字，已加说明）；T40-4（引号之间不加顿号，与本条的顿号不同类，不合并）；T40-1（逗号专用于中文短介绍）；RT15-5 旧例「营养物质（āhāra-rūpa，又称营养精髓／ojā）」含中文，不属 T40-14，已标注留 S3 按 T40-1 核；RT15-5「短别称、短并列用顿号或「或」」与本条一致。书稿回看一律在 S3。</pre>
+<h2>六、不改／暂不改</h2><pre>- 43 个书稿 MD：不改。括号内纯拉丁并列的分隔符改动在 S3。
+- 图片、desktop-cover-front.png：不改。
+- S2、B12：未开。</pre>
+<h2>七、规范文件逐处差异（左旧 c3df89a，右新）</h2><ul><li><a href="#PROJECT-PLAN.md">PROJECT-PLAN.md</a></li><li><a href="#README.md">README.md</a></li><li><a href="#pending-items.md">pending-items.md</a></li><li><a href="#reader-notes.md">reader-notes.md</a></li><li><a href="#reader-style-guide.md">reader-style-guide.md</a></li><li><a href="#reader-workflow.md">reader-workflow.md</a></li><li><a href="#revision-guide.md">revision-guide.md</a></li></ul>
+<h3 id="PROJECT-PLAN.md">PROJECT-PLAN.md</h3><details open><summary>展开／收起 5 处改动块</summary><table class="diff"><tr><th>行</th><th>c3df89a</th><th>行</th><th>新</th></tr><tr><td class="ln">3</td><td>状态：**t40u：项目计划（reader 子批次 S1–S6）已获用户批准；S1 规范整合已完成（分支 m-review-reader-S1-t40u，只改 reader-kit，书稿未改），<span class="diff-del">等用户确认后做 </span>S2。不开 B12。详见第二十节。** 以下为较早状态：**t25u 已完成 B07（awakened-beings.md 第 1–1145 行）与 B08（第 1146 行起）的应用遍与 N 校（B07 N=3；B08 N3 为 0 改，N=3）。B08 分支 m-review-reader-B08-t25u，书稿终稿 66cfa4e（起点 fd980f2，正文等于 d96e804）。B09 应用遍、N1、N2 已完成（分支 m-review-reader-B09-t25u，起点 700cd55；N1 改 41 处，N2 0 处，N=2），已打包交付。P-003 已关闭并写入正文；P-004 已决（「勤行」（精勤的造作）），B09 已写入脚注〔105〕，作 R12-6 已决例外。开放待决 P-005～P-010。** B00–B08 及 t15u／t16u／t19u／t20u／t24u／t26u／t27u 均已完成。原计划编写于 m-review-reader-13（基线 e0478db 之后）。</td><td class="ln">3</td><td>状态：**t40u：项目计划（reader 子批次 S1–S6）已获用户批准；S1 规范整合已完成（分支 m-review-reader-S1-t40u，只改 reader-kit，书稿未改）<span class="diff-ins">；t42u 已决 P-016（T40-14）并改暂停机制（有开放待决则停</span>，<span class="diff-ins">无则自动继续），当前无开放待决，</span>S2<span class="diff-ins"> 按机制继续</span>。<span class="diff-ins">S1–S6 完成之前</span>不开 B12。详见第二十节。** 以下为较早状态：**t25u 已完成 B07（awakened-beings.md 第 1–1145 行）与 B08（第 1146 行起）的应用遍与 N 校（B07 N=3；B08 N3 为 0 改，N=3）。B08 分支 m-review-reader-B08-t25u，书稿终稿 66cfa4e（起点 fd980f2，正文等于 d96e804）。B09 应用遍、N1、N2 已完成（分支 m-review-reader-B09-t25u，起点 700cd55；N1 改 41 处，N2 0 处，N=2），已打包交付。P-003 已关闭并写入正文；P-004 已决（「勤行」（精勤的造作）），B09 已写入脚注〔105〕，作 R12-6 已决例外。开放待决 P-005～P-010。** B00–B08 及 t15u／t16u／t19u／t20u／t24u／t26u／t27u 均已完成。原计划编写于 m-review-reader-13（基线 e0478db 之后）。</td></tr><tr><td class="ln">192</td><td>用户 t40u：『项目计划批准，可执行』。依据用户任务 1–6（t40u 附件）。每步单独交付；每步若改书稿，仍按「应用遍，再做不到 5 次的锁定校对」；交付仍是完整 43 个 MD＋reader-kit、审阅 HTML、SHA256SUMS。做完 S1–S6 这一子项目后停下等用户，再按更新后的规范回到 B 批次。**不开 B12**，只在本地提交，从不推送。</td><td class="ln">192</td><td>用户 t40u：『项目计划批准，可执行』。依据用户任务 1–6（t40u 附件）。每步单独交付；每步若改书稿，仍按「应用遍，再做不到 5 次的锁定校对」；交付仍是完整 43 个 MD＋reader-kit、审阅 HTML、SHA256SUMS。<span class="diff-ins">~~</span>做完 S1–S6 这一子项目后停下等用户，再按更新后的规范回到 B 批次。<span class="diff-ins">~~〔</span>**<span class="diff-ins">t42u 已修订停点，见下「暂停机制」**〕**S1–S6 完成之前</span>不开 B12**，只在本地提交，从不推送。</td></tr><tr><td class="ln">198</td><td>| S3 | 按 B00 以来修改记录回看标点与句式（任务 1＋4）：双破折号夹注与一段合计上限、括注中文短介绍、分号、引号间顿号、`X（pali）：“译名”；说明`、插入式「也就是／即」、一句多冒号、英文标点腔；**出处引导词全书复审**（按 T40-8：参照／比较作 cf. 引导词的改对照等）。改后已通顺、合原意的不改 | 是 |</td><td class="ln">198</td><td>| S3 | 按 B00 以来修改记录回看标点与句式（任务 1＋4<span class="diff-ins">；t42u 增：括号内纯巴利／拉丁词并列的分隔符，按 T40-14 改「或」／顿号</span>）：双破折号夹注与一段合计上限、括注中文短介绍、分号、引号间顿号、`X（pali）：“译名”；说明`、插入式「也就是／即」、一句多冒号、英文标点腔；**出处引导词全书复审**（按 T40-8：参照／比较作 cf. 引导词的改对照等）。改后已通顺、合原意的不改 | 是 |</td></tr><tr><td class="ln">203</td><td>### S1 状态（t40u）</td><td class="ln">203</td><td><span class="diff-ins">### 暂停机制（t42u 修订；S 步与 B 批一体适用）
+- 用户 t42u：『有待决则输出完整包（如适合输出）并停下来，没待决就输出完整包自动继续。后续B、S都按这个机制运行。』
+- 每个 S 步、每个 B 批交付时：`pending-items.md`「开放」栏**有待决**→输出完整包（如适合输出）并停下，等用户；**没有待决**→输出完整包并自动继续下一步。不再「每步都停下等用户」。全文写在 `reader-workflow.md` 第九节。
+- 顺序不变：S1→S2→…→S6；**S1–S6 完成之前不开 B12**；S6 之后回到 B 批次（B12 起），同样按有无开放待决决定停或自动继续。因此 t40u「做完 S1–S6 后停下等用户」「B11 后暂停、用户明确说继续才开 B12」的停点，由本机制替代（S6 若无开放待决，即自动进 B12；有则停）。用户另发的停止／暂停指令优先。
+- 不变：应用遍与 N 校之间「每做完一次只发统计」的流程。
+
+</span>### S1 状态（t40u<span class="diff-ins">；t42u 增补见下</span>）</td></tr><tr><td class="ln">207</td><td>- 新开待决：P-016（括号里纯原文异名并列用分号还是逗号），见 pe<span class="diff-del">n</span>ding-<span class="diff-del">i</span>t<span class="diff-del">ems</span>。</td><td class="ln">213</td><td>- <span class="diff-ins">~~</span>新开待决：P-016（括号里纯原文异名并列用分号还是逗号）<span class="diff-ins">。~~ **已决（t42u）**</span>，见<span class="diff-ins">下。
+
+###</span> <span class="diff-ins">S1 状态（t42u 增补）
+- 提交接在同一分支 `m-review-reader-S1-t40u` 上（基线 c3df89a）；43 个顶层书稿 MD 相对 c3df89a 无差异。规范对照见 `rounds/m-review-reader-S1-t42u/s</span>pe<span class="diff-ins">c-</span>di<span class="diff-ins">ff.md`。
+- **P-016 已决（t42u）**：用户『不按推荐』，不取建议 A，也不取建议 B（括号里一律逗号）。括号内纯巴利／拉丁词并列：2 个等价异名（或拼写变体、全称与简称）用「或」（前后加空格）；3 个及以上、或 2 个非等价词用顿号；不用「和」「/」「，」「；」，用「；」属英文标点腔；学术引用 `（MN 13；AN 9.34）` 的分号照旧（CY/T 121—2015）；带语言标签的 `中文（yañña；梵语：yajña）` 分号照旧（GB/T 15834—2011）。全书条文 revisio</span>n<span class="diff-ins">-</span>g<span class="diff-ins">uide 1.7 **T40</span>-<span class="diff-ins">14**；书稿回看在 S3（S3 增列此项）。
+- **暂停机制**（</span>t<span class="diff-ins">42u）：见上「暂停机制」</span>。<span class="diff-ins">当前无开放待决。
+- 本步只交付 S1 规范，不开 S2；按暂停机制，无开放待决时 S2 可自动继续，由调度方在收到交付后启动。S1–S6 顺序与「S1–S6 完成之前不开 B12」不变。</span></td></tr></table></details>
+<h3 id="README.md">README.md</h3><details open><summary>展开／收起 1 处改动块</summary><table class="diff"><tr><th>行</th><th>c3df89a</th><th>行</th><th>新</th></tr><tr><td class="ln">62</td><td>B00–B11 以及 t15u／t16u／t19u 已完成（B11 交付见 `PROJECT-PLAN.md` 第十九节）。t40u 起做 reader 子批次 S1–S6（`PROJECT-PLAN.md` 第二十节）；S1 规范整合已完成，书稿未改，全书新体例在 `revision-guide.md` 1.7。**<span class="diff-del">未经用户明确指令，</span>不开<span class="diff-del">始</span> B12。** <span class="diff-del">开放待决</span>：P-016（括号<span class="diff-del">里</span>纯<span class="diff-del">原文</span>异名并<span class="diff-del">列用分号还是逗号</span>）。详见 `PROJECT-PLAN.md`、`pending-items.md`。</td><td class="ln">62</td><td>B00–B11 以及 t15u／t16u／t19u 已完成（B11 交付见 `PROJECT-PLAN.md` 第十九节）。t40u 起做 reader 子批次 S1–S6（`PROJECT-PLAN.md` 第二十节）；S1 规范整合已完成，书稿未改，全书新体例在 `revision-guide.md` 1.7。**<span class="diff-ins">S1–S6 完成之前</span>不开 B12。** <span class="diff-ins">t42u</span>：P-016<span class="diff-ins"> 已决</span>（括号<span class="diff-ins">内</span>纯<span class="diff-ins">巴利／拉丁词并列：2 个等价</span>异名<span class="diff-ins">用「或」，其余用顿号，不用「和」「/」「，」「；」，见 `revision-guide.md` 1.7 T40-14）；步与步之间的暂停机制改为：有开放待决则输出完整包</span>并<span class="diff-ins">停下，无则输出完整包自动继续（`reader-workflow.md` 第九节</span>）<span class="diff-ins">。当前无开放待决</span>。详见 `PROJECT-PLAN.md`、`pending-items.md`。</td></tr></table></details>
+<h3 id="pending-items.md">pending-items.md</h3><details open><summary>展开／收起 2 处改动块</summary><table class="diff"><tr><th>行</th><th>c3df89a</th><th>行</th><th>新</th></tr><tr><td class="ln">19</td><td>### P-016 括号里纯原文异名并列：分号还是逗号（t40u S1 新开，规范层面，不涉书稿现文）</td><td class="ln">19</td><td><span class="diff-ins">无开放待决（t42u：P-016 已决，见下）。
+
+## 已决（t42u，不改书稿）
+
+</span>### <span class="diff-ins">P-016 括号里纯原文异名并列：分号还是逗号（t40u S1 新开；**已决（t42u）**）
+
+**用户 t42u 原话（要点）**：『不按推荐』。`（MN 13；AN 9.34）` 属于学术引用，遵循 CY/T 121—2015；`两个巴利异名并列（pubbekatahetu-vāda；pubbekata-vāda）` 不是同一类问题，属于「英文标点腔」，应当遵循 GB/T 15834—2011。全文见 `rounds/m-review-reader-S1-t42u/user-prompt.md`。即：**不取建议 A（纯原文并列沿用分号），也不取建议 B（括号里一律逗号）**，按用户自拟的第三种规则。
+
+**用户决定的规则全文**（`括号内若干个纯巴利/拉丁词并列` 问题，例 `中文（pubbekatahetu-vāda；pubbekata-vāda）`）：
+- 用「或」：仅限 2 个词，且两者互为同一概念的等价异名、拼写变体或全称与简称（二选一皆可），例如 `生灭智（udayabbayānupassanā-ñāṇa 或 udayabbaya-ñāṇa）（pubbekatahetu-vāda 或 pubbekata-vāda）`。
+- 用顿号（、）：① 凡 3 个及以上的巴利／拉丁词并列（即便互为异名或近义变体），一律用顿号，例如 `暂时解脱（sāmāyika-vimutti、sāmāyika-cetovimutti、sāmāyika-vimokkha）`；② 2 个词并非等价替身，而是并列列举不同概念或不同词性词例时，亦用顿号（如 `（kāma-taṇhā、bhava-taṇhā）（abhirama、abhirata）`）。
+- 上述遵循 CY/T 123—2015（第 6.1、6.2 条）并参照 CY/T 154—2017（第 5.5.2 条）。同时：为了统一，不用「和」「/」分隔；为了不与 `中文（pali，中文短介绍）` 混淆，不用「，」分隔；为了避免英文标点腔，不用「；」分隔，**用「；」属于英文标点腔**。
+- 跨语种对照写 `中文（yañña；梵语：yajña）`，此格式实际意思上是 `巴利语：yañña；梵语：yajña` 的简化写法，因此符合 GB/T 15834—2011（分号照旧）。
+
+**写入位置**：全书条文 `revision-guide.md` 1.7 **T40-14**；T40-1、T40-3、T40-9、notation-03 第 5 条、style-guide R12-6 已改为指向 T40-14。**不改书稿**；书稿回看在 S3。
+
+**原条（历史，不再有效）**：
+
+#### （原文）</span>P-016 括号里纯原文异名并列：分号还是逗号（t40u S1 新开，规范层面，不涉书稿现文）</td></tr><tr><td class="ln">24</td><td>- 推荐：A。理由：新规要解决的是括号里中文说明写成「（pali；中文）」的问题；纯拉丁异名之间的分号属于学术著录习惯，和「（MN 13；AN 9.34）」性质相同，且拉丁转写本身可能含连字符、逗号式屈折列举，用分号分界更清楚；R12-6、RT15-5 现行体例与书稿大量现文都是这样，改 B 牵动面大而读者收益小。<span class="diff-del">确认前</span>按 A <span class="diff-del">执行（不改书稿</span>）<span class="diff-del">。</span></td><td class="ln">42</td><td>- 推荐：A。理由：新规要解决的是括号里中文说明写成「（pali；中文）」的问题；纯拉丁异名之间的分号属于学术著录习惯，和「（MN 13；AN 9.34）」性质相同，且拉丁转写本身可能含连字符、逗号式屈折列举，用分号分界更清楚；R12-6、RT15-5 现行体例与书稿大量现文都是这样，改 B 牵动面大而读者收益小。<span class="diff-ins">（用户 t42u 已否决：不</span>按<span class="diff-ins">推荐</span> A<span class="diff-ins">，也不取</span> <span class="diff-ins">B。</span>）<span class="diff-ins">
+</span></td></tr></table></details>
+<h3 id="reader-notes.md">reader-notes.md</h3><details open><summary>展开／收起 1 处改动块</summary><table class="diff"><tr><th>行</th><th>c3df89a</th><th>行</th><th>新</th></tr><tr><td class="ln">110</td><td>- 新开 P-016。书稿 43 MD 无改动。</td><td class="ln">110</td><td>- 新开 P-016<span class="diff-ins">（t42u 已决，见下）</span>。书稿 43 MD 无改动。<span class="diff-ins">
+
+## t42u S1 补充：P-016 已决＋暂停机制（不改书稿）
+
+- 同一分支 `m-review-reader-S1-t40u`，基线 `c3df89a`。用户『不按推荐』：括号内纯巴利／拉丁词并列，2 个等价异名用「或」，3 个及以上或 2 个非等价词用顿号，不用「和」「/」「，」「；」；学术引用与带语言标签的跨语种对照分号照旧。写入 revision-guide 1.7 T40-14，style-guide 只改指针与 R12-6 旧例标注。
+- 暂停机制：有开放待决则输出完整包并停下，无则输出完整包自动继续；S1–S6 完成前仍不开 B12。写入 workflow 第九节、PROJECT-PLAN 第二十节。
+- 开放待决：无。书稿 43 MD 无改动。</span></td></tr></table></details>
+<h3 id="reader-style-guide.md">reader-style-guide.md</h3><details open><summary>展开／收起 6 处改动块</summary><table class="diff"><tr><th>行</th><th>c3df89a</th><th>行</th><th>新</th></tr><tr><td class="ln">182</td><td>- 括号里只放巴利。第二个中文释义、说明文字不放进括号：“忧愁（domanassa；苦恼）：”→“忧愁（domanassa）：即苦恼，……”；“舍卫城（Sāvatthi；这表明……）”→说明写进正文。两个巴利异名可以并列（pubbekatahetu-vāda；pubbekata-vāda）〔<span class="diff-del">纯原文异名并列用分号还是逗号</span>，<span class="diff-del">见</span> P-016，<span class="diff-del">确认前按</span>本<span class="diff-del">条</span>〕。</td><td class="ln">182</td><td>- 括号里只放巴利。第二个中文释义、说明文字不放进括号：“忧愁（domanassa；苦恼）：”→“忧愁（domanassa）：即苦恼，……”；“舍卫城（Sāvatthi；这表明……）”→说明写进正文。两个巴利异名可以并列（pubbekatahetu-vāda；pubbekata-vāda）〔<span class="diff-ins">**此为旧例</span>，<span class="diff-ins">已由</span> <span class="diff-ins">t42u 修订（</span>P-016<span class="diff-ins"> 已决）**：括号内纯巴利／拉丁词之间不用分号（用分号属英文标点腔）。现行例：两个等价异名写 `中文（pubbekatahetu-vāda 或 pubbekata-vāda）`</span>，<span class="diff-ins">3 个及以上或 2 个非等价词用顿号，如 `（kāma-taṇhā、bhava-taṇhā）`；学术引用 `（MN 13；AN 9.34）` 与带语言标签的 `（yañña；梵语：yajña）` 的分号照旧。全文见 revision-guide 1.7 T40-14，</span>本<span class="diff-ins">文件不另写一套</span>〕。</td></tr><tr><td class="ln">185</td><td>- 中文行文不用“和/或”，写“A、B，或二者兼有”。</td><td class="ln">185</td><td>- 中文行文不用“和/或”，写“A、B，或二者兼有”。<span class="diff-ins">这是禁「和/或」这种斜线写法，不是禁「或」字；括号内两个等价巴利异名用「或」，见 T40-14（t42u）。</span></td></tr><tr><td class="ln">335</td><td>- 多层列举的顿号／分号（t16u）：顶层各项之间，仅当某项内部已有顿号或逗号时，才用分号分隔顶层；否则顶层一律用顿号。一经选用分号，同一层顶层须全部用分号，不可顿号、分号混用。项内别称并入同一括注，如「营养物质（āhāra-rūpa，又称营养精髓／ojā）」，不要写成「营养物质（āhāra-rūpa），或称营养精髓（ojā）」而把顶层的分号层次打乱。</td><td class="ln">335</td><td>- 多层列举的顿号／分号（t16u）：顶层各项之间，仅当某项内部已有顿号或逗号时，才用分号分隔顶层；否则顶层一律用顿号。一经选用分号，同一层顶层须全部用分号，不可顿号、分号混用。项内别称并入同一括注，如「营养物质（āhāra-rūpa，又称营养精髓／ojā）」<span class="diff-ins">〔t42u 注：此旧例括号里含中文，不是纯巴利／拉丁并列，不归 T40-14；其中的「，」「／」S3 回看时按 T40-1（括注中文短介绍）核，不据此例写新括注〕</span>，不要写成「营养物质（āhāra-rūpa），或称营养精髓（ojā）」而把顶层的分号层次打乱。</td></tr><tr><td class="ln">492</td><td>用户 t40u 任务 1、3、4、5、6 属于全书体例，全文写在 `revision-guide.md` 1.7（T40-1～T40-1<span class="diff-del">3</span>）。本节只列指针，执行时以 revision-guide 原文为准，不在此另写一套。</td><td class="ln">492</td><td>用户 t40u 任务 1、3、4、5、6 属于全书体例，全文写在 `revision-guide.md` 1.7（T40-1～T40-1<span class="diff-ins">4；T40-14 为 t42u 增补</span>）。本节只列指针，执行时以 revision-guide 原文为准，不在此另写一套。</td></tr><tr><td class="ln">502</td><td>- T40-9 英文标点腔<span class="diff-del">七</span>类。</td><td class="ln">502</td><td>- T40-9 英文标点腔<span class="diff-ins">八</span>类<span class="diff-ins">（t42u 增：括号内纯巴利／拉丁词之间用分号）</span>。</td></tr><tr><td class="ln">507</td><td></td><td class="ln">507</td><td><span class="diff-ins">- T40-14 括号内纯巴利／拉丁词并列（t42u，P-016 已决）：2 个等价异名用「或」，3 个及以上或 2 个非等价词用顿号；不用「和」「/」「，」「；」；学术引用与带语言标签的跨语种对照分号照旧。</span></td></tr></table></details>
+<h3 id="reader-workflow.md">reader-workflow.md</h3><details open><summary>展开／收起 3 处改动块</summary><table class="diff"><tr><th>行</th><th>c3df89a</th><th>行</th><th>新</th></tr><tr><td class="ln">84</td><td>1. 从当前集成提交拉出本批分支（如 `m-review-reader-Bxx` 或 `m-review-reader-fix-txxu`）。只在本地提交，从不推送。<span class="diff-del">不开始未经指令的</span>下一批（目前<span class="diff-del">停在</span> B11 之后、B12 之前<span class="diff-del">，除非用户另有指示</span>）。</td><td class="ln">84</td><td>1. 从当前集成提交拉出本批分支（如 `m-review-reader-Bxx` 或 `m-review-reader-fix-txxu`）。只在本地提交，从不推送。下一批<span class="diff-ins">／下一步是否开始，按第九节 t42u 机制（有开放待决则停，无则自动继续）；B12 须待 S1–S6 完成</span>（目前 B11 之后、B12 之前）。</td></tr><tr><td class="ln">173</td><td>- [ ] t40u 全书体例（revision-guide 1.7）：一段内破折号合计一处（T40-2，用户点名保留的未自动改）；分号三类与分行列举末尾标点（T40-3）；括注中文短介绍只在例外范围内（T40-1）；无一句多冒号（T40-7）；英文标点腔已处理（T40-9）；并列名相巴利加注对称（T40-11）；被改正文附近的脚注已对齐（T40-12）；语言标签用「梵语」（T40-13）。</td><td class="ln">173</td><td>- [ ] t40u 全书体例（revision-guide 1.7）：一段内破折号合计一处（T40-2，用户点名保留的未自动改）；分号三类与分行列举末尾标点（T40-3）；括注中文短介绍只在例外范围内（T40-1）；无一句多冒号（T40-7）；英文标点腔已处理（T40-9）；并列名相巴利加注对称（T40-11）；被改正文附近的脚注已对齐（T40-12）；语言标签用「梵语」（T40-13）<span class="diff-ins">；括号内纯巴利／拉丁词并列用「或」／顿号，不用「和」「/」「，」「；」（T40-14，t42u）</span>。</td></tr><tr><td class="ln">193</td><td>- 全书 21 批，见 `PROJECT-PLAN.md`。严格一批一批做。B00–B11 以及 t15u／t16u／t19u 已完成；B11 已交付并暂停（t36u／t37u）<span class="diff-del">，不开始 B12</span>。t40u 起先做 reader 子批次 S1–S6（见 `PROJECT-PLAN.md` 第二十节），每步单独交付、做完停下等用户<span class="diff-del">；S6 之后再回到 B 批次。**</span>未经用户明确指令，不开始下一批。**
+- 每批：应用遍 → N 校 → 全部结束后才交付文件包，<span class="diff-del">然后停下等</span>待<span class="diff-del">下一批指令</span>。</td><td class="ln">193</td><td>- 全书 21 批，见 `PROJECT-PLAN.md`。严格一批一批做。B00–B11 以及 t15u／t16u／t19u 已完成；B11 已交付并暂停（t36u／t37u）。t40u 起先做 reader 子批次 S1–S6（见 `PROJECT-PLAN.md` 第二十节），每步单独交付<span class="diff-ins">。**S1–S6 全部完成之前不开 B12。**
+- **步与步之间是否停，看有没有开放待决（t42u 修订，取代此前「每步单独交付</span>、做完停下等用户<span class="diff-ins">」「</span>未经用户明确指令，不开始下一批<span class="diff-ins">」「然后停下等待下一批指令」的写法）</span>。**<span class="diff-ins"> 用户 t42u 原话：『有待决则输出完整包（如适合输出）并停下来，没待决就输出完整包自动继续。后续B、S都按这个机制运行。』写法如下：
+  1. 每个 S 步、每个 B 批交付时，先看 `pending-items.md`「开放」栏。
+  2. **有开放待决**：输出完整包（如适合输出）并**停下**，等用户决定。待决须按模板写全（现文、A／B 全文、推荐和理由），汇报时直接列出，不只给编号。
+  3. **没有开放待决**：输出完整包，**自动继续**计划中的下一步，不等用户另发指令。
+  4. 「完整包」指 43 个顶层 MD ＋ reader-kit 的 zip、暗色审阅 HTML、SHA256SUMS（见第六节、delivery-policy-current.md）；「如适合输出」的情形（例如某步没有可交付变化）在报告里写明理由，不因此省略待决的列出。
+  5. 适用范围是 S 步和 B 批两类，下一步按 `PROJECT-PLAN.md` 的顺序：S1→S2→…→S6，**S6 之后回到 B 批次（B12 起）**，回到 B 批次后同样按有无开放待决决定停或自动继续。S1–S6 完成之前仍不开 B12；t36u「B11 后暂停、用户明确说继续才开 B12」与 t40u「S1–S6 做完后停下等用户」的停点，由本机制替代：S6 完成时若无开放待决，即自动进入 B12，有开放待决则停。
+  6. 用户另发的明确停止、暂停或改序指令，优先于本机制；遇到无法按用户原文写清的真冲突，仍按「新开 P- 号并停下」处理。
+  7. **不变**：同一批内应用遍、N 校之间「每做完一次只发统计」的流程不变（见第二节）；本机制只管步与步、批与批之间的停与继续。</span>
+- 每批：应用遍 → N 校 → 全部结束后才交付文件包<span class="diff-ins">；之后按上条（有待决停</span>，<span class="diff-ins">无</span>待<span class="diff-ins">决自动继续）</span>。</td></tr></table></details>
+<h3 id="revision-guide.md">revision-guide.md</h3><details open><summary>展开／收起 7 处改动块</summary><table class="diff"><tr><th>行</th><th>c3df89a</th><th>行</th><th>新</th></tr><tr><td class="ln">68</td><td>### 1.7 全书标点、句式、出处与注释体例（t40u S1 整合；现行）</td><td class="ln">68</td><td>### 1.7 全书标点、句式、出处与注释体例（t40u S1 整合；<span class="diff-ins">t42u 增补 T40-14；</span>现行）</td></tr><tr><td class="ln">70</td><td>本节是用户 t40u 任务 1、3、4、5、6 及同轮决定的**全书**条文，后续 reader 批次（S3–S6 及 B 批次）一体遵守。`reader-style-guide.md` 只放指向本节的短指针，不另写全文。本节与本文件或 style-guide 中较早的条文冲突时，以本节为准；较早条文已在原处标明「已由 t40u S1 修订／废止」。本节只定规范，S1 不改书稿；全书回看在 S3（标点句式、出处引导词）、S4（术语、梵语）、S5（经文〔〕）、S6（巴利加注对称、脚注对齐）。</td><td class="ln">70</td><td>本节是用户 t40u 任务 1、3、4、5、6 及同轮决定的**全书**条文，后续 reader 批次（S3–S6 及 B 批次）一体遵守。`reader-style-guide.md` 只放指向本节的短指针，不另写全文。本节与本文件或 style-guide 中较早的条文冲突时，以本节为准；较早条文已在原处标明「已由 t40u S1 修订／废止」。<span class="diff-ins">T40-14 为用户 t42u 对 P-016 的决定（括号内纯巴利／拉丁词并列）。</span>本节只定规范，S1 不改书稿；全书回看在 S3（标点句式、出处引导词）、S4（术语、梵语）、S5（经文〔〕）、S6（巴利加注对称、脚注对齐）。</td></tr><tr><td class="ln">78</td><td>- 括号里巴利与中文短介绍之间用**逗号**，不用分号（学术出处并列如 `（MN 13；AN 9.34）` 除外<span class="diff-del">；</span>纯<span class="diff-del">原文异名</span>并列<span class="diff-del">见</span> P-016<span class="diff-del">）</span>。</td><td class="ln">78</td><td>- 括号里巴利与中文短介绍之间用**逗号**，不用分号（学术出处并列如 `（MN 13；AN 9.34）` 除外<span class="diff-ins">）。**括号里只有</span>纯<span class="diff-ins">巴利／拉丁词</span>并列<span class="diff-ins">、没有中文短介绍的，不在本条，按</span> <span class="diff-ins">T40-14**〔t42u，</span>P-016<span class="diff-ins"> 已决：不用逗号、不用分号〕</span>。</td></tr><tr><td class="ln">95</td><td>- 文献出处并列、多语种术语并列等学术体例的分号照旧，不在此限（例：`（MN 13；AN 9.34）`；<span class="diff-del">巴利与</span>梵语<span class="diff-del">对应</span>）。<span class="diff-del">括号里只有两个巴利异名、中间用分号的，见</span> P-016。</td><td class="ln">95</td><td>- 文献出处并列、<span class="diff-ins">带语言标签的</span>多语种术语并列等学术体例的分号照旧，不在此限（例：`（MN 13；AN 9.34）`；<span class="diff-ins">`（yañña；</span>梵语<span class="diff-ins">：yajña）`</span>）。<span class="diff-ins">〔t42u 已决</span> P-016<span class="diff-ins">，括号内的分号分三种情形：①**文献出处并列**的分号照旧（遵循 CY/T 121—2015）；②**跨语种对照带语言标签**的分号照旧（`中文（yañña；梵语：yajña）`，遵循 GB/T 15834—2011，见 T40-14）；③**括号内纯巴利／拉丁词并列**不用分号，属英文标点腔，按 T40-14 用「或」或顿号</span>。<span class="diff-ins">〕</span></td></tr><tr><td class="ln">151</td><td></td><td class="ln">151</td><td><span class="diff-ins">- **括号内纯巴利／拉丁词之间用分号腔**〔t42u〕：`中文（pubbekatahetu-vāda；pubbekata-vāda）` 这类，分号是英文著录习惯照搬，属于英文标点腔，不与学术引用 `（MN 13；AN 9.34）` 同类，按 T40-14 改（2 个等价异名用「或」，3 个及以上或 2 个非等价词用顿号）。</span></td></tr><tr><td class="ln">176</td><td></td><td class="ln">177</td><td><span class="diff-ins">
+#### T40-14 括号内纯巴利／拉丁词并列（t42u，P-016 已决）
+用户 t42u 原话（节录要点；全文见 `rounds/m-review-reader-S1-t42u/user-prompt.md`）：不按推荐（不取建议 A，也不取建议 B「括号里一律逗号」）。`（MN 13；AN 9.34）` 属于学术引用，遵循 CY/T 121—2015；`两个巴利异名并列（pubbekatahetu-vāda；pubbekata-vāda）` 不是同一类问题，属于「英文标点腔」，应当遵循 GB/T 15834—2011。
+
+- **范围**：括号内**若干个纯巴利／拉丁词**并列（括号里只有原文词，没有中文短介绍、没有语言标签、不是文献出处）。问题例（旧写法，不再用）：`中文（pubbekatahetu-vāda；pubbekata-vāda）`。
+- **用「或」**：仅限 **2 个词**，且两者互为同一概念的等价异名、拼写变体或全称与简称（二选一皆可）。「或」前后各加一个半角空格（照用户例子）。例：`生灭智（udayabbayānupassanā-ñāṇa 或 udayabbaya-ñāṇa）（pubbekatahetu-vāda 或 pubbekata-vāda）`。
+- **用顿号（、）**：
+  - ① 凡 **3 个及以上**的巴利／拉丁词并列（即便互为异名或近义变体），一律用顿号。例：`暂时解脱（sāmāyika-vimutti、sāmāyika-cetovimutti、sāmāyika-vimokkha）`。
+  - ② **恰好 2 个词但并非等价替身**，而是并列列举不同概念或不同词性词例时，亦用顿号。例：`（kāma-taṇhā、bhava-taṇhā）（abhirama、abhirata）`。
+- **不用的分隔符**：
+  - 不用「和」「/」分隔（为了统一；全角「／」在括号内纯拉丁并列里同样按斜线处理，不用）；
+  - 不用「，」分隔（为了不与 T40-1 的 `中文（pali，中文短介绍）` 混淆）；
+  - 不用「；」分隔（为了避免英文标点腔；**括号内纯巴利／拉丁词之间用「；」属于英文标点腔**）。
+- **依据（按用户所写）**：纯巴利／拉丁词并列遵循 CY/T 123—2015 第 6.1、6.2 条，并参照 CY/T 154—2017 第 5.5.2 条；整体对照 GB/T 15834—2011。这些标准的条文正文不在此另写。
+- **不受本条约束、分号照旧的两类**（不要和纯巴利异名并列当成同一类）：
+  - **学术引用／文献出处并列**：`（MN 13；AN 9.34）`，遵循 CY/T 121—2015。
+  - **跨语种对照写语言标签**：`中文（yañña；梵语：yajña）`。这是 `巴利语：yañña；梵语：yajña` 的简化写法，因此符合 GB/T 15834—2011。语言标签用「梵语」，不用「梵文」（T40-13）。只有带语言标签的这种写法属本类；未带语言标签的纯拉丁词并列，仍按本条「或」／顿号。
+- **与相邻条文的关系**：
+  - T40-1：`中文（pali，中文短介绍）中文` 里的逗号是 T40-1 专用；纯拉丁并列因此不用逗号。
+  - T40-3：分号三类用法是中文行文里分句之间的分号；本条是括号内纯拉丁词之间的分隔符，二者不是同一件事。
+  - T40-4：并列**引号**成分之间不加顿号；本条的顿号用于括号内**未加引号**的拉丁词之间。二者不冲突，不合并。
+  - R12-6「中文行文不用“和/或”，写‘A、B，或二者兼有’」：禁的是「和/或」这种斜线写法，不是禁「或」字；括号内两个等价巴利异名用「或」，见本条。
+  - 相邻两括号合并（notation-03 第 5 条）：合并后若成纯拉丁并列，同样按本条选用「或」或顿号。
+- **落实**：全书回看在 **S3**（标点与句式回看），S1／t42u 不改书稿。S3 只改括号内纯拉丁并列的分隔符，词形、词序、大小写、数量一律不动（拉丁词冻结）；是否「等价异名」拿不准时，按 EN／TH 与巴利原文判断，仍拿不准时登记待决，不擅自归类。</span></td></tr><tr><td class="ln">2052</td><td>5. **引号与相邻括注。**已核实的普通中文词头/译义可去冗余引号；直接话语、词语本身的讨论、特殊义、自我概念“我/我的”、黑白业等比喻保留。不把英语所有强调引号一概判错。相邻括号只在同一所指、同一作者层中以分号合并〔t40u S1：合并后括号里若含中文短介绍，按 1.7 T40-1 用逗号、限句中无冒号且不超过 10 字，否则中文移入正文（R12-6）；<span class="diff-del">纯原文并列用分号还是逗号见</span> P-016〕；独立出处、自然编号、不同注者层不合并。第六章两表原词、词形、词序与“黑白”语义功能保留。</td><td class="ln">2077</td><td>5. **引号与相邻括注。**已核实的普通中文词头/译义可去冗余引号；直接话语、词语本身的讨论、特殊义、自我概念“我/我的”、黑白业等比喻保留。不把英语所有强调引号一概判错。相邻括号只在同一所指、同一作者层中以分号合并〔t40u S1：合并后括号里若含中文短介绍，按 1.7 T40-1 用逗号、限句中无冒号且不超过 10 字，否则中文移入正文（R12-6）；<span class="diff-ins">t42u 已决</span> P-016<span class="diff-ins">，见 T40-14：合并后若成纯巴利／拉丁词并列，不再用分号，2 个等价异名用「或」，3 个及以上或 2 个非等价词用顿号，也不用逗号、「和」、斜线；文献出处并列的分号、带语言标签的跨语种对照的分号照旧</span>〕；独立出处、自然编号、不同注者层不合并。第六章两表原词、词形、词序与“黑白”语义功能保留。</td></tr></table></details>
+</body></html>

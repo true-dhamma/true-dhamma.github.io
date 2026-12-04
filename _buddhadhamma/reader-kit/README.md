@@ -20,7 +20,7 @@
 |---|---|
 | `reader-workflow.md` | 原则、质检、流程、检测与交付的完整出处 |
 | `reader-style-guide.md` | 行文细则（R12–RT19 等） |
-| `revision-guide.md` | 全书体例与已决事项档案；第三节已改为指向唯一词表 |
+| `revision-guide.md` | 全书体例与已决事项档案；第三节已改为指向唯一词表；1.7 为 t40u 全书标点、出处、注释体例（现行） |
 | `glossary-final.csv` | 唯一词表。不要再另建 `glossary-*.csv` |
 | `PROJECT-PLAN.md` | 21 批计划与完成状态；质检只指引 workflow |
 | `pending-items.md` | 待决编号（P- 永不复用） |
@@ -59,4 +59,4 @@
 
 ## 进度（摘要）
 
-B00–B11 以及 t15u／t16u／t19u 已完成（B11 交付见 `PROJECT-PLAN.md` 第十九节）。B11 后暂停，等用户人工复核和新的 Reader 子任务系列；**未经用户明确指令，不开始 B12。** 开放待决：无（P-015 已于 t38u 按建议 B 写入）。详见 `PROJECT-PLAN.md`、`pending-items.md`。
+B00–B11 以及 t15u／t16u／t19u 已完成（B11 交付见 `PROJECT-PLAN.md` 第十九节）。t40u 起做 reader 子批次 S1–S6（`PROJECT-PLAN.md` 第二十节）；S1 规范整合已完成，书稿未改，全书新体例在 `revision-guide.md` 1.7。**S1–S6 完成之前不开 B12。** t42u：P-016 已决（括号内纯巴利／拉丁词并列：2 个等价异名用「或」，其余用顿号，不用「和」「/」「，」「；」，见 `revision-guide.md` 1.7 T40-14）；步与步之间的暂停机制改为：有开放待决则输出完整包并停下，无则输出完整包自动继续（`reader-workflow.md` 第九节）。当前无开放待决。详见 `PROJECT-PLAN.md`、`pending-items.md`。

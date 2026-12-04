@@ -201,7 +201,7 @@ title: 作者后记 | 佛法 | Buddhadhamma
 \[1\] [DN 1 / D i 2-3](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}, Brahmajāla Sutta。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
-\[2\] [MN 85 / M ii 96](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}；比较：Ap. 392。[&nbsp;↩&nbsp;](#fr-fn2)
+\[2\] [MN 85 / M ii 96](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}；对照：Ap. 392。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
 \[3\] [Thag 7.3 / Thag 第 479 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-73-跋陀长老偈-bhaddattheragāthā){: target="_blank" rel="noopener"}；[Thag 7.4 / Thag 第 486 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-74-索帕卡长老偈-sopākattheragāthā){: target="_blank" rel="noopener"}；Ap. 399。[&nbsp;↩&nbsp;](#fr-fn3)

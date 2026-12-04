@@ -119,7 +119,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 > 一个人若具足这十种善业道，清晨起床时，即使他接触大地，他也是清净的；即使他不接触大地，他也是清净的……即使他向太阳致敬，他也是清净的；即使他不向太阳致敬，他也是清净的……因为这十种善业道本质上是清净的，并且它们导向净化。[\[5\]](#fn-fn5){:id="fr-fn5"}  
 > [AN 10.176 / A v 263](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}, Cunda Sutta
 
-早先提到，戒行的基本原则为了实践目的而扩展，以适应特定情况。例如，对于已受戒的比丘而言，除了调整和增加特定的戒律外，即使是那些保持不变的戒律，有时也会有新的解释。请将这些关于偷盗和妄语的戒律与上面十善业道中提出的定义相比较：
+早先提到，戒行的基本原则为了实践目的而扩展，以适应特定情况。例如，对于已受戒的比丘而言，除了调整和增加特定的戒律外，即使是那些保持不变的戒律，有时也会有新的解释。请将这些关于偷盗和妄语的戒律与上面十善业道中提出的定义相对照：
 
 > 舍弃不与取，他戒绝不与取；只取所给予的，只期待所给予的，不偷盗而安住于清净。
 >
@@ -141,7 +141,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 > 诸位贤友，何谓正业？戒绝杀生、戒绝不与取以及戒绝欲邪行——此即称为正业。[\[6\]](#fn-fn6){:id="fr-fn6"}  
 > [MN 141 / M iii 251-252](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-141-saccavibhanga/){: target="_blank" rel="noopener"}, Saccavibhaṅga Sutta
 
-了解这些道支如何具体落实于行为的人，例如十善业道中包含的道德行为阐述，会看到这些提出批评的学者（如果他们是出于善意的话）无疑只获得了片段、零散的知识，并且不完全理解佛陀的法。很明显，基于这些道支的戒行体系不限于“否定性”、“被动性”、“主观性”或仅仅是“抽象思考的伦理”。
+了解这些道支如何具体落实于行为的人，例如十善业道中包含的道德行为阐述，会看到这些提出批评的学者（如果他们是出于善意的话）无疑只获得了片段、零散的知识，并且不完全理解佛陀的法。很明显，基于这些道支的戒行体系不限于“否定性”“被动性”“主观性”或仅仅是“抽象思考的伦理”。
 
 无论如何，遇到此类批评时，应当借此机会在自己内心澄清这些问题并扩展自己的理解。对道支中道德要素的解释指的是与意图相关的基本行为。它们最初通过否定性术语（即定义强调远离邪恶）来定义，原因如下：
 
@@ -190,7 +190,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
     
 *   在佛陀的法中，道德或不道德行为的善恶结果是按照自然秩序自动发生的；它们源于一种公正、客观的自然法则运作，即业法则。这些影响首先在心中显现，然后进一步体现在人的性格和生活方式中，包括今生和未来生。在有神论宗教中，遵守或违犯神圣诫命的善恶结果是奖赏或惩罚的问题。服从的奖赏是上天堂；违犯的惩罚是下地狱。奖赏或惩罚完全由神的审判决定。
     
-*   关于善与恶，佛陀的法教导说，道德美德保护、增强、净化和提升心的品质，因此被称为 puñña（“福德”、“有福德的”）。道德行为促进心智的繁荣和健康；它是一种善巧的行为，符合智慧，并导向解脱；因此被称为 kusala（“善的”、“善巧的”）。另一方面，邪恶、不道德的行为会损害或降低心的品质，因此被称为 pāpa（“恶”）。[\[7\]](#fn-fn7){:id="fr-fn7"}它损害人的生命，是不善巧的，既不利于内心安乐也不利于解脱；因此被称为不善（akusala）。在有神论宗教中，善与恶主要基于信仰和虔诚：行为以服从和符合神的旨意和命令来衡量。特别是恶被解释为反对或违背神的旨意的行为（通常称为“罪”）。
+*   关于善与恶，佛陀的法教导说，道德美德保护、增强、净化和提升心的品质，因此被称为 puñña（“福德”“有福德的”）。道德行为促进心智的繁荣和健康；它是一种善巧的行为，符合智慧，并导向解脱；因此被称为 kusala（“善的”“善巧的”）。另一方面，邪恶、不道德的行为会损害或降低心的品质，因此被称为 pāpa（“恶”）。[\[7\]](#fn-fn7){:id="fr-fn7"}它损害人的生命，是不善巧的，既不利于内心安乐也不利于解脱；因此被称为不善（akusala）。在有神论宗教中，善与恶主要基于信仰和虔诚：行为以服从和符合神的旨意和命令来衡量。特别是恶被解释为反对或违背神的旨意的行为（通常称为“罪”）。
     
 *   在佛法中，道德教义必须以理性为基础，因为法行者只有在理解戒行体系如何与因果法则相关联时，才能正确地规范自己的行为。
     
@@ -465,7 +465,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 4.  因恐惧而偏袒（bhayāgati）。
     
 
-三、戒除六种导致毁灭的放逸（apāya-mukha；“毁灭之道”、“挥霍财富之道”）：[\[21\]](#fn-fn21){:id="fr-fn21"}
+三、戒除六种导致毁灭的放逸（apāya-mukha；“毁灭之道”“挥霍财富之道”）：[\[21\]](#fn-fn21){:id="fr-fn21"}
 
 1.  沉溺于酒精饮料和麻醉品。
     
@@ -861,7 +861,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 > Uṭṭhātā kammadheyyesu appamatto vidhānavā.[\[38\]](#fn-fn38){:id="fr-fn38"}  
 > [AN 8.54 / A iv 284](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}, [AN 8.55 / A iv 289](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#5-an-855-郁阇迦经-ujjayasutta){: target="_blank" rel="noopener"}, [AN 8.75 / A iv 322](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#5-an-875-具足之一-paṭhamasampadāsutta){: target="_blank" rel="noopener"}, [AN 8.76 / A iv 324-325](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#6-an-876-具足之二-dutiyasampadāsutta){: target="_blank" rel="noopener"}
 
-可以说，这偈颂概括了佛教徒对工作的原则。工作始于精进（巴利语用 uṭṭhāna 表示，也可译为“奋起”、“不懈怠”、“财富增长”或“繁荣增加”）。精进勤勉，工作就会向前发展，从而达到完成和成就。
+可以说，这偈颂概括了佛教徒对工作的原则。工作始于精进（巴利语用 uṭṭhāna 表示，也可译为“奋起”“不懈怠”“财富增长”或“繁荣增加”）。精进勤勉，工作就会向前发展，从而达到完成和成就。
 
 佛陀强调精进，不仅是导致成功的一个因素，也是对自己工作的自尊和喜悦的回忆。他经常对居家者作这方面的教导：“一个人通过毅力获得财富，通过自己的臂力积累财富，通过自己的汗水赚取财富，以正当的方式获得正当的财富。”[\[39\]](#fn-fn39){:id="fr-fn39"}
 
@@ -1132,7 +1132,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
     
 2.  根律仪戒（indriyasaṁvara-sīla）：作为感官约束的道德行为：当眼见色、耳闻声、鼻嗅香、舌尝味、身触觉、意知法时，要小心不让邪恶、不善的心境，如欲望、执着、厌恶和愤慨，控制住心。义注师声称此要素是通过念（sati）来完成的。
     
-3.  活命遍净戒（ājīvapārisuddhi-sīla）：作为活命清净的道德行为：正当、清净地谋生；避免通过不正确的方式寻求利益，例如：不虚报超常状态，如禅定成就或开悟阶段[\[60\]](#fn-fn60){:id="fr-fn60"}，如果自己没有生病，不口头乞食；戒除欺诈（kuhanā），例如通过表现严肃的举止或神情来使在家信众产生信心，并诱导他们供养四资具；戒除谄媚（lapanā）以获取食物；戒除暗示以获取资具；戒除诉诸威胁和贬低以促使在家信众供养资具；戒除以小博大，例如给予某人小礼物，希望他能回赠更多。义注师声称此要素是通过精进（viriya）来完成的。
+3.  活命遍净戒（ājīvapārisuddhi-sīla）：作为活命清净的道德行为：正当、清净地谋生；避免通过不正确的方式寻求利益，例如：不虚报超常状态，如禅定成就或觉悟阶段[\[60\]](#fn-fn60){:id="fr-fn60"}，如果自己没有生病，不口头乞食；戒除欺诈（kuhanā），例如通过表现严肃的举止或神情来使在家信众产生信心，并诱导他们供养四资具；戒除谄媚（lapanā）以获取食物；戒除暗示以获取资具；戒除诉诸威胁和贬低以促使在家信众供养资具；戒除以小博大，例如给予某人小礼物，希望他能回赠更多。义注师声称此要素是通过精进（viriya）来完成的。
     
 4.  资具依止戒（paccayasannissita-sīla）：与四资具相关的道德行为：以如理省察（paccaya-paccavekkhaṇa）使用四资具，理解其真实目的和价值；避免因贪婪而使用它们。例如，吃饭是为了滋养和强健身体，安乐生活，能够履行职责，并在三学中进步。不为感官享受、娱乐或消遣而食。义注师声称此要素是通过智慧（paññā）来完成的。
     
@@ -1191,7 +1191,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 
 ## 戒行与行为规范
 
-戒行规范的建立旨在引导人们的行为和言语。它们处理人与外部环境的关系，特别是与其他人类的关系。它们维护一种井然有序、对所有社会成员互惠互利的生活方式。道德规范帮助特定社会中的人们增加善行，以便他们能够根据自己的信仰体系达到最高目标，并支持他们将自己的信仰、活动和美德传播给其他人群。在佛教中，直接面向社会并表达佛教社会关系精神的教义是关于 sīla（“伦理”、“道德行为”、“德行”）的教义。[\[71\]](#fn-fn71){:id="fr-fn71"}
+戒行规范的建立旨在引导人们的行为和言语。它们处理人与外部环境的关系，特别是与其他人类的关系。它们维护一种井然有序、对所有社会成员互惠互利的生活方式。道德规范帮助特定社会中的人们增加善行，以便他们能够根据自己的信仰体系达到最高目标，并支持他们将自己的信仰、活动和美德传播给其他人群。在佛教中，直接面向社会并表达佛教社会关系精神的教义是关于 sīla（“伦理”“道德行为”“德行”）的教义。[\[71\]](#fn-fn71){:id="fr-fn71"}
 
 最基本的戒行规范是无论身体上还是言语上都不伤害他人，并且不损害正念和正知，因为它们守护人的道德完整。在佛法中，这种基本的道德规范最常被描述和体现为五戒。
 
@@ -1507,7 +1507,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 
 ### 禁止比丘宣称超人境界的戒规
 
-律藏中另一条展现了培养集体利益之精神并强调僧团重要性的戒律，是禁止比丘声称拥有非凡的修行品质，或声称已证得超人法（uttarimanussa-dhamma），例如深禅定境界、禅那（jhāna）、定成就（samāpatti）或觉悟阶段。如果比丘怀着欺骗的意图妄称拥有这些品质，就犯了波罗夷（pārājika）罪，并自动失去比丘的身份。[\[103\]](#fn-fn103){:id="fr-fn103"}即使他已证得其中一种非凡的境界，如果他向居士或不是比丘或比丘尼的其他人提及这一成就，他仍然有过失，并且触犯了一条波逸提（pācittiya）罪。[\[104\]](#fn-fn104){:id="fr-fn104"}
+律藏中另一条展现了培养集体利益之精神并强调僧团重要性的戒律，是禁止比丘声称拥有非凡的修行品质，或声称已证得超人法（uttarimanussa-dhamma），例如深禅定境界、禅那（jhāna）、等至（samāpatti，禅定所证的境地）或觉悟阶段。如果比丘怀着欺骗的意图妄称拥有这些品质，就犯了波罗夷（pārājika）罪，并自动失去比丘的身份。[\[103\]](#fn-fn103){:id="fr-fn103"}即使他已证得其中一种非凡的境界，如果他向居士或不是比丘或比丘尼的其他人提及这一成就，他仍然有过失，并且触犯了一条波逸提（pācittiya）罪。[\[104\]](#fn-fn104){:id="fr-fn104"}
 
 前一条戒律起源于一次饥荒时期，当时一群比丘为了不费力地获得食物，决定互相赞扬对方的个人品质，有时基于事实，有时并非如此，例如说：“这位比丘已证得禅那”，“这位比丘是须陀洹”，“这位比丘是阿罗汉”，“这位比丘已证得六神通”。结果，虔诚的居士为他们提供了丰盛的食物。当佛陀得知此事后，他制定了这条学处，称为了果腹而吹嘘非凡品质是不庄重的，并且他严厉批评那些虚假声称的比丘，称他们为世上最可鄙的盗贼。
 
@@ -1554,7 +1554,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 
 佛教教义指出，供养德行微薄者，所获果报相对较少，而供养德行高尚者，所获果报则丰硕。然而，供养僧团比供养任何个人更能带来丰硕的果报。
 
-佛陀将供养个人的类别从高到低排列：供养佛陀、供养“独觉佛”（paccekabuddha）、供养阿罗汉、斯陀含等等，一直到供养有德的未觉悟者、不道德者和动物。他用这样的比较：供养动物可望获得百倍回报，供养不道德的凡夫可望获得千倍回报，供养有德的凡夫可望获得十万倍回报，供养教法之外已离欲乐之贪的出家者可望获得万亿倍回报，供养须陀洹可望获得不可计算、不可丈量的回报——那么对于那些德行超越此者，供养他们又该如何说呢？
+佛陀将供养个人的类别从高到低排列：供养佛陀、供养“独觉佛”（paccekabuddha）、供养阿罗汉、斯陀含等等，一直到供养有德的未觉悟者、不道德者和动物。他用这样的对照：供养动物可望获得百倍回报，供养不道德的凡夫可望获得千倍回报，供养有德的凡夫可望获得十万倍回报，供养教法之外已离欲乐之贪的出家者可望获得万亿倍回报，供养须陀洹可望获得不可计算、不可丈量的回报——那么对于那些德行超越此者，供养他们又该如何说呢？
 
 然而，如上所述，供养僧团比供养任何个人更能获得丰硕的果报。对僧团最圆满的布施是供养比丘和比丘尼，以佛陀为首。其次是佛陀般涅槃后供养比丘和比丘尼僧团，然后是供养预定数量的比丘和比丘尼（作为更广大僧团的代表，不指定特定个人的名字）。即使在未来，当佛法与律（Dhammavinaya）几乎消亡时，以僧伽的名义供养那些脖子上只挂着一些棕色布的不道德比丘，也能获得巨大的果报。佛陀总结道：
 
@@ -1563,11 +1563,11 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 
 有一次，佛陀与一位在家居士就此话题有过以下对话：
 
-> 佛陀：“居士，你家有布施吗？”
+> 〔佛陀：〕“居士，你家有布施吗？”
 >
-> 居士：“是的，世尊，我家布施，这些布施是供养那些遵守林居、只食乞食、穿粪扫衣的比丘，他们是阿罗汉或已证得阿罗汉道。”
+> 〔居士：〕“是的，世尊，我家布施，这些布施是供养那些遵守林居、只食乞食、穿粪扫衣的比丘，他们是阿罗汉或已证得阿罗汉道。”
 >
-> 佛陀：“但你作为居士，一个有家室、事务繁忙的人，肯定很难分辨哪个比丘是阿罗汉或已证得阿罗汉道。无论比丘是林居还是村居，无论比丘是乞食还是接受应供，无论比丘是穿粪扫衣还是在家信众所施之衣，如果他心散乱、骄傲、过于自信、口无遮拦、恶口、心不在焉、不谨慎、优柔寡断、烦躁不安，并且六根未受约束，那么他在这方面是应受责备的。但如果他不散乱、不骄傲、不过于自信、不口无遮拦、不恶口、具念、谨慎、一心、坚定，并且六根受约束，那么他在这方面是值得赞扬的。”  
+> 〔佛陀：〕“但你作为居士，一个有家室、事务繁忙的人，肯定很难分辨哪个比丘是阿罗汉或已证得阿罗汉道。无论比丘是林居还是村居，无论比丘是乞食还是接受应供，无论比丘是穿粪扫衣还是在家信众所施之衣，如果他心散乱、骄傲、过于自信、口无遮拦、恶口、心不在焉、不谨慎、优柔寡断、烦躁不安，并且六根未受约束，那么他在这方面是应受责备的。但如果他不散乱、不骄傲、不过于自信、不口无遮拦、不恶口、具念、谨慎、一心、坚定，并且六根受约束，那么他在这方面是值得赞扬的。”  
 > [AN 6.59 / A iii 391](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#5-an-659-木材商经-dārukammikasutta){: target="_blank" rel="noopener"}, Dārukammika Sutta
 
 佛陀随后鼓励居士供养更广大的僧团，说通过这样的供养，心会感到喜悦和明亮，当心明亮时，临终时便会投生到善趣。[\[111\]](#fn-fn111){:id="fr-fn111"}
@@ -1589,7 +1589,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 佛陀是这种修持方式的典范，以下经文证实了这一点：
 
 > 如来、阿罗汉、正等正觉者、佛法之王与捍卫者，依止佛法，恭敬、尊重、崇敬佛法，以佛法为标准、旗帜和主宰，为比丘、比丘尼、男居士和女居士提供正当的保护、庇护和安全，〔通过教导〕如下：“如是身行……语行……意行……活命……在城镇或乡村居住应如此进行，而如是〔行为等〕不应进行。”  
-> [AN 5.133 / A iii 149-150](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-131-140-raja/#3-an-5133-法王-dhammarājāsutta){: target="_blank" rel="noopener"}；参照：[AN 3.14 / A i 109-110](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-011-020-rathakara/#4-an-314-转轮王-cakkavattisutta){: target="_blank" rel="noopener"}；Ps. II. 159-160
+> [AN 5.133 / A iii 149-150](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-131-140-raja/#3-an-5133-法王-dhammarājāsutta){: target="_blank" rel="noopener"}；对照：[AN 3.14 / A i 109-110](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-011-020-rathakara/#4-an-314-转轮王-cakkavattisutta){: target="_blank" rel="noopener"}；Ps. II. 159-160
 >
 > 我安住于恭敬、尊重并依止我已圆满觉悟的那个法。每当僧团具足伟大之处时，我也会对僧团心怀深切的敬意。  
 > [AN 4.21 / A ii 21](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#1-an-421-优楼频螺之一-paṭhamauruvelasutta){: target="_blank" rel="noopener"}, Paṭhamauruvela Sutta
@@ -1620,11 +1620,11 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 
 重要的阿罗汉弟子有义务在重视僧团活动方面树立榜样。例如，有一个故事讲到佛陀劝告尊者大劫宾那（Mahākappina）参加布萨日仪式，以便比丘们依据律藏审查自己的行为，尽管大劫宾那是一位阿罗汉，内心纯净无瑕。[\[117\]](#fn-fn117){:id="fr-fn117"}同样，尽管尊者大迦叶（Mahākassapa）住在离布萨日仪式地点约四公里的偏远之处，他仍每半个月步行前往参加仪式，即使这意味着要渡过一条河流。[\[118\]](#fn-fn118){:id="fr-fn118"}
 
-能够进入“灭尽定”（nirodha-samāpatti）的阿罗汉或阿那含比丘，在进入该状态之前会作如下决定：“如果在我进入灭尽定的七天内，僧伽需要作一项羯磨，例如一项正式决议（ñatti-kamma），我将立即退出此状态，无需其他比丘邀请我。”这是因为僧团的权威至关重要，值得尊重。[\[119\]](#fn-fn119){:id="fr-fn119"}
+能够进入“想受灭尽定”（nirodha-samāpatti）的阿罗汉或阿那含比丘，在进入该状态之前会作如下决定：“如果在我进入灭尽定的七天内，僧伽需要作一项羯磨，例如一项正式决议（ñatti-kamma），我将立即退出此状态，无需其他比丘邀请我。”这是因为僧团的权威至关重要，值得尊重。[\[119\]](#fn-fn119){:id="fr-fn119"}
 
 当发生影响僧团福祉或佛教兴衰的事件或情况时，比丘们，特别是阿罗汉们，有义务关注并参与其中。例如，他们组织结集（或“诵经”：saṅgāyanā）以净化僧伽，保护教义免于偏离或免受不敬、诽谤之人或思想的侵害，帮助佛教在危难时期存续，并培养和支持那些擅长护持和弘扬佛教的个体。[\[120\]](#fn-fn120){:id="fr-fn120"}
 
-如果一个个体疏忽参与这些僧团活动，僧团将对他施加惩罚，即使他是阿罗汉，即使疏忽的原因是为了追求一种善行、无过失的行为，如安住于定成就。[\[121\]](#fn-fn121){:id="fr-fn121"}当僧团施加惩罚时，受罚者有机会解释其行为的原因，但如果僧团做出最终决定，该人将尊重这一决定，正如在第一次结集时受到呵责的尊者阿难的案例所见。[\[122\]](#fn-fn122){:id="fr-fn122"}
+如果一个个体疏忽参与这些僧团活动，僧团将对他施加惩罚，即使他是阿罗汉，即使疏忽的原因是为了追求一种善行、无过失的行为，如安住于等至。[\[121\]](#fn-fn121){:id="fr-fn121"}当僧团施加惩罚时，受罚者有机会解释其行为的原因，但如果僧团做出最终决定，该人将尊重这一决定，正如在第一次结集时受到呵责的尊者阿难的案例所见。[\[122\]](#fn-fn122){:id="fr-fn122"}
 
 僧团成员也有一项传统，即关注需要集体努力的细微活动，如缝制袈裟。这种集体努力在与僧伽羯磨相关的事项中尤为重要，例如在迦絺那（kaṭhina）仪式中，僧团同意将一块捐赠布料缝制成的袈裟供养给一位比丘。僧团中的每一位比丘，无论其资历或修行成就如何，都应参与将这块布缝制成袈裟。[\[123\]](#fn-fn123){:id="fr-fn123"}
 
@@ -1762,7 +1762,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 
 有些人试图扩展 sīla-dhamma 的定义，例如将其解释为 sīla 和 dhamma，这实际上涵盖了整个佛教教义，但一般人的理解并不会随之扩展。大多数泰国人想到 sīla-dhamma 这个词时，并不会想到禅定、四念住、对三法印的观禅等。因此，这个词定义的扩展仅限于学术研究。（可以将定义拓宽为“贤善行为以及其他品质”，包括禅定和智慧。或者，可以将这里的 sīla 等同于 vinaya：因此 sīla-dhamma 意味着“律和法”，与原始术语“法与律”〔Dhammavinaya〕相对应。）
 
-然而，就这个词的普遍理解而言，sīla-dhamma 指的是“道德层次的法”。在皇家学院词典中，sīla-dhamma 被简单定义为“贤善行为”。无论这个词的含义扩展到何种程度，它都处于十善业道（kusala-kammapatha）的范畴内，也就是所谓的正行（dhamma-cariyā）。事实上，“正行”（dhamma-cariyā）一词是“贤善行为”（sīla；sīla-dhamma）的合适替代。（请注意，虽然构成 sīla-dhamma 这个词的两个词在词源上与巴利语和梵文相关，但这种复合词的用法仅在泰语中发现。）
+然而，就这个词的普遍理解而言，sīla-dhamma 指的是“道德层次的法”。在皇家学院词典中，sīla-dhamma 被简单定义为“贤善行为”。无论这个词的含义扩展到何种程度，它都处于十善业道（kusala-kammapatha）的范畴内，也就是所谓的正行（dhamma-cariyā）。事实上，“正行”（dhamma-cariyā）一词是“贤善行为”（sīla 或 sīla-dhamma）的合适替代。（请注意，虽然构成 sīla-dhamma 这个词的两个词在词源上与巴利语和梵语相关，但这种复合词的用法仅在泰语中发现。）
 
 对于 sīla，人们有时会发现一个简单的定义是“一系列禁止”。这种“否定式”定义是为了在基本层面上解释 sīla 的含义而产生的，但仅仅坚持这一点作为唯一的定义是局限且不正确的。事实上，即使是作为戒规（vinaya）的 sīla，例如比丘律，也包含禁止和“积极”行动的指令：集会举行正式的僧团会议，承担僧团责任（例如负责食物分配的比丘的职责），谦逊和尊重地行事，努力服务他人等；这些都属于 sīla 的范畴。[\[137\]](#fn-fn137){:id="fr-fn137"}
 
@@ -1885,7 +1885,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[2\] [DN 22 / D ii 311-312](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 62](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 141 / M iii 251](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-141-saccavibhanga/){: target="_blank" rel="noopener"}；Vbh. 105, 235。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] [MN 117 / M iii 74-75](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}；参照：Vbh. 106-107, 237。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] [MN 117 / M iii 74-75](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}；对照：Vbh. 106-107, 237。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] 关于将十善业道归类为三学（tisso sikkhā）或八正道，请参阅附录四。[&nbsp;↩&nbsp;](#fr-fn4)
@@ -1912,7 +1912,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[11\] 参见附录三；义注偶尔将五戒称为恒常戒（nicca-sīla）：“恒常的行为”或“持续保持的行为”（例如：SnA. I. 377, 379；Vism. 15）。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
-\[12\] 译者注：“破坏家族血统”指的是非婚生子女的出生，即已婚妇女所生的孩子，其生父不是她的丈夫。[&nbsp;↩&nbsp;](#fr-fn12)
+\[12\] 译者注：“损害家庭声誉与血脉”指的是非婚生子女的出生，即已婚妇女所生的孩子，其生父不是她的丈夫。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
 \[13\] 具体指五戒，参见：ItA. II. 49-54。对前四戒的解释以及对剩余“善业道”的进一步解释，参见：MA. I. 200-201；Nd. I. 115-118；DhsA. 97-101；以及后来文本中的引用，例如：Maṅgalatthadīpanī \[1/210-219\]。（我在这里将必要条件清单限制为五戒；关于离间语等相关因素，请参见上文所引资料。）至于第五戒，如今除了饮用之外，还有其他方式可以摄取迷醉品；此戒的要旨应相应地适用。[&nbsp;↩&nbsp;](#fr-fn13)
@@ -1933,7 +1933,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[18\] J. IV. 53 提及；JA. IV. 53 解释。即使是须大拏（菩萨）也请求获得对妻子知足常乐的祝福（参见：J. VI. 572；JA. VI. 572）。[&nbsp;↩&nbsp;](#fr-fn18)
 {: id="fn-fn18"}
 
-\[19\] 义注将“khema”定义为“安全”、“协助”和“慈爱”，并指出这段话是指通过意门（mano-dvāra）达成的清净——MA. I. 178。[&nbsp;↩&nbsp;](#fr-fn19)
+\[19\] 义注将“khema”定义为“安全”“协助”和“慈爱”，并指出这段话是指通过意门（mano-dvāra）达成的清净——MA. I. 178。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
 \[20\] [DN 31 / D iii 180-193](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}；DA. III. 943。[&nbsp;↩&nbsp;](#fr-fn20)
@@ -2023,7 +2023,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[48\] 义注解释说：业（kamma）= 正业；明（vijjā）= 正见和正思惟；法（dhamma）= 包含在禅定部分的三种因素（正精进、正念和正定；培养心之品质）；戒（sīla）= 正语和正命；最上命（jīvitamuttama）= 八正道或正命（参见 MA. V. 81；SA. I. 88；VismṬ.: Paṭhamo Bhāgo, Nidānādikathāvaṇṇanā 的其他解释）。[&nbsp;↩&nbsp;](#fr-fn48)
 {: id="fn-fn48"}
 
-\[49\] 译者注：泰语“silapa-vitayah”（ศิลปวิทยา；“艺术与科学”）源自梵文 ṡilpa-vidyā。[&nbsp;↩&nbsp;](#fr-fn49)
+\[49\] 译者注：泰语“silapa-vitayah”（ศิลปวิทยา；“艺术与科学”）源自梵语 ṡilpa-vidyā。[&nbsp;↩&nbsp;](#fr-fn49)
 {: id="fn-fn49"}
 
 \[50\] 无过失的活动是指有德行、无害的行为，特别是有益的行为，例如为他人提供服务、建立公园、植树造林、修建桥梁以及承担布萨日戒（参见：KhA. 141）。[&nbsp;↩&nbsp;](#fr-fn50)
@@ -2041,7 +2041,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[54\] 例如：[DN 31 / D iii 181](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}, Siṅgāla Sutta。[&nbsp;↩&nbsp;](#fr-fn54)
 {: id="fn-fn54"}
 
-\[55\] 译者注：这里的“世俗之事”用于涵盖作者使用的两个表达：loka-dhamma 和 loka-āmisa。[&nbsp;↩&nbsp;](#fr-fn55)
+\[55\] 译者注：这里的“世俗事物”用于涵盖作者使用的两个表达：loka-dhamma 和 loka-āmisa。[&nbsp;↩&nbsp;](#fr-fn55)
 {: id="fn-fn55"}
 
 \[56\] 译者注：作者在此侧重于比丘僧伽。此处将“男众和女众僧侣”或“僧众”替换“僧侣”是有效的。[&nbsp;↩&nbsp;](#fr-fn56)
@@ -2098,7 +2098,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[73\] 关于“律”（vinaya）一词与整个社会的关系，请参阅第五章“业的法则”。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
-\[74\] 译者注：本注出自英文译者。我在此将“法”（Dhamma）翻译为“究竟真理”，因此指 paramattha-sacca，与世俗谛（sammati-sacca）形成对比。关于 paramattha-sacca（究竟真理）的更多信息，请参阅第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn74)
+\[74\] 译者注：英文译者在此把“法”（Dhamma）译为“究竟真理”，中文正文作“法”。这里指 paramattha-sacca，与世俗谛（sammati-sacca）形成对比。关于 paramattha-sacca（究竟真理）的更多信息，请参阅第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn74)
 {: id="fn-fn74"}
 
 \[75\] 关于揭示真理（“教导法”）和制定道德规范（“制定律”），请参阅附录一。[&nbsp;↩&nbsp;](#fr-fn75)
@@ -2140,13 +2140,13 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[87\] 关于“律”（vinaya）一词含义的进一步探讨，请参阅附录六。[&nbsp;↩&nbsp;](#fr-fn87)
 {: id="fn-fn87"}
 
-\[88\] 男沙弥：sāmaṇera；女沙弥尼：sāmaṇerī。[MV 1 / Vin i 83-84](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[PV 7 / Vin v 138](https://aipali.true-dhamma.com/vinaya/pv/pv-07-ekuttarikanaya/){: target="_blank" rel="noopener"}；[Khp 2 / Kh 1](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#2-十学处-dasasikkhāpada){: target="_blank" rel="noopener"}。沙弥的这十条学处后来被俗称为十戒。在《律藏》中，男沙弥或女沙弥尼被简单定义为“持守十学处者”（dasasikkhā-padika 和 dasasikkhā-padikā）：[BV 5.6.9 / Vin iv 122](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-06-surapana/#9-单堕五十九净施不舍-vikappanasikkhāpada){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn88)
+\[88\] 男沙弥：sāmaṇera；女沙弥尼：sāmaṇerī。[MV 1 / Vin i 83-84](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[PV 7 / Vin v 138](https://aipali.true-dhamma.com/vinaya/pv/pv-07-ekuttarikanaya/){: target="_blank" rel="noopener"}；[Khp 2 / Kh 1](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#2-十学处-dasasikkhāpada){: target="_blank" rel="noopener"}。沙弥的这十条学处后来被俗称为十戒。在《律藏》中，男沙弥或女沙弥尼被简单定义为“持守十学处者”（dasasikkhā-padika 或 dasasikkhā-padikā）：[BV 5.6.9 / Vin iv 122](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-06-surapana/#9-单堕五十九净施不舍-vikappanasikkhāpada){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn88)
 {: id="fn-fn88"}
 
 \[89\] 这几乎适用于佛陀制定的大多数学处：参见《律藏》第三、第四卷，从 [BV 1.1 / Vin iii 20](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-01-pathama/){: target="_blank" rel="noopener"} 开始。[&nbsp;↩&nbsp;](#fr-fn89)
 {: id="fn-fn89"}
 
-\[90\] 例如：一旦生起喜悦的信心，一个人要么当下证得不动，要么致力于智慧（[MN 106 / M ii 262](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-106-aneñjasappaya/){: target="_blank" rel="noopener"}）；当一个人忆念如来时，他的心光明，喜悦生起，烦恼被舍弃（[AN 3.71 / A i 206-207](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target="_blank" rel="noopener"}）。参照：[DN 3 / D i 110](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[DN 16 / D ii 142](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[DN 16 / D ii 161](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[AN 1.44 / A i 8-9](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-001-050-pathamapannasaka/#54-an-144-清净之心的果报){: target="_blank" rel="noopener"}；[AN 5.199 / A iii 244-245](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#9-an-5199-族姓五福经-kulasutta){: target="_blank" rel="noopener"}；[AN 5.218 / A iii 256](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-211-220-akkosaka/#8-an-5218-端正五德之二-dutiyaapāsādikasutta){: target="_blank" rel="noopener"}；[AN 6.37 / A iii 336-337](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-031-042-devata/#7-an-637-六支施物-chaḷaṅgadānasutta){: target="_blank" rel="noopener"}；[AN 6.59 / A iii 392](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#5-an-659-木材商经-dārukammikasutta){: target="_blank" rel="noopener"}；[Iti 1.21 / It 13-14](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#31-iti-121-净心经){: target="_blank" rel="noopener"}；[Snp 28 / Sn 75-76](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#28-snp-28-精勤经-padhānasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn90)
+\[90\] 例如：一旦生起喜悦的信心，一个人要么当下证得不动，要么致力于智慧（[MN 106 / M ii 262](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-106-aneñjasappaya/){: target="_blank" rel="noopener"}）；当一个人忆念如来时，他的心光明，喜悦生起，烦恼被舍弃（[AN 3.71 / A i 206-207](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target="_blank" rel="noopener"}）。对照：[DN 3 / D i 110](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[DN 16 / D ii 142](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[DN 16 / D ii 161](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[AN 1.44 / A i 8-9](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-001-050-pathamapannasaka/#54-an-144-清净之心的果报){: target="_blank" rel="noopener"}；[AN 5.199 / A iii 244-245](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#9-an-5199-族姓五福经-kulasutta){: target="_blank" rel="noopener"}；[AN 5.218 / A iii 256](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-211-220-akkosaka/#8-an-5218-端正五德之二-dutiyaapāsādikasutta){: target="_blank" rel="noopener"}；[AN 6.37 / A iii 336-337](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-031-042-devata/#7-an-637-六支施物-chaḷaṅgadānasutta){: target="_blank" rel="noopener"}；[AN 6.59 / A iii 392](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#5-an-659-木材商经-dārukammikasutta){: target="_blank" rel="noopener"}；[Iti 1.21 / It 13-14](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#31-iti-121-净心经){: target="_blank" rel="noopener"}；[Snp 28 / Sn 75-76](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#28-snp-28-精勤经-padhānasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn90)
 {: id="fn-fn90"}
 
 \[91\] 参见：[MV 1 / Vin i 15-16](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 18](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 23](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 36-37](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 5 / Vin i 181](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}；[MV 6 / Vin i 225-226](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 156-157](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；[DN 3 / D i 109-110](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[DN 5 / D i 148](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[DN 14 / D ii 41](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[DN 14 / D ii 44-45](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[MN 56 / M i 379-380](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}；[MN 91 / M ii 145](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[AN 8.12 / A iv 186-187](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#2-an-812-狮子将军经-sīhasutta){: target="_blank" rel="noopener"}；[AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#1-an-821-郁伽居士经之一-paṭhamauggasutta){: target="_blank" rel="noopener"}；[AN 8.22 / A iv 213-214](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#2-an-822-郁伽居士经之二-dutiyauggasutta){: target="_blank" rel="noopener"}；[Ud 5.3 / Ud 49](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target="_blank" rel="noopener"}（所有这些段落除了听者的名字外都相同）。[&nbsp;↩&nbsp;](#fr-fn91)
@@ -2170,13 +2170,13 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[97\] [AN 2.201–230 / A i 98-99](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-181-246-peyyala/#3-an-2201-230-律广说品-vinayapeyyāla){: target="_blank" rel="noopener"}；这份清单包含十对因素。[&nbsp;↩&nbsp;](#fr-fn97)
 {: id="fn-fn97"}
 
-\[98\] [Iti 1.19 / It 11-12](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#29-iti-119-和合僧经){: target="_blank" rel="noopener"}；参照：[MV 10 / Vin i 358](https://aipali.true-dhamma.com/vinaya/mv/mv-10-kosambaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn98)
+\[98\] [Iti 1.19 / It 11-12](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#29-iti-119-和合僧经){: target="_blank" rel="noopener"}；对照：[MV 10 / Vin i 358](https://aipali.true-dhamma.com/vinaya/mv/mv-10-kosambaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn98)
 {: id="fn-fn98"}
 
 \[99\] 〔译者注：这种等级制度是根据受戒的日期和时间，或出家年数——字面意思是“雨安居”（vassa）的次数来计算的。〕 有关根据资历敬礼的更多信息，请参阅附录九。[&nbsp;↩&nbsp;](#fr-fn99)
 {: id="fn-fn99"}
 
-\[100\] 与《弥兰王问经》（Miln.）中的教导相比较：Dutiyavaggo, Seṭṭhadhammapañho sattamo。[&nbsp;↩&nbsp;](#fr-fn100)
+\[100\] 与《弥兰王问经》（Miln.）中的教导相对照：Dutiyavaggo, Seṭṭhadhammapañho sattamo。[&nbsp;↩&nbsp;](#fr-fn100)
 {: id="fn-fn100"}
 
 \[101\] 即使在他们不敬礼的情况下，他们也是怀着慈爱之心，并且在考虑了通过不表示敬礼会对该比丘有所助益之后才这样做的。但请注意，关于比丘僧伽对单个比丘施加惩罚（brahma-daṇḍa）的方法（[CV 11 / Vin ii 290](https://aipali.true-dhamma.com/vinaya/cv/cv-11-pancasatika/){: target="_blank" rel="noopener"}）或比丘尼僧伽决定不向单个比丘敬礼（[CV 10 / Vin ii 262](https://aipali.true-dhamma.com/vinaya/cv/cv-10-bhikkhuni/){: target="_blank" rel="noopener"}），这些行动只有在各自僧团达成共识后才能进行。[&nbsp;↩&nbsp;](#fr-fn101)
@@ -2206,7 +2206,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[109\] 参见：VinA. IV. 751。[&nbsp;↩&nbsp;](#fr-fn109)
 {: id="fn-fn109"}
 
-\[110\] 参照：[AN 9.20 / A iv 394-395](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#10-an-920-毗罗摩婆罗门经-velāmasutta){: target="_blank" rel="noopener"}, Velāma Sutta。[&nbsp;↩&nbsp;](#fr-fn110)
+\[110\] 对照：[AN 9.20 / A iv 394-395](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#10-an-920-毗罗摩婆罗门经-velāmasutta){: target="_blank" rel="noopener"}, Velāma Sutta。[&nbsp;↩&nbsp;](#fr-fn110)
 {: id="fn-fn110"}
 
 \[111\] 译者注：这个故事在第十五章“如理作意”中也有提及。[&nbsp;↩&nbsp;](#fr-fn111)
@@ -2260,7 +2260,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[127\] [SN 21.4 / S ii 277-278](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-21-bhikkhu/sn-21-bhikkhu/#14-sn-214-年少经-navasutta){: target="_blank" rel="noopener"}, Nava Sutta。[&nbsp;↩&nbsp;](#fr-fn127)
 {: id="fn-fn127"}
 
-\[128\] 尊者阿塔达塔长老（Attadattha Thera）的故事，参见 DhA. III. 158（参照：[Dhp 166](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-129-196-danda-jara-atta-loka-buddha/#1210-dhp-166-精进的阿塔达塔比丘的故事-attadatthattheravatthu){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn128)
+\[128\] 尊者阿塔达塔长老（Attadattha Thera）的故事，参见 DhA. III. 158（对照：[Dhp 166](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-129-196-danda-jara-atta-loka-buddha/#1210-dhp-166-精进的阿塔达塔比丘的故事-attadatthattheravatthu){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn128)
 {: id="fn-fn128"}
 
 \[129\] 例如：[MV 2 / Vin i 121-122](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}, Uposathakkhandhaka。[&nbsp;↩&nbsp;](#fr-fn129)
@@ -2311,7 +2311,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[144\] 舍弃五盖的时刻被归类为“近行定”（upacāra-samādhi）。[&nbsp;↩&nbsp;](#fr-fn144)
 {: id="fn-fn144"}
 
-\[145\] 参照：VbhA. 75。[&nbsp;↩&nbsp;](#fr-fn145)
+\[145\] 对照：VbhA. 75。[&nbsp;↩&nbsp;](#fr-fn145)
 {: id="fn-fn145"}
 
 \[146\] 参见：DA. III. 1048；MA. I. 201；SA. II. 148；DhsA. 101；NdA. I. 118。[&nbsp;↩&nbsp;](#fr-fn146)
@@ -2323,7 +2323,7 @@ sadāra-santosa，与邪淫相对立，字面意思是“知足于自己的妻�
 \[148\] DA. I. 236；MA. V. 107；AA. II. 353；AA. IV. 173。[&nbsp;↩&nbsp;](#fr-fn148)
 {: id="fn-fn148"}
 
-\[149\] “圣律”（ariya-vinaya）一词出现在 [AN 6.45 / A iii 353-354](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#3-an-645-负债经-iṇasutta){: target="_blank" rel="noopener"} 的一首偈颂中；除此之外，它还出现在短语“圣者的律”（ariyassa vinaya）中：[MV 9 / Vin i 315](https://aipali.true-dhamma.com/vinaya/mv/mv-09-campeyya/){: target="_blank" rel="noopener"} = [CV 7 / Vin ii 192](https://aipali.true-dhamma.com/vinaya/cv/cv-07-sanghabheda/){: target="_blank" rel="noopener"} = [DN 2 / D i 85](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"} = [MN 140 / M iii 247](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-140-dhatuvibhanga/){: target="_blank" rel="noopener"} = [SN 12.70 / S ii 128](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#10-sn-1270-须深游方者经-susimaparibbājakasutta){: target="_blank" rel="noopener"} = [AN 3.92 / A i 237-238](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#11-an-392-崩伽阇邑经-saṅkavāsutta){: target="_blank" rel="noopener"} = [AN 4.159 / A ii 146-147](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-151-160-indriya/#9-an-4159-比丘尼-bhikkhunīsutta){: target="_blank" rel="noopener"}；[DN 13 / D i 245](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[MN 8 / M i 40-41](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-008-sallekha/){: target="_blank" rel="noopener"}；[MN 38 / M i 266](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}；[MN 54 / M i 359-360](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；[MN 152 / M iii 298-299](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-152-indriyabhavana/){: target="_blank" rel="noopener"}；[SN 20.10 / S ii 271](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-20-opamma/sn-20-opamma/#110-sn-2010-猫经-biḷārasutta){: target="_blank" rel="noopener"}；[SN 35.116 / S iv 95](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#3-sn-35116-世间欲类之一-lokantagamanasutta){: target="_blank" rel="noopener"}；[SN 35.228 / S iv 157](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-228-237-samudda/#1-sn-35228-海之内六处经-paṭhamasamuddasutta){: target="_blank" rel="noopener"}；[SN 55.12 / S v 362](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-11-20-rajakarama/#2-sn-5512-婆罗门经-brāhmaṇasutta){: target="_blank" rel="noopener"}；[AN 3.59 / A i 163](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#8-an-359-提坎那婆罗门经-tikaṇṇasutta){: target="_blank" rel="noopener"}；[AN 3.60 / A i 167-168](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#9-an-360-生闻婆罗门经-jāṇussoṇisutta){: target="_blank" rel="noopener"}；[AN 3.108 / A i 261](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#5-an-3108-歌咏是号泣经-ruṇṇasutta){: target="_blank" rel="noopener"}；[AN 4.111 / A ii 113](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-111-120-kesi/#1-an-4111-只尸经-kesisutta){: target="_blank" rel="noopener"}；[AN 6.45 / A iii 352-353](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#3-an-645-负债经-iṇasutta){: target="_blank" rel="noopener"}；[AN 6.63 / A iii 411](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#9-an-663-决择法经-nibbedhikasutta){: target="_blank" rel="noopener"}；[AN 9.38 / A iv 430](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#7-an-938-顺世婆罗门经-lokāyatikasutta){: target="_blank" rel="noopener"}；[AN 10.119 / A v 234-235](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-113-122-paccorohani/#7-an-10119-舍法经之一-paṭhamapaccorohaṇīsutta){: target="_blank" rel="noopener"} (= [AN 10.167 / A v 250](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#1-an-10167-婆罗门舍法-brāhmaṇapaccorohaṇīsutta){: target="_blank" rel="noopener"}), [AN 10.176 / A v 263](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；Nd. I. 378-379。义注师在 VinA. I. 225 对“律”（vinaya）一词作了全面解释。AA. V. 33 提供了四种定义，其中义注将前两种定义进一步细分为另外十种定义：MA. I. 22；SA. II. 252；SnA. I. 8；NdA. 77；DhsA. 351。[&nbsp;↩&nbsp;](#fr-fn149)
+\[149\] “圣者律”（ariya-vinaya）一词出现在 [AN 6.45 / A iii 353-354](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#3-an-645-负债经-iṇasutta){: target="_blank" rel="noopener"} 的一首偈颂中；除此之外，它还出现在短语“圣者的律”（ariyassa vinaya）中：[MV 9 / Vin i 315](https://aipali.true-dhamma.com/vinaya/mv/mv-09-campeyya/){: target="_blank" rel="noopener"} = [CV 7 / Vin ii 192](https://aipali.true-dhamma.com/vinaya/cv/cv-07-sanghabheda/){: target="_blank" rel="noopener"} = [DN 2 / D i 85](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"} = [MN 140 / M iii 247](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-140-dhatuvibhanga/){: target="_blank" rel="noopener"} = [SN 12.70 / S ii 128](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#10-sn-1270-须深游方者经-susimaparibbājakasutta){: target="_blank" rel="noopener"} = [AN 3.92 / A i 237-238](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#11-an-392-崩伽阇邑经-saṅkavāsutta){: target="_blank" rel="noopener"} = [AN 4.159 / A ii 146-147](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-151-160-indriya/#9-an-4159-比丘尼-bhikkhunīsutta){: target="_blank" rel="noopener"}；[DN 13 / D i 245](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[MN 8 / M i 40-41](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-008-sallekha/){: target="_blank" rel="noopener"}；[MN 38 / M i 266](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}；[MN 54 / M i 359-360](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；[MN 152 / M iii 298-299](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-152-indriyabhavana/){: target="_blank" rel="noopener"}；[SN 20.10 / S ii 271](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-20-opamma/sn-20-opamma/#110-sn-2010-猫经-biḷārasutta){: target="_blank" rel="noopener"}；[SN 35.116 / S iv 95](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#3-sn-35116-世间欲类之一-lokantagamanasutta){: target="_blank" rel="noopener"}；[SN 35.228 / S iv 157](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-228-237-samudda/#1-sn-35228-海之内六处经-paṭhamasamuddasutta){: target="_blank" rel="noopener"}；[SN 55.12 / S v 362](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-11-20-rajakarama/#2-sn-5512-婆罗门经-brāhmaṇasutta){: target="_blank" rel="noopener"}；[AN 3.59 / A i 163](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#8-an-359-提坎那婆罗门经-tikaṇṇasutta){: target="_blank" rel="noopener"}；[AN 3.60 / A i 167-168](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#9-an-360-生闻婆罗门经-jāṇussoṇisutta){: target="_blank" rel="noopener"}；[AN 3.108 / A i 261](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#5-an-3108-歌咏是号泣经-ruṇṇasutta){: target="_blank" rel="noopener"}；[AN 4.111 / A ii 113](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-111-120-kesi/#1-an-4111-只尸经-kesisutta){: target="_blank" rel="noopener"}；[AN 6.45 / A iii 352-353](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#3-an-645-负债经-iṇasutta){: target="_blank" rel="noopener"}；[AN 6.63 / A iii 411](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#9-an-663-决择法经-nibbedhikasutta){: target="_blank" rel="noopener"}；[AN 9.38 / A iv 430](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#7-an-938-顺世婆罗门经-lokāyatikasutta){: target="_blank" rel="noopener"}；[AN 10.119 / A v 234-235](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-113-122-paccorohani/#7-an-10119-舍法经之一-paṭhamapaccorohaṇīsutta){: target="_blank" rel="noopener"} (= [AN 10.167 / A v 250](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#1-an-10167-婆罗门舍法-brāhmaṇapaccorohaṇīsutta){: target="_blank" rel="noopener"}), [AN 10.176 / A v 263](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；Nd. I. 378-379。义注师在 VinA. I. 225 对“律”（vinaya）一词作了全面解释。AA. V. 33 提供了四种定义，其中义注将前两种定义进一步细分为另外十种定义：MA. I. 22；SA. II. 252；SnA. I. 8；NdA. 77；DhsA. 351。[&nbsp;↩&nbsp;](#fr-fn149)
 {: id="fn-fn149"}
 
 \[150\] [MV 1 / Vin i 20-21](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 4.4 / S i 105-106](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-04-mara/sn-04-mara/#14-sn-44-繫蹄经其一-paṭhamamārapāsasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn150)

@@ -67,7 +67,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 > 比丘们，这四圣谛是真实的，无误的，不变的。因此它们被称为圣谛……  
 > [SN 56.27 / S v 435](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-21-30-kotigama/#7-sn-5627-真如经-tathasutta){: target="_blank" rel="noopener"}, Tatha Sutta
 >
-> 比丘们，在这有天、魔、梵的世间，在这有沙门、婆罗门、天、人的众生中，如来（Tathāgata）是圣者。因此它们被称为圣谛（因为它们是由佛陀，这位圣者所证悟和揭示的）。[\[3\]](#fn-fn3){:id="fr-fn3"}  
+> 比丘们，在这有天、魔、梵的世间，在这有沙门、婆罗门、天、人的众生中，如来（Tathāgata）是圣者。因此它们被称为圣谛〔因为它们是由佛陀，这位圣者所证悟和揭示的〕。[\[3\]](#fn-fn3){:id="fr-fn3"}  
 > [SN 56.28 / S v 435](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-21-30-kotigama/#8-sn-5628-世间经-lokasutta){: target="_blank" rel="noopener"}, Loka Sutta
 >
 > 比丘们，正因为如来（Tathāgata）、阿罗汉（Arahant）、正等正觉者如实地彻悟了这四圣谛，他才被称为圣者。[\[4\]](#fn-fn4){:id="fr-fn4"}  
@@ -127,7 +127,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 
 > 当我吃了固体食物并恢复体力后，我完全离于欲乐，离于不善法，安住于初禅……二禅……三禅……四禅，四禅不苦不乐，由舍而念清净……
 >
-> 当我的心已得定、清净、明晰、无染、离于烦恼、柔顺、适于作业、稳定、不动摇时，我将它导向宿命随念智（pubbenivāsānussati-ñāṇa；第一明——vijjā）。我忆念我的多生多世……我将它导向众生生死智……我看见众生逝去与再生（cutūpapāta-ñāṇa；第二明）……我将它导向漏尽智（āsavakkhaya-ñāṇa；第三明）。我如实证知：“此是苦”，“此是苦集”，“此是苦灭”，“此是导向苦灭之道”；我如实证知：“此是漏”，“此是漏集”，“此是漏灭”，“此是导向漏灭之道”。当我如此了知、看见时，我的心从欲漏、有漏、无明漏中解脱。  
+> 当我的心已得定、清净、明晰、无染、离于烦恼、柔顺、适于作业、稳定、不动摇时，我将它导向宿命随念智（pubbenivāsānussati-ñāṇa；第一明——vijjā）。我忆念我的多生多世……我将它导向死生智……我看见众生逝去与再生（cutūpapāta-ñāṇa；第二明）……我将它导向漏尽智（āsavakkhaya-ñāṇa；第三明）。我如实证知：“此是苦”，“此是苦集”，“此是苦灭”，“此是导向苦灭之道”；我如实证知：“此是漏”，“此是漏集”，“此是漏灭”，“此是导向漏灭之道”。当我如此了知、看见时，我的心从欲漏、有漏、无明漏中解脱。  
 > [MN 26 / M i 163-173](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}, [MN 36 / M i 240-249](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}；[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}, [MN 100 / M ii 211-212](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-100-sangarava/){: target="_blank" rel="noopener"}
 
 这些段落之后，描述了佛陀对宣说法（Dhamma）的考虑，与上面引用的律藏中的段落相同。
@@ -138,7 +138,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 
 尽管这两种答案都是正确的，但这两种法义具有不同的特征和不同的适用范围，因此应被视为相互区别。
 
-关于这两种法义的相似之处，让我们回顾缘起的两个不同循环，再将它们与四圣谛相比较：
+关于这两种法义的相似之处，让我们回顾缘起的两个不同循环，再将它们与四圣谛相对照：
 
 1.  生起过程（samudaya-vāra）：无明生起 → 行生起 → ……生生起 → 老死、愁、悲……恼生起。
     
@@ -233,7 +233,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 
 这三种智被统称为“智见”（ñāṇa-dassana）。这种智见由三转组成，构成了这三种智：[\[9\]](#fn-fn9){:id="fr-fn9"}
 
-1.  真理智（sacca-ñāṇa，亦称谛智）：如实地了知四圣谛：“此是苦”，“此是苦集”，“此是苦灭”，“此是导向苦灭之道”；“苦是如此”，“苦集是如此”，“苦灭是如此”，“导向苦灭之道是如此”。这种智圆满了第一转。
+1.  真理智（sacca-ñāṇa）：亦称谛智。如实地了知四圣谛：“此是苦”，“此是苦集”，“此是苦灭”，“此是导向苦灭之道”；“苦是如此”，“苦集是如此”，“苦灭是如此”，“导向苦灭之道是如此”。这种智圆满了第一转。
     
 2.  职责智（kicca-ñāṇa）：了知四圣谛中每一谛所需履行的职责：苦应遍知，苦集应断除等，如上所述。这种智圆满了第二转。
     
@@ -884,7 +884,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 > 第二十二章：补充章节五：安乐：教理分析[\[28\]](#fn-fn28){:id="fr-fn28"}  
 > 第二十三章：补充章节六：安乐：实践分析
 
-\[1\] 另请参见：[AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#1-an-821-郁伽居士经之一-paṭhamauggasutta){: target="_blank" rel="noopener"}。sāmukkaṁsikā-dhammadesanā（“佛陀特有的教法”）意为“殊胜的佛法教义”、“佛陀所称扬的教义”或“佛陀亲自揭示和解释的佛法教义”——它们不同于人们回答问题或与他人交谈时通常给予的教义。[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 另请参见：[AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#1-an-821-郁伽居士经之一-paṭhamauggasutta){: target="_blank" rel="noopener"}。sāmukkaṁsikā-dhammadesanā（“佛陀特有的教法”）意为“殊胜的佛法教义”“佛陀所称扬的教义”或“佛陀亲自揭示和解释的佛法教义”——它们不同于人们回答问题或与他人交谈时通常给予的教义。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
 \[2\] 译者注：作者使用的是 Sīsapā 丛林的拼写。[&nbsp;↩&nbsp;](#fr-fn2)

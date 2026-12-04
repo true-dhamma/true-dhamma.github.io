@@ -1,0 +1,6 @@
+S6-18 wise-reflection.md 1980 ['者'] | “日日吉祥之人”是对 bhaddekaratta 的翻译 
+    => “日日吉祥者”是对 bhaddekaratta 的翻译
+S6-28 dependent-origination.md 2266 ['所'] | 这里的“通过眼睛所知”指的是直接的看这个动作。在这种情况下，它指的是看到玫瑰的颜色、形状等，而不将所见解释为“玫瑰”。“通过意门”指的是 
+    => 这里的“经由眼睛所认识”指的是直接的看这个动作。在这种情况下，它指的是看到玫瑰的颜色、形状等，而不将所见解释为“玫瑰”。“经由意门”指的是
+S6-38 awakened-beings.md 2790 ['者'] | 关于“多闻者（sutavant）”、“圣弟子（ariya-sāvaka）” 
+    => 关于“闻法者（sutavant）”、“圣弟子（ariya-sāvaka）”

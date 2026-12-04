@@ -1,0 +1,36 @@
+[
+  {
+    "id": "B13-N1-001",
+    "file": "happiness.md",
+    "line": 1622,
+    "lines": [
+      1622
+    ],
+    "cat": "不顺",
+    "reason": "应用遍已把「难以发现快乐」改为「难以感到快乐」，但仍留下「发现越来越难以」这一层，是 find it increasingly difficult 的残留。",
+    "old": "人们似乎发现越来越难以感到快乐，并且反常地更容易受苦。",
+    "new": "人们似乎越来越难以感到快乐，并且反常地更容易受苦。",
+    "th_pali": "泰文是人越来越难以感到快乐，没有「发现」这一层。法义不变。",
+    "en": "EN：people seem to find it increasingly difficult to find/feel happiness。中文不必保留 find 的「发现」。",
+    "norms": "N 校锁定应用遍改句；残留翻译腔应去掉。不增译。",
+    "cn_reader": "「人们似乎越来越难以感到快乐」一气读下，不再叠「发现」「感到」。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B13-N1-002",
+    "file": "happiness.md",
+    "line": 2335,
+    "lines": [
+      2335
+    ],
+    "cat": "不顺",
+    "reason": "同一段应用遍已理顺首句，但后文「最高的至上安乐」语义重叠（至上已含最高）。",
+    "old": "最高的至上安乐（parama-sukha）产生了大众的安乐（bahujana-sukha）。",
+    "new": "至上安乐（parama-sukha）产生了大众的安乐（bahujana-sukha）。",
+    "th_pali": "泰文 23 L2511：สภาวะสูงสุดแห่ง “บรมสุข” อำนวยผลกว้างใหญ่เป็น “พหุชนสุข”。บรมสุข 已译为「至上安乐」（parama-sukha），不必再加「最高的」。不把สูงสุด再译成叠加定语。",
+    "en": "EN：the highest / supreme happiness (parama-sukha) gives rise to the happiness of the many (bahujana-sukha)。中文「至上安乐」已对 parama-sukha，不宜再冠「最高的」。",
+    "norms": "N 校锁定应用遍改段；术语 parama-sukha／bahujana-sukha 保留。不补译。",
+    "cn_reader": "「至上安乐产生了大众的安乐」干净，不再「最高的至上」。",
+    "th_status": "对上泰文句"
+  }
+]

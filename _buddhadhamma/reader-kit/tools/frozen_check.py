@@ -33,7 +33,7 @@ def metrics(t):
     m['r027_r039']={k:t.count(k) for k in ['佛教','佛法','哲学']}
     m['frontmatter']=t.split('\n---\n')[0] if t.startswith('---') else ''
     return m
-bad=[];tot=collections.Counter();changed=[];r027={};allowed=[]
+bad=[];tot=collections.Counter();changed=[];r027={};allowed=[];spk_added={}
 for f in files:
     p=f'_buddhadhamma/{f}'; b=git_show(p); w=open(f'{repo}/{p}').read()
     mb,mw=metrics(b),metrics(w)
@@ -52,6 +52,10 @@ for f in files:
                     if ok: allowed.append((f,i+1))
                     else: d.append(i+1)
                 if d: bad.append((f,k,d[:10]))
+            elif k=='speaker':
+                # S5（T40-10）起允许新增 〔X：〕 说话人标签；基线已有的标签不得减少或改动
+                if collections.Counter(mb[k])-collections.Counter(mw[k]): bad.append((f,k,'baseline label removed or altered'))
+                else: spk_added[f]=len(mw[k])-len(mb[k])
             else: bad.append((f,k,str(mb[k])[:80] if not isinstance(mb[k],list) else f'len {len(mb[k])}->{len(mw[k])}'))
-print(json.dumps({'base':base,'files':len(files),'changed':changed,'totals':tot,'violations':bad,'latin_allowed':allowed,'r027_r039_report_only':r027},ensure_ascii=False,indent=1))
+print(json.dumps({'base':base,'files':len(files),'changed':changed,'totals':tot,'violations':bad,'latin_allowed':allowed,'speaker_labels_added':spk_added,'r027_r039_report_only':r027},ensure_ascii=False,indent=1))
 sys.exit(1 if bad else 0)

@@ -1,0 +1,682 @@
+[
+  {
+    "id": "B14-001",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 13,
+    "lines": [
+      13
+    ],
+    "cat": "不顺",
+    "reason": "「系列原则」生硬；「完整的佛教行为准则」「佛教理论教义」叠用「佛教」，读来像教案目录。改为「一系列原则」「完整的行为准则」「佛法教义」，并依自然过程引导至「佛法的目标」。",
+    "old": "中道（majjhimā-paṭipadā），亦称道（magga，即第四圣谛），体现了佛教修行的系列原则：它是一套完整的佛教行为准则。它包含了基于对佛教理论教义理解的实际教导，这些教导根据自然过程引导人们达到佛教的目标。它是在自己的生活中落实教义的方式，一种应用自然法则并从中获得最高利益的方法。为了初步理解中道，让我们思考佛陀在第一次说法——《转法轮经》（Dhammacakkappavattana Sutta）中的这一教导：",
+    "new": "中道（majjhimā-paṭipadā），亦称道（magga，即第四圣谛），体现了佛法修行的一系列原则：它是一套完整的行为准则。它包含了基于对佛法教义理解的实际教导，这些教导依自然过程引导人们达到佛法的目标。它是在自己的生活中落实教义的方式，一种应用自然法则并从中获得最高利益的方法。为了初步理解中道，让我们思考佛陀在第一次说法——《转法轮经》（Dhammacakkappavattana Sutta）中的这一教导：",
+    "th_pali": "泰文 11-introduction-to-the-middle-way.txt L489–492：มัชฌิมาปฏิปทา…เป็นประมวลหลักความประพฤติปฏิบัติ หรือระบบจริยธรรมทั้งหมดในพระพุทธศาสนา เป็นคำสอนภาคปฏิบัติ…สู่จุดหมาย。泰文是教法里的行为原则与伦理体系，不是宗教团体。法义未增。",
+    "en": "EN：embodies a set of principles for Buddhist practice: it is a complete code of Buddhist conduct… based on an understanding of Buddhist theoretical teachings, which guide people to the goal of Buddhism according to natural processes。去掉英式「系列／理论教义」叠床，R13-1 将教法目标改称「佛法」。",
+    "norms": "不顺优先理顺；R13-1：พระพุทธศาสนา 指教法体系时用「佛法」。不补译。",
+    "cn_reader": "「佛法修行的一系列原则」「一套完整的行为准则」「依自然过程引导人们达到佛法的目标」读来清楚，不像译文目录。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-002",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 31,
+    "lines": [
+      31
+    ],
+    "cat": "体例",
+    "reason": "「佛教中的中道」指教法里的 majjhimā-paṭipadā，按 R13-1 改为「佛法中的中道」。",
+    "old": "这种中点或中道没有任何坚实的基础；必须等到两个对立的团体出现，才能确定中间点，这取决于这两个派别的信仰或实践程度。中间点会随着双方立场的改变而移动。有时这种中道似乎与佛教中的中道（majjhimā-paṭipadā）相同，但实际上它是伪造的。",
+    "new": "这种中点或中道没有任何坚实的基础；必须等到两个对立的团体出现，才能确定中间点，这取决于这两个派别的信仰或实践程度。中间点会随着双方立场的改变而移动。有时这种中道似乎与佛法中的中道（majjhimā-paṭipadā）相同，但实际上它是伪造的。",
+    "th_pali": "泰文将中道置于教法原则，不是宗教派别之间的折中。法义未改。",
+    "en": "EN：this middle way seems identical with the Middle Way (majjhimā-paṭipadā) in Buddhism, but in fact it is counterfeit。教法内的中道改称「佛法」。",
+    "norms": "R13-1：教法内的道，用「佛法」。对比前文「佛教徒和非佛教徒」对「中道」的宽泛用法，彼处保留「佛教徒」。",
+    "cn_reader": "读来就是佛法里的中道，与伪造的「中间点」对照清楚。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-003",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 59,
+    "lines": [
+      59
+    ],
+    "cat": "二次翻译腔",
+    "reason": "「最大限度地提高」是 maximize 的直译。",
+    "old": "错误的实践会以两种方式偏离：有些人将这些系统和活动用作自我满足的工具或机会，例如在政治中，他们利用这个系统来寻求物质利益、名望和权力。他们履行职责并增加他们的正式学识，以充实自己并获得有影响力的职位，从而最大限度地提高自己的舒适和快乐。他们的所作所为，并不是为了达成该工作或知识领域的真正目标。他们没有正见，而是受邪见（micchā-diṭṭhi）的支配。",
+    "new": "错误的实践会以两种方式偏离：有些人将这些系统和活动用作自我满足的工具或机会，例如在政治中，他们利用这个系统来寻求物质利益、名望和权力。他们履行职责并增加他们的正式学识，以充实自己并获得有影响力的职位，从而尽量提高自己的舒适和快乐。他们的所作所为，并不是为了达成该工作或知识领域的真正目标。他们没有正见，而是受邪见（micchā-diṭṭhi）的支配。",
+    "th_pali": "泰文大意是把自身的舒适快乐扩到最大，不是专门术语。未补译。",
+    "en": "EN：to maximize their own comfort and pleasure。法义不变，去掉 maximize 句式。",
+    "norms": "二次翻译腔应改顺。不补译。",
+    "cn_reader": "「尽量提高自己的舒适和快乐」是常说的中文。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-004",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 99,
+    "lines": [
+      99
+    ],
+    "cat": "体例",
+    "reason": "「佛教修行」「在佛教中」均指教法修行与教法立场，改「佛法」。",
+    "old": "这些段落显示了人与社会环境之间关系的重要性，这是影响和支持佛教修行的关键因素。它们表明在佛教中，人的生活方式和修行与社会紧密相连。",
+    "new": "这些段落显示了人与社会环境之间关系的重要性，这是影响和支持佛法修行的关键因素。它们表明在佛法中，人的生活方式和修行与社会紧密相连。",
+    "th_pali": "泰文 L656–657：การประพฤติปฏิบัติธรรมตามหลักพระพุทธศาสนา เนื่องด้วยสังคม。是依教法原则的修行，不是教团身份。",
+    "en": "EN：a key factor influencing and supporting Buddhist practice… in Buddhism a person’s way of life and spiritual practice is closely linked to society。R13-1。",
+    "norms": "R13-1。不补译。",
+    "cn_reader": "「佛法修行」「在佛法中」读来是教法，不是「佛教这个宗教」。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-005",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 108,
+    "lines": [
+      108
+    ],
+    "cat": "体例",
+    "reason": "「整个佛教修行」即梵行，指教法修行全体，改「整个佛法修行」。",
+    "old": "不过，教导往往更强调善友这项外缘，而非如理作意这一内缘。如上所引，有些经文把善友之谊等同于整个佛教修行，即“梵行”（brahmacariya）。这是因为大多数人必须先得到他人良好的教导和引导，才能开始正确修行、过有德行的生活，或踏上圣道。",
+    "new": "不过，教导往往更强调善友这项外缘，而非如理作意这一内缘。如上所引，有些经文把善友之谊等同于整个佛法修行，即“梵行”（brahmacariya）。这是因为大多数人必须先得到他人良好的教导和引导，才能开始正确修行、过有德行的生活，或踏上圣道。",
+    "th_pali": "泰文 L671–672：มีค่าเท่ากับการปฏิบัติตามหลักการของพระพุทธศาสนา ที่เรียกว่าพรหมจรรย์ ทั้งหมด。教法原则的全体修行。",
+    "en": "EN：equate admirable friendship with the entirety of Buddhist practice, i.e. the ‘holy life’ (brahmacariya)。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "「整个佛法修行，即“梵行”」与前后用语一致。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-006",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 129,
+    "lines": [
+      129
+    ],
+    "cat": "二次翻译腔",
+    "reason": "「当对对错的个人执着不存在时」是 When personal attachments to right and wrong are absent 的英语词序。",
+    "old": "业的止息是指停止以执着于对错的个人观点和渴望个人利益的心行事。当对对错的个人执着不存在时，随后的行动就不再被称为“业”，因为业需要偏袒一方，需要事物是善是恶。",
+    "new": "业的止息是指停止以执着于对错的个人观点和渴望个人利益的心行事。当不再执着于个人的对错观念时，随后的行动就不再被称为“业”，因为业需要偏袒一方，需要事物是善是恶。",
+    "th_pali": "泰文说的是不再以对错的个人执着去行事；法义未增。",
+    "en": "EN：When personal attachments to right and wrong are absent, the subsequent actions are not referred to as ‘kamma’。改成中文惯常词序。",
+    "norms": "二次翻译腔应改顺。不补译。",
+    "cn_reader": "「当不再执着于个人的对错观念时」一眼能懂。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-007",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 194,
+    "lines": [
+      194
+    ],
+    "cat": "体例",
+    "reason": "「整个佛教或依佛教原则的生活方式」指教法本身或依教法原则的生活，改「佛法」。",
+    "old": "事实上，佛陀用此词指代整个佛教或依佛教原则的生活方式。这从佛陀派遣弟子“宣说梵行”的经文，以及他指出当四众——比丘、比丘尼、优婆塞、优婆夷——出家众（brahmacārī）和居士（kāmabhogī——“受用欲乐者”；有家庭者）——都很好地理解和实践法时，梵行将真正兴盛的经文中可见一斑。[\\[9\\]](#fn-fn9){:id=\"fr-fn9\"}",
+    "new": "事实上，佛陀用此词指代整个佛法或依佛法原则的生活方式。这从佛陀派遣弟子“宣说梵行”的经文，以及他指出当四众——比丘、比丘尼、优婆塞、优婆夷——出家众（brahmacārī）和居士（kāmabhogī——“受用欲乐者”；有家庭者）——都很好地理解和实践法时，梵行将真正兴盛的经文中可见一斑。[\\[9\\]](#fn-fn9){:id=\"fr-fn9\"}",
+    "th_pali": "泰文 L818：ระบบการครองชีวิตตามหลักพระพุทธศาสนา。是依教法原则的生活方式。",
+    "en": "EN：the entire system of living life according to Buddhist principles or to Buddhism itself。R13-1。",
+    "norms": "R13-1。义注条目「整个佛教」在引文中另保留。",
+    "cn_reader": "「整个佛法或依佛法原则的生活方式」清楚。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-008",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 200,
+    "lines": [
+      200
+    ],
+    "cat": "体例",
+    "reason": "「其佛教含义」改为「其在佛法中的含义」，标明是教法义项。",
+    "old": "cariya-dhamma（จริยธรรม）这个词是泰语中新设立的。虽然在巴利语中 cariya 一词本身就存在，但添加 dhamma 一词并无矛盾。cariya-dhamma 在这里意为“正直的行为”“有德行的行为”或“行为的基础”。它指的是行为的原则或生活举止的原则。在这里，我将不讨论 cariya-dhamma 一词更广泛的学术概念，而只关注其佛教含义。",
+    "new": "cariya-dhamma（จริยธรรม）这个词是泰语中新设立的。虽然在巴利语中 cariya 一词本身就存在，但添加 dhamma 一词并无矛盾。cariya-dhamma 在这里意为“正直的行为”“有德行的行为”或“行为的基础”。它指的是行为的原则或生活举止的原则。在这里，我将不讨论 cariya-dhamma 一词更广泛的学术概念，而只关注其在佛法中的含义。",
+    "th_pali": "泰文只收窄到教法语境中的 cariya-dhamma，不是宗教学术总论。",
+    "en": "EN：I will only focus on its Buddhist meaning。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "「在佛法中的含义」比「佛教含义」更顺。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-009",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 204,
+    "lines": [
+      204
+    ],
+    "cat": "体例",
+    "reason": "「佛教行为」「符合佛教原则者」是教法中的梵行／原则，改为「依佛法而行」「符合佛法原则者」。",
+    "old": "根据佛陀上面引述的经文，梵行——崇高的行为或佛教行为——等同于道（magga）或中道（majjhimā-paṭipadā）。同样，梵行者（brahmacārī）——其行为符合佛教原则者——是依道生活或依中道修行。",
+    "new": "根据佛陀上面引述的经文，梵行——崇高的行为或依佛法而行——等同于道（magga）或中道（majjhimā-paṭipadā）。同样，梵行者（brahmacārī）——其行为符合佛法原则者——是依道生活或依中道修行。",
+    "th_pali": "泰文以พรหมจรรย์、หลักพระพุทธศาสนา 说行为与原则，不是宗教徒身份。",
+    "en": "EN：excellent conduct or Buddhist conduct… one whose conduct conforms to Buddhist principles。R13-1。",
+    "norms": "R13-1。不把「佛教行为」留作固定术语。",
+    "cn_reader": "「依佛法而行」「符合佛法原则者」读来自然。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-010",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 224,
+    "lines": [
+      224
+    ],
+    "cat": "体例",
+    "reason": "「佛教的整个实践教义」改「佛法的整个实践教义」。",
+    "old": "梵行（brahmacariya）——崇高的行为、道或中道——等同于佛教的整个实践教义。这个词的定义比泰语中的 sīla-dhamma（ศีลธรรม——“道德”“道德行为”）一词要广泛得多。[\\[12\\]](#fn-fn12){:id=\"fr-fn12\"}就其一般特征、内容和目标而言，sīla-dhamma 的含义较为狭窄。一般来说，sīla-dhamma 指的是身语的外在行为，不伤害他人，戒除恶行，以及在社会中相互协助。",
+    "new": "梵行（brahmacariya）——崇高的行为、道或中道——等同于佛法的整个实践教义。这个词的定义比泰语中的 sīla-dhamma（ศีลธรรม——“道德”“道德行为”）一词要广泛得多。[\\[12\\]](#fn-fn12){:id=\"fr-fn12\"}就其一般特征、内容和目标而言，sīla-dhamma 的含义较为狭窄。一般来说，sīla-dhamma 指的是身语的外在行为，不伤害他人，戒除恶行，以及在社会中相互协助。",
+    "th_pali": "泰文把梵行等同于中道的实践教义全体。",
+    "en": "EN：equivalent to the entire practical teaching of Buddhism。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "用「佛法」后与「实践教义」搭配顺畅。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-011",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 240,
+    "lines": [
+      240
+    ],
+    "cat": "体例",
+    "reason": "「佛教中整个法实践体系」改「佛法中整个法实践体系」。",
+    "old": "如上所述，包含 cariya 一词的 brahmacariya 指的是道或中道，但它强调行为或生活方式。本质上，brahmacariya 指的是以德行生活的一个体系，或佛教中整个法实践体系，因此它包含了泰语中使用的 sīla-dhamma 一词。它还包括心的训练、德行的灌输，以及智见（ñāṇa-dassana）的培育，这是更高智慧的一个方面。",
+    "new": "如上所述，包含 cariya 一词的 brahmacariya 指的是道或中道，但它强调行为或生活方式。本质上，brahmacariya 指的是以德行生活的一个体系，或佛法中整个法实践体系，因此它包含了泰语中使用的 sīla-dhamma 一词。它还包括心的训练、德行的灌输，以及智见（ñāṇa-dassana）的培育，这是更高智慧的一个方面。",
+    "th_pali": "泰文：ระบบการปฏิบัติธรรมทั้งหมดในพระพุทธศาสนา 一类表述，教法体系。",
+    "en": "EN：the entire system of Dhamma practice in Buddhism。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "避免「佛教中……法实践」叠床。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-012",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 244,
+    "lines": [
+      244
+    ],
+    "cat": "体例",
+    "reason": "「佛教修行的每一个阶段」指教法修行阶段，改「佛法修行」。",
+    "old": "这种崇高行为的目标是逐一成就佛教修行的每一个阶段，直到达到梵行的最高目标（brahmacariya-pariyosāna）：贪、嗔、痴的止息，证得明（vijjā），解脱（vimutti），清净（visuddhi）和寂静（santi）。总而言之，就是证悟涅槃。",
+    "new": "这种崇高行为的目标是逐一成就佛法修行的每一个阶段，直到达到梵行的最高目标（brahmacariya-pariyosāna）：贪、嗔、痴的止息，证得明（vijjā），解脱（vimutti），清净（visuddhi）和寂静（santi）。总而言之，就是证悟涅槃。",
+    "th_pali": "泰文说的是修行各阶段直至梵行最高目标，不是宗教史阶段。",
+    "en": "EN：each stage of Buddhist practice。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "用「佛法修行」与章内用语统一。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-013",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 246,
+    "lines": [
+      246
+    ],
+    "cat": "体例",
+    "reason": "「团体或社区的共识」不是现代住宅社区，按 R12-10 改「社群」。",
+    "old": "为求简洁，brahmacariya 在这里被翻译为“梵行”或“过崇高的生活”。崇高的行为并非仅仅由有影响力的人的奇思异想或某个团体或社区的共识所能制定出来的，也不是盲目追随的东西。确立真正崇高的生活方式，并使之结出果实，取决于对实相的认知。",
+    "new": "为求简洁，brahmacariya 在这里被翻译为“梵行”或“过崇高的生活”。崇高的行为并非仅仅由有影响力的人的奇思异想或某个团体或社群的共识所能制定出来的，也不是盲目追随的东西。确立真正崇高的生活方式，并使之结出果实，取决于对实相的认知。",
+    "th_pali": "泰文大意是某群体的共识，不是ที่อยู่อาศัย的社区。",
+    "en": "EN：the consensus of some group or community。glossary：社区仅用于现代住宅社区。",
+    "norms": "R12-10。不机械替全书，此处判断后改。",
+    "cn_reader": "「团体或社群的共识」得体。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-014",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 250,
+    "lines": [
+      250
+    ],
+    "cat": "不顺",
+    "reason": "引文「拥有善友、善侣的人，并乐于……交往的人」多出一个「的人」，读断。",
+    "old": "> 陛下，我告诉比丘阿难：“阿难……拥有善友、善侣，以及乐于与贤德之人交往，等同于整个梵行。当一个比丘拥有善友时，他有望培育和修习八正道……”因此，大王，你应该这样训练自己：“我将成为一个拥有善友、善侣的人，并乐于与贤德之人交往的人……”",
+    "new": "> 陛下，我告诉比丘阿难：“阿难……拥有善友、善侣，以及乐于与贤德之人交往，等同于整个梵行。当一个比丘拥有善友时，他有望培育和修习八正道……”因此，大王，你应该这样训练自己：“我将成为一个拥有善友、善侣，并乐于与贤德之人交往的人……”",
+    "th_pali": "泰文 L648、L954 一类：ความมีกัลยาณมิตร มีกัลยาณสหาย ชอบคบหากัลยาณชน；是拥有善友、乐于交往，不是两套「的人」。",
+    "en": "EN：I will be one who has good friends, who has good companions, and who delights in associating with virtuous people。中文一个「的人」收在句末即可。",
+    "norms": "校对引文语病，不改经号与结构。不补译。",
+    "cn_reader": "「成为一个拥有善友、善侣，并乐于与贤德之人交往的人」一口气读完。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-015",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 264,
+    "lines": [
+      264
+    ],
+    "cat": "体例",
+    "reason": "「佛教的目标」与「梵行的目标」并列，指教法目标，改「佛法的目标」。",
+    "old": "attha（“利益”）一词也可译为“实质”“意义”“目标”“益处”“目的”或“宗旨”。在这里，它指人生的真正目的或目标，指的是梵行的目标或佛教的目标。",
+    "new": "attha（“利益”）一词也可译为“实质”“意义”“目标”“益处”“目的”或“宗旨”。在这里，它指人生的真正目的或目标，指的是梵行的目标或佛法的目标。",
+    "th_pali": "泰文把 attha 说成梵行或教法的目标。",
+    "en": "EN：the goal of the holy life or the goal of Buddhism。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "与「佛法的最高目标」一致。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-016",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 266,
+    "lines": [
+      266
+    ],
+    "cat": "体例",
+    "reason": "「佛教的最高目标是涅槃」按已定表述改为「佛法的最高目标」。",
+    "old": "大多数人都知道，佛教的最高目标是涅槃，为此有一个称号 paramattha，意为“最高善”或“最高目标”。在教授法时，人们通常会非常强调修行以达到最高目标。",
+    "new": "大多数人都知道，佛法的最高目标是涅槃，为此有一个称号 paramattha，意为“最高善”或“最高目标”。在教授法时，人们通常会非常强调修行以达到最高目标。",
+    "th_pali": "泰文 จุดหมายสูงสุดของพระพุทธศาสนา／นิพพาน，教法最高目标。",
+    "en": "EN：the highest goal of Buddhism is Nibbāna。与 B12／B13 已定「佛法的最高目标」统一。",
+    "norms": "R13-1。",
+    "cn_reader": "读者已在前面章节见过同一表述。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-017",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 268,
+    "lines": [
+      268
+    ],
+    "cat": "体例",
+    "reason": "「佛教并不忽视」是教法立场，改「佛法并不忽视」。",
+    "old": "然而，佛教并不忽视人们可能依各自修行的深浅而获得的次要利益或目标，这些利益常常被清楚地定义，如上述经文所示。",
+    "new": "然而，佛法并不忽视人们可能依各自修行的深浅而获得的次要利益或目标，这些利益常常被清楚地定义，如上述经文所示。",
+    "th_pali": "泰文说教法并不忽视次要利益。",
+    "en": "EN：Buddhism does not overlook…。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "立场用「佛法」清楚。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-018",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 279,
+    "lines": [
+      279
+    ],
+    "cat": "体例",
+    "reason": "「社区福祉」不是住宅社区，改「社群福祉」。",
+    "old": "1.  现法利益（diṭṭhadhammikattha）：此生利益；可见的利益。这指的是基本或即时的目标，明显的、日常的益处。它涉及外在的或普通的世俗目的和愿望，如物质财富、声望、快乐、赞誉、社会地位、友谊和快乐的婚姻生活。它也包括正当地追求这些事物，正确地对待它们，以一种给自己和他人带来快乐的方式使用这些事物，社会和谐，以及履行个人社会责任从而带来社区福祉。",
+    "new": "1.  现法利益（diṭṭhadhammikattha）：此生利益；可见的利益。这指的是基本或即时的目标，明显的、日常的益处。它涉及外在的或普通的世俗目的和愿望，如物质财富、声望、快乐、赞誉、社会地位、友谊和快乐的婚姻生活。它也包括正当地追求这些事物，正确地对待它们，以一种给自己和他人带来快乐的方式使用这些事物，社会和谐，以及履行个人社会责任从而带来社群福祉。",
+    "th_pali": "泰文 L1194：แก่สังคม แก่ชุมชนอันเป็นส่วนรวม，是群体福祉。",
+    "en": "EN：bringing about community welfare。R12-10。",
+    "norms": "R12-10。",
+    "cn_reader": "「社群福祉」得体。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-019",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 290,
+    "lines": [
+      290
+    ],
+    "cat": "体例",
+    "reason": "「根据佛教」是教法判断，改「根据佛法」。",
+    "old": "然而，从上面引用的经文可以看出，根据佛教，所有人都应该达到第二阶段的利益或目标。获得现法、即时利益是好的，但这还不够——不应止步于此。应当继续前进，至少获得深远利益的某些部分。一个获得了前两个层次利益或达到了前两个目标的人，被称为一个有智慧地生活的人（paṇḍita），其生命并非毫无意义和空虚。",
+    "new": "然而，从上面引用的经文可以看出，根据佛法，所有人都应该达到第二阶段的利益或目标。获得现法、即时利益是好的，但这还不够——不应止步于此。应当继续前进，至少获得深远利益的某些部分。一个获得了前两个层次利益或达到了前两个目标的人，被称为一个有智慧地生活的人（paṇḍita），其生命并非毫无意义和空虚。",
+    "th_pali": "泰文是依教法，人人应进到第二层利益。",
+    "en": "EN：according to Buddhism。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "「根据佛法」是教法要求，不是教团规定。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-020",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 330,
+    "lines": [
+      330
+    ],
+    "cat": "体例",
+    "reason": "「发展社区和谐」改「社群和谐」。",
+    "old": "1.  布施（dāna）：舍离、慷慨。布施的原因多种多样：帮助贫穷、困顿或有需要的人；表达善意以建立信任、建立友谊和发展社区和谐；通过赞扬、鼓励和支持善人来尊崇德行。布施的物品也多种多样：个人财产、物质物品和维持生命的必需品；技术知识、建议、生活指导或法布施；参与善行的机会；以及宽恕的布施（abhaya-dāna）。",
+    "new": "1.  布施（dāna）：舍离、慷慨。布施的原因多种多样：帮助贫穷、困顿或有需要的人；表达善意以建立信任、建立友谊和发展社群和谐；通过赞扬、鼓励和支持善人来尊崇德行。布施的物品也多种多样：个人财产、物质物品和维持生命的必需品；技术知识、建议、生活指导或法布施；参与善行的机会；以及宽恕的布施（abhaya-dāna）。",
+    "th_pali": "泰文是群体和合，不是住宅小区。",
+    "en": "EN：developing community harmony。R12-10。",
+    "norms": "R12-10。",
+    "cn_reader": "与前后「社群」一致。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-021",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 349,
+    "lines": [
+      349
+    ],
+    "cat": "体例",
+    "reason": "「全部的佛教修行」是三学所覆盖的教法修行全体，改「全部的佛法修行」。同句「后世的佛教导师」属历史人物，保留「佛教」。",
+    "old": "后世的佛教导师倾向于将这种关于福业的教导，视为适合在家居士。三学系统是标准系统，涵盖了全部的佛教修行。比丘僧团，象征着一个运用完整修行模式的社群，应该在实行三学系统中充当领导者。",
+    "new": "后世的佛教导师倾向于将这种关于福业的教导，视为适合在家居士。三学系统是标准系统，涵盖了全部的佛法修行。比丘僧团，象征着一个运用完整修行模式的社群，应该在实行三学系统中充当领导者。",
+    "th_pali": "泰文是三学覆盖修行全体；导师是后世师资。法义未混。",
+    "en": "EN：the complete system of Buddhist practice。R13-1 只改修行全体。",
+    "norms": "R13-1 个案：历史导师保留「佛教」。同句「充当领导者」是通顺书面语，未改。",
+    "cn_reader": "层次清楚：导师是佛教史上的人，修行体系是佛法。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-022",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 376,
+    "lines": [
+      376
+    ],
+    "cat": "体例",
+    "reason": "「有利于社区所有成员」改「社群所有成员」；同句原有「自己的社群」已统一。",
+    "old": "3.  双方利益或共同利益（ubhayattha）：前面提到的三种目标（attha），由自己和他人共同实现，或者由自己和自己的社群共同实现，例如通过共享财物或集体活动而获得的利益。特别地，这种利益指的是一个社会环境和生活方式，有利于社区所有成员修行以实现个人利益并为他人利益而行动。实现这一利益的支柱是戒律（vinaya）和团体和合（sāmaggī）。与此主题相关的教导包括六和敬法（sārāṇīya-dhamma）、七不退法（aparihāniya-dhamma），以及关于支持社会必要行为的普遍教导。",
+    "new": "3.  双方利益或共同利益（ubhayattha）：前面提到的三种目标（attha），由自己和他人共同实现，或者由自己和自己的社群共同实现，例如通过共享财物或集体活动而获得的利益。特别地，这种利益指的是一个社会环境和生活方式，有利于社群所有成员修行以实现个人利益并为他人利益而行动。实现这一利益的支柱是戒律（vinaya）和团体和合（sāmaggī）。与此主题相关的教导包括六和敬法（sārāṇīya-dhamma）、七不退法（aparihāniya-dhamma），以及关于支持社会必要行为的普遍教导。",
+    "th_pali": "泰文 L1194 社区／社会是ส่วนรวม 的群体。",
+    "en": "EN：conducive to all members of the community practising…。R12-10。",
+    "norms": "R12-10。",
+    "cn_reader": "用语统一，不跳回「社区」。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-023",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 400,
+    "lines": [
+      400
+    ],
+    "cat": "体例",
+    "reason": "「佛教行为（cariya）」与前文一致，改为「依佛法而行（cariya）」。",
+    "old": "这部分关于生命各种利益的论述，自然地与前一部分关于修习梵行的内容相联系。因此，我们可以这样概括梵行（brahmacariya）或佛教行为（cariya）的意义：一个基于对自然真理的理解的修行系统，它有助于实现人生有价值的愿望，并培养一种生活方式和社会环境以支持证悟。",
+    "new": "这部分关于生命各种利益的论述，自然地与前一部分关于修习梵行的内容相联系。因此，我们可以这样概括梵行（brahmacariya）或依佛法而行（cariya）的意义：一个基于对自然真理的理解的修行系统，它有助于实现人生有价值的愿望，并培养一种生活方式和社会环境以支持证悟。",
+    "th_pali": "泰文以พรหมจรรย์／จริยา 说依教法而行。",
+    "en": "EN：or Buddhist conduct (cariya)。R13-1。",
+    "norms": "R13-1，与 L204 一致。",
+    "cn_reader": "避免再出现「佛教行为」这一夹生词。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-024",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 499,
+    "lines": [
+      499
+    ],
+    "cat": "体例",
+    "reason": "「在其社区和社会背景下」改「社群」。",
+    "old": "三学的核心不限于个人，也关系到或呼吁人们在其社区和社会背景下的责任：建立社会系统、构建机构、安排活动，以及运用各种方法，以便这些学的精髓融入社会，或者让人们以三学为基础。（在此，道德规范作为这些社会系统的基础，从而与增上戒学相联系。）",
+    "new": "三学的核心不限于个人，也关系到或呼吁人们在其社群和社会背景下的责任：建立社会系统、构建机构、安排活动，以及运用各种方法，以便这些学的精髓融入社会，或者让人们以三学为基础。（在此，道德规范作为这些社会系统的基础，从而与增上戒学相联系。）",
+    "th_pali": "不是住宅社区；是人的社会／群体背景。",
+    "en": "EN：in their community and social context。R12-10。",
+    "norms": "R12-10。同句「关系到或呼吁」可读，未另改。",
+    "cn_reader": "「社群和社会背景」顺。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-025",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 501,
+    "lines": [
+      501
+    ],
+    "cat": "体例",
+    "reason": "「建立社区」「促进社区福祉」两处均非住宅社区，改「社群」。",
+    "old": "广义来说，当 sīla 一词包含道德规范或戒律时，sīla 的意义包括创造一个环境，无论是物质的还是社会的，它有助于防止恶行、不善行，并促进善行。这在建立社会系统和公益事业方面尤为真实，通过建立社区、组织或机构，并通过制定道德规范和规定规章制度，来规范人们的行为并促进社区福祉。这种道德规范的专有名词是 vinaya。",
+    "new": "广义来说，当 sīla 一词包含道德规范或戒律时，sīla 的意义包括创造一个环境，无论是物质的还是社会的，它有助于防止恶行、不善行，并促进善行。这在建立社会系统和公益事业方面尤为真实，通过建立社群、组织或机构，并通过制定道德规范和规定规章制度，来规范人们的行为并促进社群福祉。这种道德规范的专有名词是 vinaya。",
+    "th_pali": "泰文是建立群体、组织、机构以促进群体福祉。",
+    "en": "EN：by establishing communities, organizations or institutions… promote community welfare。R12-10。",
+    "norms": "R12-10，一处两词一并改。",
+    "cn_reader": "读来是建立社群与促进社群福祉。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-026",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 505,
+    "lines": [
+      505
+    ],
+    "cat": "体例",
+    "reason": "「特定社区或社会的目标」改「特定社群」。",
+    "old": "道德规范应根据特定社区或社会的目标来制定。例如，佛陀为比丘和比丘尼僧团制定的僧团戒律（Vinaya）既包含处理比丘和比丘尼个人行为的戒条，也包含处理僧团事务的戒条：行政管理、调查和审议法律问题、施加惩罚、任命僧团官员、僧团会议程序、接待来访者和作为客人的适当礼仪，以及僧团财物的使用。[\\[24\\]](#fn-fn24){:id=\"fr-fn24\"}",
+    "new": "道德规范应根据特定社群或社会的目标来制定。例如，佛陀为比丘和比丘尼僧团制定的僧团戒律（Vinaya）既包含处理比丘和比丘尼个人行为的戒条，也包含处理僧团事务的戒条：行政管理、调查和审议法律问题、施加惩罚、任命僧团官员、僧团会议程序、接待来访者和作为客人的适当礼仪，以及僧团财物的使用。[\\[24\\]](#fn-fn24){:id=\"fr-fn24\"}",
+    "th_pali": "泰文是某一群体或社会的目标；与后面「僧团」对举，不是小区。",
+    "en": "EN：objectives of a particular community or society。R12-10。",
+    "norms": "R12-10。",
+    "cn_reader": "「特定社群或社会」清楚。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-027",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 569,
+    "lines": [
+      569
+    ],
+    "cat": "二次翻译腔",
+    "reason": "「所扮演的角色较小」是 plays a minor role 的直译。",
+    "old": "换句话说，因为比丘和比丘尼与物质财富的关系不多，布施（dāna；“给予”）所扮演的角色较小。因此，在三学中，布施被附加或隐藏在戒行要素中。（关于僧团中物质财富的分配，请参阅律藏。）",
+    "new": "换句话说，因为比丘和比丘尼与物质财富的关系不多，布施（dāna；“给予”）所起的作用较小。因此，在三学中，布施被附加或隐藏在戒行要素中。（关于僧团中物质财富的分配，请参阅律藏。）",
+    "th_pali": "泰文是布施的作用较小（因出家人少与财物打交道），不是演戏式「扮演」。",
+    "en": "EN：generosity (dāna) plays a minor role。法义不变。",
+    "norms": "「扮演……角色」个案处理，此处改为「所起的作用较小」。",
+    "cn_reader": "「所起的作用较小」是中文常说的。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-028",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 725,
+    "lines": [
+      725
+    ],
+    "cat": "体例",
+    "reason": "「所有佛教的修习系统」指教法修习系统，改「所有佛法的修习系统」。",
+    "old": "重要的是要强调正见或智慧道支的重要性：所有佛教的修习系统，无论是与八正道相应还是与三学相应，都始于智慧并以智慧作结。",
+    "new": "重要的是要强调正见或智慧道支的重要性：所有佛法的修习系统，无论是与八正道相应还是与三学相应，都始于智慧并以智慧作结。",
+    "th_pali": "泰文是教法中的修习系统，无论八正道还是三学。",
+    "en": "EN：all Buddhist systems of practice。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "与「始于智慧并以智慧作结」连读顺畅。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-029",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 740,
+    "lines": [
+      740
+    ],
+    "cat": "二次翻译腔",
+    "reason": "「扮演着特殊角色」是 play a special role 的直译。",
+    "old": "请注意，正见（sammā-diṭṭhi）、正精进（sammā-vāyāma）和正念（sammā-sati）这三个道支扮演着特殊角色，因为它们始终与其他道支结合在一起。",
+    "new": "请注意，正见（sammā-diṭṭhi）、正精进（sammā-vāyāma）和正念（sammā-sati）这三个道支起着特殊作用，因为它们始终与其他道支结合在一起。",
+    "th_pali": "泰文 L1391 一类：มีบทบาทสำคัญ／บทบาทพิเศษ，是作用特殊，不是「扮演角色」。",
+    "en": "EN：play a special role because they are constantly present in combination with the other Path factors。",
+    "norms": "个案改「起着特殊作用」。不补译。",
+    "cn_reader": "「起着特殊作用」自然。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-030",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 758,
+    "lines": [
+      758
+    ],
+    "cat": "二次翻译腔",
+    "reason": "「关键作用者」是 key agent 的直译，不像中文。",
+    "old": "然而，在道的培育过程中，正见不仅是其他道支的先决条件或支持；正见本身也受到其他要素的支持。在道上进展得越远，正见就越得到滋养、加强和净化。最终，正见成为引领达到道的目标的关键作用者，因此可以说正见是道的始与终。",
+    "new": "然而，在道的培育过程中，正见不仅是其他道支的先决条件或支持；正见本身也受到其他要素的支持。在道上进展得越远，正见就越得到滋养、加强和净化。最终，正见成为引领到达道之目标的关键，因此可以说正见是道的始与终。",
+    "th_pali": "泰文 L2135：กลายเป็นตัวการสำคัญที่นำเข้าถึงจุดหมายปลายทางของมรรคา。是引向道之目标的关键，不必造「作用者」。",
+    "en": "EN：right view becomes the key agent leading to the goal of the Path。去掉 agent 人称化。",
+    "norms": "二次翻译腔应改顺。兼理顺「达到道的目标」为「到达道之目标」。",
+    "cn_reader": "「成为引领到达道之目标的关键」干净。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-031",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 768,
+    "lines": [
+      768
+    ],
+    "cat": "体例",
+    "reason": "「在佛教中这被称为信心」是教法术语，改「在佛法中」。",
+    "old": "对于普通人而言，他们的学习依赖于他人的建议和教导，修行将始于某种形式的信仰，在佛教中这被称为“信心”（saddhā）。",
+    "new": "对于普通人而言，他们的学习依赖于他人的建议和教导，修行将始于某种形式的信仰，在佛法中这被称为“信心”（saddhā）。",
+    "th_pali": "泰文在教法里称这种信仰为ศรัทธา。",
+    "en": "EN：which in Buddhism is referred to as ‘faith’ (saddhā)。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "「在佛法中这被称为“信心”」清楚。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-032",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 802,
+    "lines": [
+      802
+    ],
+    "cat": "体例",
+    "reason": "「佛教非常重视正见」是教法立场，改「佛法非常重视正见」；同句「包括佛教徒自己」保留「佛教徒」。",
+    "old": "佛教非常重视正见，因为人们，包括佛教徒自己，通常没有对这一道支给予足够的关注。即使他们认识到其重要性，人们也往往只是口头说说，而不去付诸实践。因此，有必要提醒人们首先认识到正见的重要性，更重要的是，要找到生起正见的方法。",
+    "new": "佛法非常重视正见，因为人们，包括佛教徒自己，通常没有对这一道支给予足够的关注。即使他们认识到其重要性，人们也往往只是口头说说，而不去付诸实践。因此，有必要提醒人们首先认识到正见的重要性，更重要的是，要找到生起正见的方法。",
+    "th_pali": "泰文是教法重视正见，而佛教徒往往不够关注。",
+    "en": "EN：Buddhism gives great emphasis to right view, because people, including Buddhists themselves…。R13-1 只改教法主语。",
+    "norms": "R13-1 个案：人用「佛教徒」，教法用「佛法」。",
+    "cn_reader": "对照清楚，不混为一谈。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-033",
+    "file": "introduction-to-the-middle-way.md",
+    "line": 931,
+    "lines": [
+      931
+    ],
+    "cat": "体例",
+    "reason": "脚注「根据佛教原则」指依教法原则为社会立法，改「根据佛法原则」。",
+    "old": "\\[25\\] 参见 [DN 26 / D iii 61](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target=\"_blank\" rel=\"noopener\"} 中关于转轮王律的教导，以及根据《究罗檀头经》（Kūṭadanta Sutta, [DN 5 / D i 135](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target=\"_blank\" rel=\"noopener\"}）的“王摄事”（rājasaṅgaha-vatthu）；另参见 SA. I. 144, ItA. I. 93。根据佛教原则为社会制定道德规范的突出例子是阿育王（约佛历 218-260 年或 270-312 年，即公元前 325-283 年或 273-231 年）所规定的统治制度。[&nbsp;↩&nbsp;](#fr-fn25)",
+    "new": "\\[25\\] 参见 [DN 26 / D iii 61](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target=\"_blank\" rel=\"noopener\"} 中关于转轮王律的教导，以及根据《究罗檀头经》（Kūṭadanta Sutta, [DN 5 / D i 135](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target=\"_blank\" rel=\"noopener\"}）的“王摄事”（rājasaṅgaha-vatthu）；另参见 SA. I. 144, ItA. I. 93。根据佛法原则为社会制定道德规范的突出例子是阿育王（约佛历 218-260 年或 270-312 年，即公元前 325-283 年或 273-231 年）所规定的统治制度。[&nbsp;↩&nbsp;](#fr-fn25)",
+    "th_pali": "泰文／义理是依教法原则制定社会道德规范；阿育王是例子。脚注在本章全文范围内，一并校对。",
+    "en": "EN：laying down a moral code for society based on Buddhist principles… Emperor Asoka。R13-1。",
+    "norms": "R13-1；T40-12：本章脚注随正文体例。不改正文未改的历史年代与经号。",
+    "cn_reader": "「根据佛法原则」与正文一致。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-034",
+    "file": "virtuous-friendship.md",
+    "line": 422,
+    "lines": [
+      422
+    ],
+    "cat": "体例",
+    "reason": "「展示了佛教如何鼓励」是教法如何劝人互为朋友，改「佛法如何鼓励」。",
+    "old": "请注意，这前四种因素构成了被称为“四摄事”（saṅgaha-vatthu）的教导。这个教导提出了互相帮助和使人们和谐团结的原则。这些因素是人们之间表达善意的一种方式。这两个教导，关于六方经和四摄事，实际上是相同的，它们展示了佛教如何鼓励人们彼此结交或以朋友待人。",
+    "new": "请注意，这前四种因素构成了被称为“四摄事”（saṅgaha-vatthu）的教导。这个教导提出了互相帮助和使人们和谐团结的原则。这些因素是人们之间表达善意的一种方式。这两个教导，关于六方经和四摄事，实际上是相同的，它们展示了佛法如何鼓励人们彼此结交或以朋友待人。",
+    "th_pali": "泰文 L605–606：พระพุทธศาสนาสอนให้คนทั้งหลายเป็นมิตรต่อกัน。是教法劝人。",
+    "en": "EN：they illustrate how Buddhism encourages people to associate with one another or to treat one another as friends。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "「佛法如何鼓励」读来是教法，不是宗教宣传。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-035",
+    "file": "virtuous-friendship.md",
+    "line": 576,
+    "lines": [
+      576
+    ],
+    "cat": "二次翻译腔",
+    "reason": "「善友充当信心的催化剂」是 act as a catalyst 的直译，「充当」是翻译腔。",
+    "old": "修行的一个基本原则是善友充当信心的催化剂：与贤明正直之人交往是信心生起的条件。",
+    "new": "修行的一个基本原则是，善友是信心的催化剂：与贤明正直之人交往是信心生起的条件。",
+    "th_pali": "泰文 L861–862：กัลยาณมิตรเป็นปัจจัยให้เกิดศรัทธา หรือ…การคบหาบัณฑิต…เป็นปัจจัยแห่งศรัทธา。泰文是「为信心生起的条件」；后半句中文已有「是信心生起的条件」，前半只去掉「充当」，保留已有的「催化剂」比喻，不改写成重译。",
+    "en": "EN：a virtuous friend to act as a catalyst for faith。法义不变。",
+    "norms": "二次翻译腔应改顺。不把「催化剂」改成新术语。",
+    "cn_reader": "「善友是信心的催化剂」读来自然。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-036",
+    "file": "virtuous-friendship.md",
+    "line": 584,
+    "lines": [
+      584
+    ],
+    "cat": "体例",
+    "reason": "「由社区传承的教法」不是住宅社区，改「社群」。",
+    "old": "    这是世间正见（lokiya-sammādiṭṭhi），它源于对因果的理解，并由社区传承的教法所灌输。它产生正直、贤善的行为，并导向一个和平、秩序良好的社会。",
+    "new": "    这是世间正见（lokiya-sammādiṭṭhi），它源于对因果的理解，并由社群传承的教法所灌输。它产生正直、贤善的行为，并导向一个和平、秩序良好的社会。",
+    "th_pali": "泰文 L886：อาศัยการอบรมสั่งสอนปลูกฝังสืบๆ กันมาในสังคม。是社会中世代传授；EN 作 community，按 R12-10 用「社群」而非「社区」。",
+    "en": "EN：instilled by teachings passed down in one’s community。R12-10。",
+    "norms": "R12-10。未把「社会」改掉。",
+    "cn_reader": "「由社群传承的教法所灌输」得体。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-037",
+    "file": "virtuous-friendship.md",
+    "line": 597,
+    "lines": [
+      597
+    ],
+    "cat": "体例",
+    "reason": "「导向佛教最高目标的」按已定表述改为「佛法最高目标」。",
+    "old": "由此可见，导向佛教最高目标的、至关重要的正见，是第二种，即随顺真理之智。",
+    "new": "由此可见，导向佛法最高目标的、至关重要的正见，是第二种，即随顺真理之智。",
+    "th_pali": "泰文 L908：จุดหมายสูงสุดของพระพุทธศาสนา，教法最高目标。",
+    "en": "EN：leading to the highest goal of Buddhism。与 B12／B13 统一。",
+    "norms": "R13-1。",
+    "cn_reader": "「导向佛法最高目标的、至关重要的正见」与前章一致。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-038",
+    "file": "virtuous-friendship.md",
+    "line": 609,
+    "lines": [
+      609
+    ],
+    "cat": "体例",
+    "reason": "「无法达到佛教的最高目标」同上，改「佛法的最高目标」。",
+    "old": "如果只达到这个阶段，修行就不完整，无法达到佛教的最高目标。只停留在信心层面时，仍要依赖施教者——自己的“善友”——行为也仍只是追随榜样或模仿。他尚未获得深入的理解和清晰的洞见；他仍然没有达到完全的解脱。",
+    "new": "如果只达到这个阶段，修行就不完整，无法达到佛法的最高目标。只停留在信心层面时，仍要依赖施教者——自己的“善友”——行为也仍只是追随榜样或模仿。他尚未获得深入的理解和清晰的洞见；他仍然没有达到完全的解脱。",
+    "th_pali": "泰文 L960：ไม่ถึงจุดหมายสูงสุดของพระพุทธศาสนา。教法最高目标。",
+    "en": "EN：one will not reach the highest goal of Buddhism。R13-1。",
+    "norms": "R13-1。同句破折号一对保留（T40-2）。",
+    "cn_reader": "用语统一。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-039",
+    "file": "virtuous-friendship.md",
+    "line": 611,
+    "lines": [
+      611
+    ],
+    "cat": "体例",
+    "reason": "「以及佛教的最高目标」同上，改「佛法的最高目标」。",
+    "old": "解决方法是寻找一座桥梁，以达到内在的个人因素——如理作意（yoniso-manasikāra）。应当唤起、生起如理作意来取代信心，因为如理作意导向出世间正见、如实了知以及佛教的最高目标。",
+    "new": "解决方法是寻找一座桥梁，以达到内在的个人因素——如理作意（yoniso-manasikāra）。应当唤起、生起如理作意来取代信心，因为如理作意导向出世间正见、如实了知以及佛法的最高目标。",
+    "th_pali": "泰文 L965：บรรลุจุดหมายสูงสุดของพุทธศาสนา，教法最高目标。",
+    "en": "EN：leading to… the highest goal of Buddhism。R13-1。",
+    "norms": "R13-1。",
+    "cn_reader": "三处「最高目标」不再忽而「佛教」忽而「佛法」。",
+    "th_status": "对上泰文句"
+  },
+  {
+    "id": "B14-040",
+    "file": "virtuous-friendship.md",
+    "line": 742,
+    "lines": [
+      742
+    ],
+    "cat": "体例",
+    "reason": "脚注「佛教教导众多」指教法中关于正人与非正人的教导，改「佛法教导」。",
+    "old": "\\[15\\] [DN 33 / D iii 252](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target=\"_blank\" rel=\"noopener\"}；[DN 34 / D iii 283](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target=\"_blank\" rel=\"noopener\"}；[AN 7.68 / A iv 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-065-074-maha/#4-an-768-善知法经-dhammaññūsutta){: target=\"_blank\" rel=\"noopener\"}；另一组包含八个因素的正人品德出现在：[MN 110 / M iii 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-110-culapunnama/){: target=\"_blank\" rel=\"noopener\"}。“正法行”（dhamma-cariyā）或十善业道（kusala-kammapatha）有时被称为正人法（sappurisa-dhamma）（[AN 10.192 / A v 279](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-189-198-ariyamagga/#4-an-10192-善士法经-sappurisadhammasutta){: target=\"_blank\" rel=\"noopener\"}）；偶尔，十无学法（asekha-dhamma）或十正性（sammatta）被称为正人法（[AN 10.148 / A v 245](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-145-154-ariyamagga/#4-an-10148-善士法经-sappurisadhammasutta){: target=\"_blank\" rel=\"noopener\"}）；有时，正人（sappurisa）被定义为具足八正道之人（[SN 45.25 / S v 19-20](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-21-30-micchatta/#5-sn-4525-第一不善士经-paṭhamaasappurisasutta){: target=\"_blank\" rel=\"noopener\"}）。关于正人与非正人（asappurisa）的佛教教导众多；此处仅选取部分，以阐明这些教导的精髓。[&nbsp;↩&nbsp;](#fr-fn15)",
+    "new": "\\[15\\] [DN 33 / D iii 252](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target=\"_blank\" rel=\"noopener\"}；[DN 34 / D iii 283](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target=\"_blank\" rel=\"noopener\"}；[AN 7.68 / A iv 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-065-074-maha/#4-an-768-善知法经-dhammaññūsutta){: target=\"_blank\" rel=\"noopener\"}；另一组包含八个因素的正人品德出现在：[MN 110 / M iii 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-110-culapunnama/){: target=\"_blank\" rel=\"noopener\"}。“正法行”（dhamma-cariyā）或十善业道（kusala-kammapatha）有时被称为正人法（sappurisa-dhamma）（[AN 10.192 / A v 279](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-189-198-ariyamagga/#4-an-10192-善士法经-sappurisadhammasutta){: target=\"_blank\" rel=\"noopener\"}）；偶尔，十无学法（asekha-dhamma）或十正性（sammatta）被称为正人法（[AN 10.148 / A v 245](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-145-154-ariyamagga/#4-an-10148-善士法经-sappurisadhammasutta){: target=\"_blank\" rel=\"noopener\"}）；有时，正人（sappurisa）被定义为具足八正道之人（[SN 45.25 / S v 19-20](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-21-30-micchatta/#5-sn-4525-第一不善士经-paṭhamaasappurisasutta){: target=\"_blank\" rel=\"noopener\"}）。关于正人与非正人（asappurisa）的佛法教导众多；此处仅选取部分，以阐明这些教导的精髓。[&nbsp;↩&nbsp;](#fr-fn15)",
+    "th_pali": "泰文／义理是教法中此类教导很多。脚注在本章全文范围内。",
+    "en": "EN：The Buddhist teachings on a righteous person and an unrighteous person (asappurisa) are numerous。R13-1。",
+    "norms": "R13-1；T40-12。不改经号与列举结构。",
+    "cn_reader": "「佛法教导众多」清楚。",
+    "th_status": "对上泰文句"
+  }
+]

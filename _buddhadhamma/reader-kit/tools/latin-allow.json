@@ -537,5 +537,328 @@
     "round": "m-review-reader-B09-t25u",
     "approved_by": "用户 t21u 决定 P-004 建议 A，t25u B09 指示写入",
     "why": "脚注〔105〕英语解释语 volitional formations of striving 改为已决中文表述「勤行」（精勤的造作）。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 1034,
+    "before": [
+      "samāpatti"
+    ],
+    "after": [
+      "samāpatti",
+      "samāpatti"
+    ],
+    "round": "m-review-reader-S4-t43u",
+    "approved_by": "用户 t43u（S4：P-017 建议 A；T40-1 首次短介绍）",
+    "why": "T40-1：本章通称「等至」首次出现处加短介绍（samāpatti，禅定所证的境地）。该行原已有一个 samāpatti（八定），短介绍再出一次。"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 17,
+    "before": [],
+    "after": [
+      "samāpatti"
+    ],
+    "round": "m-review-reader-S4-t43u",
+    "approved_by": "用户 t43u（S4：P-017 建议 A；T40-1 首次短介绍）",
+    "why": "T40-1：本章通称「等至」首次出现处加短介绍，并落实 P-017 将「禅定成就」改为「等至（samāpatti，…）」。"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 1014,
+    "before": [
+      "khandha",
+      "samādhi",
+      "samāpatti",
+      "saññāvedayita-nirodha"
+    ],
+    "after": [
+      "khandha",
+      "samādhi",
+      "samādhi",
+      "samāpatti",
+      "samāpatti",
+      "saññāvedayita-nirodha"
+    ],
+    "round": "m-review-reader-S4-t43u",
+    "approved_by": "用户 t43u（S4：P-017 建议 A；T40-1 首次短介绍）",
+    "why": "P-017 建议 A：附录三按推荐加正文括注式译者注，说明中文「想受灭尽定」的「定」对应 samāpatti，不表示属于定（samādhi）。不是新脚注。该行因此增补 samāpatti／samādhi。"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 685,
+    "before": [],
+    "after": [
+      "samāpatti"
+    ],
+    "round": "m-review-reader-S4-t43u",
+    "approved_by": "用户 t43u／S4 N1（检查点 2：短介绍放在本章通称「等至」首次出现处）",
+    "why": "T40-1：短介绍从固定名称「八定」（L645）移到本章通称「等至」首次出现处；新增一个 samāpatti。"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2733,
+    "before": [
+      "II",
+      "SA",
+      "bhūta",
+      "bhūta",
+      "dhātu",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "II",
+      "SA",
+      "bhūta",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-13 改订（撤回 S6-13 所加 āyatana，并删 dhātu，使“处、界、缘起中的因素”三项同不注）与补充遍 S6-36（T40-12：两处“已生（bhūta）”对齐正文“已生成的”，第二处删去重复的 bhūta）；详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 291,
+    "before": [
+      "Paṭisambhidāmagga",
+      "abyāpāda",
+      "anussati",
+      "asubha",
+      "avikkhepa",
+      "dhamma-vavatthāna",
+      "dukkha",
+      "nekkhamma",
+      "pāmojja",
+      "viññāṇañcāyatana",
+      "ñāṇa",
+      "ākāsānañcāyatana",
+      "āloka-saññā"
+    ],
+    "after": [
+      "Paṭisambhidāmagga",
+      "abyāpāda",
+      "anussati",
+      "asubha",
+      "avikkhepa",
+      "dhamma-vavatthāna",
+      "nekkhamma",
+      "nevasaññānāsaññāyatana",
+      "pāmojja",
+      "viññāṇañcāyatana",
+      "ñāṇa",
+      "ākiñcaññāyatana",
+      "ākāsānañcāyatana",
+      "āloka-saññā"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-01、S6-02 与补充遍 S6-34（T40-11：四无色定组内对称，补“非想非非想处定（nevasaññānāsaññāyatana）”）；详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 931,
+    "before": [
+      "vicāra",
+      "vitakka"
+    ],
+    "after": [],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-03（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 2218,
+    "before": [
+      "nbsp",
+      "nbsp",
+      "upekkhā"
+    ],
+    "after": [
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-04（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 422,
+    "before": [
+      "cetasika",
+      "khandha",
+      "saññā",
+      "vedanā"
+    ],
+    "after": [
+      "cetasika",
+      "khandha"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-05（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 1166,
+    "before": [
+      "adhicitta-sukha",
+      "lokuttara-sukha"
+    ],
+    "after": [
+      "adhicitta-sukha",
+      "kāma-sukha",
+      "lokuttara-sukha"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-09（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 1288,
+    "before": [
+      "dukkha-vedanā"
+    ],
+    "after": [],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-06（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 2406,
+    "before": [
+      "divya-sukha",
+      "magga-sukha",
+      "manussa-sukha",
+      "phala-sukha",
+      "vipassanā-sukha"
+    ],
+    "after": [
+      "divya-sukha",
+      "jhāna-sukha",
+      "magga-sukha",
+      "manussa-sukha",
+      "nibbāna-sukha",
+      "phala-sukha",
+      "vipassanā-sukha"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-07（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 2414,
+    "before": [
+      "lokuttara-sukha",
+      "magga-sukha",
+      "phala-sukha",
+      "phalasamāpatti-sukha",
+      "vimutti-sukha"
+    ],
+    "after": [
+      "lokuttara-sukha",
+      "magga-sukha",
+      "nibbāna-sukha",
+      "phala-sukha",
+      "phalasamāpatti-sukha",
+      "vimutti-sukha"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-08（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 2036,
+    "before": [
+      "citta",
+      "nbsp",
+      "nbsp",
+      "rūpa-dhamma",
+      "utu",
+      "āhāra"
+    ],
+    "after": [
+      "citta",
+      "kamma",
+      "nbsp",
+      "nbsp",
+      "rūpa-dhamma",
+      "utu",
+      "āhāra"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-12（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 1332,
+    "before": [
+      "brahmavihāra",
+      "karuṇā",
+      "muditā",
+      "nbsp",
+      "nbsp",
+      "upekkhā"
+    ],
+    "after": [
+      "brahmavihāra",
+      "karuṇā",
+      "mettā",
+      "muditā",
+      "nbsp",
+      "nbsp",
+      "upekkhā"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-10（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 1794,
+    "before": [
+      "bahussuta"
+    ],
+    "after": [],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "S6-11（T40-11） 的拉丁词增删，详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "path-factors-of-concentration.md",
+    "line": 1612,
+    "before": [
+      "bahussuta"
+    ],
+    "after": [],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "补充遍 S6-45（T40-11：五类善友名单中只有末项“多闻者”带巴利，删去 bahussuta 使组内对称）；详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 637,
+    "before": [
+      "kamma",
+      "kamma",
+      "vipāka",
+      "āhāra"
+    ],
+    "after": [
+      "kamma",
+      "vipāka",
+      "āhāra"
+    ],
+    "round": "m-review-reader-S6-t48u",
+    "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
+    "why": "补充遍 S6-57（T40-11：无明、渴爱、执取、业、食五项中删“业（kamma）”，只保留罕见单字词“食（āhāra）”的例外括注）；详见 rounds/m-review-reader-S6-t48u/applied.json。"
   }
 ]

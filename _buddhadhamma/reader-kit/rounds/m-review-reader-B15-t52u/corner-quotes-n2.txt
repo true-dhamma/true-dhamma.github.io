@@ -1,0 +1,18 @@
+files=43 fullwidth_；=7278 halfwidth_;=13 total=7291
+corner_quotes=0
+half-width ';' remaining in counted prose/attrs after exclusions: 12
+  a-noble-life.md:13: > ko hi nātho paro siyā;
+  dependent-origination.md:118: > Ayaṁ kho bhikkhave lokassa samudayo;
+  dependent-origination.md:124: > Evamayaṁ loko samudayati;
+  goal-of-life.md:13: > saggassa gamanena vā;
+  path-factors-of-concentration.md:1009: > Natthi jhānaṁ apaññassa; natthi paññā ajhāniyo; yamhi jhānañca paññañca sa ve nibbānasantike.[\[84\]](#fn-fn84){:id="fr-fn84"}
+  process-of-life.md:13: > Samaññā hesā lokasmiṁ, nāmagottaṁ pakappitaṁ;
+  process-of-life.md:16: > Dīgharattānusayitaṁ, diṭṭhigatamajānataṁ;
+  process-of-life.md:19: > Na jaccā brāhmaṇo hoti, na jaccā hoti abrāhmaṇo;
+  process-of-life.md:22: > Kassako kammunā hoti, sippiko hoti kammunā;
+  process-of-life.md:25: > Coropi kammunā hoti, yodhājīvopi kammunā;
+  process-of-life.md:28: > Evametaṁ yathābhūtaṁ, kammaṁ passanti paṇḍitā;
+  process-of-life.md:31: > Kammunā vattati loko, kammunā vattati pajā;
+baseline total=7291 current total=7291 delta=0
+  baseline fullwidth=7278 halfwidth=13
+NOTE: semicolon count unchanged

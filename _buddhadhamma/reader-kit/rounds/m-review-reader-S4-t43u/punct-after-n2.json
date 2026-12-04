@@ -1,0 +1,81 @@
+{
+  "n_files": 43,
+  "fullwidth": 7286,
+  "halfwidth": 13,
+  "total": 7299,
+  "corner_quotes": [],
+  "halfwidth_hits": [
+    {
+      "file": "a-noble-life.md",
+      "line": 13,
+      "kind": "halfwidth",
+      "text": "> ko hi nātho paro siyā;"
+    },
+    {
+      "file": "dependent-origination.md",
+      "line": 118,
+      "kind": "halfwidth",
+      "text": "> Ayaṁ kho bhikkhave lokassa samudayo;"
+    },
+    {
+      "file": "dependent-origination.md",
+      "line": 124,
+      "kind": "halfwidth",
+      "text": "> Evamayaṁ loko samudayati;"
+    },
+    {
+      "file": "goal-of-life.md",
+      "line": 13,
+      "kind": "halfwidth",
+      "text": "> saggassa gamanena vā;"
+    },
+    {
+      "file": "path-factors-of-concentration.md",
+      "line": 1009,
+      "kind": "halfwidth",
+      "text": "> Natthi jhānaṁ apaññassa; natthi paññā ajhāniyo; yamhi jhānañca paññañca sa ve nibbānasantike.[\\[84\\]](#fn-fn84){:id=\"fr-fn84\"}"
+    },
+    {
+      "file": "process-of-life.md",
+      "line": 13,
+      "kind": "halfwidth",
+      "text": "> Samaññā hesā lokasmiṁ, nāmagottaṁ pakappitaṁ;"
+    },
+    {
+      "file": "process-of-life.md",
+      "line": 16,
+      "kind": "halfwidth",
+      "text": "> Dīgharattānusayitaṁ, diṭṭhigatamajānataṁ;"
+    },
+    {
+      "file": "process-of-life.md",
+      "line": 19,
+      "kind": "halfwidth",
+      "text": "> Na jaccā brāhmaṇo hoti, na jaccā hoti abrāhmaṇo;"
+    },
+    {
+      "file": "process-of-life.md",
+      "line": 22,
+      "kind": "halfwidth",
+      "text": "> Kassako kammunā hoti, sippiko hoti kammunā;"
+    },
+    {
+      "file": "process-of-life.md",
+      "line": 25,
+      "kind": "halfwidth",
+      "text": "> Coropi kammunā hoti, yodhājīvopi kammunā;"
+    },
+    {
+      "file": "process-of-life.md",
+      "line": 28,
+      "kind": "halfwidth",
+      "text": "> Evametaṁ yathābhūtaṁ, kammaṁ passanti paṇḍitā;"
+    },
+    {
+      "file": "process-of-life.md",
+      "line": 31,
+      "kind": "halfwidth",
+      "text": "> Kammunā vattati loko, kammunā vattati pajā;"
+    }
+  ]
+}
