@@ -1,0 +1,4 @@
+t130u：C18 已交付且无开放待决，按约定自动续做 C19。
+范围（同 PROJECT-PLAN B09 / PROJECT-PLAN-C.md，约 32.1k 汉字）：calm-and-insight.md（第八章）全篇。标题冻结。已决例外：P-004「勤行」已作为 R12-6 例外写入本章脚注〔105〕，保持该写法，不要改回。人名、地名用已统一的传统汉译。
+不要重做 C00–C18。只本地提交（git -c user.name=bd -c user.email=bd@local），绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip。
+按 reader 流程：应用遍 → N 校（N<5；即使某遍为 0 处，也要单独提交标明 N 校结束）→ 每遍全套检测。过程放在 rounds/m-review-reader-C19/。不要自己开 C20。

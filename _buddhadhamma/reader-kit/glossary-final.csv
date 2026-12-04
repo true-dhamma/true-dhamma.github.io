@@ -124,7 +124,7 @@ core,conventional truth,sammuti-sacca,世俗谛,世俗谛×15
 core,Laws of Nature/natural laws,niyāma,自然法则；五分法依第五章：时节法则、种子法则、心的法则、业的法则、法的法则。不可把五分法当成整套现代科学学科。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕,自然法则×171; 尼夜摩×8; 定律×10
 core,suchness,tathatā,如是性（tathatā，作名称时，如 DO“如是性、不虚妄性、不变异性”）／如是（形容“just so”时）；亦可翻译为“如性”〔R3-r2：按语境定夺〕,如是性×4
 core,life-continuum,bhavaṅga,有分（bhavaṅga）,有分×19; 有分心×7; 有分识×1; 潜意识×5
-core,mind-moment,cittakkhaṇa,心识刹那（阿毗达摩用语）。不用「心刹那」。例外：已冻结的目录／标题（calm-and-insight 附录四）保留原题，不在读者轮次改〔t19u／t20u〕,心识刹那×35；附录四标题「证得道果时的心刹那」因标题／目录冻结保留（1 处），本轮不改书稿
+core,mind-moment,cittakkhaṇa,心识刹那（阿毗达摩用语）。不用「心刹那」。附录四标题已于 t135u 解锁，与正文统一为「附录四：证得道果时的心识刹那」。,t135u：标题与正文均作心识刹那
 core,mind and matter/mentality-materiality,nāma-rūpa,名色,名色×95; 心物×3
 core,object/sense object,ārammaṇa,所缘,所缘×462; 对象×292; 目标×527; 六尘×4
 core,Discourse/Sutta,sutta,经；具体经名用《……经》,经×1454; 经文×310
@@ -214,7 +214,7 @@ pali-auto,,khandha,五蕴（自动·最高频，修订时复核）,五蕴×6; �
 pali-auto,,ñāṇa-dassana,智见（自动·最高频，修订时复核）,智见×7; 知见×4; 见×1; 知见过程×1
 pali-auto,,dhamma-chanda,善法语境可作爱乐真理、爱乐善法或法欲，依所指决定；六所缘列举中的dhamma是法所缘，不自动善化为爱真理〔m-review-concepts-01〕,热爱×3; 爱×2; 渴望×1; 佛法欲×1; 爱乐真理×1; 爱真理×1
 pali-auto,,bhāvita-kāya,修习圆满（自动·最高频，修订时复核）,修习圆满×3; 修习成就×2; 身已成就×1; 身成就×1; 身体自制×1; 身已圆满成就×1
-pali-auto,,dhammavinaya,律（自动·最高频，修订时复核）,律×11; 佛法×1
+pali-auto,,dhammavinaya,法与律（Dhamma-vinaya 全称；法、律对举时分作法、律）〔m-review-reader-C00〕,律×11; 佛法×1
 pali-auto,,vipassanā-ñāṇa,观智，与毗婆舍那智同一名相，非将所有vipassanā或所有ñāṇa等同此复合词；P853基线已经正确，保持。〔m-review-concepts-01/05〕,观智×7; 智×3; 内观知×1; 层次×1
 pali-auto,,nāma,名（自动·最高频，修订时复核）,名×11; 心是愉快的×1
 pali-auto,,saḷāyatana,六处（自动·最高频，修订时复核）,六处×10; 六入×2
@@ -238,7 +238,7 @@ pali-auto,,sammā-sati,正念（自动·最高频，修订时复核）,正念×1
 pali-auto,,bodhipakkhiya-dhamma,三十七道品（自动·最高频，修订时复核）,三十七道品×8; 法×1; 品质×1
 pali-auto,,pariññā,遍知；四谛职责标签用应遍知。知遍知、审察遍知等智名及一般名词不机械加应。〔m-review-numbering-01，P1221〕；SN 35.80 abhiññā／pariññā 作“证知／遍知”（t34u P-014）,按职责语境而非字形统一；原频率候选由本条人工判断取代。
 pali-auto,,sukha-vedanā,乐受（自动·最高频，修订时复核）,乐受×9; 经历极大乐×1
-pali-auto,,dhamma-cariyā,正行（自动·最高频，修订时复核）,正行×5; 正法行×3; 法行×1; 以及正法行为×1
+pali-auto,,dhamma-cariyā,法行（十善业道的别名；全书已多作法行）〔m-review-reader-C00〕,正行×5; 正法行×3; 法行×1; 以及正法行为×1
 pali-auto,,uccheda-diṭṭhi,断见（个人所持的见；“断灭见”统一改断见）；学说义的 uccheda-vāda 作断灭论〔m-review-reader-12 用户决定〕,断见×6; 断灭论×1; 自我灭尽见×1; 伴随着断灭见×1; 持断灭见×1
 pali-auto,,kāma-guṇa,五欲境；指色、声、香、味、触五种欲乐所缘，不是欲本身。不用五欲功德、五欲之绳、五妙欲，也不另造五欲诱惑/五欲刺激。行文已出现“五欲”且确指所缘时可视为同指，新出及定义处用五欲境（kāma-guṇa）。〔m-review-reader-03〕,五欲境×; 五欲×
 pali-auto,,vivaṭṭa,与流转对举用轮回止息；首次必要时附传统名还灭。与缘起nirodha-vāra止息过程相关，但不强行合并两巴利术语；vivaṭṭanā、ceto-vivaṭṭa另据本义。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
@@ -266,7 +266,7 @@ pali-auto,,adhicitta,增上心（自动·最高频，修订时复核）,增上�
 pali-auto,,dvāra,根门（柔性统一，倾向「根门」；意门、业门等已有专名保持）〔t15u〕,门×8
 pali-auto,,nevasaññānāsaññāyatana,非想非非想处（自动·最高频，修订时复核）,非想非非想处×1; 无所有处×1
 pali-auto,,mahā moggallāna,尊者摩诃目犍连,摩诃目犍连×5
-pali-auto,,sārāṇīya-dhamma,德行（自动·最高频，修订时复核）,德行×4; 敬法×3; 合增上法×1
+pali-auto,,sārāṇīya-dhamma,六和敬法（与 introduction-to-the-middle-way、happiness 已用译名统一）〔m-review-reader-C00 t133u〕,德行×4; 敬法×3; 合增上法×1
 pali-auto,,rāga,贪欲（自动·最高频，修订时复核）,贪欲×6; 贪×2
 pali-auto,,byāpāda,作为五盖独立列项用嗔恚盖；词义解释、普通情绪/心所/子因素仍依语境，不将所有同词都限定为盖〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
 pali-auto,,khanti,忍（自动·最高频，修订时复核）,忍×5; 忍耐×2
@@ -315,7 +315,7 @@ pali-auto,,abhijjhā,贪欲（自动·最高频，修订时复核）,贪欲×5; 
 pali-auto,,saddhānusārī,随信行者；不直接称已获须陀洹果的入流者。各经对其余证德叙述须逐源核对，不能靠记忆删MN70所说部分漏尽。〔m-review-concepts-02/05〕,原频数为历史采样；本轮逐项判断见m-review-concepts-02候选台账，不以频数定译名
 pali-auto,,dhammānusārī,随法行者；不直接称已获须陀洹果的入流者。dhammānudhamma-paṭipatti另为法随法行，不属此二人名分类。〔m-review-concepts-02/05，SN25.1核实〕,原频数为历史采样；本轮逐项判断见m-review-concepts-02候选台账，不以频数定译名
 pali-auto,,macchariya,悭吝（自动·最高频，修订时复核）,悭吝×3; 自私×1; 占有欲缘吝啬×1; 悭×1
-pali-auto,,sappurisa,正人（善士亦可，依所在章节）〔B10 用户确认〕,善士×2; 正人×2; 善人×1; 贤人×1
+pali-auto,,sappurisa,善士。复合词作善士之法／善士法、亲近善士、善士之施、非善士等。不再按章节在「正人／善士／贤人／善人」之间灵活选用。仅当对应 Pali sappurisa（及 asappurisa 等复合词）时用此译；译其他词（如普通好人、paṇḍita、sataṃ、santo、kalyāṇamitta）者不得改。〔t135u〕,t135u 统一为善士
 pali-auto,,loka-dhamma,世间法（自动·最高频，修订时复核）,世间法×3; 人回报×1; 世俗事物×1
 pali-auto,,ottappa,愧（自动·最高频，修订时复核）,愧×5
 pali-auto,,devadatta,提婆达多（自动·最高频，修订时复核）,提婆达多×5; 提婆达多尊者×1
@@ -338,7 +338,7 @@ pali-auto,,nigaṇṭhā,尼乾陀派教徒（复数）；教团为尼乾陀派/
 pali-auto,,parama-sukha,至上安乐（自动·最高频，修订时复核）,至上安乐×3; 究竟安乐×2; 快乐×1
 pali-auto,,kattukamyatā-chanda,欲求行动（定义、解释处）；行欲（紧凑处）。可随善/不善心生起，不内在恒等善法欲；修道语境可由上下文限定善义〔B8-r2及m-review-concepts-01〕,行动欲×2; 欲×2; 欲求行动×1; 行欲×1
 pali-auto,,nandi,喜（自动·最高频，修订时复核）,喜×6
-pali-auto,,apāya-mukha,衰败之门（自动·最高频，修订时复核）,衰败之门×1; 放逸×1; 衰损之门×1; 毁灭之途×1; 败坏之道×1; 堕落之路×1
+pali-auto,,apāya-mukha,衰败之门（六种衰败之门；本章 L468 首现处释为导致毁灭、挥霍财富的放逸）〔m-review-reader-C00〕,衰败之门×1; 放逸×1; 衰损之门×1; 毁灭之途×1; 败坏之道×1; 堕落之路×1
 pali-auto,,atthacariyā,利行（自动·最高频，修订时复核）,利行×4; 利他行为×1; 支持×1
 pali-auto,,samānattatā,同事；四摄事第四项，意为平等相待。偈颂与列表统一用“同事”，不以“平等”单独作该项名称。〔m-review-notation-06；m-review-reader-03〕,同事×
 pali-auto,,kusala-kamma,善业（自动·最高频，修订时复核）,善业×6
@@ -413,8 +413,8 @@ pali-auto,,lokiya-sammādiṭṭhi,世间正见（自动·最高频，修订时�
 pali-auto,,anupādisesa-nibbānadhātu,无余依涅槃界（自动·最高频，修订时复核）,无余依涅槃界×5
 pali-auto,,parinibbāna,般涅槃（自动·最高频，修订时复核）,般涅槃×5
 pali-auto,,paṭibhāga-nimitta,似相（自动·最高频，修订时复核）,似相×4; 但第三种×1
-pali-auto,,pañca-sīla,五戒（自动·最高频，修订时复核）,五戒×4; 五道德戒×1
-pali-auto,,sappurisa-dhamma,有关贤善之人（自动·最高频，修订时复核）,有关贤善之人×1; 品德×1; 善士法×1; 品质×1
+pali-auto,,pañca-sīla,五戒（不作“五道德戒”）〔m-review-reader-C00〕,五戒×4; 五道德戒×1
+pali-auto,,sappurisa-dhamma,善士之法／善士法（sappurisa-dhamma）。亦用于「善士的七种品质／品德」。〔t135u〕,t135u 随主译统一
 pali-auto,,kusaladhamma-chanda,善法欲；欲求善法。与广义中性的chanda区分，按上下文也可自然释为向善的意愿〔m-review-concepts-01〕,欲求贤善品质×1; 品质×1; 欲求×1; 提到善欲×1; 欲望×1
 pali-auto,,bali,供养（自动·最高频，修订时复核）,供养×5
 pali-auto,,attention,适当的注意力（自动·最高频，修订时复核）,适当的注意力×1; 系统的注意力×1; 推理的注意力×1; 细心的注意力×1
@@ -450,7 +450,7 @@ pali-auto,,ñāta-pariññā,知遍知（自动·最高频，修订时复核）,
 pali-auto,,sutavā ariyasāvaka,多闻圣弟子（自动·最高频，修订时复核）,多闻圣弟子×3; 圣弟子×1
 pali-auto,,sampadā,成就（自动·最高频，修订时复核）,成就×4
 pali-auto,,diṭṭhi-sampanna,具足正见者（自动·最高频，修订时复核）,具足正见者×3
-pali-auto,,sappurisa-saṁseva,贤人交往（自动·最高频，修订时复核）,贤人交往×1; 亲近善人×1; 亲近智者×1; 亲近善士×1
+pali-auto,,sappurisa-saṁseva,亲近善士／与善士交往（sappurisa-saṁseva）。〔t135u〕,t135u 随主译统一
 pali-auto,,tathāgatabodhi-saddhā,信心（自动·最高频，修订时复核）,信心×2; 如来觉悟×1; 觉悟×1
 pali-auto,,saṁvara,律仪（自动·最高频，修订时复核）,律仪×4
 pali-auto,,parāmāsa,帕拉玛萨（自动·最高频，修订时复核）,帕拉玛萨×3; 执取×1
@@ -500,8 +500,8 @@ pali-auto,,anupubbikathā,次第说法（自动·最高频，修订时复核）,
 pali-auto,,sagga-kathā,生天开示（自动·最高频，修订时复核）,生天开示×3; 谈论×1
 pali-auto,,kāmādīnava,欲的过患,过患×2; 弊端×1; 缺点×1
 pali-auto,,nekkhammānisaṁsa,（出离的）功德（ānisaṁsa，保留）〔T1〕,功德×2; 益处×2
-pali-auto,,nissaraṇa-paññā,解脱智慧（自动·最高频，修订时复核）,解脱智慧×4
-pali-auto,,gihi-vinaya,居士戒律（自动·最高频，修订时复核）,居士戒律×1; 家戒律×1; 戒律×1; 学处×1
+pali-auto,,nissaraṇa-paññā,出离智慧（与 core 条 nissaraṇa＝出离、全书他章一致）〔m-review-reader-C00 t133u〕,解脱智慧×4
+pali-auto,,gihi-vinaya,在家戒律（本章附注 17.5 标题，冻结）；happiness 作居士戒律、virtuous-friendship 作居士律，他章未统一，回看时依语境〔m-review-reader-C00〕,居士戒律×1; 家戒律×1; 戒律×1; 学处×1
 pali-auto,,byagghapajja,彪伽帕阇（自动·最高频，修订时复核）,彪伽帕阇×4
 pali-auto,,nekkhamma-sukha,出离之乐（自动·最高频，修订时复核）,出离之乐×4
 pali-auto,,piya-vācā,爱语（自动·最高频，修订时复核）,爱语×4
@@ -526,7 +526,7 @@ pali-auto,,padhāna-saṅkhāra,勤行（四神足语境；可解释为起推动
 pali-auto,,devatā,天人（自动·最高频，修订时复核）,天人×4
 pali-auto,,rāga-carita,人物贪行者；抽象贪行/贪性行，依语法。不混同本书taṇhā-carita爱行者。〔m-review-terms-diagrams-01〕,贪行×4
 pali-auto,,moha-carita,人物痴行者；抽象痴行/痴性行。〔m-review-terms-diagrams-01〕,痴行×4
-pali-auto,,kamma-kilesa,恶行（自动·最高频，修订时复核）,恶行×1; 垢染×1; 根据四行恶业×1
+pali-auto,,kamma-kilesa,行为垢染（四种行为垢染；不作恶行，以免与 duccarita 相混）〔m-review-reader-C00〕,恶行×1; 垢染×1; 根据四行恶业×1
 pali-auto,,mano-dvāra,通过意门（自动·最高频，修订时复核）,通过意门×2; 指通过意门×1; 意×1
 pali-auto,,saccānulomika-ñāṇa,随顺真理之智；不可与anvaya-ñāṇa（类智）混为一名；具体世间/出世间层次仍依正文及义注的分法。〔m-review-reader-02八项定向复核已落实〕,随顺真理之智×7（全书字面频数，非错误/审阅计数）
 pali-auto,,mahānāma,摩诃男（自动·最高频，修订时复核） →G10 改为：摩诃那摩（用户指定）,摩诃男×3; 马×1
@@ -702,7 +702,7 @@ pali-auto,,dhammānupassanā,法随观（自动·最高频，修订时复核）,
 pali-auto,,vipassanā-samādhi,定（自动·最高频，修订时复核）,定×3
 pali-auto,,appanā,安止定（自动·最高频，修订时复核）,安止定×1; 专注思惟×1; 安止×1
 pali-auto,,saṁvega,紧迫感（自动·最高频，修订时复核）,紧迫感×2; 敬畏感×1
-pali-auto,,dhamma-sāmaggī,合（自动·最高频，修订时复核）,合×3
+pali-auto,,dhamma-sāmaggī,诸法和合〔m-review-reader-C00〕,合×3
 pali-auto,,kāyagatā-sati,身至念（自动·最高频，修订时复核）,身至念×2; 法×1
 pali-auto,,dosa-carita,人物嗔行者；抽象嗔行/嗔性行；本书统一嗔字。〔m-review-terms-diagrams-01〕,瞋行×2; 嗔行×1
 pali-auto,,saddhā-carita,人物信行者；抽象信行/信性行；不改随信行者这一圣者名。〔m-review-terms-diagrams-01〕,信行×2; 具虔诚性情×1
@@ -711,7 +711,7 @@ pali-auto,,parikamma-nimitta,遍作相（自动·最高频，修订时复核）,
 pali-auto,,kasiṇa meditation,遍处禅（自动·最高频，修订时复核）,遍处禅×3
 pali-auto,,pañca-dhamma,五法（自动·最高频，修订时复核）,五法×2; 五德×1
 pali-auto,,devatā-bali,供养（自动·最高频，修订时复核）,供养×2; 天神之供×1
-pali-auto,,pañca-sikkhāpada,五戒（自动·最高频，修订时复核）,五戒×2; 五学处×1
+pali-auto,,pañca-sikkhāpada,五学处（巴利原称；通称 pañca-sīla 作五戒，两者分开）〔m-review-reader-C00〕,五戒×2; 五学处×1
 pali-auto,,vatta,行仪（自动·最高频，修订时复核）,行仪×2; 规定×1
 pali-auto,,saṅghakamma,正式行事（自动·最高频，修订时复核）,正式行事×1; 僧团羯磨×1
 pali-auto,,vīmaṁsā,四神足语境审察；具体分支审察神足（传统称观神足）；审察定=vimaṁsā-samādhi。普通分析/考察依语境，不将全部审察扩为神足〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
@@ -720,7 +720,7 @@ pali-auto,,kilesa-saññā,烦恼想（自动·最高频，修订时复核）,�
 pali-auto,,sukhuma-rūpa,细色（自动·最高频，修订时复核）,细色×2; 物质形式×1
 pali-auto,,atthupaparikkhā,审察义理（自动·最高频，修订时复核）,审察义理×1; 佛法之义×1; 思惟其意义×1
 pali-auto,,tiracchāna-vijjā,旁生术（自动·最高频，修订时复核）,旁生术×2; 低级技艺×1
-pali-auto,,maṅgala,吉祥物（自动·最高频，修订时复核）,吉祥物×1; 吉祥力量×1; 例如吉祥×1
+pali-auto,,maṅgala,吉祥（经名《吉祥经》；“吉祥物”只用于指物件）〔m-review-reader-C00〕,吉祥物×1; 吉祥力量×1; 例如吉祥×1
 pali-auto,,sabbe saṅkhārā dukkhā,苦（自动·最高频，修订时复核）,苦×2; 法×1
 pali-auto,,yad’aniccaṁ taṁ dukkhaṁ,苦（自动·最高频，修订时复核）,苦×2; 无我×1
 pali-auto,,consideration,专注的考量（自动·最高频，修订时复核）,专注的考量×1; 推理的考量×1; 细心的考量×1
@@ -750,7 +750,7 @@ core,U Thittila,,尊者帝提拉（U Thittila）,
 core,Thanissaro Bhikkhu,,坦尼沙罗比丘（Thanissaro Bhikkhu）,
 core,Buddhadāsa Bhikkhu,,佛使比丘（Buddhadāsa）,
 core,Parivāra,,《附随》（Parivāra）,
-core,"Special Appendix: Citta, Viññāṇa, Mano",,附录：心（Citta）、识（Viññāṇa）、意（Mano）（标题例外保留巴利）,
+core,"Special Appendix: Citta, Viññāṇa, Mano",,页内主标题与 front matter title 仍作「附录：心（Citta）、识（Viññāṇa）、意（Mano）」（G4 例外保留巴利）。目录（nav.md、yml）作「附录：心、识、意」（t135u 方案 C）。,t135u 方案 C：目录纯中文，页内标题保留巴利
 core,loka-paññatti (sutta phrase),,世间施设（经文原译保留）,
 core,pāṭihāriya,,神变,
 core,aniccā vata saṅkhārā,,确实，一切有为法无常，是生灭法。既已生起，便会止息；其止息是究竟之乐。,
@@ -1196,4 +1196,12 @@ reader-t43u-S4,teacher / pupil (Dhamma instruction),"ācariya, antevāsika (when
 reader-t43u-S4,way / state of peace,santi-pada,寂静境（pada 为境地、所在，不是道路）。〔t43u S4 P-020（一）建议 B〕,
 reader-t43u-S4,knowledge of contemplation,sammasana-ñāṇa,思惟智（十六观智第 3；不作「思维智」「思择智」）。〔t43u S4 P-020（二）建议 B〕,
 reader-t43u-S4,sixteen kinds of knowledge,soḷasa-ñāṇa,十六观智。项目名：名色分别智、缘摄受智、思惟智、生灭随观智、坏灭随观智、怖畏现起智、过患随观智、厌离随观智、欲解脱智、审察随观智、行舍智、随顺智、种姓智、道智、果智、省察智。〔t43u S4〕,
-reader-t43u-S4,dhamma process / natural process,,"缘起过程"（泰文 กระบวนธรรม）；原句有 กฎธรรมดา 时作「自然缘起过程」；泰文属 ธรรมชาติ 一类保留「自然过程」；「依自然常态」义作「依自然法则」。〔t43u S4 P-021 建议 A〕,
+reader-t43u-S4,dhamma process / natural process,,缘起过程（泰文 กระบวนธรรม）；原句有 กฎธรรมดา 时作「自然缘起过程」；泰文属 ธรรมชาติ 一类保留「自然过程」；「依自然常态」义作「依自然法则」。〔t43u S4 P-021 建议 A〕,
+m-review-reader-C00,household discipline,āgāriya-vinaya,居士戒律（区别于 gihi-vinaya 在家戒律）〔m-review-reader-C00〕,
+m-review-reader-C00,bias / wrong course,agati,偏袒（四种偏袒：因欲、嗔、痴、怖而偏袒；本章 L457–466 列表）〔m-review-reader-C00〕,
+m-review-reader-C00,causes of heedlessness,pamādaṭṭhāna,放逸之因〔m-review-reader-C00〕,
+m-review-reader-C00,punishment of silence,brahma-daṇḍa,梵罚〔m-review-reader-C00〕,
+m-review-reader-C00,Evil One,pāpima,波旬（魔王称呼）〔m-review-reader-C00〕,
+m-review-reader-C00,superhuman states,uttarimanussa-dhamma,上人法〔m-review-reader-C00〕,
+core,unrighteous person / non-virtuous person,asappurisa,非善士。〔t135u〕,t135u 新增主译
+core,gift of a virtuous person,sappurisa-dāna,善士之施。〔t135u〕,t135u 新增主译

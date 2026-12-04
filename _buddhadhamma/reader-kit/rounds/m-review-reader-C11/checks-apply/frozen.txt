@@ -1,0 +1,23 @@
+{
+ "base": "ab80e8b6fc4319816cedb0417e8bb8b9851ac171",
+ "files": 43,
+ "changed": [
+  "anumodana.md",
+  "foreword-by-ajahn-jayasaro.md",
+  "foreword-by-khun-yongyuth.md",
+  "foreword-by-translator.md",
+  "introduction.md"
+ ],
+ "totals": {
+  "fn_ref": 2120,
+  "fn_def": 2120,
+  "aipali": 3300,
+  "internal_links": 4325,
+  "hard_breaks": 1540,
+  "list_items": 2485
+ },
+ "violations": [],
+ "latin_allowed": [],
+ "speaker_labels_added": {},
+ "r027_r039_report_only": {}
+}

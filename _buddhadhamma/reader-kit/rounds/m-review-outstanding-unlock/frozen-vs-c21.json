@@ -1,0 +1,170 @@
+{
+ "base": "3d1231bf882c3a53e39c6079b2a2e20ccb994d53",
+ "files": 43,
+ "changed": [
+  "authors-postscript.md",
+  "awakened-beings.md",
+  "calm-and-insight.md",
+  "faith-and-confidence.md",
+  "four-noble-truths.md",
+  "happiness.md",
+  "introduction.md",
+  "law-of-kamma.md",
+  "nav.md",
+  "nibbana-supreme-peace.md",
+  "path-factors-of-concentration.md",
+  "path-factors-of-virtuous-conduct.md",
+  "path-factors-of-wisdom.md",
+  "six-sense-spheres.md",
+  "the-buddhist-teachings-on-desire.md",
+  "the-supernatural-and-the-divine.md",
+  "three-characteristics.md",
+  "virtuous-friendship.md",
+  "wise-reflection.md"
+ ],
+ "totals": {
+  "fn_ref": 2120,
+  "fn_def": 2120,
+  "aipali": 3300,
+  "internal_links": 4325,
+  "hard_breaks": 1540,
+  "list_items": 2485
+ },
+ "violations": [
+  [
+   "calm-and-insight.md",
+   "headings",
+   "len 24->24"
+  ],
+  [
+   "four-noble-truths.md",
+   "headings",
+   "len 27->27"
+  ]
+ ],
+ "latin_allowed": [
+  [
+   "authors-postscript.md",
+   38
+  ],
+  [
+   "authors-postscript.md",
+   117
+  ],
+  [
+   "authors-postscript.md",
+   121
+  ],
+  [
+   "authors-postscript.md",
+   123
+  ],
+  [
+   "authors-postscript.md",
+   137
+  ],
+  [
+   "faith-and-confidence.md",
+   60
+  ],
+  [
+   "faith-and-confidence.md",
+   173
+  ],
+  [
+   "four-noble-truths.md",
+   108
+  ],
+  [
+   "four-noble-truths.md",
+   123
+  ],
+  [
+   "happiness.md",
+   910
+  ],
+  [
+   "happiness.md",
+   1232
+  ],
+  [
+   "introduction.md",
+   165
+  ],
+  [
+   "nav.md",
+   42
+  ],
+  [
+   "nibbana-supreme-peace.md",
+   149
+  ],
+  [
+   "nibbana-supreme-peace.md",
+   297
+  ],
+  [
+   "path-factors-of-concentration.md",
+   1228
+  ],
+  [
+   "six-sense-spheres.md",
+   579
+  ],
+  [
+   "six-sense-spheres.md",
+   581
+  ],
+  [
+   "six-sense-spheres.md",
+   585
+  ],
+  [
+   "six-sense-spheres.md",
+   587
+  ],
+  [
+   "six-sense-spheres.md",
+   744
+  ],
+  [
+   "the-buddhist-teachings-on-desire.md",
+   422
+  ],
+  [
+   "the-supernatural-and-the-divine.md",
+   980
+  ],
+  [
+   "three-characteristics.md",
+   79
+  ],
+  [
+   "three-characteristics.md",
+   113
+  ],
+  [
+   "three-characteristics.md",
+   548
+  ],
+  [
+   "wise-reflection.md",
+   1807
+  ]
+ ],
+ "speaker_labels_added": {},
+ "r027_r039_report_only": {
+  "four-noble-truths.md": {
+   "base": {
+    "佛教": 9,
+    "佛法": 65,
+    "哲学": 0
+   },
+   "now": {
+    "佛教": 8,
+    "佛法": 66,
+    "哲学": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "C14N1-001",
+  "file": "law-of-kamma.md",
+  "lines": [
+   32
+  ],
+  "line": 32,
+  "old": "与业相关的人所特有的境况或活动",
+  "new": "与业相关的人特有的境况或活动",
+  "cat": "顺畅",
+  "reason": "收紧「人所特有」为「人特有」。",
+  "th_pali": "无需对照",
+  "en": "distinctively human situations or activities connected with kamma",
+  "norms": "顺畅（N1，锁定应用遍改动）",
+  "cn_reader": "「人特有的境况或活动」更干净，也避免「所」显得文言。"
+ },
+ {
+  "id": "C14N1-002",
+  "file": "law-of-kamma.md",
+  "lines": [
+   85
+  ],
+  "line": 85,
+  "old": "涵盖了思所造作的世界和所有形式的人的创造力。",
+  "new": "涵盖了思所造作的世界和人的种种创造力。",
+  "cat": "顺畅",
+  "reason": "收紧「所有形式的人的创造力」的叠「的」。",
+  "th_pali": "cetanā",
+  "en": "it encompasses the world created by cetanā and all forms of human creativity",
+  "norms": "顺畅（N1，锁定应用遍改动）",
+  "cn_reader": "「人的种种创造力」更像中文，意思不变。"
+ },
+ {
+  "id": "C14N1-003",
+  "file": "law-of-kamma.md",
+  "lines": [
+   121
+  ],
+  "line": 121,
+  "old": "出现在针对特定的人的教导中。",
+  "new": "出现在针对个别人的教导中。",
+  "cat": "顺畅",
+  "reason": "收紧「针对特定的人的教导」的叠「的」。",
+  "th_pali": "无需对照",
+  "en": "appearing in teachings addressed to particular individuals",
+  "norms": "顺畅（N1，锁定应用遍改动）",
+  "cn_reader": "「针对个别人的教导」更顺。"
+ },
+ {
+  "id": "C14N1-004",
+  "file": "law-of-kamma.md",
+  "lines": [
+   779
+  ],
+  "line": 779,
+  "old": "作此反思，便会认识到没有任何意愿行为是徒劳的",
+  "new": "经这番反思，便会认识到没有任何意愿行为是徒劳的",
+  "cat": "顺畅",
+  "reason": "「作此反思」改为「经这番反思」，避免「此」偏书面。",
+  "th_pali": "无需对照",
+  "en": "through such reflection one comes to see that no intentional action is in vain",
+  "norms": "顺畅（N1，锁定应用遍改动）",
+  "cn_reader": "「经这番反思，便会认识到」更像口语中文。"
+ },
+ {
+  "id": "C14N1-005",
+  "file": "law-of-kamma.md",
+  "lines": [
+   1013
+  ],
+  "line": 1013,
+  "old": "应基于对这些结果依赖此生所建立的心性与行为品质的信心和理解。",
+  "new": "应基于这样的信心和理解：这些结果依赖此生所建立的心性与行为品质。",
+  "cat": "顺畅",
+  "reason": "把叠在一起的「基于对……依赖……的信心」拆开，读来更清楚。",
+  "th_pali": "无需对照",
+  "en": "should be based on confidence and understanding that those results depend on the qualities of mind and conduct established in this life",
+  "norms": "顺畅（N1，锁定应用遍改动）",
+  "cn_reader": "先说「这样的信心和理解」，再用冒号说明所信之事，层次清楚。"
+ }
+]

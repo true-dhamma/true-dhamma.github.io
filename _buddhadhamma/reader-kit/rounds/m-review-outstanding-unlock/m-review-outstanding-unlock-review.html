@@ -1,0 +1,959 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>m-review-outstanding-unlock 对照</title><style>body{background:#0f1115;color:#e6e6e6;font:15px/1.75 "Noto Sans CJK SC","PingFang SC",sans-serif;margin:0 auto;max-width:1400px;padding:24px}h1,h2,h3{color:#9cdcfe}h1{font-size:22px}h2{font-size:18px}h3{font-size:15px;margin:0 0 8px}article,section{border:1px solid #2d3340;border-radius:8px;margin:18px 0;padding:12px 16px;background:#161a22}details{border:1px solid #2d3340;border-radius:8px;margin:18px 0;padding:8px 16px;background:#161a22}summary{cursor:pointer;color:#9cdcfe;font-weight:600}details.same{background:#12151c;border-color:#252a33;margin:8px 0;padding:6px 16px}details.same summary{color:#8a94a6;font-weight:400}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.text{white-space:pre-wrap;background:#0b0d12;border:1px solid #2a2f3a;border-radius:6px;padding:10px}.dim{color:#b0b4bc}.lab{color:#8aa;font-size:12px;margin-bottom:4px}.meta{color:#9aa3b2;font-size:13px;margin:0 0 8px}.fv{margin:8px 0 16px;padding:8px 12px;background:#12151c;border:1px solid #252a33;border-radius:6px}.fv-id{color:#c8c8c8;font-size:13px;margin:8px 0 4px}.fv-list{margin:0 0 8px;padding-left:20px;color:#c8c8c8;font-size:13px}ul{padding-left:20px}li{margin:6px 0}code{color:#ce9178}.diff-del{background:#702f3a;color:#ffe5e9;text-decoration:line-through;text-decoration-thickness:1px}.diff-ins{background:#174f3c;color:#d8ffea;text-decoration:underline;text-decoration-thickness:1px}</style></head><body><h1>m-review-outstanding-unlock 对照</h1><section><p>分支 <code>m-review-outstanding-unlock</code>：起点 <code>3d1231bf882c3a53e39c6079b2a2e20ccb994d53</code>（C21 交付）→ 书稿与指南 <code>f338a799aeb41dc6e443ecb4ee7d417cfe4f12be</code> → 套件同步提交 <code>40630f7</code>。全部本地提交，未推送。</p><p>用户 t135u：『全部按推荐，可以解锁修改。』暂时解开本批已授权的标题／目录锁定，改完后更新冻结基线并重新锁上。</p><p>对照范围：本书 43 MD 中有改动的章节（见下）及 <code>nav.md</code>。另改仓库根目录 <code>_data/docs/buddhadhamma.yml</code> 目录名（方案 C），不改附录页内标题。</p><p>开放待决：说话人标记、图与文不匹配、括注体例调研仍待后续短核。其余本批事项已决。</p></section><section><h2>本批状态与计数</h2>
+<p><b>应用操作</b>：书稿／目录 44 处（含标题、心识刹那、sappurisa、nav／yml）；原则 B 有把握处 26 处（Dhamma／Nibbāna 等头字母）。未为凑数而改两可之句。</p>
+<p><b>校验</b>：kramdown 2120／2120，0 警告。frozen_check 对照 C21 基线 <code>3d1231b</code> 时，仅有两处已授权标题文本差异（附录四心识刹那、佛法解决问题的方式）；拉丁改动均已登记 latin-allow。更新冻结基线至 <code>f338a79</code> 后 frozen_check 0 违规。脚注全书 2120／2120，AIPali 3300，内链 4325，硬换行 1540，列表项 2485。标点相对 C21 punct-baseline delta=0，「」=0。wenyan 本批改动 0。配图未改。未改 URL／ID／脚注数量／经号。</p>
+<p>词表与指南已同步（sappurisa＝善士、心识刹那标题、原则 B、方案 C、nibbuta／P432 结案）。说话人标记仍开放。</p>
+</section><section><h2>一、已落实要项</h2>
+<ul>
+<li>附录四标题与同章正文「心刹那」→「心识刹那」（不误伤已是「心识刹那」者）。</li>
+<li>「佛教解决问题的方式」→「佛法解决问题的方式」，正文原已统一，回指无另需改处。</li>
+<li>sappurisa 统一为善士／非善士／善士之法（仅确认对应 Pali 时）。附注 13.1「善士与智者」、附注 17.6「非善士」及正文回指已同步。</li>
+<li>原则 B：有把握的普通术语／中文括注／词头改小写；专名、书名、经名、三宝语境等保留。两可见报告。</li>
+<li>nav.md 与 yml 目录作「附录：心、识、意」；页内 h1 与 title 仍保留巴利（方案 C）。index.md 未另列该附录目录名。</li>
+</ul></section><section><h2>二、明确不改（已决结案）</h2>
+<ul>
+<li>「培养对真相的热爱」「人类活动的机制」「人类的活动与成就」「解脱地受用欲乐」「附录五：无取般涅槃」。</li>
+<li>第十一章已是「乐」，yml／nav 已同步。</li>
+<li>nibbuta 正文「寂灭（nibbuta）」；不动经名 URL。P432 不改书。</li>
+<li>说话人标记、图与文不匹配、括注体例调研：本批不做，仍开放。</li>
+</ul></section><section><h2>章节改动一览</h2><ul><li><a href="#f-authors-postscript.md">authors-postscript.md</a>：改动段落 5，未改段落 85</li><li><a href="#f-awakened-beings.md">awakened-beings.md</a>：改动段落 6，未改段落 1058</li><li><a href="#f-calm-and-insight.md">calm-and-insight.md</a>：改动段落 3，未改段落 522</li><li><a href="#f-faith-and-confidence.md">faith-and-confidence.md</a>：改动段落 6，未改段落 212</li><li><a href="#f-four-noble-truths.md">four-noble-truths.md</a>：改动段落 3，未改段落 388</li><li><a href="#f-happiness.md">happiness.md</a>：改动段落 2，未改段落 1172</li><li><a href="#f-introduction.md">introduction.md</a>：改动段落 1，未改段落 90</li><li><a href="#f-law-of-kamma.md">law-of-kamma.md</a>：改动段落 1，未改段落 873</li><li><a href="#f-nav.md">nav.md</a>：改动段落 1，未改段落 2</li><li><a href="#f-nibbana-supreme-peace.md">nibbana-supreme-peace.md</a>：改动段落 2，未改段落 472</li><li><a href="#f-path-factors-of-concentration.md">path-factors-of-concentration.md</a>：改动段落 1，未改段落 966</li><li><a href="#f-path-factors-of-virtuous-conduct.md">path-factors-of-virtuous-conduct.md</a>：改动段落 4，未改段落 920</li><li><a href="#f-path-factors-of-wisdom.md">path-factors-of-wisdom.md</a>：改动段落 1，未改段落 234</li><li><a href="#f-six-sense-spheres.md">six-sense-spheres.md</a>：改动段落 2，未改段落 350</li><li><a href="#f-the-buddhist-teachings-on-desire.md">the-buddhist-teachings-on-desire.md</a>：改动段落 1，未改段落 575</li><li><a href="#f-the-supernatural-and-the-divine.md">the-supernatural-and-the-divine.md</a>：改动段落 1，未改段落 398</li><li><a href="#f-three-characteristics.md">three-characteristics.md</a>：改动段落 3，未改段落 742</li><li><a href="#f-virtuous-friendship.md">virtuous-friendship.md</a>：改动段落 10，未改段落 248</li><li><a href="#f-wise-reflection.md">wise-reflection.md</a>：改动段落 4，未改段落 717</li></ul></section><section><h2>三、左右对照（3d1231b → f338a79；改动段落 57，未改段落 10024）</h2><p>有改动的段落左右对照、默认展开，段落下附四视角。未改段落仅在各章一览中计数，不逐段折叠收录（本批跨多章）。</p></section><h2 id="f-authors-postscript.md">authors-postscript.md</h2><article class="chg"><h3>authors-postscript.md 第 38–39 行</h3><p class="meta">原则 B（大小写）（aps-38）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">文本中可能有一些细小的不一致之处。例如：有些章节可能比其他章节更短或更长，因此显得缺乏对称性；有些主题可能在不同地方重复出现；有些法（<span class="diff-del">D</span>hamma）术语的拼写，尽管是正确的，但可能在不同地方有所不同，因而显得扎眼或不够整齐。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">文本中可能有一些细小的不一致之处。例如：有些章节可能比其他章节更短或更长，因此显得缺乏对称性；有些主题可能在不同地方重复出现；有些法（<span class="diff-ins">d</span>hamma）术语的拼写，尽管是正确的，但可能在不同地方有所不同，因而显得扎眼或不够整齐。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>aps-38</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>authors-postscript.md 第 117–118 行</h3><p class="meta">原则 B（大小写）（aps-117）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">作为一本学术书籍，《佛法》包含许多佛法专业术语或源自巴利语的法（<span class="diff-del">D</span>hamma）术语。这对不熟悉法（<span class="diff-del">D</span>hamma）术语或巴利语词汇的读者来说是困难的。但为了真正理解佛法教义，这是必要且不可避免的。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">作为一本学术书籍，《佛法》包含许多佛法专业术语或源自巴利语的法（<span class="diff-ins">d</span>hamma）术语。这对不熟悉法（<span class="diff-ins">d</span>hamma）术语或巴利语词汇的读者来说是困难的。但为了真正理解佛法教义，这是必要且不可避免的。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>aps-117</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>authors-postscript.md 第 121–122 行</h3><p class="meta">原则 B（大小写）（aps-121）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">对那些有共同理解的人来说，巴利语词汇是方便传达思想的手段。对那些求知若渴的佛法学子，如果他们有耐心学习一些巴利语，这种词汇可以作为教学媒介，加速他们的理解。如果教学中不使用任何巴利语，那么就需要用另一种语言另创一套法（<span class="diff-del">D</span>hamma）术语。这可能会造成更大的混淆。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">对那些有共同理解的人来说，巴利语词汇是方便传达思想的手段。对那些求知若渴的佛法学子，如果他们有耐心学习一些巴利语，这种词汇可以作为教学媒介，加速他们的理解。如果教学中不使用任何巴利语，那么就需要用另一种语言另创一套法（<span class="diff-ins">d</span>hamma）术语。这可能会造成更大的混淆。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>aps-121</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>authors-postscript.md 第 123–124 行</h3><p class="meta">原则 B（大小写）（aps-123）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">因此，语言既可以是证悟佛法（Buddha-Dhamma）的媒介，也可以成为阻碍证悟的障碍。了解这一点，就应该正确而有辨识力地使用法（<span class="diff-del">D</span>hamma）术语；这样才能够从中受益而没有执着或痴迷。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">因此，语言既可以是证悟佛法（Buddha-Dhamma）的媒介，也可以成为阻碍证悟的障碍。了解这一点，就应该正确而有辨识力地使用法（<span class="diff-ins">d</span>hamma）术语；这样才能够从中受益而没有执着或痴迷。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>aps-123</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>authors-postscript.md 第 137–138 行</h3><p class="meta">原则 B（大小写）（aps-137）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">佛教徒可以利用这些批评作自我反省，然后调整自己的行为以符合真实教导。就正式教导本身而言，在探究、研习教导时，若发现某个法（<span class="diff-del">D</span>hamma）要点能回应或消除特定的批评或指责，便会为法（Dhamma）的殊胜与光辉而欣喜和欢庆。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">佛教徒可以利用这些批评作自我反省，然后调整自己的行为以符合真实教导。就正式教导本身而言，在探究、研习教导时，若发现某个法（<span class="diff-ins">d</span>hamma）要点能回应或消除特定的批评或指责，便会为法（Dhamma）的殊胜与光辉而欣喜和欢庆。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>aps-137</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-awakened-beings.md">awakened-beings.md</h2><article class="chg"><h3>awakened-beings.md 第 1531–1548 行</h3><p class="meta">sappurisa＝善士（ab-1545）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 〔佛陀：〕舍利弗，有人说：“流，流。”舍利弗，现在什么是流？
+&gt;
+&gt; 〔舍利弗：〕世尊，这八正道就是流；即正见、正思惟、正语、正业、正命、正精进、正念、正定。
+&gt;
+&gt; 〔佛陀：〕善哉，善哉，舍利弗……。有人说：“须陀洹，须陀洹。”舍利弗，现在什么是须陀洹？
+&gt;
+&gt; 〔舍利弗：〕世尊，拥有这八正道者，就称为须陀洹：这位具名某某、族姓某某的尊者。
+&gt;
+&gt; 〔佛陀：〕善哉，善哉，舍利弗。  
+&gt; [SN 55.5 / S v 347-348](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#5-sn-555-舍利弗经之二-dutiyasāriputtasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Dutiyasāriputta Sutta
+&gt;
+&gt; 这位圣弟子称为具足正见者（diṭṭhi-sampanna），具足洞见者（dassana-sampanna），已达此真实法者，已见此真实法者，拥有有学之智，拥有有学之明者，已入法流者，具足甚深智慧的圣者，一位直接站在不死之门前的人。[\[202\]](#fn-fn202){:id=&quot;fr-fn202&quot;}  
+&gt; [SN 12.28 / S ii 45](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#8-sn-1228-比丘经-bhikkhusutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 12.33 / S ii 58](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#3-sn-1233-智事经-ñāṇavatthusutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 12.50 / S ii 79-80](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#10-sn-1250-圣弟子经之二-dutiyaariyasāvakasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 一位多闻圣弟子（sutavā ariyasāvaka），他遇到了圣者，并善于修习其法（ariya-dhamma），他遇到了善<span class="diff-del">人</span>（sappurisa），并善于修习其法。[\[203\]](#fn-fn203){:id=&quot;fr-fn203&quot;}
+&gt;
+&gt; 例如：[MN 2 / M i 8](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 22 / M i 135](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 44 / M i 300](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 46 / M i 310](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-046-mahadhammasamadana/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 64 / M i 433](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[MN 109 / M iii 17-18](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-109-mahapunnama/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 131 / M iii 188-189](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-131-bhaddekaratta/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[SN 22.1 / S iii 3-4](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#1-sn-221-那拘罗父经-nakulapitusutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.7 / S iii 16-17](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#7-sn-227-执取与恐慌经之一-upādāparitassanāsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.43–47 / S iii 42-46](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.81 / S iii 96](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.82 / S iii 102](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#10-sn-2282-满月经-puṇṇamasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.85 / S iii 113-114](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#3-sn-2285-焰摩迦经-yamakasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.93 / S iii 137-138](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#1-sn-2293-河流经-nadīsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.99 / S iii 151](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#7-sn-2299-绳系经-gaddulabaddhasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.117 / S iii 164-165](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-113-125-dhammakathika/#5-sn-22117-缚经-bandhanasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[SN 41.3 / S iv 287](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#13-sn-413-伊西达多经之二-dutiyaisidattasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 〔佛陀：〕舍利弗，有人说：“流，流。”舍利弗，现在什么是流？
+&gt;
+&gt; 〔舍利弗：〕世尊，这八正道就是流；即正见、正思惟、正语、正业、正命、正精进、正念、正定。
+&gt;
+&gt; 〔佛陀：〕善哉，善哉，舍利弗……。有人说：“须陀洹，须陀洹。”舍利弗，现在什么是须陀洹？
+&gt;
+&gt; 〔舍利弗：〕世尊，拥有这八正道者，就称为须陀洹：这位具名某某、族姓某某的尊者。
+&gt;
+&gt; 〔佛陀：〕善哉，善哉，舍利弗。  
+&gt; [SN 55.5 / S v 347-348](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#5-sn-555-舍利弗经之二-dutiyasāriputtasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Dutiyasāriputta Sutta
+&gt;
+&gt; 这位圣弟子称为具足正见者（diṭṭhi-sampanna），具足洞见者（dassana-sampanna），已达此真实法者，已见此真实法者，拥有有学之智，拥有有学之明者，已入法流者，具足甚深智慧的圣者，一位直接站在不死之门前的人。[\[202\]](#fn-fn202){:id=&quot;fr-fn202&quot;}  
+&gt; [SN 12.28 / S ii 45](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#8-sn-1228-比丘经-bhikkhusutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 12.33 / S ii 58](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#3-sn-1233-智事经-ñāṇavatthusutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 12.50 / S ii 79-80](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#10-sn-1250-圣弟子经之二-dutiyaariyasāvakasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 一位多闻圣弟子（sutavā ariyasāvaka），他遇到了圣者，并善于修习其法（ariya-dhamma），他遇到了善<span class="diff-ins">士</span>（sappurisa），并善于修习其法。[\[203\]](#fn-fn203){:id=&quot;fr-fn203&quot;}
+&gt;
+&gt; 例如：[MN 2 / M i 8](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 22 / M i 135](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 44 / M i 300](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 46 / M i 310](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-046-mahadhammasamadana/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 64 / M i 433](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[MN 109 / M iii 17-18](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-109-mahapunnama/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [MN 131 / M iii 188-189](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-131-bhaddekaratta/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[SN 22.1 / S iii 3-4](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#1-sn-221-那拘罗父经-nakulapitusutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.7 / S iii 16-17](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#7-sn-227-执取与恐慌经之一-upādāparitassanāsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.43–47 / S iii 42-46](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.81 / S iii 96](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.82 / S iii 102](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#10-sn-2282-满月经-puṇṇamasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.85 / S iii 113-114](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#3-sn-2285-焰摩迦经-yamakasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.93 / S iii 137-138](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#1-sn-2293-河流经-nadīsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.99 / S iii 151](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#7-sn-2299-绳系经-gaddulabaddhasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 22.117 / S iii 164-165](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-113-125-dhammakathika/#5-sn-22117-缚经-bandhanasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[SN 41.3 / S iv 287](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#13-sn-413-伊西达多经之二-dutiyaisidattasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>ab-1545</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>awakened-beings.md 第 1779–1789 行</h3><p class="meta">sappurisa＝善士（ab-1781）；sappurisa＝善士（ab-1784）；sappurisa＝善士（ab-1787）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 〔佛陀：〕舍利弗，是这样说的：“入流支。”那么，什么是入流支？
+&gt;
+&gt; 〔舍利弗：〕与<span class="diff-del">贤人</span>交往（sappurisa-saṁseva）是入流支。聆听贤人的教法（saddhamma-savana）是入流支。如理作意（yoniso-manasikāra）是入流支。全面深入地修习佛法（dhammānudhamma-paṭipatti）是入流支。  
+&gt; [SN 55.5 / S v 347](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#5-sn-555-舍利弗经之二-dutiyasāriputtasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Dutiyasāriputta Sutta
+&gt;
+&gt; 比丘们，有这四入流支：与<span class="diff-del">贤人</span>交往、聆听贤人的教法、如理作意、以及全面深入地修习佛法。〔参见附注 7.11“正见因素”〕  
+&gt; [SN 55.50 / S v 404](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-41-50-sagathakapunnabhisanda/#10-sn-5550-支-aṅgasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[DN 33 / D iii 227](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 比丘们，这四件事，当它们得到修习和培育时，能导向须陀洹果的证悟。哪四件？与<span class="diff-del">贤人</span>交往、聆听贤人的教法、如理作意、以及全面深入地修习佛法。  
+&gt; [SN 55.55 / S v 410-411](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#5-sn-5555-入流果经-sotāpattiphalasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Sotāpattiphala Sutta；Ps. II. 189 亦提及此处所说的内容
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 〔佛陀：〕舍利弗，是这样说的：“入流支。”那么，什么是入流支？
+&gt;
+&gt; 〔舍利弗：〕与<span class="diff-ins">善士</span>交往（sappurisa-saṁseva）是入流支。聆听贤人的教法（saddhamma-savana）是入流支。如理作意（yoniso-manasikāra）是入流支。全面深入地修习佛法（dhammānudhamma-paṭipatti）是入流支。  
+&gt; [SN 55.5 / S v 347](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#5-sn-555-舍利弗经之二-dutiyasāriputtasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Dutiyasāriputta Sutta
+&gt;
+&gt; 比丘们，有这四入流支：与<span class="diff-ins">善士</span>交往、聆听贤人的教法、如理作意、以及全面深入地修习佛法。〔参见附注 7.11“正见因素”〕  
+&gt; [SN 55.50 / S v 404](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-41-50-sagathakapunnabhisanda/#10-sn-5550-支-aṅgasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[DN 33 / D iii 227](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 比丘们，这四件事，当它们得到修习和培育时，能导向须陀洹果的证悟。哪四件？与<span class="diff-ins">善士</span>交往、聆听贤人的教法、如理作意、以及全面深入地修习佛法。  
+&gt; [SN 55.55 / S v 410-411](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#5-sn-5555-入流果经-sotāpattiphalasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Sotāpattiphala Sutta；Ps. II. 189 亦提及此处所说的内容
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>ab-1781</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>ab-1784</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>ab-1787</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>awakened-beings.md 第 1854–1855 行</h3><p class="meta">sappurisa＝善士（ab-1854）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">因为圣弟子是“<span class="diff-del">贤人</span>”（sappurisa），所以他们施予“<span class="diff-del">贤人</span>之施”（sappurisa-dāna）。（参见附注 7.12“布施的特质”）
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">因为圣弟子是“<span class="diff-ins">善士</span>”（sappurisa），所以他们施予“<span class="diff-ins">善士</span>之施”（sappurisa-dāna）。（参见附注 7.12“布施的特质”）
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>ab-1854</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>awakened-beings.md 第 2043–2044 行</h3><p class="meta">sappurisa＝善士（ab-2043）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">“多闻圣弟子”（sutavant 或 sutavā ariyasāvaka）这一表达总是与“未听闻正法的凡夫”（assutavā puthujjana）这一表达成对出现，后者解释为：一个未听闻正法的凡夫，未曾见圣者，未在圣法中熟练且未受训，未曾见善<span class="diff-del">人</span>，未在善法中熟练且未受训。义注将“未听闻正法的凡夫”解释为“盲”或“愚痴”之人（andha-puthujjana 或 andhabāla-puthujjana）。“未曾见圣者”意指没有经常寻求和拜访圣者，即使见过他们，也不知道如何从这次会面中获得益处。“见”在这里意指以智慧观见，而非仅仅以肉眼看见。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">“多闻圣弟子”（sutavant 或 sutavā ariyasāvaka）这一表达总是与“未听闻正法的凡夫”（assutavā puthujjana）这一表达成对出现，后者解释为：一个未听闻正法的凡夫，未曾见圣者，未在圣法中熟练且未受训，未曾见善<span class="diff-ins">士</span>，未在善<span class="diff-ins">士之</span>法中熟练且未受训。义注将“未听闻正法的凡夫”解释为“盲”或“愚痴”之人（andha-puthujjana 或 andhabāla-puthujjana）。“未曾见圣者”意指没有经常寻求和拜访圣者，即使见过他们，也不知道如何从这次会面中获得益处。“见”在这里意指以智慧观见，而非仅仅以肉眼看见。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>ab-2043</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>awakened-beings.md 第 2047–2048 行</h3><p class="meta">sappurisa＝善士（ab-2047）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">关于术语 ariya（或 ariya-puggala，圣者），这些义注说它通常指佛陀、独觉佛和佛教弟子，但当 ariya 与 sappurisa（“善<span class="diff-del">人</span>”）成对出现时，它仅指佛陀，而 sappurisa（或 sappurisa-jana，善<span class="diff-del">人</span>）则指独觉佛和佛教弟子。[\[300\]](#fn-fn300){:id=&quot;fr-fn300&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">关于术语 ariya（或 ariya-puggala，圣者），这些义注说它通常指佛陀、独觉佛和佛教弟子，但当 ariya 与 sappurisa（“善<span class="diff-ins">士</span>”）成对出现时，它仅指佛陀，而 sappurisa（或 sappurisa-jana，善<span class="diff-ins">士</span>）则指独觉佛和佛教弟子。[\[300\]](#fn-fn300){:id=&quot;fr-fn300&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>ab-2047</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>awakened-beings.md 第 2856–2858 行</h3><p class="meta">sappurisa＝善士（ab-2856）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">\[203\] 更多关于多闻圣弟子（sutavā ariyasāvaka）、圣法（ariya-dhamma）和善<span class="diff-del">人</span>（sappurisa）的信息，请参阅附录三。[&amp;nbsp;↩&amp;nbsp;](#fr-fn203)
+{: id=&quot;fn-fn203&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">\[203\] 更多关于多闻圣弟子（sutavā ariyasāvaka）、圣法（ariya-dhamma）和善<span class="diff-ins">士</span>（sappurisa）的信息，请参阅附录三。[&amp;nbsp;↩&amp;nbsp;](#fr-fn203)
+{: id=&quot;fn-fn203&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>ab-2856</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<h2 id="f-calm-and-insight.md">calm-and-insight.md</h2><article class="chg"><h3>calm-and-insight.md 第 154–162 行</h3><p class="meta">sappurisa＝善士（ci-159）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; **附注 8.6　一种被认为殊胜的状态**
+&gt; {: id=&quot;note-8-6&quot;}
+&gt;
+&gt; [MN 106 / M ii 265](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-106-aneñjasappaya/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}。义注把此处的 upādāna-seṭṭha 解释为“一种被认为殊胜的状态”，指更高的转生境界；但上文的解释与词源和语境相符（参见 MA. IV. 67）。
+&gt;
+&gt; 佛陀说，如果有人具有殊胜的品质，例如富有、有名望、博学，或是说法者、苦行者、林居者、粪扫衣者、树下住者，或证得八禅中的任何一种，却变得傲慢并轻视他人，那么这个人就是“劣等”的人（《善<span class="diff-del">人</span>经》〔Sappurisa Sutta〕，[MN 113 / M iii 37-45](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）。
+&gt;
+&gt; [AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;} 的教导指出，安住于圣种的比丘，知足于衣服、钵食和住处，并乐于禅修，但不以自己的这些美德自赞，也不以此轻视他人。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; **附注 8.6　一种被认为殊胜的状态**
+&gt; {: id=&quot;note-8-6&quot;}
+&gt;
+&gt; [MN 106 / M ii 265](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-106-aneñjasappaya/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}。义注把此处的 upādāna-seṭṭha 解释为“一种被认为殊胜的状态”，指更高的转生境界；但上文的解释与词源和语境相符（参见 MA. IV. 67）。
+&gt;
+&gt; 佛陀说，如果有人具有殊胜的品质，例如富有、有名望、博学，或是说法者、苦行者、林居者、粪扫衣者、树下住者，或证得八禅中的任何一种，却变得傲慢并轻视他人，那么这个人就是“劣等”的人（《善<span class="diff-ins">士</span>经》〔Sappurisa Sutta〕，[MN 113 / M iii 37-45](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）。
+&gt;
+&gt; [AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;} 的教导指出，安住于圣种的比丘，知足于衣服、钵食和住处，并乐于禅修，但不以自己的这些美德自赞，也不以此轻视他人。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>ci-159</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>calm-and-insight.md 第 316–324 行</h3><p class="meta">标题／目录（cittakkhana-body）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; **附注 8.8　道智**
+&gt; {: id=&quot;note-8-8&quot;}
+&gt;
+&gt; 止、观和道支，参见：PsA. I. 195；VbhA. 120；VismṬ.: Indriyasaccaniddesavaṇṇanā, Ekavidhādivinicchayakathāvaṇṇanā。
+&gt;
+&gt; 八正道支在“道智”（magga-ñāṇa）生起的那一刻同时生起，参见：PsA. I. 195；VbhA. 120；Vism. 680；MA. II. 363。
+&gt;
+&gt; 事实上，三十七道品（bodhipakkhiya-dhamma）在道智生起的那一刻同时生起于心中。请注意，道支或觉支同时生起的解释来自阿毗达摩，它认为三十七道品是同一心刹那中生起的心所（cetasika）。道智那一刻具足的道支或觉支数目，也可能因相应禅那的层次而减少（参见：PsA. I. 193；DhsA. 228；Vism. 666-667；DA. III. 804；CompṬ.: Cittaparicchedavaṇṇanā, Vitthāragaṇanavaṇṇanā）。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; **附注 8.8　道智**
+&gt; {: id=&quot;note-8-8&quot;}
+&gt;
+&gt; 止、观和道支，参见：PsA. I. 195；VbhA. 120；VismṬ.: Indriyasaccaniddesavaṇṇanā, Ekavidhādivinicchayakathāvaṇṇanā。
+&gt;
+&gt; 八正道支在“道智”（magga-ñāṇa）生起的那一刻同时生起，参见：PsA. I. 195；VbhA. 120；Vism. 680；MA. II. 363。
+&gt;
+&gt; 事实上，三十七道品（bodhipakkhiya-dhamma）在道智生起的那一刻同时生起于心中。请注意，道支或觉支同时生起的解释来自阿毗达摩，它认为三十七道品是同一心<span class="diff-ins">识</span>刹那中生起的心所（cetasika）。道智那一刻具足的道支或觉支数目，也可能因相应禅那的层次而减少（参见：PsA. I. 193；DhsA. 228；Vism. 666-667；DA. III. 804；CompṬ.: Cittaparicchedavaṇṇanā, Vitthāragaṇanavaṇṇanā）。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>cittakkhana-body</code>　标题／目录</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：无需对照</li><li><b>规范</b>：t135u 解锁标题／目录；改完后更新冻结基线</li><li><b>CN 读者</b>：目录或标题与已决表述一致，不增不减原义。</li></ul></div></article>
+<article class="chg"><h3>calm-and-insight.md 第 1018–1019 行</h3><p class="meta">标题／目录（heading-cittakkhana）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">## 附录四：证得道果时的心刹那
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">## 附录四：证得道果时的心<span class="diff-ins">识</span>刹那
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>heading-cittakkhana</code>　标题／目录</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：无需对照</li><li><b>规范</b>：t135u 解锁标题／目录；改完后更新冻结基线</li><li><b>CN 读者</b>：目录或标题与已决表述一致，不增不减原义。</li></ul></div></article>
+<h2 id="f-faith-and-confidence.md">faith-and-confidence.md</h2><article class="chg"><h3>faith-and-confidence.md 第 60–61 行</h3><p class="meta">sappurisa＝善士（fc-60）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">信心不被归类为道支，因为引导并验证信心的智慧，才是道上进步的必要因素。此外，那些拥有大智慧的人，例如圆满觉悟的诸佛和独觉佛（<span class="diff-del">P</span>acceka-<span class="diff-del">B</span>uddha），从智慧开始修行，而无需经过信心的阶段。智慧的培育不一定总是始于信心——它也可以始于如理作意（yoniso-manasikāra）。因此，佛陀把信心放在培育正见这一部分来讲，并没有把信心单列为一个独立的要素。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">信心不被归类为道支，因为引导并验证信心的智慧，才是道上进步的必要因素。此外，那些拥有大智慧的人，例如圆满觉悟的诸佛和独觉佛（<span class="diff-ins">p</span>acceka-<span class="diff-ins">b</span>uddha），从智慧开始修行，而无需经过信心的阶段。智慧的培育不一定总是始于信心——它也可以始于如理作意（yoniso-manasikāra）。因此，佛陀把信心放在培育正见这一部分来讲，并没有把信心单列为一个独立的要素。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>fc-60</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>faith-and-confidence.md 第 153–177 行</h3><p class="meta">sappurisa＝善士（fc-173）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 有一次，佛陀来到婆罗门村萨拉（Sālā）。婆罗门居士们听闻佛陀的好名声后，前来拜访他并互相问候。佛陀问他们：
+&gt;
+&gt; “居士们，你们有没有哪位老师是你们认可的，并且你们对他生起了由理性辨别支持的信心（ākāravatī-saddhā）？”
+&gt;
+&gt; “没有，尊者。”
+&gt;
+&gt; “居士们，既然你们没有找到一位认可的老师，你们可以修习这个无误且确定的教法（apaṇṇaka-dhamma）；因为当这个无误且确定的教法被正确修习时，它将长期导向你们的福祉和安乐。这个无误且确定的教法是什么呢？
+&gt;
+&gt; “居士们，有些沙门和婆罗门的学说和见解是：‘布施没有果报，供养没有果报，祭祀没有果报；善恶业没有果报；没有此世，没有他世[\[6\]](#fn-fn6){:id=&quot;fr-fn6&quot;}；没有母亲，没有父亲……’现在，有些沙门和婆罗门的学说与那些沙门和婆罗门的学说直接对立，他们这样说：‘布施、供养和祭祀有果报；善恶业有果报……’居士们，你们认为如何？这些沙门和婆罗门是不是持有彼此直接对立的学说？”
+&gt;
+&gt; “是的，尊者。”
+&gt;
+&gt; “现在，居士们，那些持‘布施没有果报，供养没有果报，祭祀没有果报……’学说和见解的沙门和婆罗门，可以预料他们会舍弃这三种善法，即善的身业、善的语业和善的意业，并且他们会从事和修习这三种不善法，即身恶行、语恶行和意恶行。这是为什么呢？因为那些沙门和婆罗门看不到不善法中的危险、堕落和染污，也看不到善法中的清净——出离的福祉……
+&gt;
+&gt; “对此，智者会这样思惟：‘如果不存在他世，那么身体分解后，这个人就已经使自己足够安全了。但如果存在他世，那么身体分解、死后，他将重新出现于苦处、不幸的目的地、毁灭，甚至是地狱。现在，无论那些沙门和婆罗门的话是否真实，让我假设没有他世：这个人仍然在此世被智者谴责为不道德的人，一个持有断灭论的邪见者。但另一方面，如果存在他世，那么这个人就两头落空了：因为他在此世就被智者谴责，而且身体分解、死后，他将重新出现于苦处、不幸的目的地、毁灭，甚至是地狱……’
+&gt;
+&gt; “居士们，有些沙门和婆罗门的学说和见解是：‘没有最终的存在止息。’[\[7\]](#fn-fn7){:id=&quot;fr-fn7&quot;}现在，有些沙门和婆罗门的学说与那些沙门和婆罗门的学说直接对立，他们这样说：‘存在着最终的存在止息……’
+&gt;
+&gt; “对此，智者会这样思惟：‘这些沙门和婆罗门持有“没有最终的存在止息”的学说和见解，但我尚未亲见。而这些其他沙门和婆罗门持有“存在着最终的存在止息”的学说和见解，但我尚未亲知。如果我未经亲知亲见，就偏向一方并宣称：“唯此为真，其他皆错”，那对我来说是不合适的。
+&gt;
+&gt; “现在，至于那些持有“没有最终的存在止息”学说和见解的沙门和婆罗门，如果他们的话是真的，那么我死后当然仍然可能重新出现在由想构成的无色界天人之中。[\[8\]](#fn-fn8){:id=&quot;fr-fn8&quot;}但至于那些持有“存在最终的存在止息”学说和见解的沙门和婆罗门，如果他们的话是真的，那么我今生今世就可能证得最终的涅槃（<span class="diff-del">N</span>ibbāna）。
+&gt;
+&gt; “然而，那些持有“没有最终的存在止息”学说和见解的沙门和婆罗门的观点，接近于执着、接近于束缚、接近于沉溺、接近于迷恋、接近于攀缘；但那些持有“存在最终的存在止息”学说和见解的沙门和婆罗门的观点，接近于不执着、接近于不束缚、接近于不沉溺、接近于不迷恋、接近于不攀缘。’如此反思之后，他修习对存在厌离、离欲之道，直至存在的真实止息。”  
+&gt; [MN 60 / M i 400-413](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-060-apannaka/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Apaṇṇaka Sutta
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 有一次，佛陀来到婆罗门村萨拉（Sālā）。婆罗门居士们听闻佛陀的好名声后，前来拜访他并互相问候。佛陀问他们：
+&gt;
+&gt; “居士们，你们有没有哪位老师是你们认可的，并且你们对他生起了由理性辨别支持的信心（ākāravatī-saddhā）？”
+&gt;
+&gt; “没有，尊者。”
+&gt;
+&gt; “居士们，既然你们没有找到一位认可的老师，你们可以修习这个无误且确定的教法（apaṇṇaka-dhamma）；因为当这个无误且确定的教法被正确修习时，它将长期导向你们的福祉和安乐。这个无误且确定的教法是什么呢？
+&gt;
+&gt; “居士们，有些沙门和婆罗门的学说和见解是：‘布施没有果报，供养没有果报，祭祀没有果报；善恶业没有果报；没有此世，没有他世[\[6\]](#fn-fn6){:id=&quot;fr-fn6&quot;}；没有母亲，没有父亲……’现在，有些沙门和婆罗门的学说与那些沙门和婆罗门的学说直接对立，他们这样说：‘布施、供养和祭祀有果报；善恶业有果报……’居士们，你们认为如何？这些沙门和婆罗门是不是持有彼此直接对立的学说？”
+&gt;
+&gt; “是的，尊者。”
+&gt;
+&gt; “现在，居士们，那些持‘布施没有果报，供养没有果报，祭祀没有果报……’学说和见解的沙门和婆罗门，可以预料他们会舍弃这三种善法，即善的身业、善的语业和善的意业，并且他们会从事和修习这三种不善法，即身恶行、语恶行和意恶行。这是为什么呢？因为那些沙门和婆罗门看不到不善法中的危险、堕落和染污，也看不到善法中的清净——出离的福祉……
+&gt;
+&gt; “对此，智者会这样思惟：‘如果不存在他世，那么身体分解后，这个人就已经使自己足够安全了。但如果存在他世，那么身体分解、死后，他将重新出现于苦处、不幸的目的地、毁灭，甚至是地狱。现在，无论那些沙门和婆罗门的话是否真实，让我假设没有他世：这个人仍然在此世被智者谴责为不道德的人，一个持有断灭论的邪见者。但另一方面，如果存在他世，那么这个人就两头落空了：因为他在此世就被智者谴责，而且身体分解、死后，他将重新出现于苦处、不幸的目的地、毁灭，甚至是地狱……’
+&gt;
+&gt; “居士们，有些沙门和婆罗门的学说和见解是：‘没有最终的存在止息。’[\[7\]](#fn-fn7){:id=&quot;fr-fn7&quot;}现在，有些沙门和婆罗门的学说与那些沙门和婆罗门的学说直接对立，他们这样说：‘存在着最终的存在止息……’
+&gt;
+&gt; “对此，智者会这样思惟：‘这些沙门和婆罗门持有“没有最终的存在止息”的学说和见解，但我尚未亲见。而这些其他沙门和婆罗门持有“存在着最终的存在止息”的学说和见解，但我尚未亲知。如果我未经亲知亲见，就偏向一方并宣称：“唯此为真，其他皆错”，那对我来说是不合适的。
+&gt;
+&gt; “现在，至于那些持有“没有最终的存在止息”学说和见解的沙门和婆罗门，如果他们的话是真的，那么我死后当然仍然可能重新出现在由想构成的无色界天人之中。[\[8\]](#fn-fn8){:id=&quot;fr-fn8&quot;}但至于那些持有“存在最终的存在止息”学说和见解的沙门和婆罗门，如果他们的话是真的，那么我今生今世就可能证得最终的涅槃（<span class="diff-ins">n</span>ibbāna）。
+&gt;
+&gt; “然而，那些持有“没有最终的存在止息”学说和见解的沙门和婆罗门的观点，接近于执着、接近于束缚、接近于沉溺、接近于迷恋、接近于攀缘；但那些持有“存在最终的存在止息”学说和见解的沙门和婆罗门的观点，接近于不执着、接近于不束缚、接近于不沉溺、接近于不迷恋、接近于不攀缘。’如此反思之后，他修习对存在厌离、离欲之道，直至存在的真实止息。”  
+&gt; [MN 60 / M i 400-413](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-060-apannaka/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Apaṇṇaka Sutta
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>fc-173</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>faith-and-confidence.md 第 475–479 行</h3><p class="meta">sappurisa＝善士（fc-475）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 亲近善<span class="diff-del">人</span> →  
+&gt; 听闻正法 →  
+&gt; 信心 →  
+&gt; 如理作意，等等。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 亲近善<span class="diff-ins">士</span> →  
+&gt; 听闻正法 →  
+&gt; 信心 →  
+&gt; 如理作意，等等。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>fc-475</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>faith-and-confidence.md 第 494–495 行</h3><p class="meta">sappurisa＝善士（fc-494）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">1.  亲近善<span class="diff-del">人</span>（sappurisa-saṁseva）：与智者交往。
+    </div></div><div><div class="lab">改后（f338a79）</div><div class="text">1.  亲近善<span class="diff-ins">士</span>（sappurisa-saṁseva）：与智者交往。
+    </div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>fc-494</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>faith-and-confidence.md 第 505–507 行</h3><p class="meta">sappurisa＝善士（fc-505）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; “比丘们，这四法，当被发展和培育时，能导致证得须陀洹果……证得斯陀含果……证得阿那含果……证得阿罗汉果。哪四法？亲近善<span class="diff-del">人</span>、听闻正法、如理作意、法随法行。”[\[22\]](#fn-fn22){:id=&quot;fr-fn22&quot;}  
+&gt; [SN 55.55–58 / S v 410-411](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#5-sn-5555-入流果经-sotāpattiphalasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; “比丘们，这四法，当被发展和培育时，能导致证得须陀洹果……证得斯陀含果……证得阿那含果……证得阿罗汉果。哪四法？亲近善<span class="diff-ins">士</span>、听闻正法、如理作意、法随法行。”[\[22\]](#fn-fn22){:id=&quot;fr-fn22&quot;}  
+&gt; [SN 55.55–58 / S v 410-411](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#5-sn-5555-入流果经-sotāpattiphalasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>fc-505</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>faith-and-confidence.md 第 508–509 行</h3><p class="meta">sappurisa＝善士（fc-508）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">亲近善<span class="diff-del">人</span>（sappurisa-saṁseva）等同于拥有善友（kalyāṇamitta）。佛陀是至高无上的善<span class="diff-del">人</span>和善友。[\[23\]](#fn-fn23){:id=&quot;fr-fn23&quot;}与智者交往和拥有善友使人得闻有益的他人教导（paratoghosa），即听闻或学习法——真实、善的教法。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">亲近善<span class="diff-ins">士</span>（sappurisa-saṁseva）等同于拥有善友（kalyāṇamitta）。佛陀是至高无上的善<span class="diff-ins">士</span>和善友。[\[23\]](#fn-fn23){:id=&quot;fr-fn23&quot;}与智者交往和拥有善友使人得闻有益的他人教导（paratoghosa），即听闻或学习法——真实、善的教法。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>fc-508</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<h2 id="f-four-noble-truths.md">four-noble-truths.md</h2><article class="chg"><h3>four-noble-truths.md 第 108–109 行</h3><p class="meta">原则 B（大小写）（fnt-108）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">3.  苦灭（dukkha-nirodha；简称“灭”）：苦的止息；完全消除无明和渴爱，不再受渴爱的影响或驱使，并且不再被焦虑、无聊或任何其他形式的内心苦恼逼迫时，所达到的状态。此时解脱、平静、光明而自在，体验到纯净的安乐。简言之，灭（nirodha）等同于涅槃（<span class="diff-del">N</span>ibbāna）。
+    </div></div><div><div class="lab">改后（f338a79）</div><div class="text">3.  苦灭（dukkha-nirodha；简称“灭”）：苦的止息；完全消除无明和渴爱，不再受渴爱的影响或驱使，并且不再被焦虑、无聊或任何其他形式的内心苦恼逼迫时，所达到的状态。此时解脱、平静、光明而自在，体验到纯净的安乐。简言之，灭（nirodha）等同于涅槃（<span class="diff-ins">n</span>ibbāna）。
+    </div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>fnt-108</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>four-noble-truths.md 第 123–125 行</h3><p class="meta">原则 B（大小写）（fnt-123）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; “我已证得的这个法（Dhamma）是甚深难见、难证得的……对这些乐于执着的众生来说，难以见到这个真理，也就是此缘性、缘起。而且，这个真理，也就是……涅槃（<span class="diff-del">N</span>ibbāna），也难以见到。”  
+&gt; [MV 1 / Vin i 1-5](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Mahākhandhaka
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; “我已证得的这个法（Dhamma）是甚深难见、难证得的……对这些乐于执着的众生来说，难以见到这个真理，也就是此缘性、缘起。而且，这个真理，也就是……涅槃（<span class="diff-ins">n</span>ibbāna），也难以见到。”  
+&gt; [MV 1 / Vin i 1-5](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Mahākhandhaka
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>fnt-123</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>four-noble-truths.md 第 579–580 行</h3><p class="meta">标题／目录（heading-solving）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">## 佛<span class="diff-del">教</span>解决问题的方式
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">## 佛<span class="diff-ins">法</span>解决问题的方式
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>heading-solving</code>　标题／目录</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：无需对照</li><li><b>规范</b>：t135u 解锁标题／目录；改完后更新冻结基线</li><li><b>CN 读者</b>：目录或标题与已决表述一致，不增不减原义。</li></ul></div></article>
+<h2 id="f-happiness.md">happiness.md</h2><article class="chg"><h3>happiness.md 第 910–911 行</h3><p class="meta">原则 B（大小写）（hap-910）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">现在，让我们回顾一下欲乐的一些缺点和缺陷，特别是将其与更精微的乐，尤其是涅槃（<span class="diff-del">N</span>ibbāna）的乐相比较时：
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">现在，让我们回顾一下欲乐的一些缺点和缺陷，特别是将其与更精微的乐，尤其是涅槃（<span class="diff-ins">n</span>ibbāna）的乐相比较时：
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>hap-910</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>happiness.md 第 1232–1233 行</h3><p class="meta">原则 B（大小写）（hap-1232）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">至上圆满的安乐属于那些心已解脱的人——那些已证得涅槃（<span class="diff-del">N</span>ibbāna）的人的安乐。这种安乐包括与想受灭尽定相关的乐，这是上述列表中提到的第十种乐（参见前文“不同层次的乐”一节）。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">至上圆满的安乐属于那些心已解脱的人——那些已证得涅槃（<span class="diff-ins">n</span>ibbāna）的人的安乐。这种安乐包括与想受灭尽定相关的乐，这是上述列表中提到的第十种乐（参见前文“不同层次的乐”一节）。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>hap-1232</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-introduction.md">introduction.md</h2><article class="chg"><h3>introduction.md 第 165–167 行</h3><p class="meta">原则 B（大小写）（intro-165）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">\[6\] 译者注：<span class="diff-del">D</span>hamma（梵语：dharma）一词有多种定义，其中最常见的有事物、现象、品质、特性、本性、自然法则、真理、实相、德行、正义、佛陀所揭示的教法以及心的所缘。[&amp;nbsp;↩&amp;nbsp;](#fr-fn6)
+{: id=&quot;fn-fn6&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">\[6\] 译者注：<span class="diff-ins">d</span>hamma（梵语：dharma）一词有多种定义，其中最常见的有事物、现象、品质、特性、本性、自然法则、真理、实相、德行、正义、佛陀所揭示的教法以及心的所缘。[&amp;nbsp;↩&amp;nbsp;](#fr-fn6)
+{: id=&quot;fn-fn6&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>intro-165</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-law-of-kamma.md">law-of-kamma.md</h2><article class="chg"><h3>law-of-kamma.md 第 771–772 行</h3><p class="meta">sappurisa＝善士（kamma-771）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">上述关于业的法则的教导是为了帮助人们在个人行为领域中提升自己。此外，除了提升自己，还可以依照合适的住处（paṭirūpadesavāsa）、善友（kalyāṇamittatā）和亲近善<span class="diff-del">人</span>（sappurisūpassaya）的原则，提供一个有利的环境，来引导他人向善。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">上述关于业的法则的教导是为了帮助人们在个人行为领域中提升自己。此外，除了提升自己，还可以依照合适的住处（paṭirūpadesavāsa）、善友（kalyāṇamittatā）和亲近善<span class="diff-ins">士</span>（sappurisūpassaya）的原则，提供一个有利的环境，来引导他人向善。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>kamma-771</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<h2 id="f-nav.md">nav.md</h2><article class="chg"><h3>nav.md 第 7–47 行</h3><p class="meta">标题／目录（nav-appendix）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">1.  [佛法](titlepage.md)
+2.  [随喜](anumodana.md)
+3.  [缩写](abbreviations.md)
+4.  [尊者阿姜查雅萨罗前言](foreword-by-ajahn-jayasaro.md)
+5.  [佛法基金会主席前言](foreword-by-khun-yongyuth.md)
+6.  [译者前言](foreword-by-translator.md)
+7.  [导论](introduction.md)
+8.  [第一部：中道法义](middle-teaching.md)
+9.  [第一篇：生命是什么？](nature-of-human-life.md)
+    1.  [第一章：五蕴](five-aggregates.md)
+    2.  [第二章：六处](six-sense-spheres.md)
+10.  [第二篇：生命是怎样的？](attributes-of-life.md)
+    1.  [第三章：三法印](three-characteristics.md)
+11.  [第三篇：生命如何运作？](process-of-life.md)
+    1.  [第四章：缘起](dependent-origination.md)
+    2.  [第五章：业的法则](law-of-kamma.md)
+12.  [第四篇：生命应成为什么？](goal-of-life.md)
+    1.  [第六章：涅槃](nibbana-supreme-peace.md)
+    2.  [第七章：觉悟者](awakened-beings.md)
+    3.  [第八章：止与观](calm-and-insight.md)
+13.  [第五篇：生命应如何度过？](a-noble-life.md)
+    1.  [第九章：神通与天人](the-supernatural-and-the-divine.md)
+    2.  [第十章：佛陀关于欲望的教导](the-buddhist-teachings-on-desire.md)
+    3.  [第十一章：乐](happiness.md)
+14.  [第二部：中道](middle-way.md)
+15.  [第六篇：美好的生命是怎样的？](a-worthy-life.md)
+    1.  [第十二章：中道导论](introduction-to-the-middle-way.md)
+    2.  [第十三章：善友](virtuous-friendship.md)
+    3.  [第十四章：信心](faith-and-confidence.md)
+    4.  [第十五章：如理作意](wise-reflection.md)
+16.  [第七篇：道支](path-factors.md)
+    1.  [第十六章：智慧道支](path-factors-of-wisdom.md)
+    2.  [第十七章：戒行道支](path-factors-of-virtuous-conduct.md)
+    3.  [第十八章：禅定道支](path-factors-of-concentration.md)
+    4.  [第十九章：四圣谛](four-noble-truths.md)
+17.  [附录：心<span class="diff-del">（Citta）</span>、识<span class="diff-del">（Viññāṇa）</span>、意<span class="diff-del">（Mano）</span>](appendix-citta-vinnana-mano.md)
+18.  [作者后记](authors-postscript.md)
+19.  [参考书目](bibliography.md)
+20.  [巴育陀](p-a-payutto.md)
+21.  [佛法基金会主席](president-of-the-buddhadhamma-foundation.md)
+22.  [版权](copyright.md)</div></div><div><div class="lab">改后（f338a79）</div><div class="text">1.  [佛法](titlepage.md)
+2.  [随喜](anumodana.md)
+3.  [缩写](abbreviations.md)
+4.  [尊者阿姜查雅萨罗前言](foreword-by-ajahn-jayasaro.md)
+5.  [佛法基金会主席前言](foreword-by-khun-yongyuth.md)
+6.  [译者前言](foreword-by-translator.md)
+7.  [导论](introduction.md)
+8.  [第一部：中道法义](middle-teaching.md)
+9.  [第一篇：生命是什么？](nature-of-human-life.md)
+    1.  [第一章：五蕴](five-aggregates.md)
+    2.  [第二章：六处](six-sense-spheres.md)
+10.  [第二篇：生命是怎样的？](attributes-of-life.md)
+    1.  [第三章：三法印](three-characteristics.md)
+11.  [第三篇：生命如何运作？](process-of-life.md)
+    1.  [第四章：缘起](dependent-origination.md)
+    2.  [第五章：业的法则](law-of-kamma.md)
+12.  [第四篇：生命应成为什么？](goal-of-life.md)
+    1.  [第六章：涅槃](nibbana-supreme-peace.md)
+    2.  [第七章：觉悟者](awakened-beings.md)
+    3.  [第八章：止与观](calm-and-insight.md)
+13.  [第五篇：生命应如何度过？](a-noble-life.md)
+    1.  [第九章：神通与天人](the-supernatural-and-the-divine.md)
+    2.  [第十章：佛陀关于欲望的教导](the-buddhist-teachings-on-desire.md)
+    3.  [第十一章：乐](happiness.md)
+14.  [第二部：中道](middle-way.md)
+15.  [第六篇：美好的生命是怎样的？](a-worthy-life.md)
+    1.  [第十二章：中道导论](introduction-to-the-middle-way.md)
+    2.  [第十三章：善友](virtuous-friendship.md)
+    3.  [第十四章：信心](faith-and-confidence.md)
+    4.  [第十五章：如理作意](wise-reflection.md)
+16.  [第七篇：道支](path-factors.md)
+    1.  [第十六章：智慧道支](path-factors-of-wisdom.md)
+    2.  [第十七章：戒行道支](path-factors-of-virtuous-conduct.md)
+    3.  [第十八章：禅定道支](path-factors-of-concentration.md)
+    4.  [第十九章：四圣谛](four-noble-truths.md)
+17.  [附录：心、识、意](appendix-citta-vinnana-mano.md)
+18.  [作者后记](authors-postscript.md)
+19.  [参考书目](bibliography.md)
+20.  [巴育陀](p-a-payutto.md)
+21.  [佛法基金会主席](president-of-the-buddhadhamma-foundation.md)
+22.  [版权](copyright.md)</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>nav-appendix</code>　标题／目录</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：无需对照</li><li><b>规范</b>：t135u 解锁标题／目录；改完后更新冻结基线</li><li><b>CN 读者</b>：目录或标题与已决表述一致，不增不减原义。</li></ul></div></article>
+<h2 id="f-nibbana-supreme-peace.md">nibbana-supreme-peace.md</h2><article class="chg"><h3>nibbana-supreme-peace.md 第 149–150 行</h3><p class="meta">原则 B（大小写）（nib-149）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">从词源学上讲，涅槃（<span class="diff-del">N</span>ibbāna）源自前缀 ni-（意为“出离”“没有”“完成”或“结束”），以及 vāna（意为“吹”“去”“移动”，或者在另一种意义上是“束缚”）。它可以用于火或燃烧，意思是熄灭、平息、冷却或清凉——但不是消灭。对心而言，它是指平静、清爽和快乐：没有动荡和焦虑。[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}同样，它指的是烦恼的终结：贪、嗔、痴的终结。义注和复注通常将涅槃定义为渴爱的终结或逃脱，渴爱将人们束缚于重复的生存。（参见附注 6.3“涅槃的定义”）
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">从词源学上讲，涅槃（<span class="diff-ins">n</span>ibbāna）源自前缀 ni-（意为“出离”“没有”“完成”或“结束”），以及 vāna（意为“吹”“去”“移动”，或者在另一种意义上是“束缚”）。它可以用于火或燃烧，意思是熄灭、平息、冷却或清凉——但不是消灭。对心而言，它是指平静、清爽和快乐：没有动荡和焦虑。[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}同样，它指的是烦恼的终结：贪、嗔、痴的终结。义注和复注通常将涅槃定义为渴爱的终结或逃脱，渴爱将人们束缚于重复的生存。（参见附注 6.3“涅槃的定义”）
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>nib-149</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>nibbana-supreme-peace.md 第 215–342 行</h3><p class="meta">原则 B（大小写）（nib-297）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; akaṇha-asukka：“不黑不白”（不受社会阶级或种姓限制；无善无恶；无福德〔puñña〕亦无恶〔pāpa〕）。
+&gt;
+&gt; akata：未作；未建造。
+&gt;
+&gt; akiñcana：心中无所滞留；无忧虑。
+&gt;
+&gt; akuto-bhaya：无怖畏。
+&gt;
+&gt; accuta：不动；不离。
+&gt;
+&gt; acchariya：稀有。
+&gt;
+&gt; ajara, ajajjara：不老；不衰朽。
+&gt;
+&gt; ajāta：不生。
+&gt;
+&gt; anata：不摇摆；无渴爱。
+&gt;
+&gt; ananta：无边。
+&gt;
+&gt; anādāna：无执取。
+&gt;
+&gt; anāpara：无上；最胜。
+&gt;
+&gt; anālaya：无贪着；无执取。
+&gt;
+&gt; anāsava：无漏。
+&gt;
+&gt; anidassana：眼所不见；无相。
+&gt;
+&gt; anītika：无灾难。
+&gt;
+&gt; anuttara：无上；至高。
+&gt;
+&gt; apalokita (-na)：不坏灭；不消融。
+&gt;
+&gt; abhaya：无怖畏。
+&gt;
+&gt; abbhūta：前所未有；奇妙。
+&gt;
+&gt; abyādhi：无病。
+&gt;
+&gt; abyāpajjha：无恼害；无苦。
+&gt;
+&gt; abhūta：不生起。
+&gt;
+&gt; amata：不死。
+&gt;
+&gt; amosa-dhamma：不退失；不变。
+&gt;
+&gt; asaṅkiliṭṭha：无染。
+&gt;
+&gt; asaṅkuppa：不动摇。
+&gt;
+&gt; asaṅkhata：无为。
+&gt;
+&gt; asaṅhīra：不动摇。
+&gt;
+&gt; asoka：无忧。
+&gt;
+&gt; ārogya：无病；完美的健康。
+&gt;
+&gt; issariya：自在；主宰。
+&gt;
+&gt; khema：安稳；安全。
+&gt;
+&gt; taṇhakkhaya：渴爱尽。
+&gt;
+&gt; tāṇa：救护；保护。
+&gt;
+&gt; dīpa：洲渚；避难所。
+&gt;
+&gt; dukkhakkhaya：苦尽。
+&gt;
+&gt; duddasa：难见。
+&gt;
+&gt; dhuva：常住。
+&gt;
+&gt; nipuṇa：微妙。
+&gt;
+&gt; nippapañca：无障碍烦恼；无戏论。
+&gt;
+&gt; <span class="diff-del">N</span>ibbāna：烦恼与一切苦的止息。
+&gt;
+&gt; nibbuti：清凉；苦恼的平息。
+&gt;
+&gt; nirodha：苦的止息。
+&gt;
+&gt; paṇīta：殊胜。
+&gt;
+&gt; paramattha：究竟利益。
+&gt;
+&gt; parama-sacca：究竟真理。
+&gt;
+&gt; pāra：彼岸；安全目的地。
+&gt;
+&gt; mutti：解脱；解放。
+&gt;
+&gt; mokkha：解脱。
+&gt;
+&gt; yogakkhema：离系安稳。
+&gt;
+&gt; leṇa：庇护所；避险所。
+&gt;
+&gt; vimutti：解脱；自由。
+&gt;
+&gt; vimokkha：解脱。
+&gt;
+&gt; viraja：离尘。
+&gt;
+&gt; virāga：贪欲的褪去、冷却和息灭。
+&gt;
+&gt; visuddhi：清净；无瑕。
+&gt;
+&gt; sacca：真谛。
+&gt;
+&gt; santa：寂静；止息。
+&gt;
+&gt; santi：寂静。
+&gt;
+&gt; saraṇa：皈依。
+&gt;
+&gt; siva：最高福乐。
+&gt;
+&gt; suddhi：清净。
+&gt;
+&gt; sududdasa：极难见。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; akaṇha-asukka：“不黑不白”（不受社会阶级或种姓限制；无善无恶；无福德〔puñña〕亦无恶〔pāpa〕）。
+&gt;
+&gt; akata：未作；未建造。
+&gt;
+&gt; akiñcana：心中无所滞留；无忧虑。
+&gt;
+&gt; akuto-bhaya：无怖畏。
+&gt;
+&gt; accuta：不动；不离。
+&gt;
+&gt; acchariya：稀有。
+&gt;
+&gt; ajara, ajajjara：不老；不衰朽。
+&gt;
+&gt; ajāta：不生。
+&gt;
+&gt; anata：不摇摆；无渴爱。
+&gt;
+&gt; ananta：无边。
+&gt;
+&gt; anādāna：无执取。
+&gt;
+&gt; anāpara：无上；最胜。
+&gt;
+&gt; anālaya：无贪着；无执取。
+&gt;
+&gt; anāsava：无漏。
+&gt;
+&gt; anidassana：眼所不见；无相。
+&gt;
+&gt; anītika：无灾难。
+&gt;
+&gt; anuttara：无上；至高。
+&gt;
+&gt; apalokita (-na)：不坏灭；不消融。
+&gt;
+&gt; abhaya：无怖畏。
+&gt;
+&gt; abbhūta：前所未有；奇妙。
+&gt;
+&gt; abyādhi：无病。
+&gt;
+&gt; abyāpajjha：无恼害；无苦。
+&gt;
+&gt; abhūta：不生起。
+&gt;
+&gt; amata：不死。
+&gt;
+&gt; amosa-dhamma：不退失；不变。
+&gt;
+&gt; asaṅkiliṭṭha：无染。
+&gt;
+&gt; asaṅkuppa：不动摇。
+&gt;
+&gt; asaṅkhata：无为。
+&gt;
+&gt; asaṅhīra：不动摇。
+&gt;
+&gt; asoka：无忧。
+&gt;
+&gt; ārogya：无病；完美的健康。
+&gt;
+&gt; issariya：自在；主宰。
+&gt;
+&gt; khema：安稳；安全。
+&gt;
+&gt; taṇhakkhaya：渴爱尽。
+&gt;
+&gt; tāṇa：救护；保护。
+&gt;
+&gt; dīpa：洲渚；避难所。
+&gt;
+&gt; dukkhakkhaya：苦尽。
+&gt;
+&gt; duddasa：难见。
+&gt;
+&gt; dhuva：常住。
+&gt;
+&gt; nipuṇa：微妙。
+&gt;
+&gt; nippapañca：无障碍烦恼；无戏论。
+&gt;
+&gt; <span class="diff-ins">n</span>ibbāna：烦恼与一切苦的止息。
+&gt;
+&gt; nibbuti：清凉；苦恼的平息。
+&gt;
+&gt; nirodha：苦的止息。
+&gt;
+&gt; paṇīta：殊胜。
+&gt;
+&gt; paramattha：究竟利益。
+&gt;
+&gt; parama-sacca：究竟真理。
+&gt;
+&gt; pāra：彼岸；安全目的地。
+&gt;
+&gt; mutti：解脱；解放。
+&gt;
+&gt; mokkha：解脱。
+&gt;
+&gt; yogakkhema：离系安稳。
+&gt;
+&gt; leṇa：庇护所；避险所。
+&gt;
+&gt; vimutti：解脱；自由。
+&gt;
+&gt; vimokkha：解脱。
+&gt;
+&gt; viraja：离尘。
+&gt;
+&gt; virāga：贪欲的褪去、冷却和息灭。
+&gt;
+&gt; visuddhi：清净；无瑕。
+&gt;
+&gt; sacca：真谛。
+&gt;
+&gt; santa：寂静；止息。
+&gt;
+&gt; santi：寂静。
+&gt;
+&gt; saraṇa：皈依。
+&gt;
+&gt; siva：最高福乐。
+&gt;
+&gt; suddhi：清净。
+&gt;
+&gt; sududdasa：极难见。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>nib-297</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-path-factors-of-concentration.md">path-factors-of-concentration.md</h2><article class="chg"><h3>path-factors-of-concentration.md 第 1228–1229 行</h3><p class="meta">原则 B（大小写）（conc-1228）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">义注描述了十一种使喜觉支生起的特质：（1-3）忆念佛陀、佛法和僧伽的功德；（4）忆念自己的戒德（sīla）；（5）忆念自己的慷慨和舍弃行为；（6）思惟天人以及自身本具的天人品德（deva-dhamma）；（7）思惟寂静的境界（也就是 <span class="diff-del">N</span>ibbāna）；（8）避免与沮丧、抑郁的人交往；（9）与开朗的人交往；（10）思惟能激发虔诚的经文；（11）使心倾向于喜觉支。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">义注描述了十一种使喜觉支生起的特质：（1-3）忆念佛陀、佛法和僧伽的功德；（4）忆念自己的戒德（sīla）；（5）忆念自己的慷慨和舍弃行为；（6）思惟天人以及自身本具的天人品德（deva-dhamma）；（7）思惟寂静的境界（也就是 <span class="diff-ins">n</span>ibbāna）；（8）避免与沮丧、抑郁的人交往；（9）与开朗的人交往；（10）思惟能激发虔诚的经文；（11）使心倾向于喜觉支。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>conc-1228</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-path-factors-of-virtuous-conduct.md">path-factors-of-virtuous-conduct.md</h2><article class="chg"><h3>path-factors-of-virtuous-conduct.md 第 1396–1397 行</h3><p class="meta">sappurisa＝善士（vc-1396）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">同样，人们遵守戒律和宗教修行，可能暗藏渴爱和执见，求物质利益、名声、赞誉、喜悦或往生天界的回报，强化自我认同，以致道德行为的真正目的被遮蔽，达到佛法修行目标的道路被阻断；或者，人们可能以不当、败坏的方式遵守戒律，依循种种规定、习俗和仪式：因自己的善行而得意忘形、过分自豪，成为傲慢和自负的来源。（参见附注 17.6“‘非善<span class="diff-del">人</span>’”）
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">同样，人们遵守戒律和宗教修行，可能暗藏渴爱和执见，求物质利益、名声、赞誉、喜悦或往生天界的回报，强化自我认同，以致道德行为的真正目的被遮蔽，达到佛法修行目标的道路被阻断；或者，人们可能以不当、败坏的方式遵守戒律，依循种种规定、习俗和仪式：因自己的善行而得意忘形、过分自豪，成为傲慢和自负的来源。（参见附注 17.6“‘非善<span class="diff-ins">士</span>’”）
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vc-1396</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>path-factors-of-virtuous-conduct.md 第 1445–1449 行</h3><p class="meta">sappurisa＝善士（vc-1445）；sappurisa＝善士（vc-1448）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; **附注 17.6　“非善<span class="diff-del">人</span>”**
+&gt; {: id=&quot;note-17-6&quot;}
+&gt;
+&gt; 例如：有人博学多闻（bahussuta），精通戒律，或善于说法，或奉行住森林、穿粪扫衣、住树下、日中一食等苦行，或已证得禅那，便因此骄傲、轻视他人；佛陀称这样的人为“非善<span class="diff-del">人</span>”（asappurisa）：[MN 113 / M iii 39-42](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；在道德行为上有所成就，却骄傲自夸的人，称为放逸者（[MN 29 / M i 193-194](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）；具有殊胜品质或德行的人，不应让它们成为傲慢、轻视他人的原因（例如：[MN 39 / M i 272-273](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[DN 33 / D iii 224-225](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;} = [AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；Nd. II. 59）。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; **附注 17.6　“非善<span class="diff-ins">士</span>”**
+&gt; {: id=&quot;note-17-6&quot;}
+&gt;
+&gt; 例如：有人博学多闻（bahussuta），精通戒律，或善于说法，或奉行住森林、穿粪扫衣、住树下、日中一食等苦行，或已证得禅那，便因此骄傲、轻视他人；佛陀称这样的人为“非善<span class="diff-ins">士</span>”（asappurisa）：[MN 113 / M iii 39-42](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；在道德行为上有所成就，却骄傲自夸的人，称为放逸者（[MN 29 / M i 193-194](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）；具有殊胜品质或德行的人，不应让它们成为傲慢、轻视他人的原因（例如：[MN 39 / M i 272-273](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[DN 33 / D iii 224-225](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;} = [AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；Nd. II. 59）。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vc-1445</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>vc-1448</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>path-factors-of-virtuous-conduct.md 第 2002–2004 行</h3><p class="meta">sappurisa＝善士（vc-2002）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">\[41\] 善<span class="diff-del">人</span>的七种品质（sappurisa-dhamma），参见第十三章“善友”。[&amp;nbsp;↩&amp;nbsp;](#fr-fn41)
+{: id=&quot;fn-fn41&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">\[41\] 善<span class="diff-ins">士</span>的七种品质（sappurisa-dhamma），参见第十三章“善友”。[&amp;nbsp;↩&amp;nbsp;](#fr-fn41)
+{: id=&quot;fn-fn41&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vc-2002</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>path-factors-of-virtuous-conduct.md 第 2065–2067 行</h3><p class="meta">sappurisa＝善士（vc-2065a）；sappurisa＝善士（vc-2065b）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">\[62\] 佛陀说，<span class="diff-del">正直的人</span>出现于世间，是为了众生的安乐（[AN 8.38 / A iv 244-245](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-031-040-dana/#8-an-838-善士利益-sappurisasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）。同样，<span class="diff-del">正直的人</span>得到财富，就像村落附近的池塘，人人都可取水、得清凉；<span class="diff-del">不正直的人</span>得到财富，就像荒野中的池塘，水虽清净，却无人受用（[SN 3.19 / S i 90-91](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#29-sn-319-第一无子经-paṭhamaaputtakasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）。[&amp;nbsp;↩&amp;nbsp;](#fr-fn62)
+{: id=&quot;fn-fn62&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">\[62\] 佛陀说，<span class="diff-ins">善士</span>出现于世间，是为了众生的安乐（[AN 8.38 / A iv 244-245](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-031-040-dana/#8-an-838-善士利益-sappurisasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）。同样，<span class="diff-ins">善士</span>得到财富，就像村落附近的池塘，人人都可取水、得清凉；<span class="diff-ins">非善士</span>得到财富，就像荒野中的池塘，水虽清净，却无人受用（[SN 3.19 / S i 90-91](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#29-sn-319-第一无子经-paṭhamaaputtakasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）。[&amp;nbsp;↩&amp;nbsp;](#fr-fn62)
+{: id=&quot;fn-fn62&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vc-2065a</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>vc-2065b</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<h2 id="f-path-factors-of-wisdom.md">path-factors-of-wisdom.md</h2><article class="chg"><h3>path-factors-of-wisdom.md 第 107–108 行</h3><p class="meta">sappurisa＝善士（wis-107）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">正见的条件是他人的有益影响——在一个有利的社会环境中受到正确的塑造和教导，特别是靠与善友接触和与<span class="diff-del">正直的人</span>交往——以及如理作意。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">正见的条件是他人的有益影响——在一个有利的社会环境中受到正确的塑造和教导，特别是靠与善友接触和与<span class="diff-ins">善士</span>交往——以及如理作意。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>wis-107</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<h2 id="f-six-sense-spheres.md">six-sense-spheres.md</h2><article class="chg"><h3>six-sense-spheres.md 第 509–589 行</h3><p class="meta">原则 B（大小写）（sss-579-581）；原则 B（大小写）（sss-585-587）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 比丘们，我将教导你们一切。[\[47\]](#fn-fn47){:id=&quot;fr-fn47&quot;}仔细听。什么是一切呢？眼与色、耳与声、鼻与香、舌与味、身与触、意与法。这称为一切。  
+&gt; [SN 35.23 / S iv 15](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-23-32-sabba/#1-sn-3523-所谓一切-sabbasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Sabba Sutta
+&gt;
+&gt; “尊者，常说‘世间、世间’，世间或世间的描述以何种方式存在呢？”
+&gt;
+&gt; “三弥提（Samiddhi），哪里有眼，哪里有色，有眼识，有眼识所能识别的法，哪里就有世间或世间的描述。哪里有耳……有意，哪里有法，有意识，有意识所能识别的法，哪里就有世间或世间的描述。”  
+&gt; [SN 35.68 / S iv 39-40](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#6-sn-3568-三弥提问世间经之四-samiddhilokapañhāsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Samiddhilokapañhā Sutta
+&gt;
+&gt; “比丘们，我说世间的尽头是无法凭旅行得知、看见或到达的。但我同时也说，若不达到世间的尽头，就无法终结苦。”
+&gt;
+&gt; 〔尊者阿难（Ānanda）说：〕“我理解佛陀简略宣说而未详细阐述的这段提纲的详细含义如下：凡是人们凭借它将世间感知为世间、视为世间的那个东西，在圣者之律中就称为‘世间’。”
+&gt;
+&gt; “那么，人们凭借什么将世间感知为世间、视为世间呢？正是凭借眼……耳……鼻……舌……身……和意，人们将世间感知为世间、视为世间。”  
+&gt; [SN 35.116 / S iv 95](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#3-sn-35116-世间欲类之一-lokantagamanasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Lokantagamana Sutta
+&gt;
+&gt; 比丘们，我将教导你们世间的生起与灭去。仔细听……
+&gt;
+&gt; 世间的生起是什么呢？依于眼和色，眼识生起。三者之聚合是触。以触为缘，受生起；以受为缘，爱；以爱为缘，取；以取为缘，有；以有为缘，生；以生为缘，老死、愁、悲、苦、忧、恼生起。这是世间的生起。
+&gt;
+&gt; 依于耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的生起。
+&gt;
+&gt; 世间的灭去是什么呢？依于眼和色，眼识生起。三者之聚合是触。以触为缘，受生起；以受为缘，爱。然而，随着该爱无余地褪去与止息，取止息；随着取止息，有止息；随着有止息，生止息；随着生止息，老死、愁、悲、苦、忧、恼止息。这就是整个苦蕴的止息。这是世间的灭去。
+&gt;
+&gt; 依于耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的灭去。  
+&gt; [SN 35.107 / S iv 87](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-104-113-yogakkhemi/#4-sn-35107-世间经-lokasamudayasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Lokasamudaya Sutta
+&gt;
+&gt; “尊者，人们说‘魔罗（Māra），魔罗’……人们说‘有情，有情’……人们说‘苦，苦’……魔罗或魔罗的描述……有情或有情的描述……苦或苦的描述以何种方式存在呢？”
+&gt;
+&gt; “三弥提，哪里有眼，哪里有色，有眼识，有眼识所能识别的法……有意，哪里有法，有意识，有意识所能识别的法，哪里就有魔罗或魔罗的描述……有情或有情的描述……苦或苦的描述。”  
+&gt; [SN 35.65 / S iv 38-39](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#3-sn-3565-三弥提问魔罗经之一-paṭhamasamiddhimārapañhāsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Paṭhamasamiddhimārapañhā Sutta
+&gt;
+&gt; 当眼存在时，阿罗汉们指出乐和苦。当眼不存在时，阿罗汉们不指出乐和苦。当耳……鼻……舌……身……意存在时，阿罗汉们指出乐和苦。当耳……鼻……舌……身……意不存在时，阿罗汉们不指出乐和苦。  
+&gt; [SN 35.133 / S iv 123-124](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-124-133-gahapati/#10-sn-35133-鞞罗诃遮尼族婆罗门女经-verahaccānisutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Verahaccāni Sutta
+&gt;
+&gt; 比丘们，眼……耳……鼻……舌……身……意是无常的……是苦（dukkha）的……是无我的。眼……耳……鼻……舌……身……意的生起之因和缘也是无常的。既然眼……耳……鼻……舌……身……意源于无常的……苦（dukkha）的……无我的……它怎么可能是常的……本质上是乐（sukha）的……是我的呢？
+&gt;
+&gt; 色……声……香……味……触……法是无常的……是苦（dukkha）的……是无我的。色……声……香……味……触……法的生起之因和缘也是无常的。既然色……声……香……味……触……法源于无常的……苦（dukkha）的……无我的……它们怎么可能是常的……本质上是乐（sukha）的……是我的呢？  
+&gt; [SN 35.140 / S iv 129-132](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-134-145-devadaha/#7-sn-35140-内因无常经-ajjhattāniccahetusutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Ajjhattaaniccahetu Sutta
+&gt;
+&gt; 假设，比丘们，稻苗已经成熟，看守人却疏忽大意。如果一头喜欢稻米的公牛进入稻田，它可能会随心所欲地放纵自己。同样地，未受教导的凡夫，对六触处不加防护，也会在五欲乐中随心所欲地放纵自己。  
+&gt; [SN 35.246 / S iv 195-196](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#9-sn-35246-琵琶经-vīṇopamasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Vīṇopama Sutta
+&gt;
+&gt; 比丘们，这六触处如果未经训练、未经看守、未经保护、未经节制，就是苦的传递者……这六触处如果训练有素、看守良好、保护得当、防护良好，就是安乐的传递者。  
+&gt; [SN 35.94 / S iv 70](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#1-sn-3594-未调伏与未守护经-adantaaguttasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Adantaagutta Sutta
+&gt;
+&gt; “舍利弗（Sāriputta）道友，眼是色的束缚，还是色是眼的束缚？耳是声的束缚……鼻是香的束缚……舌是味的束缚……身是触的束缚……意是法的束缚，还是法是意的束缚？”
+&gt;
+&gt; “拘絺罗（Koṭṭhita）道友，眼不是色的束缚，色也不是眼的束缚，而是依眼和色二者所生起的贪欲：那才是束缚……意不是法的束缚，法也不是意的束缚，而是依二者所生起的贪欲：那才是束缚。”
+&gt;
+&gt; “如果眼是色的束缚，或者如果色是眼的束缚，那么梵行就无法为了完全灭尽苦而实现。但由于眼不是色的束缚，色也不是眼的束缚，依二者所生起的贪欲才是束缚，所以梵行可以为了完全灭尽苦而实现……”
+&gt;
+&gt; “世尊有眼，世尊以眼见色，但世尊心中没有贪欲；世尊的心已善解脱。世尊有耳……鼻……舌……身……意，但世尊心中没有贪欲；世尊的心已善解脱。”  
+&gt; [SN 35.232 / S iv 162-165](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-228-237-samudda/#5-sn-35232-拘絺罗经-koṭṭhikasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Koṭṭhika Sutta
+&gt;
+&gt; “尊者，我虽然已经年老、衰迈、岁月沉重，人生已进晚期，到了最后阶段，仍请世尊、善逝为我简略说法。或许我能理解世尊言论的意义，或许我能成为世尊言论的继承者。”
+&gt;
+&gt; “你认为如何，鬘童子（Māluṅkyaputta），你对那些你未曾见过、从未见过，现在未见且不认为可能被见的眼所识别的色，有任何贪、欲或爱恋吗？”
+&gt;
+&gt; “没有，尊者。”
+&gt;
+&gt; “你对那些你未曾认知、从未认知，现在未认知且不认为可能被认知的耳所识别的声音……鼻所识别的香……舌所识别的味……身所识别的触……意所识别的法，有贪、欲或爱恋吗？”
+&gt;
+&gt; “没有，尊者。”
+&gt;
+&gt; “这里，鬘童子，关于你所见、所闻、所感、所知的诸法：在所见中，仅有其所见；在所闻中，仅有其所闻；在所感[\[48\]](#fn-fn48){:id=&quot;fr-fn48&quot;}中，仅有其所感；在所知中，仅有其所知。”
+&gt;
+&gt; “当你所见、所闻、所感、所知的诸法，在所见中仅有所见，在所闻中仅有所闻，在所感中仅有所感，在所知中仅有所知时，你将不以此方式存在。[\[49\]](#fn-fn49){:id=&quot;fr-fn49&quot;}当你不以此方式存在时，你将不存在于其中。[\[50\]](#fn-fn50){:id=&quot;fr-fn50&quot;}当你不存在于其中时，那么既无此岸，亦无彼岸，亦无两岸之间。[\[51\]](#fn-fn51){:id=&quot;fr-fn51&quot;}这本身就是苦的终结。”
+&gt;
+&gt; “我明白了，尊者……当人以错乱的念，见色时，只关注可意的相，以痴迷之心感受它，并紧紧执着。
+&gt;
+&gt; “许多受由此可见之色而生，内心被贪婪和苦恼所扰。这样累积苦的人，涅槃（<span class="diff-del">N</span>ibbāna）对他而言是遥远的。”
+&gt;
+&gt; “当人以错乱的念，听声……嗅香……尝味……触觉……知法时……这样累积苦的人，涅槃（<span class="diff-del">N</span>ibbāna）对他而言是遥远的。”
+&gt;
+&gt; “当念坚固时，人见色而不执着于色。以不痴迷之心，领纳诸受而不被所缘奴役。
+&gt;
+&gt; “人以如此有念的方式行事，即使在见色和感受受时，苦也已耗尽，不再累积。不这样累积苦的人，涅槃（<span class="diff-del">N</span>ibbāna）对他而言是近在咫尺的。”
+&gt;
+&gt; “当念坚固时，人闻声……嗅香……尝味……触觉……知法，却不执着于法……不这样累积苦的人，涅槃（<span class="diff-del">N</span>ibbāna）对他而言是近在咫尺的。”  
+&gt; [SN 35.95 / S iv 72-75](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#2-sn-3595-摩罗迦子经-mālukyaputtasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Mālukyaputta Sutta
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 比丘们，我将教导你们一切。[\[47\]](#fn-fn47){:id=&quot;fr-fn47&quot;}仔细听。什么是一切呢？眼与色、耳与声、鼻与香、舌与味、身与触、意与法。这称为一切。  
+&gt; [SN 35.23 / S iv 15](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-23-32-sabba/#1-sn-3523-所谓一切-sabbasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Sabba Sutta
+&gt;
+&gt; “尊者，常说‘世间、世间’，世间或世间的描述以何种方式存在呢？”
+&gt;
+&gt; “三弥提（Samiddhi），哪里有眼，哪里有色，有眼识，有眼识所能识别的法，哪里就有世间或世间的描述。哪里有耳……有意，哪里有法，有意识，有意识所能识别的法，哪里就有世间或世间的描述。”  
+&gt; [SN 35.68 / S iv 39-40](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#6-sn-3568-三弥提问世间经之四-samiddhilokapañhāsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Samiddhilokapañhā Sutta
+&gt;
+&gt; “比丘们，我说世间的尽头是无法凭旅行得知、看见或到达的。但我同时也说，若不达到世间的尽头，就无法终结苦。”
+&gt;
+&gt; 〔尊者阿难（Ānanda）说：〕“我理解佛陀简略宣说而未详细阐述的这段提纲的详细含义如下：凡是人们凭借它将世间感知为世间、视为世间的那个东西，在圣者之律中就称为‘世间’。”
+&gt;
+&gt; “那么，人们凭借什么将世间感知为世间、视为世间呢？正是凭借眼……耳……鼻……舌……身……和意，人们将世间感知为世间、视为世间。”  
+&gt; [SN 35.116 / S iv 95](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#3-sn-35116-世间欲类之一-lokantagamanasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Lokantagamana Sutta
+&gt;
+&gt; 比丘们，我将教导你们世间的生起与灭去。仔细听……
+&gt;
+&gt; 世间的生起是什么呢？依于眼和色，眼识生起。三者之聚合是触。以触为缘，受生起；以受为缘，爱；以爱为缘，取；以取为缘，有；以有为缘，生；以生为缘，老死、愁、悲、苦、忧、恼生起。这是世间的生起。
+&gt;
+&gt; 依于耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的生起。
+&gt;
+&gt; 世间的灭去是什么呢？依于眼和色，眼识生起。三者之聚合是触。以触为缘，受生起；以受为缘，爱。然而，随着该爱无余地褪去与止息，取止息；随着取止息，有止息；随着有止息，生止息；随着生止息，老死、愁、悲、苦、忧、恼止息。这就是整个苦蕴的止息。这是世间的灭去。
+&gt;
+&gt; 依于耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的灭去。  
+&gt; [SN 35.107 / S iv 87](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-104-113-yogakkhemi/#4-sn-35107-世间经-lokasamudayasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Lokasamudaya Sutta
+&gt;
+&gt; “尊者，人们说‘魔罗（Māra），魔罗’……人们说‘有情，有情’……人们说‘苦，苦’……魔罗或魔罗的描述……有情或有情的描述……苦或苦的描述以何种方式存在呢？”
+&gt;
+&gt; “三弥提，哪里有眼，哪里有色，有眼识，有眼识所能识别的法……有意，哪里有法，有意识，有意识所能识别的法，哪里就有魔罗或魔罗的描述……有情或有情的描述……苦或苦的描述。”  
+&gt; [SN 35.65 / S iv 38-39](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#3-sn-3565-三弥提问魔罗经之一-paṭhamasamiddhimārapañhāsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Paṭhamasamiddhimārapañhā Sutta
+&gt;
+&gt; 当眼存在时，阿罗汉们指出乐和苦。当眼不存在时，阿罗汉们不指出乐和苦。当耳……鼻……舌……身……意存在时，阿罗汉们指出乐和苦。当耳……鼻……舌……身……意不存在时，阿罗汉们不指出乐和苦。  
+&gt; [SN 35.133 / S iv 123-124](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-124-133-gahapati/#10-sn-35133-鞞罗诃遮尼族婆罗门女经-verahaccānisutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Verahaccāni Sutta
+&gt;
+&gt; 比丘们，眼……耳……鼻……舌……身……意是无常的……是苦（dukkha）的……是无我的。眼……耳……鼻……舌……身……意的生起之因和缘也是无常的。既然眼……耳……鼻……舌……身……意源于无常的……苦（dukkha）的……无我的……它怎么可能是常的……本质上是乐（sukha）的……是我的呢？
+&gt;
+&gt; 色……声……香……味……触……法是无常的……是苦（dukkha）的……是无我的。色……声……香……味……触……法的生起之因和缘也是无常的。既然色……声……香……味……触……法源于无常的……苦（dukkha）的……无我的……它们怎么可能是常的……本质上是乐（sukha）的……是我的呢？  
+&gt; [SN 35.140 / S iv 129-132](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-134-145-devadaha/#7-sn-35140-内因无常经-ajjhattāniccahetusutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Ajjhattaaniccahetu Sutta
+&gt;
+&gt; 假设，比丘们，稻苗已经成熟，看守人却疏忽大意。如果一头喜欢稻米的公牛进入稻田，它可能会随心所欲地放纵自己。同样地，未受教导的凡夫，对六触处不加防护，也会在五欲乐中随心所欲地放纵自己。  
+&gt; [SN 35.246 / S iv 195-196](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#9-sn-35246-琵琶经-vīṇopamasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Vīṇopama Sutta
+&gt;
+&gt; 比丘们，这六触处如果未经训练、未经看守、未经保护、未经节制，就是苦的传递者……这六触处如果训练有素、看守良好、保护得当、防护良好，就是安乐的传递者。  
+&gt; [SN 35.94 / S iv 70](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#1-sn-3594-未调伏与未守护经-adantaaguttasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Adantaagutta Sutta
+&gt;
+&gt; “舍利弗（Sāriputta）道友，眼是色的束缚，还是色是眼的束缚？耳是声的束缚……鼻是香的束缚……舌是味的束缚……身是触的束缚……意是法的束缚，还是法是意的束缚？”
+&gt;
+&gt; “拘絺罗（Koṭṭhita）道友，眼不是色的束缚，色也不是眼的束缚，而是依眼和色二者所生起的贪欲：那才是束缚……意不是法的束缚，法也不是意的束缚，而是依二者所生起的贪欲：那才是束缚。”
+&gt;
+&gt; “如果眼是色的束缚，或者如果色是眼的束缚，那么梵行就无法为了完全灭尽苦而实现。但由于眼不是色的束缚，色也不是眼的束缚，依二者所生起的贪欲才是束缚，所以梵行可以为了完全灭尽苦而实现……”
+&gt;
+&gt; “世尊有眼，世尊以眼见色，但世尊心中没有贪欲；世尊的心已善解脱。世尊有耳……鼻……舌……身……意，但世尊心中没有贪欲；世尊的心已善解脱。”  
+&gt; [SN 35.232 / S iv 162-165](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-228-237-samudda/#5-sn-35232-拘絺罗经-koṭṭhikasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Koṭṭhika Sutta
+&gt;
+&gt; “尊者，我虽然已经年老、衰迈、岁月沉重，人生已进晚期，到了最后阶段，仍请世尊、善逝为我简略说法。或许我能理解世尊言论的意义，或许我能成为世尊言论的继承者。”
+&gt;
+&gt; “你认为如何，鬘童子（Māluṅkyaputta），你对那些你未曾见过、从未见过，现在未见且不认为可能被见的眼所识别的色，有任何贪、欲或爱恋吗？”
+&gt;
+&gt; “没有，尊者。”
+&gt;
+&gt; “你对那些你未曾认知、从未认知，现在未认知且不认为可能被认知的耳所识别的声音……鼻所识别的香……舌所识别的味……身所识别的触……意所识别的法，有贪、欲或爱恋吗？”
+&gt;
+&gt; “没有，尊者。”
+&gt;
+&gt; “这里，鬘童子，关于你所见、所闻、所感、所知的诸法：在所见中，仅有其所见；在所闻中，仅有其所闻；在所感[\[48\]](#fn-fn48){:id=&quot;fr-fn48&quot;}中，仅有其所感；在所知中，仅有其所知。”
+&gt;
+&gt; “当你所见、所闻、所感、所知的诸法，在所见中仅有所见，在所闻中仅有所闻，在所感中仅有所感，在所知中仅有所知时，你将不以此方式存在。[\[49\]](#fn-fn49){:id=&quot;fr-fn49&quot;}当你不以此方式存在时，你将不存在于其中。[\[50\]](#fn-fn50){:id=&quot;fr-fn50&quot;}当你不存在于其中时，那么既无此岸，亦无彼岸，亦无两岸之间。[\[51\]](#fn-fn51){:id=&quot;fr-fn51&quot;}这本身就是苦的终结。”
+&gt;
+&gt; “我明白了，尊者……当人以错乱的念，见色时，只关注可意的相，以痴迷之心感受它，并紧紧执着。
+&gt;
+&gt; “许多受由此可见之色而生，内心被贪婪和苦恼所扰。这样累积苦的人，涅槃（<span class="diff-ins">n</span>ibbāna）对他而言是遥远的。”
+&gt;
+&gt; “当人以错乱的念，听声……嗅香……尝味……触觉……知法时……这样累积苦的人，涅槃（<span class="diff-ins">n</span>ibbāna）对他而言是遥远的。”
+&gt;
+&gt; “当念坚固时，人见色而不执着于色。以不痴迷之心，领纳诸受而不被所缘奴役。
+&gt;
+&gt; “人以如此有念的方式行事，即使在见色和感受受时，苦也已耗尽，不再累积。不这样累积苦的人，涅槃（<span class="diff-ins">n</span>ibbāna）对他而言是近在咫尺的。”
+&gt;
+&gt; “当念坚固时，人闻声……嗅香……尝味……触觉……知法，却不执着于法……不这样累积苦的人，涅槃（<span class="diff-ins">n</span>ibbāna）对他而言是近在咫尺的。”  
+&gt; [SN 35.95 / S iv 72-75](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#2-sn-3595-摩罗迦子经-mālukyaputtasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Mālukyaputta Sutta
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>sss-579-581</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul><p class="fv-id"><code>sss-585-587</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>six-sense-spheres.md 第 744–745 行</h3><p class="meta">原则 B（大小写）（sss-744）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">第六外处法处（dhammāyatana）的内容，包括受蕴、想蕴、行蕴这三种名蕴，以及色蕴的一部分，特别是那些微细的物质形式（sukhuma-rūpa），例如：虚空界（ākāsa-dhātu）、女性、男性、轻盈、柔韧、持续、衰变、膨胀、身体转变等。例外的是涅槃（<span class="diff-del">N</span>ibbāna），它超越五蕴（khandha-vinimutta）。[\[62\]](#fn-fn62){:id=&quot;fr-fn62&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">第六外处法处（dhammāyatana）的内容，包括受蕴、想蕴、行蕴这三种名蕴，以及色蕴的一部分，特别是那些微细的物质形式（sukhuma-rūpa），例如：虚空界（ākāsa-dhātu）、女性、男性、轻盈、柔韧、持续、衰变、膨胀、身体转变等。例外的是涅槃（<span class="diff-ins">n</span>ibbāna），它超越五蕴（khandha-vinimutta）。[\[62\]](#fn-fn62){:id=&quot;fr-fn62&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>sss-744</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-the-buddhist-teachings-on-desire.md">the-buddhist-teachings-on-desire.md</h2><article class="chg"><h3>the-buddhist-teachings-on-desire.md 第 422–423 行</h3><p class="meta">原则 B（大小写）（desire-422）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">dhamma-chanda 译为爱真理或对真理的欲求。<span class="diff-del">D</span>hamma 一词通常有广义的含义，指“事物”或“教法”，但在这里含义更为深远。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">dhamma-chanda 译为爱真理或对真理的欲求。<span class="diff-ins">d</span>hamma 一词通常有广义的含义，指“事物”或“教法”，但在这里含义更为深远。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>desire-422</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-the-supernatural-and-the-divine.md">the-supernatural-and-the-divine.md</h2><article class="chg"><h3>the-supernatural-and-the-divine.md 第 980–982 行</h3><p class="meta">原则 B（大小写）（div-980）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">\[104\] JA. VI. 34。这是菩萨（<span class="diff-del">B</span>odhisatta）最后十世中的一世。[&amp;nbsp;↩&amp;nbsp;](#fr-fn104)
+{: id=&quot;fn-fn104&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">\[104\] JA. VI. 34。这是菩萨（<span class="diff-ins">b</span>odhisatta）最后十世中的一世。[&amp;nbsp;↩&amp;nbsp;](#fr-fn104)
+{: id=&quot;fn-fn104&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>div-980</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-three-characteristics.md">three-characteristics.md</h2><article class="chg"><h3>three-characteristics.md 第 79–80 行</h3><p class="meta">原则 B（大小写）（tc-79）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">许多学者试图证明佛陀承认一个存在于五蕴之外的“我”。他们声称，佛陀只是否定有为法中的自我，却肯定了一个究竟的“自我”。此外，他们还把涅槃（<span class="diff-del">N</span>ibbāna）[\[10\]](#fn-fn10){:id=&quot;fr-fn10&quot;}解释为与 ātman/attā 相同，认为涅槃就是“我”。这个问题将在第六章“涅槃”中详细讨论。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">许多学者试图证明佛陀承认一个存在于五蕴之外的“我”。他们声称，佛陀只是否定有为法中的自我，却肯定了一个究竟的“自我”。此外，他们还把涅槃（<span class="diff-ins">n</span>ibbāna）[\[10\]](#fn-fn10){:id=&quot;fr-fn10&quot;}解释为与 ātman/attā 相同，认为涅槃就是“我”。这个问题将在第六章“涅槃”中详细讨论。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>tc-79</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>three-characteristics.md 第 113–114 行</h3><p class="meta">原则 B（大小写）（tc-113）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">因此，“行”（saṅkhāra）只是“法”（dhamma）所涵盖的一部分。“法”的含义范围既包括有为法也包括无为法：saṅkhata-dhamma 和 asaṅkhata-dhamma，或者 saṅkhāra 和 <span class="diff-del">N</span>ibbāna。以此来看三法印，就会发现前两个法印——无常（aniccatā）和苦（dukkhatā）——的范围比最后一个法印无我（anattatā）窄。这种区别总结如下：
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">因此，“行”（saṅkhāra）只是“法”（dhamma）所涵盖的一部分。“法”的含义范围既包括有为法也包括无为法：saṅkhata-dhamma 和 asaṅkhata-dhamma，或者 saṅkhāra 和 <span class="diff-ins">n</span>ibbāna。以此来看三法印，就会发现前两个法印——无常（aniccatā）和苦（dukkhatā）——的范围比最后一个法印无我（anattatā）窄。这种区别总结如下：
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>tc-113</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<article class="chg"><h3>three-characteristics.md 第 548–549 行</h3><p class="meta">原则 B（大小写）（tc-548）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">有为法（saṅkhata-dhamma）指由因缘（paccaya）所造作的事物。这些事物可简称为行（saṅkhāra），包括五蕴所摄的一切物质与心理现象。无为法（asaṅkhata-dhamma）既不由因缘造作，也不依因缘维持；它又称“离行”（visaṅkhāra），即超越五蕴的状态——涅槃（<span class="diff-del">N</span>ibbāna）。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">有为法（saṅkhata-dhamma）指由因缘（paccaya）所造作的事物。这些事物可简称为行（saṅkhāra），包括五蕴所摄的一切物质与心理现象。无为法（asaṅkhata-dhamma）既不由因缘造作，也不依因缘维持；它又称“离行”（visaṅkhāra），即超越五蕴的状态——涅槃（<span class="diff-ins">n</span>ibbāna）。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>tc-548</code>　原则 B（大小写）</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照（仅拉丁大小写）</li><li><b>EN</b>：原则 B：括注／词头小写，专名与书名保留大写</li><li><b>规范</b>：原则 B；latin-allow 已登记</li><li><b>CN 读者</b>：不改译义，只调头字母。</li></ul></div></article>
+<h2 id="f-virtuous-friendship.md">virtuous-friendship.md</h2><article class="chg"><h3>virtuous-friendship.md 第 52–53 行</h3><p class="meta">sappurisa＝善士（vf-52）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">善法教导源于善的根源：源于一位善良、有德、有智慧的人，他称为“<span class="diff-del">正人</span>”（sappurisa）或“智者”（paṇḍita）（参见附注 13.1“<span class="diff-del">正人</span>与智者”）。如果这样一位<span class="diff-del">正人</span>或智者履行教导他人和生起正见的职责，他称为“善友”（kalyāṇamitta）。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">善法教导源于善的根源：源于一位善良、有德、有智慧的人，他称为“<span class="diff-ins">善士</span>”（sappurisa）或“智者”（paṇḍita）（参见附注 13.1“<span class="diff-ins">善士</span>与智者”）。如果这样一位<span class="diff-ins">善士</span>或智者履行教导他人和生起正见的职责，他称为“善友”（kalyāṇamitta）。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-52</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 54–64 行</h3><p class="meta">sappurisa＝善士（vf-54）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; **附注 13.1　<span class="diff-del">正人</span>与智者**
+&gt; {: id=&quot;note-13-1&quot;}
+&gt;
+&gt; 当 sappurisa 与 ariya 搭配使用时，义注提出了各种定义：ariya 指佛陀，而 sappurisa 指独觉佛和如来的弟子，或者指所有弟子；或者，这两个词具有相同含义（例如：MA. I. 21, 24；SA. II. 252, 254；NdA. 76, 79；DhsA. 349, 353）。
+&gt;
+&gt; 当 sappurisa 单独出现时，它指佛陀和所有上述的人（例如：DA. III. 1020, 1058；AA. III. 63）。
+&gt;
+&gt; paṇḍita 一词可用于指佛陀和所有上述的人（例如：KhA. 128；SnA. I. 300）。
+&gt;
+&gt; 一般来说，ariya、sappurisa 和 paṇḍita 这些词的含义是重叠的，有时可以互换使用。但若严格按照佛陀的话来说，paṇḍita 指的是达到前几章所述的两种“利益”（attha）的人（paṇḍita 也有一些额外的专门定义），而 sappurisa 指的是具备以下特定品质的人。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; **附注 13.1　<span class="diff-ins">善士</span>与智者**
+&gt; {: id=&quot;note-13-1&quot;}
+&gt;
+&gt; 当 sappurisa 与 ariya 搭配使用时，义注提出了各种定义：ariya 指佛陀，而 sappurisa 指独觉佛和如来的弟子，或者指所有弟子；或者，这两个词具有相同含义（例如：MA. I. 21, 24；SA. II. 252, 254；NdA. 76, 79；DhsA. 349, 353）。
+&gt;
+&gt; 当 sappurisa 单独出现时，它指佛陀和所有上述的人（例如：DA. III. 1020, 1058；AA. III. 63）。
+&gt;
+&gt; paṇḍita 一词可用于指佛陀和所有上述的人（例如：KhA. 128；SnA. I. 300）。
+&gt;
+&gt; 一般来说，ariya、sappurisa 和 paṇḍita 这些词的含义是重叠的，有时可以互换使用。但若严格按照佛陀的话来说，paṇḍita 指的是达到前几章所述的两种“利益”（attha）的人（paṇḍita 也有一些额外的专门定义），而 sappurisa 指的是具备以下特定品质的人。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-54</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 65–66 行</h3><p class="meta">sappurisa＝善士（vf-65a）；sappurisa＝善士（vf-65b）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">若欲寻求正见，不必等待<span class="diff-del">正人</span>或有德行的智者主动寻找自己。相反地，应努力寻找这样的人——向智者请教、聆听、请求教导、与智者交往并学习。这称为与<span class="diff-del">正人</span>或有德行的智者交往。[\[3\]](#fn-fn3){:id=&quot;fr-fn3&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">若欲寻求正见，不必等待<span class="diff-ins">善士</span>或有德行的智者主动寻找自己。相反地，应努力寻找这样的人——向智者请教、聆听、请求教导、与智者交往并学习。这称为与<span class="diff-ins">善士</span>或有德行的智者交往。[\[3\]](#fn-fn3){:id=&quot;fr-fn3&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-65a</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>vf-65b</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 212–213 行</h3><p class="meta">sappurisa＝善士（vf-212）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">善友的特定特质，使他成为“<span class="diff-del">正人</span>”（sappurisa）或“智者”（paṇḍita），如下所示：
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">善友的特定特质，使他成为“<span class="diff-ins">善士</span>”（sappurisa）或“智者”（paṇḍita），如下所示：
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-212</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 214–215 行</h3><p class="meta">sappurisa＝善士（vf-214）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text"><span class="diff-del">正人</span>有七种显著的品德（sappurisa-dhamma）：[\[15\]](#fn-fn15){:id=&quot;fr-fn15&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text"><span class="diff-ins">善士</span>有七种显著的品德（sappurisa-dhamma）：[\[15\]](#fn-fn15){:id=&quot;fr-fn15&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-214</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 241–258 行</h3><p class="meta">sappurisa＝善士（vf-254）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 比丘们，智者可由三事而知晓：他以审慎的态度提出问题，他以审慎的态度解决问题，以及无论何时，当另一个人以审慎的态度、以温和善语、合理且切中要害地解决问题时，他都会表达喜悦。  
+&gt; [AN 3.5 / A i 103-104](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-001-010-bala/#5-an-35-非如理经-ayonisosutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Ayoniso Sutta
+&gt;
+&gt; 比丘们，有两种愚者：承担不属于他的负担者，以及逃避属于他的负担者。
+&gt;
+&gt; 比丘们，有两种智者：承担属于他的负担者，以及不承担不属于他的负担者。  
+&gt; [AN 2.99 / A i 84](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-053-118-dutiyapannasaka/#51-an-299-愚者对待重担){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 一个愚痴的比丘渴望不应得的赞扬，渴望超越其他比丘的显赫，渴望在寺院中拥有权威，以及在各家庭中受人尊敬。
+&gt;
+&gt; “让居士和比丘都认为只有我独自完成了这件事情；在所有工作，无论大小，让他们都服从我。”这是愚者的野心；他的嫉妒和傲慢只会不断累积。  
+&gt; [Dhp 73-74](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-033-075-citta-puppha-bala/#514-dhp-73-74-质多居士的故事-cittagahapativatthu){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Bālavagga
+&gt;
+&gt; 善<span class="diff-del">人</span>对一切状况都不执着；正直的人不为欲乐而发言；无论受乐或受苦，智者既不欣喜也不沮丧。
+&gt;
+&gt; 智者不为自己也不为他人而行任何恶事；他不渴望用不义手段获得儿子、财富、王国或个人成功；他有德、有智、正直。[\[17\]](#fn-fn17){:id=&quot;fr-fn17&quot;}  
+&gt; [Dhp 83-84](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-076-128-pandita-arahanta-sahassa-papa/#68-dhp-83-智者不为得失所动-pañcasatabhikkhuvatthu){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Paṇḍitavagga
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 比丘们，智者可由三事而知晓：他以审慎的态度提出问题，他以审慎的态度解决问题，以及无论何时，当另一个人以审慎的态度、以温和善语、合理且切中要害地解决问题时，他都会表达喜悦。  
+&gt; [AN 3.5 / A i 103-104](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-001-010-bala/#5-an-35-非如理经-ayonisosutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Ayoniso Sutta
+&gt;
+&gt; 比丘们，有两种愚者：承担不属于他的负担者，以及逃避属于他的负担者。
+&gt;
+&gt; 比丘们，有两种智者：承担属于他的负担者，以及不承担不属于他的负担者。  
+&gt; [AN 2.99 / A i 84](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-053-118-dutiyapannasaka/#51-an-299-愚者对待重担){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 一个愚痴的比丘渴望不应得的赞扬，渴望超越其他比丘的显赫，渴望在寺院中拥有权威，以及在各家庭中受人尊敬。
+&gt;
+&gt; “让居士和比丘都认为只有我独自完成了这件事情；在所有工作，无论大小，让他们都服从我。”这是愚者的野心；他的嫉妒和傲慢只会不断累积。  
+&gt; [Dhp 73-74](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-033-075-citta-puppha-bala/#514-dhp-73-74-质多居士的故事-cittagahapativatthu){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Bālavagga
+&gt;
+&gt; 善<span class="diff-ins">士</span>对一切状况都不执着；正直的人不为欲乐而发言；无论受乐或受苦，智者既不欣喜也不沮丧。
+&gt;
+&gt; 智者不为自己也不为他人而行任何恶事；他不渴望用不义手段获得儿子、财富、王国或个人成功；他有德、有智、正直。[\[17\]](#fn-fn17){:id=&quot;fr-fn17&quot;}  
+&gt; [Dhp 83-84](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-076-128-pandita-arahanta-sahassa-papa/#68-dhp-83-智者不为得失所动-pañcasatabhikkhuvatthu){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Paṇḍitavagga
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-254</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 285–318 行</h3><p class="meta">sappurisa＝善士（vf-316）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 愚者若知己愚，则至少有少许智慧；愚者若自以为智，则实乃愚者。  
+&gt; [Dhp 63](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-033-075-citta-puppha-bala/#54-dhp-63-偷窃者的故事-gaṇṭhibhedakacoravatthu){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Bālavagga
+&gt;
+&gt; 任何没有善人的聚会都不称为议会；任何不说真话的人都不在正直者之列。但若舍弃贪、嗔、痴，并说真话，那人确实是殊胜之人。  
+&gt; [SN 7.22 / S i 184](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-07-brahmana/sn-07-brahmana/#212-sn-722-库摩都萨经-khomadussasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Khomadussa Sutta
+&gt;
+&gt; 一个智且感恩、忠诚可靠、与善友交往并致力于帮助身处困境者的人——这样的人称为殊胜之人。  
+&gt; J. V. 146
+&gt;
+&gt; 比丘们，有这四种时机。哪四种？
+&gt;
+&gt; 1.  一种时机是行为既不愉悦，完成后亦无益。
+&gt; 1.  一种时机是行为不愉悦，但完成后却有益。
+&gt; 1.  一种时机是行为愉悦，但完成后却无益。
+&gt; 1.  一种时机是行为既愉悦，完成后亦有益。
+&gt;
+&gt; 在这些时机中，若某行为既不愉悦又无益，人会因其既不愉悦又无益而认为不宜行动。
+&gt;
+&gt; 若某行为不愉悦但有益，则在此事关个人力量、精进和毅力的问题上，可知谁是愚者谁是智者。因为愚者没有这样的考量：“虽然这次行动不愉悦，但完成后却有益。”因此他不行事，他的不作为给他带来损失。但智者会考量：“虽然这次行动不愉悦，但完成后却有益。”因此他行事，结果对他有益。
+&gt;
+&gt; 若某行为愉悦但无益，则在此事关个人力量、精进和毅力的问题上，可知谁是愚者谁是智者。因为愚者不这样考量：“虽然此行为愉悦，但它带来损失。”因此他行事，结果是损失。而智者则反思：“虽然此行为愉悦，但其结果带来损失。”他因此不行事，结果对他有益。
+&gt;
+&gt; 若某行为既愉悦又有益，则因其既愉悦又有益这两个原因，认为行动是可取的。  
+&gt; [AN 4.115 / A ii 118-119](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-111-120-kesi/#5-an-4115-处经-ṭhānasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 坚定不移者，凭获得所求之善，称为有智慧之人。[\[19\]](#fn-fn19){:id=&quot;fr-fn19&quot;}  
+&gt; [SN 3.17 / S i 87](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#27-sn-317-不放逸经-appamādasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 3.18 / S i 89](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#28-sn-318-善友经-kalyāṇamittasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[AN 4.42 / A ii 46](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-041-050-rohitassa/#2-an-442-四种回答经-pañhabyākaraṇasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[AN 5.43 / A iii 48-49](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#3-an-543-五法可爱-iṭṭhasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[Iti 1.23 / It 16-17](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#33-iti-123-两利经){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 凡在信仰、德行、学问、布施和智慧上有所增长者：这样的人是正直的，拥有辨别性智慧，并为自己获得了此世的真正利益。  
+&gt; [AN 5.63 / A iii 80](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#3-an-563-五增长经之一-paṭhamavaḍḍhisutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Paṭhamavaḍḍhi Sutta
+&gt;
+&gt; 比丘们，依靠<span class="diff-del">正直的人</span>，可期望四种祝福。哪四种？在圣戒上增长，在圣定上增长，在圣慧上增长，以及在圣解脱上增长。  
+&gt; [AN 4.242 / A ii 239](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-232-242-kamma/#11-an-4242-善士功德-sappurisānisaṃsasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Sappurisānisaṁsa Sutta
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 愚者若知己愚，则至少有少许智慧；愚者若自以为智，则实乃愚者。  
+&gt; [Dhp 63](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-033-075-citta-puppha-bala/#54-dhp-63-偷窃者的故事-gaṇṭhibhedakacoravatthu){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Bālavagga
+&gt;
+&gt; 任何没有善人的聚会都不称为议会；任何不说真话的人都不在正直者之列。但若舍弃贪、嗔、痴，并说真话，那人确实是殊胜之人。  
+&gt; [SN 7.22 / S i 184](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-07-brahmana/sn-07-brahmana/#212-sn-722-库摩都萨经-khomadussasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Khomadussa Sutta
+&gt;
+&gt; 一个智且感恩、忠诚可靠、与善友交往并致力于帮助身处困境者的人——这样的人称为殊胜之人。  
+&gt; J. V. 146
+&gt;
+&gt; 比丘们，有这四种时机。哪四种？
+&gt;
+&gt; 1.  一种时机是行为既不愉悦，完成后亦无益。
+&gt; 1.  一种时机是行为不愉悦，但完成后却有益。
+&gt; 1.  一种时机是行为愉悦，但完成后却无益。
+&gt; 1.  一种时机是行为既愉悦，完成后亦有益。
+&gt;
+&gt; 在这些时机中，若某行为既不愉悦又无益，人会因其既不愉悦又无益而认为不宜行动。
+&gt;
+&gt; 若某行为不愉悦但有益，则在此事关个人力量、精进和毅力的问题上，可知谁是愚者谁是智者。因为愚者没有这样的考量：“虽然这次行动不愉悦，但完成后却有益。”因此他不行事，他的不作为给他带来损失。但智者会考量：“虽然这次行动不愉悦，但完成后却有益。”因此他行事，结果对他有益。
+&gt;
+&gt; 若某行为愉悦但无益，则在此事关个人力量、精进和毅力的问题上，可知谁是愚者谁是智者。因为愚者不这样考量：“虽然此行为愉悦，但它带来损失。”因此他行事，结果是损失。而智者则反思：“虽然此行为愉悦，但其结果带来损失。”他因此不行事，结果对他有益。
+&gt;
+&gt; 若某行为既愉悦又有益，则因其既愉悦又有益这两个原因，认为行动是可取的。  
+&gt; [AN 4.115 / A ii 118-119](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-111-120-kesi/#5-an-4115-处经-ṭhānasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 坚定不移者，凭获得所求之善，称为有智慧之人。[\[19\]](#fn-fn19){:id=&quot;fr-fn19&quot;}  
+&gt; [SN 3.17 / S i 87](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#27-sn-317-不放逸经-appamādasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [SN 3.18 / S i 89](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#28-sn-318-善友经-kalyāṇamittasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[AN 4.42 / A ii 46](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-041-050-rohitassa/#2-an-442-四种回答经-pañhabyākaraṇasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[AN 5.43 / A iii 48-49](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#3-an-543-五法可爱-iṭṭhasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[Iti 1.23 / It 16-17](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#33-iti-123-两利经){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; 凡在信仰、德行、学问、布施和智慧上有所增长者：这样的人是正直的，拥有辨别性智慧，并为自己获得了此世的真正利益。  
+&gt; [AN 5.63 / A iii 80](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#3-an-563-五增长经之一-paṭhamavaḍḍhisutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Paṭhamavaḍḍhi Sutta
+&gt;
+&gt; 比丘们，依靠<span class="diff-ins">善士</span>，可期望四种祝福。哪四种？在圣戒上增长，在圣定上增长，在圣慧上增长，以及在圣解脱上增长。  
+&gt; [AN 4.242 / A ii 239](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-232-242-kamma/#11-an-4242-善士功德-sappurisānisaṃsasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Sappurisānisaṁsa Sutta
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-316</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 576–577 行</h3><p class="meta">sappurisa＝善士（vf-576）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">修行的一个基本原则是，善友是信心的催化剂：与<span class="diff-del">贤明正直之人</span>交往是信心生起的条件。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">修行的一个基本原则是，善友是信心的催化剂：与<span class="diff-ins">善士</span>交往是信心生起的条件。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-576</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 601–602 行</h3><p class="meta">sappurisa＝善士（vf-601）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">当我们分析事件的顺序时，会发现与善<span class="diff-del">人</span>交往，或拥有善友，会带来听闻佛法的机会——直接或间接接受教导。当佛法教导真正符合真理和善的原则，且讲解得合理、连贯时，接受教导的人心中便会生起信心：
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">当我们分析事件的顺序时，会发现与善<span class="diff-ins">士</span>交往，或拥有善友，会带来听闻佛法的机会——直接或间接接受教导。当佛法教导真正符合真理和善的原则，且讲解得合理、连贯时，接受教导的人心中便会生起信心：
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-601</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>virtuous-friendship.md 第 742–744 行</h3><p class="meta">sappurisa＝善士（vf-742a）；sappurisa＝善士（vf-742b）；sappurisa＝善士（vf-742c）；sappurisa＝善士（vf-742d）；sappurisa＝善士（vf-742e）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">\[15\] [DN 33 / D iii 252](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[DN 34 / D iii 283](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[AN 7.68 / A iv 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-065-074-maha/#4-an-768-善知法经-dhammaññūsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；另一组包含八个因素的<span class="diff-del">正人</span>品德出现在：[MN 110 / M iii 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-110-culapunnama/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}。“正法行”（dhamma-cariyā）或十善业道（kusala-kammapatha）有时称为<span class="diff-del">正人</span>法（sappurisa-dhamma）（[AN 10.192 / A v 279](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-189-198-ariyamagga/#4-an-10192-善士法经-sappurisadhammasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）；偶尔，十无学法（asekha-dhamma）或十正性（sammatta）称为<span class="diff-del">正人</span>法（[AN 10.148 / A v 245](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-145-154-ariyamagga/#4-an-10148-善士法经-sappurisadhammasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）；有时，<span class="diff-del">正人</span>（sappurisa）定义为具足八正道之人（[SN 45.25 / S v 19-20](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-21-30-micchatta/#5-sn-4525-第一不善士经-paṭhamaasappurisasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）。关于<span class="diff-del">正人</span>与非<span class="diff-del">正人</span>（asappurisa）的佛法教导众多；此处仅选取部分，以阐明这些教导的精髓。[&amp;nbsp;↩&amp;nbsp;](#fr-fn15)
+{: id=&quot;fn-fn15&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">\[15\] [DN 33 / D iii 252](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[DN 34 / D iii 283](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[AN 7.68 / A iv 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-065-074-maha/#4-an-768-善知法经-dhammaññūsutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；另一组包含八个因素的<span class="diff-ins">善士</span>品德出现在：[MN 110 / M iii 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-110-culapunnama/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}。“正法行”（dhamma-cariyā）或十善业道（kusala-kammapatha）有时称为<span class="diff-ins">善士</span>法（sappurisa-dhamma）（[AN 10.192 / A v 279](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-189-198-ariyamagga/#4-an-10192-善士法经-sappurisadhammasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）；偶尔，十无学法（asekha-dhamma）或十正性（sammatta）称为<span class="diff-ins">善士</span>法（[AN 10.148 / A v 245](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-145-154-ariyamagga/#4-an-10148-善士法经-sappurisadhammasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）；有时，<span class="diff-ins">善士</span>（sappurisa）定义为具足八正道之人（[SN 45.25 / S v 19-20](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-21-30-micchatta/#5-sn-4525-第一不善士经-paṭhamaasappurisasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}）。关于<span class="diff-ins">善士</span>与非<span class="diff-ins">善士</span>（asappurisa）的佛法教导众多；此处仅选取部分，以阐明这些教导的精髓。[&amp;nbsp;↩&amp;nbsp;](#fr-fn15)
+{: id=&quot;fn-fn15&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>vf-742a</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>vf-742b</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>vf-742c</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>vf-742d</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul><p class="fv-id"><code>vf-742e</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<h2 id="f-wise-reflection.md">wise-reflection.md</h2><article class="chg"><h3>wise-reflection.md 第 656–664 行</h3><p class="meta">sappurisa＝善士（wr-658）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 比丘们，以自己为庇护所而住，以自己为依止，没有其他的依止；以法为庇护所而住，以法为依止，没有其他的依止。当你们以自己为依止而住……以法为依止，没有其他的依止时，你们应该如此如理作意：“愁、悲、苦、忧、恼从何而生？它们的根源是什么？”
+&gt;
+&gt; 比丘们，愁、悲、苦、忧、恼从何而生？它们的根源是什么？于此，未受教导的凡夫，不亲近圣者，不熟悉圣者之法，未受圣者之法调伏；不亲近<span class="diff-del">正人</span>，不熟悉<span class="diff-del">正人</span>之法，未受<span class="diff-del">正人</span>之法调伏，他视色蕴为我，或我拥有色蕴，或色蕴在我中，或我在色蕴中。他的色蕴会改变、变异。随着色蕴的改变和变异，他的愁、悲、苦、忧、恼便生起。
+&gt;
+&gt; 他视受蕴为我……视想蕴为我……视行蕴（造作）为我……视识蕴为我……随着识蕴的改变和变异，他的愁、悲、苦、忧、恼便生起。
+&gt;
+&gt; 但是，一位比丘已经了解色蕴……受蕴……想蕴……行蕴（造作）……识蕴的无常、变异性和终结性，当他以正确的智慧如实观照：“过去和现在所有色蕴……受蕴……想蕴……行蕴（造作）……识蕴都是无常的，是苦的，是变异的性质”，那么他就会舍弃愁、悲、苦、忧、恼。随着它们的舍弃，他不会惊慌恐惧。无畏地，他安乐地住。一位安乐地住的比丘，称为在那方面得到寂灭。[\[27\]](#fn-fn27){:id=&quot;fr-fn27&quot;}  
+&gt; [SN 22.43 / S iii 42-43](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Attadīpa Sutta
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 比丘们，以自己为庇护所而住，以自己为依止，没有其他的依止；以法为庇护所而住，以法为依止，没有其他的依止。当你们以自己为依止而住……以法为依止，没有其他的依止时，你们应该如此如理作意：“愁、悲、苦、忧、恼从何而生？它们的根源是什么？”
+&gt;
+&gt; 比丘们，愁、悲、苦、忧、恼从何而生？它们的根源是什么？于此，未受教导的凡夫，不亲近圣者，不熟悉圣者之法，未受圣者之法调伏；不亲近<span class="diff-ins">善士</span>，不熟悉<span class="diff-ins">善士</span>之法，未受<span class="diff-ins">善士</span>之法调伏，他视色蕴为我，或我拥有色蕴，或色蕴在我中，或我在色蕴中。他的色蕴会改变、变异。随着色蕴的改变和变异，他的愁、悲、苦、忧、恼便生起。
+&gt;
+&gt; 他视受蕴为我……视想蕴为我……视行蕴（造作）为我……视识蕴为我……随着识蕴的改变和变异，他的愁、悲、苦、忧、恼便生起。
+&gt;
+&gt; 但是，一位比丘已经了解色蕴……受蕴……想蕴……行蕴（造作）……识蕴的无常、变异性和终结性，当他以正确的智慧如实观照：“过去和现在所有色蕴……受蕴……想蕴……行蕴（造作）……识蕴都是无常的，是苦的，是变异的性质”，那么他就会舍弃愁、悲、苦、忧、恼。随着它们的舍弃，他不会惊慌恐惧。无畏地，他安乐地住。一位安乐地住的比丘，称为在那方面得到寂灭。[\[27\]](#fn-fn27){:id=&quot;fr-fn27&quot;}  
+&gt; [SN 22.43 / S iii 42-43](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Attadīpa Sutta
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>wr-658</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>wise-reflection.md 第 748–749 行</h3><p class="meta">sappurisa＝善士（wr-748）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">在佛法修行中，这种作意形式受到极大的强调，既作为个人的特质，例如在<span class="diff-del">正人</span>的七种品质（sappurisa-dhamma）和四种无碍解（paṭisambhidā）中，也作为修行渐次的一部分，例如在有助于智慧增长的四种美德（paññāvuḍḍhi-dhamma）和下面描述的修行方式中。
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">在佛法修行中，这种作意形式受到极大的强调，既作为个人的特质，例如在<span class="diff-ins">善士</span>的七种品质（sappurisa-dhamma）和四种无碍解（paṭisambhidā）中，也作为修行渐次的一部分，例如在有助于智慧增长的四种美德（paññāvuḍḍhi-dhamma）和下面描述的修行方式中。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>wr-748</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>wise-reflection.md 第 779–781 行</h3><p class="meta">sappurisa＝善士（wr-779）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">&gt; 比丘们，这四件事有助于智慧的增长，即：亲近<span class="diff-del">正人</span>、听闻正法、如理作意、法随法行。[\[36\]](#fn-fn36){:id=&quot;fr-fn36&quot;}  
+&gt; [AN 4.248 / A ii 245](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-243-253-apattibhaya/#6-an-4248-增慧经-paññāvuddhisutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Paññāvuddhi Sutta
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">&gt; 比丘们，这四件事有助于智慧的增长，即：亲近<span class="diff-ins">善士</span>、听闻正法、如理作意、法随法行。[\[36\]](#fn-fn36){:id=&quot;fr-fn36&quot;}  
+&gt; [AN 4.248 / A ii 245](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-243-253-apattibhaya/#6-an-4248-增慧经-paññāvuddhisutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Paññāvuddhi Sutta
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>wr-779</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+<article class="chg"><h3>wise-reflection.md 第 1807–1808 行</h3><p class="meta">sappurisa＝善士（wr-1807）</p><div class="pair"><div><div class="lab">改前（起点 3d1231b）</div><div class="text">以下是《巴利三藏》和义注中对 dhammānudhamma-paṭipatti 一词的一些定义：正确地、整合地、无障碍地、与修行目标一致地修行；[\[92\]](#fn-fn92){:id=&quot;fr-fn92&quot;}与九种出世间法（lokuttara-dhamma）一致地修习初阶；[\[93\]](#fn-fn93){:id=&quot;fr-fn93&quot;}修习初阶，以及与九种出世间法（lokuttara-dhamma）一致的戒行（sīla）；[\[94\]](#fn-fn94){:id=&quot;fr-fn94&quot;}修习初阶以及戒行（sīla），以达到目标：超越的状态；[\[95\]](#fn-fn95){:id=&quot;fr-fn95&quot;}修行与圣法（ariya-dhamma）一致的观（vipassanā）法（vipassanā-dhamma）；[\[96\]](#fn-fn96){:id=&quot;fr-fn96&quot;}修行符合圣法（ariya-dhamma）的观（vipassanā）道（vipassanā-magga）；[\[97\]](#fn-fn97){:id=&quot;fr-fn97&quot;}遵循符合涅槃（<span class="diff-del">N</span>ibbāna）——超越状态——的正道修行；[\[98\]](#fn-fn98){:id=&quot;fr-fn98&quot;}发展符合超越状态的观（vipassanā）禅修（vipassanā-bhāvanā）辅助因素；[\[99\]](#fn-fn99){:id=&quot;fr-fn99&quot;} dhammānudhamma 一词指的是法（Dhamma）及其所有微小部分（anudhamma）；[\[100\]](#fn-fn100){:id=&quot;fr-fn100&quot;} dhammānudhamma 指的是法的组成部分：那些与法兼容的修行；[\[101\]](#fn-fn101){:id=&quot;fr-fn101&quot;}九种出世间法称为法（Dhamma），例如观（vipassanā）等品质称为 anudhamma，而适合法的修行称为 anudhamma-paṭipadā。[\[102\]](#fn-fn102){:id=&quot;fr-fn102&quot;}
+</div></div><div><div class="lab">改后（f338a79）</div><div class="text">以下是《巴利三藏》和义注中对 dhammānudhamma-paṭipatti 一词的一些定义：正确地、整合地、无障碍地、与修行目标一致地修行；[\[92\]](#fn-fn92){:id=&quot;fr-fn92&quot;}与九种出世间法（lokuttara-dhamma）一致地修习初阶；[\[93\]](#fn-fn93){:id=&quot;fr-fn93&quot;}修习初阶，以及与九种出世间法（lokuttara-dhamma）一致的戒行（sīla）；[\[94\]](#fn-fn94){:id=&quot;fr-fn94&quot;}修习初阶以及戒行（sīla），以达到目标：超越的状态；[\[95\]](#fn-fn95){:id=&quot;fr-fn95&quot;}修行与圣法（ariya-dhamma）一致的观（vipassanā）法（vipassanā-dhamma）；[\[96\]](#fn-fn96){:id=&quot;fr-fn96&quot;}修行符合圣法（ariya-dhamma）的观（vipassanā）道（vipassanā-magga）；[\[97\]](#fn-fn97){:id=&quot;fr-fn97&quot;}遵循符合涅槃（<span class="diff-ins">n</span>ibbāna）——超越状态——的正道修行；[\[98\]](#fn-fn98){:id=&quot;fr-fn98&quot;}发展符合超越状态的观（vipassanā）禅修（vipassanā-bhāvanā）辅助因素；[\[99\]](#fn-fn99){:id=&quot;fr-fn99&quot;} dhammānudhamma 一词指的是法（Dhamma）及其所有微小部分（anudhamma）；[\[100\]](#fn-fn100){:id=&quot;fr-fn100&quot;} dhammānudhamma 指的是法的组成部分：那些与法兼容的修行；[\[101\]](#fn-fn101){:id=&quot;fr-fn101&quot;}九种出世间法称为法（Dhamma），例如观（vipassanā）等品质称为 anudhamma，而适合法的修行称为 anudhamma-paṭipadā。[\[102\]](#fn-fn102){:id=&quot;fr-fn102&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>wr-1807</code>　sappurisa＝善士</p><ul class="fv-list"><li><b>TH／Pali</b>：已核 Pali sappurisa／asappurisa 等才改</li><li><b>EN</b>：EN righteous / virtuous person 等视语境</li><li><b>规范</b>：sappurisa＝善士；非对应词不改</li><li><b>CN 读者</b>：术语与脚注、回指对齐，引文套语通顺。</li></ul></div></article>
+</body></html>

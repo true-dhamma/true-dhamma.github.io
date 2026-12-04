@@ -1,0 +1,1017 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>m-review-reader-C04 润色对照</title><style>body{background:#0f1115;color:#e6e6e6;font:15px/1.75 "Noto Sans CJK SC","PingFang SC",sans-serif;margin:0 auto;max-width:1400px;padding:24px}h1,h2,h3{color:#9cdcfe}h1{font-size:22px}h2{font-size:18px}h3{font-size:15px;margin:0 0 8px}article,section{border:1px solid #2d3340;border-radius:8px;margin:18px 0;padding:12px 16px;background:#161a22}details{border:1px solid #2d3340;border-radius:8px;margin:18px 0;padding:8px 16px;background:#161a22}summary{cursor:pointer;color:#9cdcfe;font-weight:600}details.same{background:#12151c;border-color:#252a33;margin:8px 0;padding:6px 16px}details.same summary{color:#8a94a6;font-weight:400}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.text{white-space:pre-wrap;background:#0b0d12;border:1px solid #2a2f3a;border-radius:6px;padding:10px}.dim{color:#b0b4bc}.lab{color:#8aa;font-size:12px;margin-bottom:4px}.meta{color:#9aa3b2;font-size:13px;margin:0 0 8px}.nx{color:#9aa3b2;font-size:13px;margin:8px 0 4px}.fv{margin:8px 0 16px;padding:8px 12px;background:#12151c;border:1px solid #252a33;border-radius:6px}.fv-id{color:#c8c8c8;font-size:13px;margin:8px 0 4px}.fv-list{margin:0 0 8px;padding-left:20px;color:#c8c8c8;font-size:13px}ul{padding-left:20px}li{margin:6px 0}code{color:#ce9178}pre.prompt{white-space:pre-wrap;background:#0b0d12;border:1px solid #2a2f3a;border-radius:6px;padding:12px;color:#c8c8c8}.diff-del{background:#702f3a;color:#ffe5e9;text-decoration:line-through;text-decoration-thickness:1px}.diff-ins{background:#174f3c;color:#d8ffea;text-decoration:underline;text-decoration-thickness:1px}</style></head><body><h1>m-review-reader-C04 润色对照</h1><section><p>分支 <code>m-review-reader-C04</code>：起点 <code>edf7b75</code>（C03 交付）→ 开工 <code>eb952a2</code> → 应用遍 <code>b705f2d</code> → N1 <code>7e34152</code> → N2 <code>d6fa262</code> → N3 0 处（记录 <code>884adbc</code>）。书稿终稿 <code>d6fa262</code>；套件同步提交 <code>6bc6a97a73b0052abb84fb3dcd7d9e7c943a4663</code>。全部本地提交，未推送，未开 C05。</p><p>范围：后置 <code>authors-postscript.md</code>、<code>bibliography.md</code>、<code>p-a-payutto.md</code>、<code>president-of-the-buddhadhamma-foundation.md</code>、<code>copyright.md</code>；另核 <code>index.md</code>、<code>nav.md</code>、<code>titlepage.md</code>。交付格式以 B11 为准，同段各遍按 t45u 左右对照，段落下附四视角（t48u／t131u）。</p><p><b>应用遍</b>：54 处（不顺 30、二次翻译腔 12、用词 12）（53 行：后记 42、书目 4、巴育陀 4、主席 2、扉页 1、版权 1）。</p><p><b>N1</b>：4 处（不顺 4）。</p><p><b>N2</b>：1 处（不顺 1）。</p><p><b>N3</b>：0 处，N 校结束（N=3）。</p><p>开放待决：无。</p></section><section><h2>本批状态</h2>
+<p><b>后置五篇全文 + 另核 index／nav／titlepage</b>。
+<b>应用遍 54 处</b>（不顺 30、二次翻译腔 12、用词 12；53 行：后记 42、书目 4、巴育陀 4、主席 2、扉页 1、版权 1）。
+<b>N1 4 处</b>（不顺 4）。
+<b>N2 1 处</b>（不顺 1）。<b>N3 0 处</b>，N 校结束（N=3）。</p>
+<p>t130u 发现力自查：应用遍 54 处，低于 C00–C09「若少于 200 处须警惕」的警戒线。八篇约 14.2k 汉字，明显小于 C00–C03 单批。逐段逐句读完后确认：<b>是文章本身可改空间有限，不是发现力不够</b>，未凑数。可改中文主要集中在《作者后记》（7560 汉字，42 处）。书目以拉丁书名、译者与出版社为主；履历、奖项、开示与课程标题、机构专名、目录章名、版权实质均受约束，不应为凑数而改。</p>
+<p>保留作者后记第一人称与致谢口吻。版权页不改权利、出版者、年份等实质内容，仅将正文副题「益处」改为「利益」，与冻结书名及扉页／index 一致。书目拉丁未改，latin-allow 无新增。标题全部冻结，未改。开示标题、书名《佛教百科全书》、机构名，以及「佛教徒」「佛教界」等身份／传统称谓均保留。<code>index.md</code>、<code>nav.md</code> 已核，未改。</p>
+<p>frozen_check（基线 <code>edf7b75</code>，<code>--allow tools/latin-allow.json</code>）0 违规：脚注 2120／2120、AIPali 3300、内链 4325、硬换行 1540、列表项 2485；latin-allow 本批无新增；kramdown 0 警告；八篇 DOM 无差异；wenyan_scan 0。<code>check_list_patterns</code> 本批文件 25 处，均为书目条目体例与 <code>nav.md</code> 目录结构的既有现象，本批未改其结构。「」= 0；标点相对基线 delta=0（只记录）。脚注引用／定义／回链：后记 9／9／9，书目 5／5／5，巴育陀 1／1／1，其余 0，顺序一致。</p>
+<p>开放待决：无。新规范：无。</p></section>
+<details><summary>用户原始条目与派遣转达（t130u 续做 C04；默认收起）</summary><pre class="prompt">[t130u 续做 C04]
+C03 已交付且无开放待决，按 t130u 约定自动续做 C04。不要重做 C00–C03。只本地提交，绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip。不要自己开 C05。
+范围：authors-postscript.md、bibliography.md、p-a-payutto.md、president-of-the-buddhadhamma-foundation.md、copyright.md；另核 index.md、nav.md、titlepage.md。
+保留作者后记的口吻；版权页不改实质内容；书目以拉丁为主，可改但拉丁改动须先经规范并登记 tools/latin-allow.json。标题冻结。
+zip 必须保持仓库相对布局：_buddhadhamma/*.md（恰好 43 个）+ _buddhadhamma/reader-kit/...。用 git archive --format=zip，不要把 43 个 MD 平铺到 zip 根目录。
+</pre></details><section><h2>一、照录用户要求：未直接采用或部分采纳</h2>
+<p>本批为后置与另核页。英语释义可换成中文法义词的，按 RT16-2 不直接改，本批未因此新开待决。</p>
+<p>t131u 视角一、二可写「无需对照」；本批不少行文为致谢、履历或版权用语，如实照写。触及意思的改动仍对照 EN（TH 材料按需要）。</p>
+<p>书目拉丁、英文书名未改。若改拉丁须先经规范并登记 <code>tools/latin-allow.json</code>，本批无此项。</p>
+</section><section><h2>二、本批规范／词表变更</h2>
+<p>无新开规范条文，亦未改 <code>glossary-final.csv</code>。本批落实已有规范：</p>
+<ul>
+<li>T40-2／T40-5：解释性「即」改为「也就是」；「被称为」改为「称为」。</li>
+<li>R13-1：教法、学习者处「佛教」改「佛法」；保留《佛教百科全书》、机构／奖项／课程／开示标题，以及「佛教徒」「佛教界」等身份或传统称谓。</li>
+<li>版权页副题用字与冻结书名「利益」对齐，不改权利内容。</li>
+<li>扉页权利说明与版权页中文对齐，不改权利归属。</li>
+</ul>
+</section><section><h2>三、不改／暂不改（缘由）</h2>
+<ul>
+<li><b>配图</b>：不改。</li>
+<li><b>标题</b>：全部冻结，包括书名、后记、版权、目录等页题。</li>
+<li><b>版权实质</b>：权利、出版者、年份、联络信息不改。</li>
+<li><b>书目拉丁与英文书名、译者名</b>：未改；未增 latin-allow。</li>
+<li><b>履历、奖项、开示、课程、机构专名</b>：不改专名与既有译名标题。</li>
+<li><b>《佛教百科全书》、世界佛教大学、佛教出版社、世界佛教徒联谊会、「佛教徒」「佛教界」</b>：书名、机构或身份／传统称谓，保留。</li>
+<li><b>作者后记的第一人称与致谢口吻</b>：只顺文句，不改口吻。</li>
+<li><b>nav.md 章名与 index.md</b>：已核，无独立行文问题，未改。list_patterns 所标书目／目录体例为既有结构，不「修正」。</li>
+<li><b>「即」「之」</b>：不作文言处理（RC-1／t130u）。</li>
+</ul></section><section><h2>四、待决事项（A／B、推荐；RT33-1）</h2><p>本批无开放待决。当前 pending-items.md「开放」栏仍为「当前无开放待决」。</p></section><section><h2>五、全文对照（edf7b75 → d6fa262，后置与另核八篇全文；改动段落 53，未改段落 345）</h2><p>有改动的段落左右对照、默认展开；同一段落内第一组为应用遍，其后 N 校若改了再列一组，未改只标「Nx 校未改」（t45u）。每组对照下附四视角（t48u）。未改段落默认折叠，点开可见终稿全文（t26u）。</p></section><h2 id="authors-postscript.md">authors-postscript.md</h2><details class="same"><summary>authors-postscript.md 第 1–4 行（未改）</summary><div class="text dim">---
+title: 作者后记 | 佛法 | Buddhadhamma
+---
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 5–6 行（未改）</summary><div class="text dim"># 作者后记
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 7–8 行（未改）</summary><div class="text dim">![image](./images/illustrations/postscript-trade.jpg)
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 9–10 行</h3><p class="meta">应用遍：不顺（C04A-001）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">这版《佛法》是十年前，<span class="diff-del">即</span> 1971 年，作者以帕·斯里维苏提摩利（Phra Srivisuddhimoli）之名出版的同名节略版的修订和扩充版。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">这版《佛法》是十年前，<span class="diff-ins">也就是</span> 1971 年，作者以帕·斯里维苏提摩利（Phra Srivisuddhimoli）之名出版的同名节略版的修订和扩充版。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-001</code>　不顺：「十年前，即 1971 年」。保留后记第三人称自称「作者」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：This edition of Buddhadhamma is a revision and expansion of the abbreviated edition of the same name published ten years earlier, in 1971, by the author under the name Phra Srivisuddhimoli</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「十年前，也就是 1971 年」。口吻保留。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 11–12 行</h3><p class="meta">应用遍：不顺（C04A-002）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">《佛法》原版收录于《万瓦他雅贡》（Wan Waithayakon）丛书，该丛书是泰国社会科学协会为纪念瓦那·维达亚卡拉亲王殿下（His Royal Highness Prince Vanna Vaidhayakara），<span class="diff-del">即</span>纳拉迪普·蓬色布拉班亲王（Prince Naradhip Bhongseprabhan）八十寿辰，于 1971 年 8 月 25 日组织发起的社会科学与人文教材推广项目所出版的学术文集。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">《佛法》原版收录于《万瓦他雅贡》（Wan Waithayakon）丛书，该丛书是泰国社会科学协会为纪念瓦那·维达亚卡拉亲王殿下（His Royal Highness Prince Vanna Vaidhayakara），<span class="diff-ins">也就是</span>纳拉迪普·蓬色布拉班亲王（Prince Naradhip Bhongseprabhan）八十寿辰，于 1971 年 8 月 25 日组织发起的社会科学与人文教材推广项目所出版的学术文集。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-002</code>　不顺：「即纳拉迪普·蓬色布拉班亲王」。纪念文集的正式表述其余不硬改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：that is, Prince Naradhip Bhongseprabhan</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是纳拉迪普·蓬色布拉班亲王」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 13–14 行（未改）</summary><div class="text dim">《佛法》原版还曾两次出版：1976 年 4 月 3 日星期六，瓦普拉普拉差寺（Wat Plubplachai）的僧团印刷此书，以纪念帕·西拉坎塔索比塔（Phra Silakhandhasobhita；维拉查·西里达多，Virach Siridatto）的皇家火葬；以及 1977 年 11 月 29 日，教育部宗教事务部印刷此书，以纪念桑维萨威察亚兰寺（Wat Sangveswitsayaram）的颂德·帕·瓦纳拉特（Somdet Phra Vanarat；萨普·戈萨卡大长老，Sap Ghosaka Mahāthera）的皇家火葬。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 15–16 行</h3><p class="meta">应用遍：不顺（C04A-003）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">这最新版的《佛法》篇幅约为原版的六倍。原版文本经过修订和澄清；许多段落得<span class="diff-del">以</span>扩展，同时新增了其他段落。因此，这个版本几乎是一本全新的书。无论如何，新内容比原版内容多得多。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">这最新版的《佛法》篇幅约为原版的六倍。原版文本经过修订和澄清；许多段落得<span class="diff-ins">到</span>扩展，同时<span class="diff-ins">也</span>新增了其他段落。因此，这个版本几乎是一本全新的书。无论如何，新内容比原版内容多得多。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-003</code>　不顺：「许多段落得以扩展，同时新增了其他段落」。后句「无论如何」保留后记口吻。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：The original text has been revised and clarified; many passages have been expanded, while other passages have been newly added</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「许多段落得到扩展，同时也新增了其他段落」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 17–18 行</h3><p class="meta">应用遍：二次翻译腔（C04A-004）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">修订扩充版《佛法》的出版背景简述如下：1978 年 8 月，拉维·帕维莱教授（Prof. Rawee Pawilai）代表弘法小组（Dhamma-Mobilizing Group）联系了持有《佛法》原版版权的社会科学与人文推广基金会，<span class="diff-del">以便</span>他能<span class="diff-del">将</span>此书作为非营利出版物再版。上述基金会委员会主席萨内·查马里克教授（Prof. Saneh Chamarik）体恤地通知了我这位作者并征求我的许可。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">修订扩充版《佛法》的出版背景简述如下：1978 年 8 月，拉维·帕维莱教授（Prof. Rawee Pawilai）代表弘法小组（Dhamma-Mobilizing Group）联系了持有《佛法》原版版权的社会科学与人文推广基金会，<span class="diff-ins">好让</span>他能<span class="diff-ins">把</span>此书作为非营利出版物再版。上述基金会委员会主席萨内·查马里克教授（Prof. Saneh Chamarik）体恤地通知了我这位作者并征求我的许可。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-004</code>　二次翻译腔：「以便他能将此书作为非营利出版物再版」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：so that he could republish this book as a non-profit publication</li><li><b>规范</b>：二次翻译腔。</li><li><b>CN 读者</b>：「好让他能把此书作为非营利出版物再版」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 19–20 行</h3><p class="meta">应用遍：二次翻译腔（C04A-005）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">不久之后，拉维·帕维莱教授前来与我商谈此事。我表达了我的谢意，但请<span class="diff-del">求</span>他<span class="diff-del">能否</span>稍作<span class="diff-del">延</span>迟<span class="diff-del">出版</span>，<span class="diff-del">以便</span>我能利用这个机会对文本<span class="diff-del">进行</span>一些修订。最初撰写此书时，我是赶着截稿期限完成的；而且首次出版后的七年里，我又有了许多想补充进去的新想法。拉维·帕维莱教授慷慨地答应了，尽管他已经为出版此书做了准备，例如预留了必要的资金。我估计完成修订<span class="diff-del">所</span>需<span class="diff-del">时间为</span>三个月。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">不久之后，拉维·帕维莱教授前来与我商谈此事。我表达了我的谢意，但请他稍作<span class="diff-ins">推</span>迟，<span class="diff-ins">好让</span>我能利用这个机会对文本<span class="diff-ins">做</span>一些修订。最初撰写此书时，我是赶着截稿期限完成的；而且首次出版后的七年里，我又有了许多想补充进去的新想法。拉维·帕维莱教授慷慨地答应了，尽管他已经为出版此书做了准备，例如预留了必要的资金。我估计完成修订需<span class="diff-ins">要</span>三个月。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-005</code>　二次翻译腔：「请求他能否稍作延迟出版，以便我能利用这个机会对文本进行一些修订」「我估计完成修订所需时间为三个月」。中间赶截稿、七年新想法保留口吻。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：I expressed my thanks, but asked whether he could delay publication a little, so that I could take this opportunity to make some revisions to the text. … I estimated that the time needed to complete the revision would be three months</li><li><b>规范</b>：二次翻译腔。</li><li><b>CN 读者</b>：「请他稍作推迟，好让我能……做一些修订」「我估计完成修订需要三个月」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 21–22 行</h3><p class="meta">应用遍：不顺（C04A-006）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">当时我手头有许多未完成的图书项目。几个月前，我决定重新启动我于 1964 年开始的《佛教百科全书》（Buddhist Encyclopaedia）的工作。为确保此书的完成，我决定拒绝所有演讲和教学邀请，直到<span class="diff-del">至少</span>这本书完成。因此，修订《佛法》是在我刚写完《佛教百科全书》约 190 页时额外插进来的任务。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">当时我手头有许多未完成的图书项目。几个月前，我决定重新启动我于 1964 年开始的《佛教百科全书》（Buddhist Encyclopaedia）的工作。为确保此书的完成，我决定拒绝所有演讲和教学邀请，<span class="diff-ins">至少</span>直到这本书完成。因此，修订《佛法》是在我刚写完《佛教百科全书》约 190 页时额外插进来的任务。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-006</code>　不顺：「直到至少这本书完成」。书名《佛教百科全书》（Buddhist Encyclopaedia）保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：To ensure that this book would be completed, I decided to decline all invitations to speak and to teach, at least until this book was finished</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「至少直到这本书完成」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 23–24 行</h3><p class="meta">应用遍：不顺（C04A-007）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">无论如何，这次修订并未在估计的时间内完成；事实上，这项任务拖延了三年，直到现在。它不再是一项辅助工作，而成为一项主要工作。《佛教百科全书》的工作暂停了，我对那本书的<span class="diff-del">所有</span>决心都转<span class="diff-del">移</span>到了《佛法》的修订上。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">无论如何，这次修订并未在估计的时间内完成；事实上，这项任务拖延了三年，直到现在。它不再是一项辅助工作，而成为一项主要工作。《佛教百科全书》的工作暂停了，我<span class="diff-ins">把</span>对那本书的<span class="diff-ins">全部</span>决心都转到了《佛法》的修订上。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-007</code>　不顺：「我对那本书的所有决心都转移到了《佛法》的修订上」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：work on the Buddhist Encyclopaedia was suspended, and all my determination for that book was transferred to the revision of Buddhadhamma</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「我把对那本书的全部决心都转到了《佛法》的修订上」。书名不改。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 25–26 行</h3><p class="meta">应用遍：不顺（C04A-008）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">这次修订持续了三年而非三个月，并在某种意义上成为一个全新的项目，<span class="diff-del">它产生了</span>几个方面<span class="diff-del">的</span>影响和反响：
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">这次修订持续了三年而非三个月，并在某种意义上成为一个全新的项目，<span class="diff-ins">在</span>几个方面<span class="diff-ins">产生了</span>影响和反响：
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-008</code>　不顺：「它产生了几个方面的影响和反响」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：and in a sense became an entirely new project, which produced effects and repercussions in several respects</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「在几个方面产生了影响和反响」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 27–28 行</h3><p class="meta">应用遍：不顺（C04A-009）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">1.  对作者的影响：如上所述，《佛教百科全书》的主要工作被中断了。这本身没有造成损害，因为我早已想继续《佛法》的工作。这只是<span class="diff-del">一个</span>优先事项的转换<span class="diff-del">问题</span>。
+    </div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">1.  对作者的影响：如上所述，《佛教百科全书》的主要工作被中断了。这本身没有造成损害，因为我早已想继续《佛法》的工作。这只是优先事项的转换。
+    </div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-009</code>　不顺：「这只是一个优先事项的转换问题」。前半「这本身没有造成损害，因为我早已想继续《佛法》的工作」保留口吻。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：This was only a matter of a shift in priorities</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「这只是优先事项的转换」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 29–30 行</h3><p class="meta">应用遍：不顺（C04A-010）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">2.  对希望出版此书的人的影响：虔诚的在家护法需要耐心等待很长时间。他们还需要承担寻找更多资金的额外负担，超出了他们最初为出版《佛法》原版所预期的金额。文本量大幅增加，出版成本也随通货膨胀而增加。如果这次延误造成了任何困难或不便，我请求原谅，并感谢拉维·帕维莱教授的善意<span class="diff-del">和</span>愿意承担这些额外负担。
+    </div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">2.  对希望出版此书的人的影响：虔诚的在家护法需要耐心等待很长时间。他们还需要承担寻找更多资金的额外负担，超出了他们最初为出版《佛法》原版所预期的金额。文本量大幅增加，出版成本也随通货膨胀而增加。如果这次延误造成了任何困难或不便，我请求原谅，并感谢拉维·帕维莱教授的善意<span class="diff-ins">，以及他</span>愿意承担这些额外负担。
+    </div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-010</code>　不顺：「感谢拉维·帕维莱教授的善意和愿意承担这些额外负担」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：and I thank Professor Rawee Pawilai for his kindness and his willingness to take on these extra burdens</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「感谢……的善意，以及他愿意承担这些额外负担」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 31–33 行</h3><p class="meta">应用遍：二次翻译腔（C04A-011）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">3.  对本书的影响：最初，作为一项辅助工作，我只打算对《佛法》作些必要的小幅修订，因此估计了三个月的时间。我没有为这些修订建立<span class="diff-del">一个</span>正式的框架。我只是<span class="diff-del">简单地</span>在各个适当的地方进行修订。如果某些段落显得太短，我就会加以阐述；如果某些主题似乎缺失，我就会撰写新文本并<span class="diff-del">将其</span>插入正文中。
+    
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">3.  对本书的影响：最初，作为一项辅助工作，我只打算对《佛法》作些必要的小幅修订，因此估计了三个月的时间。我没有为这些修订建立正式的框架。我只是在各个适当的地方进行修订。如果某些段落显得太短，我就会加以阐述；如果某些主题似乎缺失，我就会撰写新文本<span class="diff-ins">，</span>并<span class="diff-ins">把它</span>插入正文中。
+    
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-011</code>　二次翻译腔：「建立一个正式的框架。我只是简单地在各个适当的地方进行修订」「撰写新文本并将其插入正文中」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：I did not set up a formal framework for these revisions. I simply made revisions in various appropriate places. … if some topics seemed to be missing, I would write new text and insert it into the body</li><li><b>规范</b>：二次翻译腔。</li><li><b>CN 读者</b>：「建立正式的框架」「我只是在各个适当的地方进行修订」「撰写新文本，并把它插入正文中」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 34–35 行（未改）</summary><div class="text dim">随着时间的推移，项目持续扩展。原版中的一些短章节变得非常长，而一些原先认为长的章节变得相对较短。一些新材料比原版材料更长。某些较后章节的补充材料是在较早章节的材料补充之前撰写的。一些有可能被大篇幅扩展的材料保持不变。第三章“三法印”几乎完全未经修订；第四章“缘起”的情况也类似。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 36–37 行</h3><p class="meta">应用遍：不顺（C04A-012）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">尽管正文中分散添加了内容，并且在修订之前我没有为本书准备新的框架，但框架仍然保留了下来。所有的修订都是在原书中已经确立并存于作者心中的更全面的框架下进行的。所有的补充都是为了与这个原始模板相契合。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">尽管正文中分散添加了内容，并且在修订之前我没有为本书准备新的框架，但框架仍然保留了下来。所有的修订都是在原书中已经确立<span class="diff-ins">、</span>并存<span class="diff-ins">在</span>于作者心中的更全面的框架下进行的。所有的补充都是为了与这个原始模板相契合。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-012</code>　不顺：「已经确立并存于作者心中的更全面的框架下进行的」。后句保留口吻。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：All the revisions were carried out within the more comprehensive framework that had already been established in the original book and that existed in the author’s mind</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「已经确立、并存在于作者心中的更全面的框架」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 38–39 行（未改）</summary><div class="text dim">文本中可能有一些细小的不一致之处。例如：有些章节可能比其他章节更短或更长，因此显得缺乏对称性；有些主题可能在不同地方重复出现；有些法（Dhamma）术语的拼写，尽管是正确的，但可能在不同地方有所不同，因而显得扎眼或不够整齐。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 40–41 行（未改）</summary><div class="text dim">本书充满了原始资料和经证，有些人可能会觉得这太多了。这样做的原因并非是对经文的执着，也不是执着于认为只要经文里有的就一定是真实不变的。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 42–43 行（未改）</summary><div class="text dim">毫无疑问，古代经文，尤其是后世撰写的，因记录错误或缺陷而包含谬误。然而，经文是至关重要的基础和信息来源。其重要性可根据其传统地位和起源时期来衡量。（参见附注 19.5“权威的次第”）
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 44–45 行（未改）</summary><div class="text dim">如果我们承认个人见解是重要的，我们就不能否认义注中解释的重要性。这些典籍的编纂者和作者很可能都是博学而智慧的人，其中许多人是各自时代佛教界的学术代表。此外，他们生活的时代比我们更接近佛陀的时代。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 46–47 行</h3><p class="meta">应用遍：二次翻译腔（C04A-013）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">引用经文是<span class="diff-del">一种承认</span>有价值之物<span class="diff-del">重要性</span>的方式。如果所引经典是后世编纂的，引用它们就表明我们愿意听取这些作者的意见。对<span class="diff-del">于</span>需要证据或确认的事项，我们常常可以在经文中找到这些证据，从而结束任何进一步的争议或辩论。对<span class="diff-del">于</span>需要智者意见或视角的事项，我们可以在这些文本中找到此类意见和分析。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">引用经文<span class="diff-ins">，</span>是<span class="diff-ins">表示重视</span>有价值之物的<span class="diff-ins">一种</span>方式。如果所引经典是后世编纂的，引用它们就表明我们愿意听取这些作者的意见。对需要证据或确认的事项，我们常常可以在经文中找到这些证据，从而结束任何进一步的争议或辩论。对需要智者意见或视角的事项，我们可以在这些文本中找到此类意见和分析。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-013</code>　二次翻译腔：「引用经文是一种承认有价值之物重要性的方式」「对于需要证据或确认的事项」「对于需要智者意见或视角的事项」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Citing the texts is a way of acknowledging the importance of what is of value. … For matters that require evidence or confirmation… For matters that require the opinions or perspectives of the wise</li><li><b>规范</b>：二次翻译腔；「对于」。</li><li><b>CN 读者</b>：「是表示重视有价值之物的一种方式」「对需要证据或确认的事项」「对需要智者意见或视角的事项」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 48–49 行</h3><p class="meta">应用遍：用词（C04A-014）；N1：不顺（C04N1-001）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">佛<span class="diff-del">教</span>教导不要仅仅因为某事被经文引用就武断且毫无疑问地相信它，也就是说，它教导人们不要盲目和天真地相信经文的权威。有些人<span class="diff-del">将其</span>解释为佛<span class="diff-del">教</span>教导不相信或排斥经文。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">佛<span class="diff-ins">法</span>教导不要仅仅因为某事被经文引用就武断且毫无疑问地相信它，也就是说，它教导人们不要盲目和天真地相信经文的权威。有些人<span class="diff-ins">把它</span>解释为<span class="diff-ins">：</span>佛<span class="diff-ins">法</span>教导不相信或排斥经文。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-014</code>　用词：「佛教教导不要……有些人将其解释为佛教教导不相信或排斥经文」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Buddhism teaches not to believe something arbitrarily and without question merely because it is cited in the scriptures… Some people interpret this as Buddhism teaching disbelief in or rejection of the scriptures</li><li><b>规范</b>：用词；R13-1。</li><li><b>CN 读者</b>：「佛法教导不要……有些人把它解释为：佛法教导不相信或排斥经文」。</li></ul></div><p class="nx">N1：已改。</p><div class="pair"><div><div class="lab">改前（应用遍 b705f2d）</div><div class="text">佛法教导不要仅仅因为某事被经文引用就武断且毫无疑问地相信它，也就是说，它教导人们不要盲目和天真地相信经文的权威。有些人把它解释为<span class="diff-del">：</span>佛法教导不相信或排斥经文。
+</div></div><div><div class="lab">改后（N1 7e34152）</div><div class="text">佛法教导不要仅仅因为某事被经文引用就武断且毫无疑问地相信它，也就是说，它教导人们不要盲目和天真地相信经文的权威。有些人把它解释为佛法教导不相信或排斥经文。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04N1-001</code>　不顺：应用遍加冒号后略顿；去掉冒号更顺，意思不变。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Some people interpret this as Buddhism teaching disbelief in or rejection of the scriptures</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「有些人把它解释为佛法教导不相信或排斥经文」。</li></ul></div><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 50–51 行（未改）</summary><div class="text dim">事实上，不运用辨别智（vicāraṇa-ñāṇa）就相信或排斥经文，都很容易流于轻信盲从——不是天真地信，就是天真地不信。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 52–75 行（未改）</summary><div class="text dim">&gt; **附注 19.5　权威的次第**
+&gt; {: id=&quot;note-19-5&quot;}
+&gt;
+&gt; 再引用一次经文，过去的长老们将事实证据的重要性顺序排列如下：
+&gt;
+&gt; 1.  《巴利三藏》（Tipiṭaka）中引用的经文或段落（āhacca-pada）；
+&gt; 1.  与经文相符的文本或材料（rasa）；
+&gt; 1.  老师的话（ācariya-vaṁsa = ācariya-vāda）；
+&gt; 1.  个人诠释（adhippāya）；
+&gt; 1.  由前四个信息来源组成的理性解释（kāranuttariya）。
+&gt;
+&gt; 参见：Miln. 148。
+&gt;
+&gt; 在义注中，这一重要性顺序是：
+&gt;
+&gt; 1.  《巴利三藏》（sutta = Tipiṭaka）；
+&gt; 1.  与经文相符的段落或材料（suttānuloma）；
+&gt; 1.  义注（ācariya-vāda = aṭṭhakathā）；
+&gt; 1.  个人诠释（attanomati）。
+&gt;
+&gt; 参见：DA. II. 567。
+&gt;
+&gt; 另参见四大教法（mahāpadesa）的原则：[DN 16 / D ii 124](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[AN 4.180 / A ii 167-168](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-171-180-sancetaniya/#10-an-4180-四大教法经-mahāpadesasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；以及《律藏》（Vinaya）中的描述：[MV 6 / Vin i 250-251](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 76–77 行（未改）</summary><div class="text dim">即便要排斥经文，若要做得彻底而无可指摘，也须避免含糊笼统的否定和不信。在评判，甚至舍弃经文之前，应先全面研读这些文本，以确切了解其作者所说。我们如何看待或从这些文本中建立不同的观点，则由我们自己决定。那些已故的作者处于不利地位；他们无法站起来表达自己的观点或与我们辩论。因此，应当先加以研究，让这些作者通过他们的文本把话完整地说出来。无论我们是否同意他们所说的，至少我们已经给予他们应有的公正。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 78–79 行</h3><p class="meta">应用遍：二次翻译腔（C04A-015）；N1：不顺（C04N1-002）；N2：不顺（C04N2-001）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">呈现如此多的经文原始资料，或<span class="diff-del">将</span>经证作为支柱和主要支撑<span class="diff-del">的</span>另一个目的是<span class="diff-del">，</span>使本书独立于作者。尽可能地，作者也可以独立于本书。作者是以学者的身份编写本书的。我的任务是研究和汇编佛法（Buddha-Dhamma）的精髓，并<span class="diff-del">将其</span>呈现给读者。如果所呈现的内容经过正确分析且是真实的，那么作者的职责就完成了，他便可以隐退了。读者不再需要关注他。他们将沉浸在书的内容中，并思惟它如何影响自己的生活。然而，如果书中某些方面缺乏真实性或有效性，作者就还未完全卸下责任。因此，作品与作者之间的距离和独立程度是衡量本书成功与否的一种方式。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">呈现如此多的经文原始资料，或<span class="diff-ins">以</span>经证作为支柱和主要支撑<span class="diff-ins">，</span>另一个目的是使本书独立于作者。尽可能地，作者也可以独立于本书。作者是以学者的身份编写本书的。我的任务是研究和汇编佛法（Buddha-Dhamma）的精髓，并<span class="diff-ins">把它</span>呈现给读者。如果所呈现的内容经过正确分析且是真实的，那么作者的职责就完成了，他便可以隐退了。读者不再需要关注他。他们将沉浸在书的内容中，并思惟它如何影响自己的生活。然而，如果书中某些方面缺乏真实性或有效性，作者就还未完全卸下责任。因此，作品与作者之间的距离和独立程度是衡量本书成功与否的一种方式。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-015</code>　二次翻译腔：「或将经证作为支柱和主要支撑的另一个目的是」「并将其呈现给读者」。其后「就好比作者引导读者觐见」等保留口吻，不硬改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Another purpose of presenting so many original textual sources, or of taking textual evidence as a pillar and principal support, is to make this book independent of the author. … My task is to study and compile the essence of the Buddha-Dhamma and present it to the reader</li><li><b>规范</b>：二次翻译腔。</li><li><b>CN 读者</b>：「或以经证作为支柱和主要支撑，另一个目的是」「并把它呈现给读者」。</li></ul></div><p class="nx">N1：已改。</p><div class="pair"><div><div class="lab">改前（应用遍 b705f2d）</div><div class="text">呈现如此多的经文原始资料，或以经证作为支柱和主要支撑<span class="diff-del">，</span>另一个目的是使本书独立于作者。尽可能地，作者也可以独立于本书。作者是以学者的身份编写本书的。我的任务是研究和汇编佛法（Buddha-Dhamma）的精髓，并把它呈现给读者。如果所呈现的内容经过正确分析且是真实的，那么作者的职责就完成了，他便可以隐退了。读者不再需要关注他。他们将沉浸在书的内容中，并思惟它如何影响自己的生活。然而，如果书中某些方面缺乏真实性或有效性，作者就还未完全卸下责任。因此，作品与作者之间的距离和独立程度是衡量本书成功与否的一种方式。
+</div></div><div><div class="lab">改后（N1 7e34152）</div><div class="text">呈现如此多的经文原始资料，或以经证作为支柱和主要支撑<span class="diff-ins">。</span>另一个目的<span class="diff-ins">，</span>是使本书独立于作者。尽可能地，作者也可以独立于本书。作者是以学者的身份编写本书的。我的任务是研究和汇编佛法（Buddha-Dhamma）的精髓，并把它呈现给读者。如果所呈现的内容经过正确分析且是真实的，那么作者的职责就完成了，他便可以隐退了。读者不再需要关注他。他们将沉浸在书的内容中，并思惟它如何影响自己的生活。然而，如果书中某些方面缺乏真实性或有效性，作者就还未完全卸下责任。因此，作品与作者之间的距离和独立程度是衡量本书成功与否的一种方式。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04N1-002</code>　不顺：应用遍改「或将经证」后，逗号连接两层目的仍略挤。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：or of taking textual evidence as a pillar and principal support. Another purpose is to make this book independent of the author</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：拆成两句：「或以经证作为支柱和主要支撑。另一个目的，是使本书独立于作者。」</li></ul></div><p class="nx">N2：已改。</p><div class="pair"><div><div class="lab">改前（N1 7e34152）</div><div class="text">呈现如此多的经文原始资料，或以经证作为支柱和主要支撑<span class="diff-del">。另一个目的</span>，是使本书独立于作者。尽可能地，作者也可以独立于本书。作者是以学者的身份编写本书的。我的任务是研究和汇编佛法（Buddha-Dhamma）的精髓，并把它呈现给读者。如果所呈现的内容经过正确分析且是真实的，那么作者的职责就完成了，他便可以隐退了。读者不再需要关注他。他们将沉浸在书的内容中，并思惟它如何影响自己的生活。然而，如果书中某些方面缺乏真实性或有效性，作者就还未完全卸下责任。因此，作品与作者之间的距离和独立程度是衡量本书成功与否的一种方式。
+</div></div><div><div class="lab">改后（N2 d6fa262）</div><div class="text">呈现如此多的经文原始资料，或以经证作为支柱和主要支撑，<span class="diff-ins">也</span>是<span class="diff-ins">为了</span>使本书独立于作者。尽可能地，作者也可以独立于本书。作者是以学者的身份编写本书的。我的任务是研究和汇编佛法（Buddha-Dhamma）的精髓，并把它呈现给读者。如果所呈现的内容经过正确分析且是真实的，那么作者的职责就完成了，他便可以隐退了。读者不再需要关注他。他们将沉浸在书的内容中，并思惟它如何影响自己的生活。然而，如果书中某些方面缺乏真实性或有效性，作者就还未完全卸下责任。因此，作品与作者之间的距离和独立程度是衡量本书成功与否的一种方式。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04N2-001</code>　不顺：N1 将此句拆开后，前半成了不完整句。改回一句，用「也是为了」承接。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Presenting so many original textual sources, or taking textual evidence as a pillar and principal support, is also in order to make this book independent of the author</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「……作为支柱和主要支撑，也是为了使本书独立于作者。」</li></ul></div><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 80–81 行（未改）</summary><div class="text dim">就我自己看来，我还未能完全做到这种独立，只是想表达我的愿望和目标。在呈现了佛法（Buddha-Dhamma）的精髓之后，就好比作者引导读者觐见了至上导师——世尊佛陀。然后他们就可以忘记作者了。相反，他们可以专注于直接聆听佛陀亲口所说的教导，并加以思惟。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 82–83 行（未改）</summary><div class="text dim">由于本书强调经文证据，它更多地侧重于普遍原则和实践方法，而不是亲自依照教法修行的具体过程。这是因为实践的精确细节取决于各种周边条件，并与每个人的具体要求和合适方法相关。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 84–85 行</h3><p class="meta">应用遍：用词（C04A-016）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">话虽如此，正是这些普遍原则和实践方法，才是佛<span class="diff-del">教</span>修行种种具体细节的来源和灵感。清楚理解了这些原则和方法，就能为自己建立一套详细、量身定制的修行。而且也就有了检验自己修行是否正确、有效的方法。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">话虽如此，正是这些普遍原则和实践方法，才是佛<span class="diff-ins">法</span>修行种种具体细节的来源和灵感。清楚理解了这些原则和方法，就能为自己建立一套详细、量身定制的修行。而且也就有了检验自己修行是否正确、有效的方法。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-016</code>　用词：「才是佛教修行种种具体细节的来源和灵感」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：It is precisely these general principles and methods of practice that are the source and inspiration of the various concrete details of Buddhist practice</li><li><b>规范</b>：用词；R13-1。</li><li><b>CN 读者</b>：「才是佛法修行种种具体细节的来源和灵感」。后文「量身定制」保留。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 86–87 行（未改）</summary><div class="text dim">在《佛法》（Buddhadhamma）的初版中，原始资料或经文引证几乎完全选自《巴利三藏》。只有极少数引证来自后世文献，例如义注。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 88–89 行</h3><p class="meta">应用遍：二次翻译腔（C04A-017）；N1：不顺（C04N1-003）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">在《佛法》的修订和扩充版中，来自《巴利三藏》的经文引证仍然被视为基础和指导。但这里也收录了许多对后世文献的经文引证，<span class="diff-del">以便</span>佛法学子了解它们并可以<span class="diff-del">将其</span>作为思考的素材。然而，如果不谨慎，将这些包含在后世文献（例如义注）中的观点和解释混入，可能会产生不利影响。我们认为佛陀真实而纯正的教导是记录在《巴利三藏》中的佛陀之语。后世的解释仅被视为使意义更加清晰的补充教导，并且只有那些与《巴利三藏》一致的教导才被认可和支持。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">在《佛法》的修订和扩充版中，来自《巴利三藏》的经文引证仍然被视为基础和指导。但这里也收录了许多对后世文献的经文引证，<span class="diff-ins">好让</span>佛法学子了解它们<span class="diff-ins">，</span>并可以<span class="diff-ins">把它们</span>作为思考的素材。然而，如果不谨慎，将这些包含在后世文献（例如义注）中的观点和解释混入，可能会产生不利影响。我们认为佛陀真实而纯正的教导是记录在《巴利三藏》中的佛陀之语。后世的解释仅被视为使意义更加清晰的补充教导，并且只有那些与《巴利三藏》一致的教导才被认可和支持。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-017</code>　二次翻译腔：「以便佛法学子了解它们并可以将其作为思考的素材」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：but here many textual citations from later literature have also been included, so that students of the Dhamma may come to know them and may use them as material for reflection</li><li><b>规范</b>：二次翻译腔。</li><li><b>CN 读者</b>：「好让佛法学子了解它们，并可以把它们作为思考的素材」。</li></ul></div><p class="nx">N1：已改。</p><div class="pair"><div><div class="lab">改前（应用遍 b705f2d）</div><div class="text">在《佛法》的修订和扩充版中，来自《巴利三藏》的经文引证仍然被视为基础和指导。但这里也收录了许多对后世文献的经文引证，好让佛法学子了解它们，并可以把它们作为思考的素材。然而，如果不谨慎，将这些包含在后世文献（例如义注）中的观点和解释混入，可能会产生不利影响。我们认为佛陀真实而纯正的教导是记录在《巴利三藏》中的佛陀之语。后世的解释仅被视为使意义更加清晰的补充教导，并且只有那些与《巴利三藏》一致的教导才被认可和支持。
+</div></div><div><div class="lab">改后（N1 7e34152）</div><div class="text">在《佛法》的修订和扩充版中，来自《巴利三藏》的经文引证仍然被视为基础和指导。但这里也收录了许多对后世文献的经文引证，好让佛法学子了解它们，并可以把它们作为思考的素材。然而，如果不谨慎，将这些包含在后世文献（例如义注）中的观点和解释混入<span class="diff-ins">其中</span>，可能会产生不利影响。我们认为佛陀真实而纯正的教导是记录在《巴利三藏》中的佛陀之语。后世的解释仅被视为使意义更加清晰的补充教导，并且只有那些与《巴利三藏》一致的教导才被认可和支持。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04N1-003</code>　不顺：应用遍已改同行「以便」；「将这些……混入」缺着落。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：if one is not careful, mixing in the views and explanations contained in later literature (for example the commentaries) may have adverse effects</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「混入其中，可能会产生不利影响」。</li></ul></div><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 90–91 行</h3><p class="meta">应用遍：用词（C04A-018）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">许多关于佛<span class="diff-del">教</span>的通俗书籍没有<span class="diff-del">提供</span>经证，因此可能给读者造成困惑或误解。读者可能会认为后世经文的记载或义注的解释是佛陀原始而真实的教导。有时甚至这些书的作者也存在误解。因此，注明出处以免混淆，是需要审慎对待的事。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">许多关于佛<span class="diff-ins">法</span>的通俗书籍没有<span class="diff-ins">给出</span>经证，因此可能给读者造成困惑或误解。读者可能会认为后世经文的记载或义注的解释是佛陀原始而真实的教导。有时甚至这些书的作者也存在误解。因此，注明出处以免混淆，是需要审慎对待的事。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-018</code>　用词：「许多关于佛教的通俗书籍没有提供经证」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Many popular books on Buddhism provide no textual evidence, and thus may cause confusion or misunderstanding for the reader</li><li><b>规范</b>：用词；R13-1。</li><li><b>CN 读者</b>：「许多关于佛法的通俗书籍没有给出经证」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 92–93 行</h3><p class="meta">应用遍：不顺（C04A-019）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">一个有趣的例子是，一些阿毗达摩（Abhidhamma）学子认为缘起（paṭiccasamuppāda）——或因缘过程（paccayākāra）——的教导适用于跨越三世的漫长间隔，他们相信这种解释符合阿毗达摩。然而，事实恰恰相反：阿毗达摩对缘起的实际呈现（<span class="diff-del">即</span>来自《阿毗达摩藏》〔Abhidhamma Piṭaka〕）是指单一心识刹那的发生。将缘起解释为一个跨越三世的过程，则完全依赖于《经藏》（Suttanta Piṭaka）中概述的模型。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">一个有趣的例子是，一些阿毗达摩（Abhidhamma）学子认为缘起（paṭiccasamuppāda）——或因缘过程（paccayākāra）——的教导适用于跨越三世的漫长间隔，他们相信这种解释符合阿毗达摩。然而，事实恰恰相反：阿毗达摩对缘起的实际呈现（<span class="diff-ins">也就是</span>来自《阿毗达摩藏》〔Abhidhamma Piṭaka〕）是指单一心识刹那的发生。将缘起解释为一个跨越三世的过程，则完全依赖于《经藏》（Suttanta Piṭaka）中概述的模型。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-019</code>　不顺：「实际呈现（即来自《阿毗达摩藏》）」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：the Abhidhamma’s actual presentation of dependent origination (that is, from the Abhidhamma Piṭaka) refers to the occurrence of a single mind-moment</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是来自《阿毗达摩藏》」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 94–95 行（未改）</summary><div class="text dim">将缘起解释为跨越三世的阐述，见于阿毗达摩的义注和复注中，其中根据符合经文的分析（suttanta-bhājanīya）来解释这一过程，这在《阿毗达摩藏》中也有描述（本书第四章对此主题有详细阐述）。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 96–97 行（未改）</summary><div class="text dim">尽管本书收录了许多对后世经文的引证，但为了防止对原始资料的混淆和误解，《巴利三藏》和后世经文的引用——连同文本中的相应解释——都明确区分开来。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 98–99 行（未改）</summary><div class="text dim">以下是关于引用经证原文的一些要点：
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 100–101 行</h3><p class="meta">应用遍：用词（C04A-020）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">*   熟悉佛<span class="diff-del">教经文</span>的人将从缩写中辨认出哪些卷册来自《巴利三藏》，哪些是后世经文。一个简单的指导原则是，义注文本以字母“A”（代表 aṭṭhakathā）结尾，而复注文本则以字母“Ṭ”（代表 ṭīkā）结尾。
+    </div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">*   熟悉佛<span class="diff-ins">典</span>的人<span class="diff-ins">，</span>将从缩写中辨认出哪些卷册来自《巴利三藏》，哪些是后世经文。一个简单的指导原则是，义注文本以字母“A”（代表 aṭṭhakathā）结尾，而复注文本则以字母“Ṭ”（代表 ṭīkā）结尾。
+    </div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-020</code>　用词：「熟悉佛教经文的人将从缩写中辨认出」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Those familiar with the Buddhist scriptures will recognize from the abbreviations which volumes come from the Pali Canon and which are later texts</li><li><b>规范</b>：用词。</li><li><b>CN 读者</b>：「熟悉佛典的人，将从缩写中辨认出」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 102–103 行</h3><p class="meta">应用遍：用词（C04A-021）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">*   在已引用主要原始资料的情况下，除非有特殊原因，例如后来的文本<span class="diff-del">提供</span>了补充说明，否则没有必要引用次要经文。
+    </div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">*   在已引用主要原始资料的情况下，除非有特殊原因，例如后来的文本<span class="diff-ins">给出</span>了补充说明，否则没有必要引用次要经文。
+    </div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-021</code>　用词：「例如后来的文本提供了补充说明」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：unless there is a special reason, for example that a later text provides a supplementary explanation, there is no need to cite secondary texts</li><li><b>规范</b>：用词。</li><li><b>CN 读者</b>：「例如后来的文本给出了补充说明」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 104–106 行（未改）</summary><div class="text dim">*   在广泛选用原始资料时，文本通常按照类别、部类、起源时间等排列。例如，《巴利三藏》的引文先于义注的引文，义注的引文先于复注的引文。《律藏》（Vinaya Piṭaka）的引文通常先于《经藏》的引文；《经藏》的引文先于《阿毗达摩藏》的引文。经文中的各种引文按部（nikāya）排列；同一部中的引文按卷次排列。例如：Vin., D. I., D. II., D. III., M. I., M. II. ... Dhs.（阿毗达摩）, Vbh.（阿毗达摩）... VinA., DA., MA. ... VbhA. ... VinṬ.等。例外情况是，如果后世文献详细地涵盖了特定主题，并因此成为重要的文献依据，在这种情况下，该文献可以放在所有引证的最前面。同样，如果同一段落出现在不同的文本中，这些文本的引证可以放在一起。
+    
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 107–108 行（未改）</summary><div class="text dim">与大量的经证类似，本书也包含大量的解释性脚注。有些读者可能会觉得这些脚注杂乱或令人烦恼，但我只请求你们考虑那些可能从中受益的读者。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 109–110 行</h3><p class="meta">应用遍：二次翻译腔（C04A-022）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">脚注为主文内容<span class="diff-del">提供</span>了额外信息：如果<span class="diff-del">将</span>这些信息<span class="diff-del">添</span>加到正文中，可能会使材料的呈现过于复杂；它可能高度专业化，只对一小部分读者感兴趣；或者它是宝贵的信息，但与主文内容有些不协调。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">脚注为主文内容<span class="diff-ins">给出</span>了额外信息：如果<span class="diff-ins">把</span>这些信息加到正文中，可能会使材料的呈现过于复杂；它可能高度专业化，只对一小部分读者感兴趣；或者它是宝贵的信息，但与主文内容有些不协调。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-022</code>　二次翻译腔：「脚注为主文内容提供了额外信息：如果将这些信息添加到正文中」。后半保留后记说明。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：The footnotes provide additional information for the main text: if this information were added to the body, it might make the presentation of the material overly complicated</li><li><b>规范</b>：二次翻译腔。</li><li><b>CN 读者</b>：「脚注为主文内容给出了额外信息：如果把这些信息加到正文中」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 111–112 行</h3><p class="meta">应用遍：二次翻译腔（C04A-023）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">脚注对<span class="diff-del">于</span>希望<span class="diff-del">进行</span>更广泛研究的人尤其有帮助。许多脚注<span class="diff-del">提供</span>了值得进一步研究的参考资料，并有助于引导读者更详尽、全面地求知。这仿佛有许多小书包含在更大的书之内。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">脚注对希望<span class="diff-ins">作</span>更广泛研究的人尤其有帮助。许多脚注<span class="diff-ins">给出</span>了值得进一步研究的参考资料，并有助于引导读者更详尽、全面地求知。这仿佛有许多小书包含在更大的书之内。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-023</code>　二次翻译腔：「脚注对于希望进行更广泛研究的人尤其有帮助。许多脚注提供了值得进一步研究的参考资料」。末句比喻保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Footnotes are especially helpful for those who wish to undertake broader research. Many footnotes provide references worthy of further study</li><li><b>规范</b>：二次翻译腔；「对于」。</li><li><b>CN 读者</b>：「脚注对希望作更广泛研究的人尤其有帮助」「许多脚注给出了值得进一步研究的参考资料」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 113–114 行</h3><p class="meta">应用遍：用词（C04A-024）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">由于本书非常重视经文证据，因此它倾向于学术方法是正常的，或者可以说它直接强调佛<span class="diff-del">教</span>的专业知识。它更多地侧重于<span class="diff-del">教</span>义分析，而非读者的个人性情。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">由于本书非常重视经文证据，因此它倾向于学术方法是正常的，或者可以说它直接强调佛<span class="diff-ins">法</span>的专业知识。它更多地侧重于<span class="diff-ins">法</span>义分析，而非读者的个人性情。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-024</code>　用词：「直接强调佛教的专业知识。它更多地侧重于教义分析」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：or one may say that it directly emphasizes Buddhist specialized knowledge. It focuses more on doctrinal analysis than on the personal disposition of the reader</li><li><b>规范</b>：用词；R13-1。</li><li><b>CN 读者</b>：「直接强调佛法的专业知识」「更多地侧重于法义分析」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 115–116 行</h3><p class="meta">应用遍：二次翻译腔（C04A-025）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">因此，本书是为佛法学子而作——为那些希望深入研究佛<span class="diff-del">教</span>、无畏而坚定、并希望掌握这些<span class="diff-del">教</span>义的人而作。它并非<span class="diff-del">通过</span>说服或激动人心地激发人们的兴趣来寻找读者。它以学术知识为基础，而不是侧重于最大化读者群。话虽如此，对<span class="diff-del">于</span>有决心和渴望知识的普通读者来说，它也并非过于困难或深奥。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">因此，本书是为佛法学子而作——为那些希望深入研究佛<span class="diff-ins">法</span>、无畏而坚定、并希望掌握这些<span class="diff-ins">法</span>义的人而作。它并非<span class="diff-ins">靠</span>说服<span class="diff-ins">，</span>或<span class="diff-ins">靠</span>激动人心地激发人们的兴趣<span class="diff-ins">，</span>来寻找读者。它以学术知识为基础，而不是侧重于最大化读者群。话虽如此，对有决心和渴望知识的普通读者来说，它也并非过于困难或深奥。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-025</code>　二次翻译腔：「希望深入研究佛教……掌握这些教义」「它并非通过说服或激动人心地激发人们的兴趣来寻找读者」「对于有决心和渴望知识的普通读者来说」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：this book is written for students of the Dhamma—for those who wish to study Buddhism in depth, who are fearless and steadfast, and who wish to master these teachings. It does not seek readers by persuasion or by stirring up interest in an exciting way</li><li><b>规范</b>：二次翻译腔；R13-1；「通过」「对于」。</li><li><b>CN 读者</b>：「深入研究佛法……掌握这些法义」「并非靠说服，或靠激动人心地激发人们的兴趣」「对有决心和渴望知识的普通读者来说」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 117–118 行</h3><p class="meta">应用遍：用词（C04A-026）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">作为一本学术书籍，《佛法》包含许多佛<span class="diff-del">教</span>专业术语或源自巴利语的法（Dhamma）术语。这对<span class="diff-del">于</span>不熟悉法（Dhamma）术语或巴利语词汇的读者来说是困难的。但为了真正理解佛<span class="diff-del">教</span>教义，这是必要且不可避免的。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">作为一本学术书籍，《佛法》包含许多佛<span class="diff-ins">法</span>专业术语或源自巴利语的法（Dhamma）术语。这对不熟悉法（Dhamma）术语或巴利语词汇的读者来说是困难的。但为了真正理解佛<span class="diff-ins">法</span>教义，这是必要且不可避免的。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-026</code>　用词：「包含许多佛教专业术语」「这对于不熟悉……的读者来说是困难的」「为了真正理解佛教教义」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：As a scholarly book, Buddhadhamma contains many Buddhist technical terms or Dhamma terms derived from Pali. This is difficult for readers who are not familiar with Dhamma terms or Pali vocabulary. But in order to truly understand Buddhist doctrine, this is necessary and unavoidable</li><li><b>规范</b>：用词；R13-1；「对于」。</li><li><b>CN 读者</b>：「许多佛法专业术语」「这对不熟悉……的读者来说是困难的」「真正理解佛法教义」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 119–120 行（未改）</summary><div class="text dim">若真正理解了佛法（Buddha-Dhamma），即使一个巴利语词汇都不用，所作的解释和描述也是佛法。反之，若缺乏真正的理解，或怀有误解，即使通篇只用巴利语词汇，所说的也不是佛法。相反，那将是某种混乱或扭曲信仰的表达。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 121–122 行</h3><p class="meta">应用遍：不顺（C04A-027）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">对<span class="diff-del">于</span>那些有共同理解的人来说，巴利语词汇是方便传达思想的手段。对<span class="diff-del">于</span>那些求知若渴的佛法学子，如果他们有耐心学习一些巴利语，这种词汇可以作为教学媒介，加速他们的理解。如果教学中不使用任何巴利语，那么就需要用另一种语言另创一套法（Dhamma）术语。这可能会造成更大的混淆。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">对那些有共同理解的人来说，巴利语词汇是方便传达思想的手段。对那些求知若渴的佛法学子，如果他们有耐心学习一些巴利语，这种词汇可以作为教学媒介，加速他们的理解。如果教学中不使用任何巴利语，那么就需要用另一种语言另创一套法（Dhamma）术语。这可能会造成更大的混淆。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-027</code>　不顺：两处句首「对于那些」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：For those who share a common understanding, Pali terms are a convenient means of conveying ideas. For those eager students of the Dhamma, if they have the patience to learn some Pali, such vocabulary can serve as a medium of teaching and speed their understanding</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「对那些有共同理解的人来说」「对那些求知若渴的佛法学子」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 123–124 行（未改）</summary><div class="text dim">因此，语言既可以是证悟佛法（Buddha-Dhamma）的媒介，也可以成为阻碍证悟的障碍。了解这一点，就应该正确而有辨识力地使用法（Dhamma）术语；这样才能够从中受益而没有执着或痴迷。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 125–126 行（未改）</summary><div class="text dim">如前所述，本书作者是以学者和佛法学子的身份撰写的。因此，我持续地认可并关注他人的知识和思考。尽管我没有读过大量的书籍，阅读速度也相当慢，但这本《佛法》是许多知识和沉思的产物。尽管我通常没有提及或具体说明这些来源，但我依赖于我所阅读和聆听的各种事物。它们激发了我新的思维方式和参考框架，并促使我去寻求真正的理解。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 127–128 行（未改）</summary><div class="text dim">我读过的许多书籍，特别是泰国以外的作者所著，包含着可以称之为对佛教的攻击或谴责的内容。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 129–130 行</h3><p class="meta">应用遍：不顺（C04A-028）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">这些批评和攻击的原因各不相同：有些作者是出于误解而批评；有些是出于恶意而批评；有些是善意的，但因自己的观点和看法未获印证，便心生不满、反应激烈；还有些人是出于充分的理由<span class="diff-del">和</span>正当地批评佛教的某些方面。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">这些批评和攻击的原因各不相同：有些作者是出于误解而批评；有些是出于恶意而批评；有些是善意的，但因自己的观点和看法未获印证，便心生不满、反应激烈；还有些人是出于充分的理由<span class="diff-ins">，</span>正当地批评佛教的某些方面。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-028</code>　不顺：「出于充分的理由和正当地批评佛教的某些方面」。此处「佛教」指作为批评对象的宗教／传统，保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：and still others criticize certain aspects of Buddhism for good reasons and justly</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「出于充分的理由，正当地批评佛教的某些方面」。「佛教」作被批评的对象，保留。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 131–132 行（未改）</summary><div class="text dim">无论这些批评背后的原因是什么，如果我们不天真地默许或变得愤慨，而是保持开放的心态，并根据佛陀关于回应赞誉和非难的教导[\[1\]](#fn-fn1){:id=&quot;fr-fn1&quot;}——仔细审视这些批评之词，我们就可以从任何形式的批评或毁谤中受益。事实上，批评比赞扬更有用，因为人们赞扬我们所做或已经完成的事情，而他们批评我们是针对我们无法做或尚未实现的事情。即使他们的批评是错误的或不公正的，我们也能通过善巧的思惟从中获益。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 133–134 行（未改）</summary><div class="text dim">在这些各种形式的批评和谴责中，有些一眼就能认出是方向错误并源于错误理解的；有些则带来了新的、有益的视角；还有些促使自我反省或引向对真相的探究。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 135–136 行</h3><p class="meta">应用遍：二次翻译腔（C04A-029）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">这些批评即使合乎逻辑或部分正确，也大多源于把佛教徒的行为举止与佛陀的真实教导混为一谈。批评者观察到佛教徒的特定有害或不良行为，然后将重点放在<span class="diff-del">并批评</span>佛<span class="diff-del">教</span>教义中似乎与此行为相符的某个方面。批评者很少攻击真实、本质的佛<span class="diff-del">教</span>教义。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">这些批评即使合乎逻辑或部分正确，也大多源于把佛教徒的行为举止与佛陀的真实教导混为一谈。批评者观察到佛教徒的特定有害或不良行为，然后将重点放在佛<span class="diff-ins">法</span>教义中似乎与此行为相符的某个方面<span class="diff-ins">，并加以批评</span>。批评者很少攻击真实、本质的佛<span class="diff-ins">法</span>教义。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-029</code>　二次翻译腔：「然后将重点放在并批评佛教教义中似乎与此行为相符的某个方面」「真实、本质的佛教教义」。前「佛教徒」保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：they then focus on and criticize some aspect of Buddhist doctrine that seems to accord with this behaviour. Critics rarely attack the true, essential Buddhist teachings</li><li><b>规范</b>：二次翻译腔；R13-1。</li><li><b>CN 读者</b>：「将重点放在佛法教义中……的某个方面，并加以批评」「真实、本质的佛法教义」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 137–138 行</h3><p class="meta">应用遍：不顺（C04A-030）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">佛教徒可以利用这些批评<span class="diff-del">进行</span>自我反省，然后调整自己的行为以符合真实教导。就正式教导本身而言，在探究、研习教导时，若发现某个法（Dhamma）要点能回应或消除特定的批评或指责，便会为法（Dhamma）的殊胜与光辉而欣喜和欢庆。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">佛教徒可以利用这些批评<span class="diff-ins">作</span>自我反省，然后调整自己的行为以符合真实教导。就正式教导本身而言，在探究、研习教导时，若发现某个法（Dhamma）要点能回应或消除特定的批评或指责，便会为法（Dhamma）的殊胜与光辉而欣喜和欢庆。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-030</code>　不顺：「可以利用这些批评进行自我反省」。「佛教徒」保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Buddhists can use these criticisms for self-reflection, and then adjust their behaviour to accord with the true teaching</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「可以利用这些批评作自我反省」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 139–140 行（未改）</summary><div class="text dim">在佛陀时代，他的一位弟子说了以下偈语：Aho buddho aho dhammo aho dhammassa svākkhātatā（“哦，佛陀的殊胜！哦，法的殊胜！哦，法被善说得多么殊胜！”）。[\[2\]](#fn-fn2){:id=&quot;fr-fn2&quot;}同样，一些尊贵的长老感叹道：Aho dhammasudhammatā（“确实，法是何等殊胜！”）。[\[3\]](#fn-fn3){:id=&quot;fr-fn3&quot;}
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 141–142 行（未改）</summary><div class="text dim">当这种热情生起时，便会有一种强大的善法欲，想要向他人宣扬法（Dhamma）的功德，或者鼓励他人见证并欣赏法（Dhamma）的殊胜与高尚，正如《巴利三藏》中忠实弟子的言论所见：
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 143–155 行（未改）</summary><div class="text dim">&gt; So ahaṁ vicarissāmi  
+&gt; gāmā gāmaṁ purā puraṁ  
+&gt; Namassamāno sambuddho  
+&gt; dhammassa ca sudhammataṁ
+&gt;
+&gt; “我将亲自从村到村，从城到城，不知疲倦地礼敬佛陀与殊胜的法。”[\[4\]](#fn-fn4){:id=&quot;fr-fn4&quot;}  
+&gt; [SN 10.12 / S i 215](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-10-yakkha/sn-10-yakkha/#112-sn-1012-旷野夜叉经-āḷavakasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[Snp 10 / Sn 33](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#10-snp-10-旷野夜叉经-āḷavakasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [Snp 9 / Sn 31](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#9-snp-9-雪山夜叉经-hemavatasutta){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；Ap. 48, 376；对照：[DN 18 / D ii 208](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-18-janavasabha/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [DN 19 / D ii 221](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [DN 19 / D ii 227](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+&gt;
+&gt; Passa dhammasudhammataṁ
+&gt;
+&gt; “来吧，见证法的殊胜，”或“来吧，看啊！法（Dhamma）是真正殊胜的教导。”  
+&gt; [Thag 1.24 / Thag 第 24 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-01-ekaka/#thag-124-苏犍陀长老偈-sugandhattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [Thag 3.1 / Thag 第 220 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-31-安迦尼迦婆罗堕阇婆阇长老偈-aṅgaṇikabhāradvājattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [Thag 4.1 / Thag 第 270 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-41-龙垢长老偈-nāgasamālattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [Thag 4.5 / Thag 第 286 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-45-阎浮迦长老偈-jambukattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [Thag 4.9 / Thag 第 302 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-49-旃檀长老偈-candanattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [Thag 5.1 / Thag 第 319 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-51-王授长老偈-rājadattattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [Thag 6.6 / Thag 第 410 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-66-萨帕达萨长老偈-sappadāsattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, [Thag 17.3 / Thag 第 1039 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-173-阿难长老偈-ānandattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 156–157 行</h3><p class="meta">应用遍：不顺（C04A-031）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">这种热情和启发是撰写本书的重要催化剂。作为佛法学子撰写本书，写作<span class="diff-del">行为</span>促进了我个人的学习。因此，我很乐意回应建议和异议，并在得知错误时本着相互的善意和对法（Dhamma）的共同热爱<span class="diff-del">进行</span>修改，以使本书得以完成。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">这种热情和启发是撰写本书的重要催化剂。作为佛法学子撰写本书，写作<span class="diff-ins">也</span>促进了我个人的学习。因此，我很乐意回应建议和异议，并在得知错误时<span class="diff-ins">，</span>本着相互的善意和对法（Dhamma）的共同热爱<span class="diff-ins">加以</span>修改，以使本书得以完成。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-031</code>　不顺：「写作行为促进了我个人的学习」「本着相互的善意和对法的共同热爱进行修改」。乐意回应等口吻保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Writing this book as a student of the Dhamma, the act of writing has furthered my own learning. Therefore I am glad to respond to suggestions and objections, and when I learn of errors, to make corrections in a spirit of mutual goodwill and a shared love of the Dhamma, so that the book may be completed</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「写作也促进了我个人的学习」「加以修改」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 158–159 行</h3><p class="meta">应用遍：用词（C04A-032）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">修行的一个常见危险是，人们怀有可疑的信仰和观点，或不清晰的理解，并坚持认为其符合佛<span class="diff-del">教</span>。然后极端而狂热地执着于这些信仰或观点，以至于自欺。有时他们甚至不愿意聆听佛陀自己的话语，甚至可能拒绝或诋毁它们，声称它们不代表真正的佛<span class="diff-del">教</span>。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">修行的一个常见危险是，人们怀有可疑的信仰和观点，或不清晰的理解，并坚持认为其符合佛<span class="diff-ins">法</span>。然后极端而狂热地执着于这些信仰或观点，以至于自欺。有时他们甚至不愿意聆听佛陀自己的话语，甚至可能拒绝或诋毁它们，声称它们不代表真正的佛<span class="diff-ins">法</span>。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-032</code>　用词：「坚持认为其符合佛教」「声称它们不代表真正的佛教」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：and insist that these accord with Buddhism. … they may even reject or disparage them, claiming that they do not represent true Buddhism</li><li><b>规范</b>：用词；R13-1。</li><li><b>CN 读者</b>：「符合佛法」「不代表真正的佛法」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 160–161 行（未改）</summary><div class="text dim">保持学术态度有助于防止这种危险。如果心胸开阔，乐于接纳他人，在情感和智力上都根基稳固，那么遇到与自己珍视的观点或意见相矛盾或冲突的事物时，就会想去探究一番。对事物的理解随之更加清晰，也获得新的知识，从而带来真正的进步和发展。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 162–163 行（未改）</summary><div class="text dim">另一个需要注意的重要主题是，一些巴利语术语的含义随着时间的推移而改变、偏离或变得模糊不清。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 164–165 行（未改）</summary><div class="text dim">一个重要的例子是 dhamma-paṭipatti（“如法修行”）这个术语，其真实含义是“在日常生活中运用法”或“依法而行”。然而，如今“如法修行”往往被定义为修行的特定步骤或阶段，表现为一套系统化的程序，并按照某种既定方法进行。在本书中，我有时会在这种狭义上使用“如法修行”这一术语。读者应注意这种区别。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 166–167 行</h3><p class="meta">应用遍：不顺（C04A-033）；N1：不顺（C04N1-004）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">在泰语中，一个有趣的例子是 seuksah（巴利语：sikkhā）这个词，它与 patibat（= paṭipatti）这个词成对出现。最初，sikkhā 这个术语指的是修行（paṭipatti）的精髓，或者它指的是修行本身。sikkhā 由戒（sīla）、定（samādhi）和慧（paññā）组成，它们直接与修行相关。[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}尤其是培育智慧是无上殊胜的修行形式，导向证悟（paṭivedha）。在泰语中，seuksah 一词后来被用来指代学习或教育，甚至是死记硬背或抽象学习，这可能导致语无伦次或漫无目的的思考。因此，seuksah 的含义已被转<span class="diff-del">化为等同于</span> pariyatti（“正式学习”）这一术语。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">在泰语中，一个有趣的例子是 seuksah（巴利语：sikkhā）这个词，它与 patibat（= paṭipatti）这个词成对出现。最初，sikkhā 这个术语指的是修行（paṭipatti）的精髓，或者它指的是修行本身。sikkhā 由戒（sīla）、定（samādhi）和慧（paññā）组成，它们直接与修行相关。[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}尤其是培育智慧是无上殊胜的修行形式，导向证悟（paṭivedha）。在泰语中，seuksah 一词后来被用来指代学习或教育，甚至是死记硬背或抽象学习，这可能导致语无伦次或漫无目的的思考。因此，seuksah 的含义已被转<span class="diff-ins">成与</span> pariyatti（“正式学习”）这一术语<span class="diff-ins">等同</span>。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-033</code>　不顺：「seuksah 的含义已被转化为等同于 pariyatti（“正式学习”）这一术语」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Thus the meaning of seuksah has been transformed into the equivalent of the term pariyatti (“formal learning”)</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「已被转成与 pariyatti……这一术语等同」。</li></ul></div><p class="nx">N1：已改。</p><div class="pair"><div><div class="lab">改前（应用遍 b705f2d）</div><div class="text">在泰语中，一个有趣的例子是 seuksah（巴利语：sikkhā）这个词，它与 patibat（= paṭipatti）这个词成对出现。最初，sikkhā 这个术语指的是修行（paṭipatti）的精髓，或者它指的是修行本身。sikkhā 由戒（sīla）、定（samādhi）和慧（paññā）组成，它们直接与修行相关。[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}尤其是培育智慧是无上殊胜的修行形式，导向证悟（paṭivedha）。在泰语中，seuksah 一词后来被用来指代学习或教育，甚至是死记硬背或抽象学习，这可能导致语无伦次或漫无目的的思考。因此，seuksah 的含义已<span class="diff-del">被</span>转成与 pariyatti（“正式学习”）<span class="diff-del">这一术语</span>等同。
+</div></div><div><div class="lab">改后（N1 7e34152）</div><div class="text">在泰语中，一个有趣的例子是 seuksah（巴利语：sikkhā）这个词，它与 patibat（= paṭipatti）这个词成对出现。最初，sikkhā 这个术语指的是修行（paṭipatti）的精髓，或者它指的是修行本身。sikkhā 由戒（sīla）、定（samādhi）和慧（paññā）组成，它们直接与修行相关。[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}尤其是培育智慧是无上殊胜的修行形式，导向证悟（paṭivedha）。在泰语中，seuksah 一词后来被用来指代学习或教育，甚至是死记硬背或抽象学习，这可能导致语无伦次或漫无目的的思考。因此，seuksah 的含义已转成与 pariyatti（“正式学习”）等同。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04N1-004</code>　不顺：应用遍「已被转成与……这一术语等同」仍绕。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：Thus the meaning of seuksah has been turned into the equivalent of pariyatti (“formal learning”)</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「已转成与 pariyatti（“正式学习”）等同」。</li></ul></div><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 168–169 行</h3><p class="meta">应用遍：不顺（C04A-034）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">另一个重要的区别（虽然与词义变得模糊无关），是“Pali”与巴利语之间的区别。“Pali”单独使用时，专指《巴利三藏》（Tipiṭaka）的内容，以区别于后世经文，例如义注、复注等。[\[6\]](#fn-fn6){:id=&quot;fr-fn6&quot;}巴利语是指用于记录和保存《巴利三藏》内容的语言；它也<span class="diff-del">被</span>称为摩揭陀俗语（Magadhi Prakrit，摩揭陀的语言）。《巴利三藏》和后世经文，例如义注，都是用巴利语记录的。[\[7\]](#fn-fn7){:id=&quot;fr-fn7&quot;}
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">另一个重要的区别（虽然与词义变得模糊无关），是“Pali”与巴利语之间的区别。“Pali”单独使用时，专指《巴利三藏》（Tipiṭaka）的内容，以区别于后世经文，例如义注、复注等。[\[6\]](#fn-fn6){:id=&quot;fr-fn6&quot;}巴利语是指用于记录和保存《巴利三藏》内容的语言；它也称为摩揭陀俗语（Magadhi Prakrit，摩揭陀的语言）。《巴利三藏》和后世经文，例如义注，都是用巴利语记录的。[\[7\]](#fn-fn7){:id=&quot;fr-fn7&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-034</code>　不顺：「它也被称为摩揭陀俗语」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：it is also called Magadhi Prakrit, the language of Magadha</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「它也称为摩揭陀俗语」。括注拉丁不改，无须登记 latin-allow。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 170–171 行</h3><p class="meta">应用遍：二次翻译腔（C04A-035）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">在《佛法》的初版中，有些主题只是非常简要地讨论，仅仅是为了让读者熟悉基本概念。我没有深入解释它们或指出相关的实践方法。这个修订和扩充版已经解决了这些弱点和不足。例如，在初版中题为“正见之助缘”的部分，因为我感觉到善友（kalyāṇamitta）和如理作意（yoniso-manasikāra）的主题被佛教徒普遍忽视，我曾专注于<span class="diff-del">通过</span>引用大量佛陀的话语来强调这些原则的重要性，以证明其意义。然而，这些基本原则的各个方面，包括应用它们的实际方法，却没有加以阐述。这样做可能收效不大，因为十年后这些主题似乎仍未得到应有的关注。因此，在这个新版《佛法》中，更多地关注了基本原则和实践方法。处理这些主题的部分也因此变得更加详细和广泛。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">在《佛法》的初版中，有些主题只是非常简要地讨论，仅仅是为了让读者熟悉基本概念。我没有深入解释它们或指出相关的实践方法。这个修订和扩充版已经解决了这些弱点和不足。例如，在初版中题为“正见之助缘”的部分，因为我感觉到善友（kalyāṇamitta）和如理作意（yoniso-manasikāra）的主题被佛教徒普遍忽视，我曾专注于引用大量佛陀的话语<span class="diff-ins">，</span>来强调这些原则的重要性，以证明其意义。然而，这些基本原则的各个方面，包括应用它们的实际方法，却没有加以阐述。这样做可能收效不大，因为十年后这些主题似乎仍未得到应有的关注。因此，在这个新版《佛法》中，更多地关注了基本原则和实践方法。处理这些主题的部分也因此变得更加详细和广泛。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-035</code>　二次翻译腔：「我曾专注于通过引用大量佛陀的话语来强调这些原则的重要性」。「佛教徒」保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：because I felt that the themes of the good friend (kalyāṇamitta) and wise attention (yoniso-manasikāra) were generally neglected by Buddhists, I had focused on emphasizing the importance of these principles by citing a great many of the Buddha’s own words, in order to demonstrate their significance</li><li><b>规范</b>：二次翻译腔。</li><li><b>CN 读者</b>：「我曾专注于引用大量佛陀的话语，来强调这些原则的重要性」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 172–173 行（未改）</summary><div class="text dim">还有许多其他类似的原则，例如：对真理的渴望（dhamma-chanda），或善法欲（kusala-chanda），这与渴爱（taṇhā）相反；[\[8\]](#fn-fn8){:id=&quot;fr-fn8&quot;}世间和出世间正见；与中道（majjhimā-paṭipadā）成对的中道法义（majjhena-dhammadesanā）；以及与业（kamma）的教导相悖的三种宣扬邪见的教义。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 174–175 行（未改）</summary><div class="text dim">尽管本书是为现代读者而写，但由于其强调理论知识和经文原始资料，可以说它是连接传统与现代的桥梁。它并非以全新的形式呈现佛法（Buddha-Dhamma），这种新形式将主要重视现代人的心理和智力倾向，并主要使用现代用语。因此，正如《佛法》（Buddhadhamma）初版中已经提到的，未来可能需要撰写一本名为《佛法应用》（Applied Buddha-Dhamma）的配套卷册。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 176–177 行</h3><p class="meta">应用遍：不顺（C04A-036）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">如上所述，本书非常重视经文证据，因此充满了来自《巴利三藏》、义注、复注和其他经文文本的巴利语译文。作为主要文本，我已直接从巴利语翻译了《巴利三藏》中的段落，尽管我从参考泰国王家版《巴利三藏》的译文中受益匪浅。只有少数后世的巴利语经文被翻译成泰语。其中可靠的译本我都参考了，并在适当时借鉴其译法。对<span class="diff-del">于</span>尚未在泰国出版的经文，或尚未在泰国获得的其他经文研究工具，我偶尔会依赖英文或缅甸文版本作为这项工作的辅助。我在此希望记录我从这些各种来源所获得的益处和价值。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">如上所述，本书非常重视经文证据，因此充满了来自《巴利三藏》、义注、复注和其他经文文本的巴利语译文。作为主要文本，我已直接从巴利语翻译了《巴利三藏》中的段落，尽管我从参考泰国王家版《巴利三藏》的译文中受益匪浅。只有少数后世的巴利语经文被翻译成泰语。其中可靠的译本我都参考了，并在适当时借鉴其译法。对尚未在泰国出版的经文，或尚未在泰国获得的其他经文研究工具，我偶尔会依赖英文或缅甸文版本作为这项工作的辅助。我在此希望记录我从这些各种来源所获得的益处和价值。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-036</code>　不顺：「对于尚未在泰国出版的经文」。后「我在此希望记录我所获得的益处」保留口吻。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：For texts not yet published in Thailand, or other research tools for the texts not yet available in Thailand, I have occasionally relied on English or Burmese editions as an aid to this work</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「对尚未在泰国出版的经文」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 178–179 行（未改）</summary><div class="text dim">如上所述，这本修订和扩充版的《佛法》是由于拉维·帕维莱教授的信心和规划而得以问世的。作为本项目的推动者和本次出版的赞助者，拉维·帕维莱教授因此成为本书成功和完成的关键资助者。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 180–181 行</h3><p class="meta">应用遍：用词（C04A-037）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">这本修订和扩充版的《佛法》是 1971 年出版的《佛法》初版的续篇。初版源于在泰国社会科学协会赞助下，由“社会科学与人文教材推广项目”所组织的规划，Sulak Sivaraksa 先生担任主要联络人和协调员。当时他协助规划和联络，因此也为本书的制作<span class="diff-del">提供</span>了大力支持。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">这本修订和扩充版的《佛法》是 1971 年出版的《佛法》初版的续篇。初版源于在泰国社会科学协会赞助下，由“社会科学与人文教材推广项目”所组织的规划，Sulak Sivaraksa 先生担任主要联络人和协调员。当时他协助规划和联络，因此也为本书的制作<span class="diff-ins">给予</span>了大力支持。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-037</code>　用词：「因此也为本书的制作提供了大力支持」。致谢口吻保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：At that time he assisted with planning and liaison, and thus also provided strong support for the making of this book</li><li><b>规范</b>：用词。</li><li><b>CN 读者</b>：「给予了大力支持」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 182–183 行（未改）</summary><div class="text dim">尽管我早已决心修订和扩充《佛法》文本，但如果我没有收到出版邀请并得知出版意愿，这个项目就会被推迟，并且肯定不会在此时完成。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 184–185 行（未改）</summary><div class="text dim">因此，除了随喜这两位分别在两个场合发起、推动此事者的纯净发心之外，我还要感谢他们成为促使我加快完成这个项目的动力。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 186–187 行</h3><p class="meta">应用遍：不顺、用词（C04A-038、C04A-050）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">对<span class="diff-del">于</span>本次出版，Sunai Setboonsarng 先生是促成这项工作完成的关键志愿者。他是协调和准备美术作品的中坚力量，承担了出版工作中这方面的全部责任。他在这个漫长的过程中做出了许多牺牲，并非常有耐心，直到完成。因此，我在此向 Sunai Setboonsarng 先生及其美术助理团队表达我特别的感谢。在出版的初期阶段，Bancha Chalermchaikit 先生<span class="diff-del">提供</span>了有益的监督，并帮助为现在奠定了坚实的基础。Met Sai 公司为平面设计提供了慷慨支持。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">对本次出版，Sunai Setboonsarng 先生是促成这项工作完成的关键志愿者。他是协调和准备美术作品的中坚力量，承担了出版工作中这方面的全部责任。他在这个漫长的过程中做出了许多牺牲，并非常有耐心，直到完成。因此，我在此向 Sunai Setboonsarng 先生及其美术助理团队表达我特别的感谢。在出版的初期阶段，Bancha Chalermchaikit 先生<span class="diff-ins">给予</span>了有益的监督，并帮助为现在奠定了坚实的基础。Met Sai 公司为平面设计提供了慷慨支持。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-038</code>　用词：「提供了有益的监督」。人名拉丁不改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：In the early stages of publication, Mr. Bancha Chalermchaikit provided helpful supervision and helped lay a solid foundation for the present</li><li><b>规范</b>：用词。</li><li><b>CN 读者</b>：「给予了有益的监督」。</li></ul><p class="fv-id"><code>C04A-050</code>　不顺：「对于本次出版」。人名拉丁不改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：For this publication, Mr. Sunai Setboonsarng was the key volunteer who brought the work to completion</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「对本次出版」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>authors-postscript.md 第 188–189 行</h3><p class="meta">应用遍：不顺（C04A-051）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">帮助准备和打字本书原始手稿的虔诚之人，仍然是为《佛法》初版打字手稿的同一个人，<span class="diff-del">即</span> Choldhi Dhammavarangkun 先生，我此前的手稿几乎都是由他打字的。谨对他的大力支持表示感谢。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">帮助准备和打字本书原始手稿的虔诚之人，仍然是为《佛法》初版打字手稿的同一个人，<span class="diff-ins">也就是</span> Choldhi Dhammavarangkun 先生，我此前的手稿几乎都是由他打字的。谨对他的大力支持表示感谢。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-051</code>　不顺：「同一个人，即 Choldhi Dhammavarangkun 先生」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：still the same person who typed the manuscript for the first edition of Buddhadhamma, namely Mr. Choldhi Dhammavarangkun</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是 Choldhi Dhammavarangkun 先生」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 190–191 行（未改）</summary><div class="text dim">我感谢摩诃朱拉隆功大学副秘书长尊者坦·昭坤·维苏提颂菩提（Tahn Chao Khun Visuddhisombodhi），他在我出国的五个月期间帮助校对了手稿。
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 192–193 行</h3><p class="meta">应用遍：用词（C04A-039）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">在编写本书的帕披仁寺（Wat Phra Phiren），有许多人每天<span class="diff-del">提供</span>帮助，甚至与我分享他们化缘所得的食物。结果是，这个极其紧迫、需要全身心投入时间的写作项目，全程顺利进行。我特别想提及帕·摩诃·因颂·金达般若（Phra Mahā Insorn Cintāpañño）、帕·塔湾·沙摩吉多（Phra Thawan Samacitto）、帕·猜·般若巴提波（Phra Chai Paññāpadīpo）、帕·甘努安·悉提羌多（Phra Kamnuan Siddhichando）和沙曼·孔巴潘（Saman Kongprapan）先生。除了帮助日常事务外，帕·摩诃·因颂·金达般若还帮助按字母顺序整理姓名和词语卡片，为编索引做准备。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">在编写本书的帕披仁寺（Wat Phra Phiren），有许多人每天<span class="diff-ins">给予</span>帮助，甚至与我分享他们化缘所得的食物。结果是，这个极其紧迫、需要全身心投入时间的写作项目，全程顺利进行。我特别想提及帕·摩诃·因颂·金达般若（Phra Mahā Insorn Cintāpañño）、帕·塔湾·沙摩吉多（Phra Thawan Samacitto）、帕·猜·般若巴提波（Phra Chai Paññāpadīpo）、帕·甘努安·悉提羌多（Phra Kamnuan Siddhichando）和沙曼·孔巴潘（Saman Kongprapan）先生。除了帮助日常事务外，帕·摩诃·因颂·金达般若还帮助按字母顺序整理姓名和词语卡片，为编索引做准备。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-039</code>　用词：「有许多人每天提供帮助」。后文寺名与人名保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：there were many people who provided help every day, and even shared with me the food they had received on alms-round</li><li><b>规范</b>：用词。</li><li><b>CN 读者</b>：「有许多人每天给予帮助」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 194–195 行（未改）</summary><div class="text dim">这里提到的每一位，都参与了协助出版《佛法》这一功德善举，本书旨在作为知识和真理的礼物，造福所有人。在此，我衷心感谢大家团结一致的精神和支持。
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 196–198 行（未改）</summary><div class="text dim">帕·拉差瓦拉牟尼（Phra Rajavaramuni，巴育 Prayut）[\[9\]](#fn-fn9){:id=&quot;fr-fn9&quot;}  
+1981 年 12 月 29 日
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 199–200 行（未改）</summary><div class="text dim">![image](./images/illustrations/bells-large-decor.jpg)
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 201–203 行（未改）</summary><div class="text dim">\[1\] [DN 1 / D i 2-3](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}, Brahmajāla Sutta。[&amp;nbsp;↩&amp;nbsp;](#fr-fn1)
+{: id=&quot;fn-fn1&quot;}
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 204–206 行（未改）</summary><div class="text dim">\[2\] [MN 85 / M ii 96](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；对照：Ap. 392。[&amp;nbsp;↩&amp;nbsp;](#fr-fn2)
+{: id=&quot;fn-fn2&quot;}
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 207–209 行（未改）</summary><div class="text dim">\[3\] [Thag 7.3 / Thag 第 479 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-73-跋陀长老偈-bhaddattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；[Thag 7.4 / Thag 第 486 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-74-索帕卡长老偈-sopākattheragāthā){: target=&quot;_blank&quot; rel=&quot;noopener&quot;}；Ap. 399。[&amp;nbsp;↩&amp;nbsp;](#fr-fn3)
+{: id=&quot;fn-fn3&quot;}
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 210–212 行（未改）</summary><div class="text dim">\[4\] 相关短语 buddhasubodhiṁ dhammasudhammataṁ saṅghasupaṭipattiṁ 参见：Nd. I. 359-360, 453；Nd. II. 42。[&amp;nbsp;↩&amp;nbsp;](#fr-fn4)
+{: id=&quot;fn-fn4&quot;}
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 213–215 行（未改）</summary><div class="text dim">\[5\] 参见：VinA. I. 225；MA. \[3/147, 3/523\]；AA. V. 33。[&amp;nbsp;↩&amp;nbsp;](#fr-fn5)
+{: id=&quot;fn-fn5&quot;}
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 216–218 行（未改）</summary><div class="text dim">\[6\] “Pali”一词的这种用法，可见于《清净道论》（Visuddhimagga）等，例如：Vism. 107, 450。[&amp;nbsp;↩&amp;nbsp;](#fr-fn6)
+{: id=&quot;fn-fn6&quot;}
+</div></details>
+<article class="chg"><h3>authors-postscript.md 第 219–221 行</h3><p class="meta">应用遍：不顺（C04A-052）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">\[7\] 译者注：英文版所用的 Pali Canon（本译作“巴利三藏”），指前一种含义，<span class="diff-del">即</span>三藏（Tipiṭaka）的原典内容。[&amp;nbsp;↩&amp;nbsp;](#fr-fn7)
+{: id=&quot;fn-fn7&quot;}
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">\[7\] 译者注：英文版所用的 Pali Canon（本译作“巴利三藏”），指前一种含义，<span class="diff-ins">也就是</span>三藏（Tipiṭaka）的原典内容。[&amp;nbsp;↩&amp;nbsp;](#fr-fn7)
+{: id=&quot;fn-fn7&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-052</code>　不顺：脚注7：「指前一种含义，即三藏」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：refers to the former meaning, namely the original content of the Tipiṭaka</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是三藏（Tipiṭaka）的原典内容」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>authors-postscript.md 第 222–224 行（未改）</summary><div class="text dim">\[8\] 早在 1973-1975 年间论教育及教育哲学的著作中，我就开始讨论 dhamma-chanda 和 kusala-chanda。[&amp;nbsp;↩&amp;nbsp;](#fr-fn8)
+{: id=&quot;fn-fn8&quot;}
+</div></details>
+<details class="same"><summary>authors-postscript.md 第 225–226 行（未改）</summary><div class="text dim">\[9\] 现称为颂德·帕·菩陀构萨迦利雅（Somdet Phra Buddhaghosacariya；P. A. Payutto，巴育陀）。[&amp;nbsp;↩&amp;nbsp;](#fr-fn9)
+{: id=&quot;fn-fn9&quot;}</div></details>
+<h2 id="bibliography.md">bibliography.md</h2><details class="same"><summary>bibliography.md 第 1–4 行（未改）</summary><div class="text dim">---
+title: 参考书目 | 佛法 | Buddhadhamma
+---
+</div></details>
+<details class="same"><summary>bibliography.md 第 5–6 行（未改）</summary><div class="text dim"># 参考书目
+</div></details>
+<details class="same"><summary>bibliography.md 第 7–8 行（未改）</summary><div class="text dim">![image](./images/illustrations/wat-chai-trade.jpg)
+</div></details>
+<article class="chg"><h3>bibliography.md 第 9–10 行</h3><p class="meta">应用遍：不顺（C04A-040）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">本参考文献列表主要<span class="diff-del">旨在</span>为希望了解三藏典籍、藏外典籍及其现有英译本的读者<span class="diff-del">提供参考</span>。所列文本以《佛法》中引用者为主，但也有一些未被引用。此外，英文译本列表并非详尽无遗。[\[1\]](#fn-fn1){:id=&quot;fr-fn1&quot;}
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">本参考文献列表主要<span class="diff-ins">是</span>为希望了解三藏典籍、藏外典籍及其现有英译本的读者<span class="diff-ins">而设</span>。所列文本以《佛法》中引用者为主，但也有一些未被引用。此外，英文译本列表并非详尽无遗。[\[1\]](#fn-fn1){:id=&quot;fr-fn1&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-040</code>　不顺：「本参考文献列表主要旨在为希望了解……的读者提供参考」。书目条目本身以拉丁／书名为主，不改拉丁。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：This list of references is intended primarily to provide a reference for readers who wish to know about the canonical and extra-canonical texts and their existing English translations</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「主要是为希望了解……的读者而设」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>bibliography.md 第 11–12 行（未改）</summary><div class="text dim">### 巴利三藏
+</div></details>
+<details class="same"><summary>bibliography.md 第 13–14 行（未改）</summary><div class="text dim">《巴利三藏》泰文字母版共计 45 卷 = 21,926 页（律藏，3,351 页；经藏，12,077 页；阿毗达摩藏，6,498 页）。[\[2\]](#fn-fn2){:id=&quot;fr-fn2&quot;}
+</div></details>
+<details class="same"><summary>bibliography.md 第 15–16 行（未改）</summary><div class="text dim">#### 律藏
+</div></details>
+<details class="same"><summary>bibliography.md 第 17–18 行（未改）</summary><div class="text dim">*   《律之书》（The Book of the Discipline），I. B. Horner 译，共 6 卷（牛津：巴利圣典协会）：第一卷（1938, 1992, 2014，包含 P. Kieffer-Pülz 迄今未译的段落）；第二卷（1940, 1993）；第三卷（1942, 1993）；第四卷（1951, 1993, 2014）；第五卷（1952, 1993）；第六卷（1966, 1993, 2014）。第一至三卷：《经分别》（Suttavibhaṅga）；第四卷：《大品》（Mahāvagga）；第五卷：《小品》（Cūlavagga）；第六卷：《附随》（Parivāra）。
+</div></details>
+<details class="same"><summary>bibliography.md 第 19–20 行（未改）</summary><div class="text dim">#### 经藏
+</div></details>
+<details class="same"><summary>bibliography.md 第 21–22 行（未改）</summary><div class="text dim">*   《长部》（Dīgha-nikāya），《佛陀的长篇论述》（The Long Discourses of the Buddha），Maurice Walshe 译，1986，智慧出版社。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 23–24 行（未改）</summary><div class="text dim">*   《中部》（Majjhima-nikāya），《佛陀的中篇论述》（Middle Length Discourses of the Buddha），第二版，髻智比丘（Bhikkhu Ñāṇamoli）、菩提比丘（Bhikkhu Bodhi）译，2002。巴利圣典协会；智慧出版社。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 25–26 行（未改）</summary><div class="text dim">*   《相应部》（Saṁyutta-nikāya），《佛陀的相应论述》（The Connected Discourses of the Buddha），菩提比丘译，2002。巴利圣典协会；智慧出版社。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 27–28 行（未改）</summary><div class="text dim">*   《增支部》（Aṅguttara-nikāya），《佛陀的数字论述》（The Numerical Discourses of the Buddha），菩提比丘译，2012。巴利圣典协会；智慧出版社。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 29–30 行（未改）</summary><div class="text dim">*   《小诵》（Khuddakapāṭha），《小读本与究竟义的阐释者》（The Minor Readings and The Illustrator of Ultimate Meaning），髻智比丘译（牛津：巴利圣典协会，1960, 1991, 2015）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 31–32 行（未改）</summary><div class="text dim">《小部》（Khuddaka-nikāya）
+</div></details>
+<details class="same"><summary>bibliography.md 第 33–34 行（未改）</summary><div class="text dim">*   《法句经》（Dhammapada）
+    </div></details>
+<details class="same"><summary>bibliography.md 第 35–36 行（未改）</summary><div class="text dim">    *   《法句经：巴利文本和译文附简短故事和义注》（The Dhammapada: Pali Text and Translation with Stories in Brief and Notes），那罗陀长老（Narada Thera）译，印度佛教传教士协会，1978；可从 Pariyatti Books 获得。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 37–38 行（未改）</summary><div class="text dim">    *   《法句经：佛陀的智慧之路》（The Dhammapada: The Buddha’s Path of Wisdom），Acharya Buddharakkhita 译，康提：佛教出版社，1996。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 39–40 行（未改）</summary><div class="text dim">    *   《法句经：附巴利文本的新英文译本，以及义注偈颂解释的首个英译本，附据僧伽罗语资料译出的注释和文本校勘评论》（The Dhammapada: A New English Translation with the Pali Text and the First English Translation of the Commentary’s Explanation of the Verses With Notes Translated from the Sinhala Sources and Critical Textual Comments），John Ross Carter 和 Mahinda Palihawardana 译（牛津：牛津大学出版社，1987）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 41–42 行（未改）</summary><div class="text dim">    *   《法句经沉思录》（A Dhammapada for Contemplation），阿姜慕宁多（Ajahn Munindo）演绎（River Publications，2000）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 43–44 行（未改）</summary><div class="text dim">*   《自说经》（Udāna）
+    </div></details>
+<details class="same"><summary>bibliography.md 第 45–46 行（未改）</summary><div class="text dim">    *   《自说经：感兴之偈》（Udāna: Verses of Uplift）（收录于《巴利三藏小部集》〔Minor Anthologies of the Pali Canon〕，第二部分），F.L. Woodward 译（牛津：巴利圣典协会）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 47–48 行（未改）</summary><div class="text dim">    *   《自说经》（Udāna），P. Masefield 译，1994，与《如是语》（Itivuttaka）一同出版（牛津：巴利圣典协会 2013）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 49–50 行（未改）</summary><div class="text dim">    *   《自说经和如是语》（The Udana and the Itivuttaka），John D. Ireland 译（康提：佛教出版社，1998）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 51–52 行（未改）</summary><div class="text dim">*   《如是语》（Itivuttaka）
+    </div></details>
+<details class="same"><summary>bibliography.md 第 53–54 行（未改）</summary><div class="text dim">    *   《如是语》（Itivuttaka），P. Masefield 译，1994，与《自说经》（Udāna）一同出版（牛津：巴利圣典协会 2013）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 55–56 行（未改）</summary><div class="text dim">    *   《自说经和如是语》（The Udana and the Itivuttaka），John D. Ireland 译（康提：佛教出版社，1998）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 57–58 行（未改）</summary><div class="text dim">    *   《如是语：佛陀如是说》（Itivuttaka: This Was Said by the Buddha），坦尼沙罗比丘（Thanissaro Bhikkhu）译（马萨诸塞州巴雷：Dhamma Dana Publications，2001）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 59–60 行（未改）</summary><div class="text dim">*   《经集》（Suttanipāta）
+    </div></details>
+<details class="same"><summary>bibliography.md 第 61–62 行（未改）</summary><div class="text dim">    *   《经集》（The Suttanipāta），菩提比丘译（Wisdom Publications，2017）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 63–64 行（未改）</summary><div class="text dim">    *   《经集》（The Suttanipāta），H. Saddhatissa 译（伦敦：Curzon 出版社，1985）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 65–66 行（未改）</summary><div class="text dim">    *   《论述集》（The Group of Discourses）（第二版），K.R. Norman 译（牛津：巴利圣典协会，2001）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 67–68 行（未改）</summary><div class="text dim">*   《天宫事》（Vimānavatthu），《小部集》（Minor Anthologies；第四卷）——《天宫事：天堂宫殿的故事》（Vimanavatthu: Stories of the Mansions）和《饿鬼事：逝者故事》（Petavatthu: Stories of the Departed），I.B. Horner 译（牛津：巴利圣典协会，1974）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 69–70 行（未改）</summary><div class="text dim">*   《饿鬼事》（Petavatthu），《小部集》（第四卷）——《天宫事：天堂宫殿的故事》和《饿鬼事：逝者故事》（Petavatthu: Stories of the Departed），I.B. Horner 译（牛津：巴利圣典协会，1974）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 71–72 行（未改）</summary><div class="text dim">*   《长老偈》（Theragāthā），第一卷，K.R. Norman 散文译本（牛津：巴利圣典协会，1969, 1990，第二版 2007, 2015）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 73–74 行（未改）</summary><div class="text dim">*   《长老尼偈》（Therīgāthā）
+    </div></details>
+<details class="same"><summary>bibliography.md 第 75–76 行（未改）</summary><div class="text dim">    *   《长老偈》，第二卷，K.R. Norman 散文译本（牛津：巴利圣典协会，1971, 1992, 1995，第二版 2007, 2015）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 77–78 行（未改）</summary><div class="text dim">    *   《早期佛教比丘尼诗歌》（Poems of Early Buddhist Nuns），C.A.F. Rhys Davids 和 K.R. Norman 译（牛津：巴利圣典协会，1989）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 79–80 行（未改）</summary><div class="text dim">    *   《觉悟比丘尼之声：长老尼偈》（The Voice Of Enlightened Nuns: The Therigatha），尊者基里巴特戈达·尼亚纳南达（Kiribathgoda Gnanananda）译（Mahamegha Publications，2016）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 81–82 行（未改）</summary><div class="text dim">*   《本生经》（Jātaka），《本生经或佛陀前生故事》（The Jataka or Stories of the Buddha’s Former Births），各种译者，E.B. Cowell 编辑（牛津：巴利圣典协会，E.B. Cowell 编辑，6 卷 1895-1907，以及索引 1913，全部于 1990 年重印，现为 3 卷）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 83–84 行（未改）</summary><div class="text dim">*   《义释》（Niddesa），根据传说，此文本（《大义释》和《小义释》）由佛陀的首要弟子尊者舍利弗撰写。英文译本可得性：印刷版：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 85–86 行（未改）</summary><div class="text dim">*   《无碍解道》（Paṭisambhidāmagga），根据传说，此文本由尊者舍利弗撰写。《辨析之路》（The Path of Discrimination），髻智尊者译（牛津：巴利圣典协会，1982, 1991，新版 1997, 2014）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 87–88 行（未改）</summary><div class="text dim">*   《譬喻经》（Apadāna），英文译本可得性：印刷版：部分摘录收录于巴利圣典协会出版的各类卷册中。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 89–90 行（未改）</summary><div class="text dim">*   《佛史》（Buddhavaṁsa），《小部集》（第三卷）——《佛史：佛陀纪年》（Buddhavamsa: Chronicles of Buddhas）和《行藏：行为之篮》（Cariyapitaka: Basket of Conduct），I.B. Horner 译（牛津：巴利圣典协会，1975）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 91–93 行（未改）</summary><div class="text dim">*   《行藏》（Cariyāpiṭaka），《小部集》（第三卷）——《佛史：佛陀纪年》和《行藏：行为之篮》（Cariyapitaka: Basket of Conduct），I.B. Horner 译（牛津：巴利圣典协会，1975）。
+    
+</div></details>
+<details class="same"><summary>bibliography.md 第 94–95 行（未改）</summary><div class="text dim">#### 论藏
+</div></details>
+<details class="same"><summary>bibliography.md 第 96–97 行（未改）</summary><div class="text dim">*   《法集论》（Dhammasaṅgaṇī），《佛教心理伦理学》（Buddhist Psychological Ethics），C.A.F. Rhys Davids 从巴利语翻译（牛津：巴利圣典协会，1900）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 98–99 行（未改）</summary><div class="text dim">*   《分别论》（Vibhaṅga），《分析之书》（The Book of Analysis），尊者帝提拉（U Thittila）从巴利语翻译（牛津：巴利圣典协会，1969）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 100–101 行（未改）</summary><div class="text dim">*   《界论》（Dhātukathā），《元素论》（Discourse on Elements），尊者那拉达（U Narada）从巴利语翻译（牛津：巴利圣典协会，1962）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 102–103 行（未改）</summary><div class="text dim">*   《人施设论》（Puggalapaññatti），《人类类型之指定》（A Designation of Human Types），B.C. Law 从巴利语翻译（牛津：巴利圣典协会，1922）。
+    </div></details>
+<article class="chg"><h3>bibliography.md 第 104–105 行</h3><p class="meta">应用遍：不顺（C04A-053）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">*   《论事》（Kathāvatthu），根据传说，此文本由目犍连子帝须长老在第三次结集时（约佛历 236 年，<span class="diff-del">即</span>公元前 307 年）撰写。《争议点》（Points of Controversy），S.Z. Aung 和 C.A.F. Rhys Davids 从巴利语翻译（牛津：巴利圣典协会，1915）。
+    </div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">*   《论事》（Kathāvatthu），根据传说，此文本由目犍连子帝须长老在第三次结集时（约佛历 236 年，<span class="diff-ins">也就是</span>公元前 307 年）撰写。《争议点》（Points of Controversy），S.Z. Aung 和 C.A.F. Rhys Davids 从巴利语翻译（牛津：巴利圣典协会，1915）。
+    </div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-053</code>　不顺：「约佛历 236 年，即公元前 307 年」。书目其余拉丁与书名不改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：around 236 B.E., that is, 307 BCE</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是公元前 307 年」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>bibliography.md 第 106–107 行（未改）</summary><div class="text dim">*   《双论》（Yamaka），英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 108–109 行（未改）</summary><div class="text dim">*   《发趣论》（Paṭṭhāna）
+    </div></details>
+<details class="same"><summary>bibliography.md 第 110–111 行（未改）</summary><div class="text dim">    *   《条件关系》（第一卷）（Conditional Relations (Vol I)），尊者那拉达从巴利语翻译（牛津：巴利圣典协会，1969）。《发趣论》中三法发趣（Tika-paṭṭhāna）部分的第一部分。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 112–113 行（未改）</summary><div class="text dim">    *   《条件关系》（第二卷）（Conditional Relations (Vol II)），尊者那拉达从巴利语翻译（牛津：巴利圣典协会，1981）。《发趣论》中三法发趣（Tika-paṭṭhāna）部分的第二部分。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 114–116 行（未改）</summary><div class="text dim">    *   《条件关系指南》（A Guide to Conditional Relations），尊者那拉达从巴利语翻译（牛津：巴利圣典协会，1978）。
+    
+</div></details>
+<details class="same"><summary>bibliography.md 第 117–118 行（未改）</summary><div class="text dim">### 义注前文献
+</div></details>
+<details class="same"><summary>bibliography.md 第 119–120 行（未改）</summary><div class="text dim">在一些佛教国家，例如缅甸，以下文本被纳入三藏：
+</div></details>
+<details class="same"><summary>bibliography.md 第 121–122 行（未改）</summary><div class="text dim">*   《导论》（Nettipakaraṇa）（据说是大迦旃延尊者在佛陀时代的作品）。《指南》（The Guide (Nettippakarana)），髻智尊者译（牛津：巴利圣典协会，1962, 1977）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 123–124 行（未改）</summary><div class="text dim">*   《藏释》（Peṭakopadesapakaraṇa）（据说是大迦旃延尊者的作品）。《藏经阐释》（Pitaka Disclosure (Petakopadesa)），髻智尊者译（牛津：巴利圣典协会，1964, 1979）。
+    </div></details>
+<article class="chg"><h3>bibliography.md 第 125–126 行</h3><p class="meta">应用遍：不顺（C04A-054）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">*   《弥兰王问经》（Milindapañha）（由那先长老于约佛历 500 年，<span class="diff-del">即</span>公元 43 年撰写）。
+    </div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">*   《弥兰王问经》（Milindapañha）（由那先长老于约佛历 500 年，<span class="diff-ins">也就是</span>公元 43 年撰写）。
+    </div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-054</code>　不顺：「约佛历 500 年，即公元 43 年」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：composed around 500 B.E., that is, 43 CE</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是公元 43 年撰写」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>bibliography.md 第 127–128 行（未改）</summary><div class="text dim">    *   《弥兰陀的问题》（Milinda’s Questions），I.B. Horner 译，2 卷（牛津：巴利圣典协会，第一卷：1963, 1990；第二卷：1964, 1991）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 129–131 行（未改）</summary><div class="text dim">    *   《弥兰陀王之辩》（The Debate of King Milinda），佩萨拉比丘（Bhikkhu Pesala）编辑，节略版，Antony Rowe Ltd.，1990。
+    
+</div></details>
+<details class="same"><summary>bibliography.md 第 132–133 行（未改）</summary><div class="text dim">### 义注、复注及其他藏外文献
+</div></details>
+<details class="same"><summary>bibliography.md 第 134–135 行（未改）</summary><div class="text dim">义注、复注及其他藏外文献数量庞大，此处仅选列一部分，尤其是本书引用过的。这些文本中的大部分尚未被翻译成英文，并以贝叶手稿形式保存。后经典时期（这些文本从僧伽罗语重新翻译成巴利语的“翻译时代”）被认为始于觉音阿阇梨尊者，略早于佛历 1000 年（公元 457 年）。[\[3\]](#fn-fn3){:id=&quot;fr-fn3&quot;}
+</div></details>
+<details class="same"><summary>bibliography.md 第 136–137 行（未改）</summary><div class="text dim">#### 重要典籍及相关文献
+</div></details>
+<details class="same"><summary>bibliography.md 第 138–139 行（未改）</summary><div class="text dim">*   《清净道论》（Visuddhimagga Pakaraṇavisesa）：由觉音阿阇梨尊者撰写（就主题而言，《清净道论》通常被归入阿毗达摩一类）。《清净道》（The Path of Purification），髻智比丘译（Buddhist Publication Society，1975, 1991）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 140–142 行（未改）</summary><div class="text dim">*   《胜义宝函》（Paramatthamañjusā Mahāṭīkā）：（《清净道论大复注》）由南印度法护尊者撰写。
+    
+</div></details>
+<details class="same"><summary>bibliography.md 第 143–144 行（未改）</summary><div class="text dim">#### 律藏
+</div></details>
+<details class="same"><summary>bibliography.md 第 145–146 行（未改）</summary><div class="text dim">*   义注标题：《善见律毗婆沙》（Samantapāsādikā Vinayaṭṭhakathā）（由觉音阿阇梨尊者撰写）。《戒律之始》（The Inception of Discipline）（仅含《外因缘》Bāhiranidāna 部分），N.A. Jayawickrama 译（牛津：巴利圣典协会，1962, 1986, 2010）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 147–148 行（未改）</summary><div class="text dim">*   复注标题：《精义律疏》（Sāratthadīpanī Vinayaṭīkā）（由斯里兰卡舍利弗长老撰写）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 149–150 行（未改）</summary><div class="text dim">*   《除疑律疏》（Vimativinodanī Ṭīkā）（由南印度拘罗国迦叶长老撰写）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 151–152 行（未改）</summary><div class="text dim">*   《善见律注解》（Samantapāsādikāya Atthayojanā）（由泰国清迈的智称尊者〔Ñāṇakitti〕于约佛历两千余年撰写）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 153–155 行（未改）</summary><div class="text dim">*   《除疑律论》（Kaṅkhāvitaraṇī Pāṭimokkhavaṇṇanā, Mātikaṭṭhakathā）（由觉音阿阇梨尊者撰写）。
+    
+</div></details>
+<details class="same"><summary>bibliography.md 第 156–157 行（未改）</summary><div class="text dim">#### 经藏
+</div></details>
+<details class="same"><summary>bibliography.md 第 158–159 行（未改）</summary><div class="text dim">*   《长部》（Dīgha-nikāya）：义注标题：《吉祥悦意》（Sumaṅgalavilāsinī Dīghanikāyaṭṭhakathā）（由觉音阿阇梨尊者撰写）。《佛陀的最后日子：觉音对“大般涅槃经”的义注》（The Buddha’s Last Days: Buddhaghosa’s Commentary on the Mahāparinibbāna Sutta (Mahāparinibbāna-sutta only)），Yang-Gyu An 译（牛津：巴利圣典协会，2003）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 160–161 行（未改）</summary><div class="text dim">*   《中部》（Majjhima-nikāya）：义注标题：《破除障碍》（Papañcasūdanī Majjhimanikāyaṭṭhakathā）（由觉音阿阇梨尊者撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 162–163 行（未改）</summary><div class="text dim">*   《相应部》（Saṁyutta-nikāya）：义注标题：《显露精义》（Sāratthapakāsinī Saṁyutta-nikāyaṭṭhakathā）[\[4\]](#fn-fn4){:id=&quot;fr-fn4&quot;}（由觉音阿阇梨尊者撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 164–165 行（未改）</summary><div class="text dim">*   《增支部》（Aṅguttara-nikāya）：义注标题：《满足希望》（Manorathapūraṇī Aṅguttaranikāyaṭṭhakathā）（由觉音阿阇梨尊者撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 166–167 行（未改）</summary><div class="text dim">*   《小诵》（Khuddakapāṭha）：义注标题：《胜义之光》（Paramatthajotikā Khuddakapāṭhavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由觉音阿阇梨尊者撰写）。《小读本与究竟义的阐释者》（The Minor Readings and The Illustrator of Ultimate Meaning），髻智比丘译（牛津：巴利圣典协会，1960, 1991, 2015）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 168–169 行（未改）</summary><div class="text dim">*   《法句经》（Dhammapada）：义注标题：《法句经义注》（Dhammapada-aṭṭhakathā）（由觉音阿阇梨尊者撰写；从僧伽罗语翻译）。《佛教传说》（Buddhist Legends），E.W. Burlingame 译（牛津：巴利圣典协会，1921，1990 年重印为 3 卷，1995）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 170–171 行（未改）</summary><div class="text dim">*   《自说经》（Udāna）：义注标题：《胜义灯》（Paramatthadīpanī Udānavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。《自说经义注》（Udāna Commentary），P. Masefield 译，2 卷（牛津：巴利圣典协会，1994, 1995）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 172–173 行（未改）</summary><div class="text dim">*   《如是语》（Itivuttaka）：义注标题：《胜义灯》（Paramatthadīpanī Itivuttakavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。《如是语义注》（The Commentary on the Itivuttaka），Peter Masefield 译，2 卷（牛津：巴利圣典协会，2008-2009）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 174–175 行（未改）</summary><div class="text dim">*   《经集》（Suttanipāta）：义注标题：《胜义之光》（Paramatthajotikā Suttanipātavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由觉音阿阇梨尊者撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 176–177 行（未改）</summary><div class="text dim">*   《天宫事》（Vimānavatthu）：义注标题：《胜义灯》（Paramatthadīpanī Vimānavatthuvaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。《天宫故事》（Vimāna Stories），P. Masefield 译（牛津：巴利圣典协会，1989，2015 年重印）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 178–179 行（未改）</summary><div class="text dim">*   《饿鬼事》（Petavatthu）：义注标题：《胜义灯》（Paramatthadīpanī Petavatthuvaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。《饿鬼故事》（Peta Stories），U Ba Kyaw 和 P. Masefield 译（牛津：巴利圣典协会，1980）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 180–181 行（未改）</summary><div class="text dim">*   《长老偈》（Theragāthā）：义注标题：《胜义灯》（Paramatthadīpanī Theragāthā-atthavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 182–183 行（未改）</summary><div class="text dim">*   《长老尼偈》（Therīgāthā）：义注标题：《胜义灯》（Paramatthadīpanī Therīgāthā-atthavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。《长老尼偈义注》（The Commentary on the Verses of the Therīs），William Pruitt 译（牛津：巴利圣典协会，1998）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 184–185 行（未改）</summary><div class="text dim">*   《本生经》（Jātaka）：义注标题：《本生经义注》（Jātaka-aṭṭhakathā）（由觉音阿阇梨尊者撰写；从僧伽罗语翻译）。《本生经或佛陀前生故事》（The Jataka or Stories of the Buddha’s Former Births），各种译者，E.B. Cowell 编辑（牛津：巴利圣典协会，E.B. Cowell 编辑，6 卷 1895-1907，以及索引 1913，全部于 1990 年重印，现为 3 卷）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 186–187 行（未改）</summary><div class="text dim">*   《义释》（Niddesa）：义注标题：《正法光明》（Saddhammapajjotikā Niddesavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由斯里兰卡优婆斯那长老撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 188–189 行（未改）</summary><div class="text dim">*   《无碍解道》（Paṭisambhidāmagga）：义注标题：《正法显明》（Saddhammappakāsinī Paṭisambhidāmaggavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由斯里兰卡摩诃那摩长老撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 190–191 行（未改）</summary><div class="text dim">*   《譬喻经》（Apadāna）：义注标题：《清净人悦意》（Visuddhajanavilāsinī Apadānavaṇṇanā, Khuddakanikāyaṭṭhakathā）（作者未知）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 192–193 行（未改）</summary><div class="text dim">*   《佛史》（Buddhavaṁsa）：义注标题：《甜蜜义显明》（Madhuratthavilāsinī Buddhavaṁsavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由拘罗国佛陀达多长老撰写）。《甜美义之阐释者》（The Clarifier of the Sweet Meaning），I.B. Horner 译（牛津：巴利圣典协会，1978）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 194–195 行（未改）</summary><div class="text dim">*   《行藏》（Cariyāpiṭaka）：义注标题：《胜义灯》（Paramatthadīpanī Cariyāpiṭakavaṇṇanā, Khuddakanikāyaṭṭhakathā）（由法护长老撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 196–198 行（未改）</summary><div class="text dim">*   《吉祥义灯》（Maṅgalatthadīpanī Maṅgalasuttavaṇṇanā）（由清迈的吉祥阿阇梨尊者〔Sirimaṅgalācāriya〕于约佛历两千余年撰写）。
+    
+</div></details>
+<details class="same"><summary>bibliography.md 第 199–200 行（未改）</summary><div class="text dim">#### 论藏
+</div></details>
+<details class="same"><summary>bibliography.md 第 201–202 行（未改）</summary><div class="text dim">*   《法集论》（Dhammasaṅgaṇī）：义注标题：《显义》（Atthasālinī Dhammasaṅgaṇīvaṇṇanā, Abhidhammaṭṭhakathā）（由觉音阿阇梨尊者撰写）。《解释者》（The Expositor），Pe Maung Tin 译（牛津：巴利圣典协会，2 卷，1920, 1921，1976 年重印为 1 卷）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 203–204 行（未改）</summary><div class="text dim">*   《分别论》（Vibhaṅga）：义注标题：《破除痴迷》（Sammohavinodanī Vibhaṅgavaṇṇanā, Abhidhammaṭṭhakathā）（由觉音阿阇梨尊者撰写）。《迷误消除者》（Dispeller of Delusion），髻智比丘译，L.S. Cousins、向智大长老（Nyanaponika Mahāthera）和 C.M.M. Shaw 修订（牛津：巴利圣典协会，2 卷，1987, 1991）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 205–206 行（未改）</summary><div class="text dim">*   《界论》（Dhātukathā）：义注标题：《胜义灯》（Paramatthadīpanī Dhātukathādipañcapakaraṇa-aṭṭhakathā）[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}（由觉音阿阇梨尊者撰写）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 207–208 行（未改）</summary><div class="text dim">*   《人施设论》（Puggalapaññatti）：义注标题：《五部论义注之〈人施设论〉解释》（Pañcapakaraṇa-aṭṭhakathā Puggalapaññattivaṇṇanā）。《人类类型之指定》（A Designation of Human Types），B.C. Law 从巴利语翻译（牛津：巴利圣典协会，1922）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 209–210 行（未改）</summary><div class="text dim">*   《论事》（Kathāvatthu）：义注标题：《五部论义注之〈论事〉解释》（Pañcapakaraṇa-aṭṭhakathā Kathāvatthuvaṇṇanā）。《辩论义注》（The Debates Commentary），B.C. Law 译（牛津：巴利圣典协会，1940, 1989）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 211–212 行（未改）</summary><div class="text dim">*   《双论》（Yamaka）：义注标题：《五部论义注之〈双论〉解释》（Pañcapakaraṇa-aṭṭhakathā Yamakavaṇṇanā）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 213–214 行（未改）</summary><div class="text dim">*   《发趣论》（Paṭṭhāna）：义注标题：《五部论义注之〈发趣论〉解释》（Pañcapakaraṇa-aṭṭhakathā Paṭṭhānavaṇṇanā）。英文译本：未知。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 215–216 行（未改）</summary><div class="text dim">*   《摄阿毗达摩义论》（Abhidhammatthasaṅgaha）（由斯里兰卡阿努律陀长老撰写）。《阿毗达摩主题提纲与阿毗达摩主题阐释》（The Summary of the Topics of Abhidhamma and Exposition of the Topics of Abhidhamma），R. P. Wijeratne 和 Rupert Gethin 译（牛津：巴利圣典协会，2002）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 217–218 行（未改）</summary><div class="text dim">*   《阿毗达摩义广释》（Abhidhammatthavibhāvinī Abhidhammatthasaṅgahaṭīkā）（由斯里兰卡苏曼迦罗阿阇梨撰写）。《阿毗达摩主题提纲与阿毗达摩主题阐释》（The Summary of the Topics of Abhidhamma and Exposition of the Topics of Abhidhamma），R. P. Wijeratne 和 Rupert Gethin 译（牛津：巴利圣典协会，2002）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 219–220 行（未改）</summary><div class="text dim">*   《阿毗达摩义广释注解》（Pañcikā Abhidhammatthavibhāvinīatthayojanā）（由清迈的智称尊者〔Ñāṇakitti〕撰写）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 221–222 行（未改）</summary><div class="text dim">*   《法集论根本复注》（Dhammasaṅgaṇī Mūlaṭīkā）（由印度阿难陀阿阇梨撰写）。
+    </div></details>
+<details class="same"><summary>bibliography.md 第 223–225 行（未改）</summary><div class="text dim">*   《法集论随复注》（Dhammasaṅgaṇī Anuṭīkā）（由小法护长老撰写）。
+    
+</div></details>
+<details class="same"><summary>bibliography.md 第 226–227 行（未改）</summary><div class="text dim">#### 语法书
+</div></details>
+<details class="same"><summary>bibliography.md 第 228–229 行（未改）</summary><div class="text dim">*   《成就色论》（Rūpasiddhipakaraṇa）（由南印度佛陀比耶长老撰写）。
+</div></details>
+<details class="same"><summary>bibliography.md 第 230–231 行（未改）</summary><div class="text dim">注意：一些引用缅文字母版或罗马字母版原典的脚注，括号内注明“泰文字母版尚未出版”。这些脚注出自 1982 年《佛法》修订扩充版的首次印行本。此后已有部分原典陆续以泰文字母印行，但相关脚注尚未据此修订。
+</div></details>
+<details class="same"><summary>bibliography.md 第 232–234 行（未改）</summary><div class="text dim">\[1\] 希望看到类似编排的英文参考文献的读者，可查阅《佛教学生手册》（A Buddhist Students’ Manual）（Christmas Humphreys 编辑，伦敦，佛教协会，1956），第 228-240 页。〔译者注：本注出自英文译者。本参考书目的开头一段由译者撰写。〕[&amp;nbsp;↩&amp;nbsp;](#fr-fn1)
+{: id=&quot;fn-fn1&quot;}
+</div></details>
+<article class="chg"><h3>bibliography.md 第 235–237 行</h3><p class="meta">应用遍：不顺（C04A-041）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">\[2\] 译者注：《巴利三藏》的主要泰文字母版是《暹罗王国巴利三藏》（Syāmraṭṭhassa Tepiṭakaṁ），曼谷，摩诃蒙固佛教大学，1925-1930 年（首次由 Panich Supaphon 印刷厂印刷；第二次印刷始于 1955 年，摩诃蒙固佛教大学出版社）。上述《暹罗王国巴利三藏》的泰文译本<span class="diff-del">被</span>称为《皇家版三藏》（Royal Tipiṭaka），由宗教事务部于 1971 年出版（第二次印刷）。在上述《暹罗王国巴利三藏》之后的是《摩诃朱拉隆功三藏》（Mahācuḷā Tepiṭakaṁ），由摩诃朱拉隆功大学出版，该大学也有自己的泰文译本（摩诃朱拉隆功三藏）。[&amp;nbsp;↩&amp;nbsp;](#fr-fn2)
+{: id=&quot;fn-fn2&quot;}
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">\[2\] 译者注：《巴利三藏》的主要泰文字母版是《暹罗王国巴利三藏》（Syāmraṭṭhassa Tepiṭakaṁ），曼谷，摩诃蒙固佛教大学，1925-1930 年（首次由 Panich Supaphon 印刷厂印刷；第二次印刷始于 1955 年，摩诃蒙固佛教大学出版社）。上述《暹罗王国巴利三藏》的泰文译本称为《皇家版三藏》（Royal Tipiṭaka），由宗教事务部于 1971 年出版（第二次印刷）。在上述《暹罗王国巴利三藏》之后的是《摩诃朱拉隆功三藏》（Mahācuḷā Tepiṭakaṁ），由摩诃朱拉隆功大学出版，该大学也有自己的泰文译本（摩诃朱拉隆功三藏）。[&amp;nbsp;↩&amp;nbsp;](#fr-fn2)
+{: id=&quot;fn-fn2&quot;}
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-041</code>　不顺：「泰文译本被称为《皇家版三藏》」。机构名「摩诃蒙固佛教大学」保留。拉丁书名不改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：The Thai translation of the above Syāmraṭṭhassa Tepiṭakaṁ is called the Royal Tipiṭaka, published by the Department of Religious Affairs in 1971 (second printing)</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「泰文译本称为《皇家版三藏》」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>bibliography.md 第 238–240 行（未改）</summary><div class="text dim">\[3\] 义注在斯里兰卡存在已久，远早于此日期。觉音阿阇梨尊者只是将它们从僧伽罗语翻译回巴利语。[&amp;nbsp;↩&amp;nbsp;](#fr-fn3)
+{: id=&quot;fn-fn3&quot;}
+</div></details>
+<details class="same"><summary>bibliography.md 第 241–243 行（未改）</summary><div class="text dim">\[4\] 译者注：PTS 拼写：Sāratthappakāsinī。[&amp;nbsp;↩&amp;nbsp;](#fr-fn4)
+{: id=&quot;fn-fn4&quot;}
+</div></details>
+<details class="same"><summary>bibliography.md 第 244–245 行（未改）</summary><div class="text dim">\[5\] 译者注：PTS 拼写：Pañcappakaraṇa-aṭṭhakathā。[&amp;nbsp;↩&amp;nbsp;](#fr-fn5)
+{: id=&quot;fn-fn5&quot;}</div></details>
+<h2 id="p-a-payutto.md">p-a-payutto.md</h2><details class="same"><summary>p-a-payutto.md 第 1–4 行（未改）</summary><div class="text dim">---
+title: 巴育陀 | 佛法 | Buddhadhamma
+---
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 5–6 行（未改）</summary><div class="text dim"># 巴育陀
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 7–8 行（未改）</summary><div class="text dim">![image](./images/illustrations/pa-payutto-photo.png)
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 9–10 行（未改）</summary><div class="text dim">原名：Prayudh Arayangkoon。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 11–12 行（未改）</summary><div class="text dim">1939 年 1 月 12 日出生于素攀武里府（Suphan Buri Province）是巴詹县（Si Prachan District），父母是 Samran 先生和 Chun-Ki Arayangkoon 夫人。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 13–14 行（未改）</summary><div class="text dim">## 生活与工作
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 15–16 行（未改）</summary><div class="text dim">### 初等教育
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 17–18 行（未改）</summary><div class="text dim">1945-1947 年：在 Chai Si Pracha Rat 学校接受小学教育。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 19–20 行（未改）</summary><div class="text dim">1948-1950 年：在 Wat Prathoomkongkha 中学接受中学教育（获教育部颁发的优秀学业奖学金）。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 21–22 行（未改）</summary><div class="text dim">### 僧侣教育
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 23–24 行（未改）</summary><div class="text dim">1951 年（5 月 10 日）：在是巴詹县 Wat Ban Krang 受沙弥戒出家，由帕·古·美提达玛沙恩（Phra Kru Medhi-Dhammasarn）担任戒和尚。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 25–26 行（未改）</summary><div class="text dim">1952 年：居住在素攀武里府首府县的 Wat Prasat Thong。从事教理（pariyatti-dhamma）的学习并修习观禅（vipassanā）。他的禅修老师敦促他住在观禅中心，但他父亲未予同意。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 27–28 行（未改）</summary><div class="text dim">1953 年：前往曼谷的 Wat Phra Phiren 居住。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 29–30 行（未改）</summary><div class="text dim">1951-1953 年：通过法学（nak tham）第一、二、三级考试。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 31–32 行（未改）</summary><div class="text dim">1955-1961 年：仍为沙弥时即通过巴利语（parian tham）三级至九级考试。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 33–34 行（未改）</summary><div class="text dim">1962 年：获得摩诃朱拉隆功大学（Mahachulalongkornrajavidyalaya University）佛学学士学位（一等荣誉）。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 35–36 行（未改）</summary><div class="text dim">1963 年：获得“Piset Mathayom”（特殊中学教师证书）。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 37–38 行（未改）</summary><div class="text dim">受具足戒：1961 年 7 月 24 日，以御赐受戒者（nak luang）身份，在皇家护持下于玉佛寺（Wat Phra Si Ratana Satsadaram）受具足戒。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 39–40 行（未改）</summary><div class="text dim">### 僧衔
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 41–42 行（未改）</summary><div class="text dim">1969 年：普通级僧衔：帕·斯里维苏提摩利（Phra Srivisuddhimoli）
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 43–44 行（未改）</summary><div class="text dim">1973 年：“Rāja”级僧衔：帕·拉差瓦拉牟尼（Phra Rajavaramuni）
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 45–46 行（未改）</summary><div class="text dim">1987 年：“Deva”级僧衔：帕·贴威提（Phra Debvedi）
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 47–48 行（未改）</summary><div class="text dim">1993 年：“Dhamma”级僧衔：帕·达摩毗达迦（Phra Dhammapitaka）
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 49–50 行（未改）</summary><div class="text dim">2004 年：“副颂德”（Vice Somdet）级僧衔：帕·婆罗摩衮纳蓬（Phra Brahmagunabhorn）
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 51–52 行（未改）</summary><div class="text dim">2016 年：“颂德”（Somdet）级僧衔：颂德·帕·菩陀构萨迦利雅（Somdet Phra Buddhaghosacariya）[\[1\]](#fn-fn1){:id=&quot;fr-fn1&quot;}
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 53–54 行（未改）</summary><div class="text dim">### 弘法活动
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 55–56 行（未改）</summary><div class="text dim">1962-1964 年：在摩诃朱拉隆功大学巴利语预科系授课。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 57–58 行（未改）</summary><div class="text dim">1964-1974 年：在摩诃朱拉隆功大学教授佛学本科课程（在此期间，他偶尔会在艺术大学考古学院和玛希隆大学比较宗教学项目讲课）。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 59–60 行（未改）</summary><div class="text dim">1964-1974 年：担任摩诃朱拉隆功大学助理秘书长，后任副秘书长。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 61–62 行（未改）</summary><div class="text dim">1972-1976 年：被任命为 Wat Phra Phiren 的住持。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 63–64 行（未改）</summary><div class="text dim">1972 年：在宾夕法尼亚大学博物馆讲授“佛教与泰国文化”。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 65–66 行（未改）</summary><div class="text dim">1976 年：在宾夕法尼亚斯沃斯莫尔学院讲授佛教。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 67–68 行（未改）</summary><div class="text dim">1981 年：受邀担任世界宗教研究中心访问学者，并在哈佛大学神学院和文学院讲授佛教。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 69–70 行（未改）</summary><div class="text dim">1994 年：在佛统府三攀县邦格拉笃的念慧寺（Wat Nyanavesakavan）担任住持。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 71–72 行（未改）</summary><div class="text dim">## 所获荣誉
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 73–74 行（未改）</summary><div class="text dim">### 荣誉职位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 75–76 行（未改）</summary><div class="text dim">1981 年：哈佛大学神学院世界宗教研究员
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 77–78 行（未改）</summary><div class="text dim">1995 年：印度那烂陀新寺（Navanalanda Mahavihara）授予“三藏导师”（Tipiṭakācariya）荣誉职位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 79–80 行（未改）</summary><div class="text dim">1995 年：国家文化委员会授予“文化智者”荣誉称号
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 81–82 行（未改）</summary><div class="text dim">1996 年：泰国皇家医师学院荣誉院士
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 83–84 行（未改）</summary><div class="text dim">2001 年：摩诃朱拉隆功大学特聘教授
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 85–86 行（未改）</summary><div class="text dim">2004 年：世界佛教大学最杰出学者
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 87–88 行（未改）</summary><div class="text dim">2006 年：泰国皇家研究院荣誉院士
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 89–90 行（未改）</summary><div class="text dim">### 荣誉勋章与奖项
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 91–92 行（未改）</summary><div class="text dim">1982 年：拉达那哥欣建城二百周年纪念“佛教恩人”荣誉勋章
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 93–94 行（未改）</summary><div class="text dim">1982 年：以《佛法》获曼谷银行基金会散文类文学作品一等奖
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 95–96 行（未改）</summary><div class="text dim">1989 年：皇家玛希隆纪念奖
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 97–98 行（未改）</summary><div class="text dim">1989 年：农业大学教育学院建院二十周年教育推广奖
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 99–100 行（未改）</summary><div class="text dim">1990 年：佛教弘扬领域“银海螺”荣誉奖
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 101–102 行（未改）</summary><div class="text dim">1994 年：联合国教科文组织和平教育奖
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 103–104 行（未改）</summary><div class="text dim">![image](./images/illustrations/receiving-unesco-prize.jpg)
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 105–106 行（未改）</summary><div class="text dim">1994 年，他在巴黎获得联合国教科文组织和平教育奖。
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 107–108 行（未改）</summary><div class="text dim">1998 年：法政大学和丰田泰国基金会为杰出文学作品《可持续发展》（การพัฒนาที่ยั่งยืน）颁发 TTF 社会学和人类学领域奖项
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 109–110 行（未改）</summary><div class="text dim">2001 年：诗纳卡林威洛大学 Sarot Buasri 贤德学者奖
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 111–112 行（未改）</summary><div class="text dim">2007 年：摩诃朱拉隆功大学杰出校友奖
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 113–114 行（未改）</summary><div class="text dim">2009 年：国家文化委员会授予“泰语智者”荣誉称号
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 115–116 行（未改）</summary><div class="text dim">2012 年：Mom Luang Pin Malakul 教授基金会 Sastra Methee 奖（杰出学者奖）
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 117–118 行（未改）</summary><div class="text dim">2012 年：在第十九世僧伽王（Somdet Phra Nyanasamvara）99 岁寿辰庆典上获颁佛教推广奖
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 119–120 行（未改）</summary><div class="text dim">### 荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 121–122 行（未改）</summary><div class="text dim">1982 年：摩诃朱拉隆功大学佛学荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 123–124 行（未改）</summary><div class="text dim">1986 年：法政大学文学院（哲学系）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 125–126 行（未改）</summary><div class="text dim">1986 年：法政大学教育学（课程与教学领域）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 127–128 行（未改）</summary><div class="text dim">1987 年：法政大学文学院（教育与教学领域）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 129–130 行（未改）</summary><div class="text dim">1988 年：朱拉隆功大学艺术文学荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 131–132 行（未改）</summary><div class="text dim">1988 年：玛希隆大学文学院（语言学系）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 133–134 行（未改）</summary><div class="text dim">1990 年：诗纳卡林威洛大学教育学（教育哲学系）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 135–136 行（未改）</summary><div class="text dim">1993 年：兰甘亨大学哲学（教育系）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 137–138 行（未改）</summary><div class="text dim">1994 年：宋卡王子大学教育学荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 139–140 行（未改）</summary><div class="text dim">1995 年：玛希隆大学艺术文学（教育伦理领域）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 141–142 行（未改）</summary><div class="text dim">1998 年：清迈大学科学荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 143–144 行（未改）</summary><div class="text dim">2001 年：摩诃蒙固佛教大学宗教学荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 145–146 行（未改）</summary><div class="text dim">2002 年：邦宋德差奥帕拉大学教育学荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 147–148 行（未改）</summary><div class="text dim">2002 年：思巴顿大学文学院（组织管理领域）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 149–150 行（未改）</summary><div class="text dim">2009 年：布拉帕大学哲学（宗教与哲学系）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 151–152 行（未改）</summary><div class="text dim">2009 年：那黎宣大学哲学（教育系）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 153–154 行（未改）</summary><div class="text dim">2009 年：素可泰塔玛提拉开放大学传播艺术学（宗教与哲学系）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 155–156 行（未改）</summary><div class="text dim">2010 年：国家发展管理学院哲学（人力资源发展领域）荣誉博士学位
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 157–158 行（未改）</summary><div class="text dim">2011 年：合艾大学教育学荣誉博士学位
+</div></details>
+<article class="chg"><h3>p-a-payutto.md 第 159–160 行</h3><p class="meta">应用遍：不顺（C04A-042）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">他的巨著《佛法》（Buddhadhamma）于 1971 年首次出版；第一版<span class="diff-del">被</span>称为 Wan Waithayakon（或“原始”）版，共 206 页。1982 年，作者增加了更多内容；此版<span class="diff-del">被</span>称为修订增补版，共 1042 页。2012 年，又增加了更多内容；<span class="diff-del">即</span>现行的扩充版，共 1330 页。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">他的巨著《佛法》（Buddhadhamma）于 1971 年首次出版；第一版称为 Wan Waithayakon（或“原始”）版，共 206 页。1982 年，作者增加了更多内容；此版称为修订增补版，共 1042 页。2012 年，又增加了更多内容；<span class="diff-ins">也就是</span>现行的扩充版，共 1330 页。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-042</code>　不顺：「第一版被称为」「此版被称为」「即现行的扩充版」。版次专名 Wan Waithayakon 不改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：His magnum opus Buddhadhamma was first published in 1971; the first edition is called the Wan Waithayakon (or “original”) edition, 206 pages. In 1982 the author added more material; this edition is called the revised and enlarged edition, 1,042 pages. In 2012 still more material was added; that is, the current expanded edition, 1,330 pages</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「第一版称为」「此版称为」「也就是现行的扩充版」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<article class="chg"><h3>p-a-payutto.md 第 161–162 行</h3><p class="meta">应用遍：二次翻译腔（C04A-043）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">2009 年，一群发心之士开始以真诚而坚定的努力，录制《佛法》全部 23 章的有声版，于 2016 年完成。这套录音现以 20 张 MP3 光盘的形式免费流通，也<span class="diff-del">通过</span>网站、应用程序等其他媒介分享。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">2009 年，一群发心之士开始以真诚而坚定的努力，录制《佛法》全部 23 章的有声版，于 2016 年完成。这套录音现以 20 张 MP3 光盘的形式免费流通，也<span class="diff-ins">经</span>网站、应用程序等其他媒介分享。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-043</code>　二次翻译腔：「也通过网站、应用程序等其他媒介分享」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：This set of recordings now circulates freely in the form of 20 MP3 discs, and is also shared through other media such as websites and applications</li><li><b>规范</b>：二次翻译腔。</li><li><b>CN 读者</b>：「也经网站、应用程序等其他媒介分享」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>p-a-payutto.md 第 163–164 行（未改）</summary><div class="text dim">尊者作者的许多开示也已制成 MP3 格式的佛法音频光盘，并编排成套，例如：
+</div></details>
+<article class="chg"><h3>p-a-payutto.md 第 165–166 行</h3><p class="meta">应用遍：不顺（C04A-044）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">按主题分类（虽称<span class="diff-del">为</span>“套”，但有些是单张光盘，自成一个主题）：
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">按主题分类（虽称“套”，但有些是单张光盘，自成一个主题）：
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-044</code>　不顺：「虽称为“套”」。开示标题本身不改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：classified by theme (although called a “set,” some are single discs, each a theme in itself)</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「虽称“套”」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>p-a-payutto.md 第 167–168 行（未改）</summary><div class="text dim">*   陪伴新受戒比丘学习佛法（20 集）
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 169–170 行（未改）</summary><div class="text dim">*   从心理学到心的培育
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 171–172 行（未改）</summary><div class="text dim">*   与沙弥对话，引向对法的洞见
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 173–174 行（未改）</summary><div class="text dim">*   “Catugama”护身符热潮已经过去
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 175–176 行（未改）</summary><div class="text dim">*   每天都至关重要；互相鼓励修习佛法
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 177–178 行（未改）</summary><div class="text dim">*   培育了智慧，便无需另寻普世伦理
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 179–180 行（未改）</summary><div class="text dim">*   达到此阶段，便开始触及佛教的核心
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 181–182 行（未改）</summary><div class="text dim">*   审视十个阶段，洞察十个维度
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 183–184 行（未改）</summary><div class="text dim">*   必须清楚地审察佛教教义
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 185–186 行（未改）</summary><div class="text dim">*   如何应对当前的国家危机
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 187–188 行（未改）</summary><div class="text dim">*   正确修习佛法：培养善行，证得涅槃
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 189–190 行（未改）</summary><div class="text dim">*   世俗之爱固然美好，但真爱更胜一筹
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 191–192 行（未改）</summary><div class="text dim">*   互相帮助守护泰国
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 193–194 行（未改）</summary><div class="text dim">*   了知通往真正安乐之道
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 195–196 行（未改）</summary><div class="text dim">*   真理的居所：贵夫人 Poonsuk Banomyong
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 197–198 行（未改）</summary><div class="text dim">*   居士故事 1-2
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 199–200 行（未改）</summary><div class="text dim">*   佛教智慧训练（1-8）
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 201–202 行（未改）</summary><div class="text dim">*   佛法与修行
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 203–204 行（未改）</summary><div class="text dim">*   通过礼敬平息梵天
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 205–206 行（未改）</summary><div class="text dim">*   从印度到亚洲
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 207–208 行（未改）</summary><div class="text dim">*   羽翼未丰的民主
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 209–210 行（未改）</summary><div class="text dim">*   生命各阶段的内在真理
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 211–212 行（未改）</summary><div class="text dim">*   不放逸与安乐
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 213–214 行（未改）</summary><div class="text dim">*   从各个角度看安乐
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 215–216 行（未改）</summary><div class="text dim">*   圣地朝圣——佛法纪录片
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 217–218 行（未改）</summary><div class="text dim">*   反复聆听，反复喜悦
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 219–220 行（未改）</summary><div class="text dim">*   为政之法
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 221–222 行（未改）</summary><div class="text dim">*   纯正的佛弟子
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 223–224 行（未改）</summary><div class="text dim">*   从富有成效的工作中获得的安乐
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 225–226 行（未改）</summary><div class="text dim">*   当前的国家危机
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 227–228 行（未改）</summary><div class="text dim">*   佛教作为科学的基础
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 229–230 行（未改）</summary><div class="text dim">*   培育安乐
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 231–233 行（未改）</summary><div class="text dim">*   佛教徒指南
+    
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 234–235 行（未改）</summary><div class="text dim">按时间顺序排列：
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 236–237 行（未改）</summary><div class="text dim">*   与特定情境相关的教导——2001 年
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 238–239 行（未改）</summary><div class="text dim">*   适时聆听佛法——2002 年
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 240–241 行（未改）</summary><div class="text dim">*   各种教导——2003 年
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 242–243 行（未改）</summary><div class="text dim">*   与世界相关的教导——2004 年
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 244–245 行（未改）</summary><div class="text dim">*   理解世界，证悟真理——2005 年
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 246–247 行（未改）</summary><div class="text dim">*   佛法不拒世间——2006 年
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 248–249 行（未改）</summary><div class="text dim">*   佛法近在咫尺——2007 年
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 250–251 行（未改）</summary><div class="text dim">*   佛法的渐进性——2008 年
+    </div></details>
+<details class="same"><summary>p-a-payutto.md 第 252–254 行（未改）</summary><div class="text dim">*   通向真理的忆念——2010 年
+    
+</div></details>
+<details class="same"><summary>p-a-payutto.md 第 255–256 行（未改）</summary><div class="text dim">此外，自 1987 年起，尊者巴育陀（P. A. Payutto）受玛希隆大学邀请，担任国际多文字版《巴利三藏》（Tipiṭaka）电脑版（BUDSIR for Windows）的顾问；该项目现已完成，是世界上首个此类计算机程序。
+</div></details>
+<article class="chg"><h3>p-a-payutto.md 第 257–258 行</h3><p class="meta">应用遍：不顺（C04A-045）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">附注：尽管许多大学和机构曾邀请尊者作者接受荣誉博士学位、勋章和奖项，但由于健康不佳和居住在偏远省份，自 2004 年起（<span class="diff-del">即</span>从获得世界佛教大学授予的“最杰出学者”荣誉开始），尊者巴育陀已请求免于亲自出席相关荣誉典礼。他转而向各方致谢，感谢他们的好意，以及对求知事业的赞赏与支持。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">附注：尽管许多大学和机构曾邀请尊者作者接受荣誉博士学位、勋章和奖项，但由于健康不佳和居住在偏远省份，自 2004 年起（<span class="diff-ins">也就是</span>从获得世界佛教大学授予的“最杰出学者”荣誉开始），尊者巴育陀已请求免于亲自出席相关荣誉典礼。他转而向各方致谢，感谢他们的好意，以及对求知事业的赞赏与支持。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-045</code>　不顺：「自 2004 年起（即从获得世界佛教大学……开始）」。「世界佛教大学」为机构专名，保留。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：from 2004 onward (that is, beginning from the honour of “Most Outstanding Scholar” conferred by the World Buddhist University)</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是从获得世界佛教大学……开始」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>p-a-payutto.md 第 259–260 行（未改）</summary><div class="text dim">\[1\] 全称：Somdet Phra Buddhaghosacariya Ñāṇa-adulyasundaranāyaka Pāvacanatilaka Varānusāsana Arayangkoon Vilāsanāmānukkama Gambhīrañāṇa-uttamavisiṭṭha Tipiṭaka-paṇḍita Mahāgaṇissara Bowonsaṅghārāma Gāmavāsī Araññavāsī。（译者注：本注出自英文译者。这是我自己的音译；泰语的读音与此大不相同，因为泰语常采用词的梵语形式，且常将巴利语和梵语词缩略。请注意，将泰语法号พุทธโฆษาจารย์音译成罗马字母有多种方式，包括：Buddhaghosacariya, Buddhaghosacharya, 和 Phutthakosajarn。引述 Somseen 博士在其近期译作《头陀行》〔Dhutanga...〕中的话：“表面上，这个特定的僧侣头衔的名称是模仿觉音长老……这位公元五世纪的印度佛教僧侣是上座部佛教最伟大的义注师和学者。”）[&amp;nbsp;↩&amp;nbsp;](#fr-fn1)
+{: id=&quot;fn-fn1&quot;}</div></details>
+<h2 id="president-of-the-buddhadhamma-foundation.md">president-of-the-buddhadhamma-foundation.md</h2><details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 1–4 行（未改）</summary><div class="text dim">---
+title: 佛法基金会主席 | 佛法 | Buddhadhamma
+---
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 5–6 行（未改）</summary><div class="text dim"># 佛法基金会主席
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 7–8 行（未改）</summary><div class="text dim">![image](./images/illustrations/reclining-buddha-trade.jpg)
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 9–10 行（未改）</summary><div class="text dim">姓名：Yongyut Thanapura
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 11–12 行（未改）</summary><div class="text dim">出生：1951 年 3 月 10 日，于乌隆他尼府乌隆他尼市，父亲是 Ruengrung 先生，母亲是 Kurab 夫人。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 13–14 行（未改）</summary><div class="text dim">### 教育经历
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 15–16 行（未改）</summary><div class="text dim">1968 年：曼谷 Amnuay Silpa 学校高中毕业。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 17–18 行（未改）</summary><div class="text dim">1975 年：曼谷朱拉隆功大学建筑学院学士学位。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 19–20 行（未改）</summary><div class="text dim">#### 大学期间活动
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 21–22 行（未改）</summary><div class="text dim">1970 年：进入朱拉隆功大学建筑学院学习。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 23–24 行（未改）</summary><div class="text dim">1971 年：成为学生乡村发展志愿者俱乐部成员；沙拉武里府（Saraburi Province）沙奥海（Sao Hai）区学生乡村发展志愿者营副主席。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 25–26 行（未改）</summary><div class="text dim">1972 年：成为学生乡村发展志愿者俱乐部委员会成员；沙拉武里府沙奥海区青年就业促进会副主席。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 27–28 行（未改）</summary><div class="text dim">1973 年：参加学生运动，反对军事独裁政府。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 29–30 行（未改）</summary><div class="text dim">1975 年：毕业于朱拉隆功大学。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 31–32 行（未改）</summary><div class="text dim">### 生活与工作
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 33–34 行（未改）</summary><div class="text dim">1977 年：创立建筑公司 Tap Kwan 有限公司，任业主兼董事总经理。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 35–36 行（未改）</summary><div class="text dim">1979 年：与 Pravej Vasri 教授博士共同创办并主持《Moh-Chao-Ban》，一本旨在推广自我疗愈和家庭疗法的泰国健康杂志。（1981 年，《Moh-Chao-Ban》杂志发展成为 Moh-Chao-Ban 基金会。）
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 37–38 行（未改）</summary><div class="text dim">1986 年：创立房地产公司 Synchai Development 有限公司，任合伙人兼执行委员会成员。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 39–40 行（未改）</summary><div class="text dim">1987 年：创立佛法基金会并任主席，出版、流通法宝书籍，尤其是尊者巴育陀（P. A. Payutto）的著作。
+</div></details>
+<article class="chg"><h3>president-of-the-buddhadhamma-foundation.md 第 41–42 行</h3><p class="meta">应用遍：不顺（C04A-046）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">捐赠 11 莱土地（4.35 英亩）用于在佛统府（Nakhon Pathom Province）建造念慧寺（Wat Nyanavesakavan），由尊者帕·贴威提（Phra Debvedi，<span class="diff-del">即</span> P. A. Payutto）担任住持。在早期开发阶段，协助设计和规划寺院，填土平整场地，并监督各项工程，包括打桩，以及停车场、僧寮和水塔的建造。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">捐赠 11 莱土地（4.35 英亩）用于在佛统府（Nakhon Pathom Province）建造念慧寺（Wat Nyanavesakavan），由尊者帕·贴威提（Phra Debvedi，<span class="diff-ins">也就是</span> P. A. Payutto）担任住持。在早期开发阶段，协助设计和规划寺院，填土平整场地，并监督各项工程，包括打桩，以及停车场、僧寮和水塔的建造。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-046</code>　不顺：「帕·贴威提（Phra Debvedi，即 P. A. Payutto）」。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：with Venerable Phra Debvedi (that is, P. A. Payutto) as abbot</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是 P. A. Payutto」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 43–44 行（未改）</summary><div class="text dim">1988 年：向宗教事务部提交申请，申请批准念慧寺成为正式寺院，并于 1989 年 1 月 11 日获得正式授权。
+</div></details>
+<article class="chg"><h3>president-of-the-buddhadhamma-foundation.md 第 45–46 行</h3><p class="meta">应用遍：不顺（C04A-047）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">1993 年：与农业大学（Kasetsart University）教育学院副院长 Apa Suvarna-apa 博士和 Bruce Evans 先生合作，整理帕·达摩毗达迦尊者（Phra Dhammapitaka，<span class="diff-del">即</span> P. A. Payutto）的生平资料和成就清单，并<span class="diff-del">将其</span>提交给教育部教师培训委员会（现称为 Rajabhat 研究所），以呈报给联合国教科文组织。最终，帕·达摩毗达迦尊者在巴黎荣获联合国教科文组织和平教育奖。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">1993 年：与农业大学（Kasetsart University）教育学院副院长 Apa Suvarna-apa 博士和 Bruce Evans 先生合作，整理帕·达摩毗达迦尊者（Phra Dhammapitaka，<span class="diff-ins">也就是</span> P. A. Payutto）的生平资料和成就清单，并<span class="diff-ins">把它</span>提交给教育部教师培训委员会（现称为 Rajabhat 研究所），以呈报给联合国教科文组织。最终，帕·达摩毗达迦尊者在巴黎荣获联合国教科文组织和平教育奖。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-047</code>　不顺：「即 P. A. Payutto」「并将其提交给……（现称为 Rajabhat 研究所）」。机构拉丁名不改。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：compiled biographical materials and a list of accomplishments of Venerable Phra Dhammapitaka (that is, P. A. Payutto) and submitted them to the Teacher Training Committee of the Ministry of Education (now called the Rajabhat Institute) for presentation to UNESCO</li><li><b>规范</b>：不顺。</li><li><b>CN 读者</b>：「也就是 P. A. Payutto」「并把它提交给」「现称为」保留，因是机构沿革称谓。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 47–48 行（未改）</summary><div class="text dim">1998 年：成为世界佛教徒联谊会成员。（总部设在泰国曼谷空堤区〔Klong Toey〕素坤逸路〔Sukhumvit Road〕Soi Medhinivet 旁的素坤逸 24 号 Benjasiri 公园 616 号，邮编 10110。）
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 49–50 行（未改）</summary><div class="text dim">2002 年：与中校 Sompone Punyagupta 博士（Vichaiyuth 医院所有者）合作，成立泰国佛教组织大会。担任秘书长，于 2002 年至 2009 年在皇家田（Sanam Luang）组织万佛节庆典，共八年。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 51–52 行（未改）</summary><div class="text dim">2004 年：与曼谷府僧长、摩诃寺（Wat Mahathat）住持尊者帕·贴梅提（Phra Depmedhi，Peesucharto）合作，在皇家田组织阿萨哈普迦（Asalha Puja）仪式。此项工作协助了三年。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 53–54 行（未改）</summary><div class="text dim">成为国家佛教局印刷厂的委员会成员。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 55–56 行（未改）</summary><div class="text dim">2005 年：成为皇家田卫塞节（Visakha Puja）复兴和发展执行组织委员会成员，在僧王寺（Wat Bowonniwet Vihara）下属的泰国佛教促进中心赞助下，由尊者帕·贴迪洛（Phra Depdilok，Rabaep）担任秘书长。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 57–58 行（未改）</summary><div class="text dim">成为国会众议院宗教事务、艺术和文化委员会的顾问，由 Kudeb Saikrachang 中尉博士担任主席。任期两年（2005-2006 年）。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 59–60 行（未改）</summary><div class="text dim">2006 年：成为泰国佛法协会（在 Srinagarindra Boromarajajonani 殿下皇家赞助下）的委员会成员；任期四年（2006-2009 年）。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 61–62 行（未改）</summary><div class="text dim">2012 年：第二次发起将《佛法》从泰语翻译成英语的工作，聘请美籍的 Robin Philip Moore 先生担任译者，历时五年（2012-2016 年）。
+</div></details>
+<details class="same"><summary>president-of-the-buddhadhamma-foundation.md 第 63 行（未改）</summary><div class="text dim">2017 年：首次印行《佛法》英文版 5,000 册，作为法布施在全球流通。</div></details>
+<h2 id="copyright.md">copyright.md</h2><details class="same"><summary>copyright.md 第 1–4 行（未改）</summary><div class="text dim">---
+title: 版权 | 佛法 | Buddhadhamma
+---
+</div></details>
+<details class="same"><summary>copyright.md 第 5–6 行（未改）</summary><div class="text dim"># 版权
+</div></details>
+<details class="same"><summary>copyright.md 第 7–8 行（未改）</summary><div class="text dim">佛法
+</div></details>
+<article class="chg"><h3>copyright.md 第 9–10 行</h3><p class="meta">应用遍：用词（C04A-049）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">自然法则及其对生命的益<span class="diff-del">处</span>
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">自然法则及其对生命的<span class="diff-ins">利</span>益
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-049</code>　用词：版权页正文副题作「益处」，与书名及扉页、index 已冻结或已用之「利益」不一致。只改这一字，不改权利、出版者、年份等实质内容。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：The Laws of Nature and Their Benefits to Life</li><li><b>规范</b>：用词。书名统一为「利益」。</li><li><b>CN 读者</b>：「自然法则及其对生命的利益」。非改版权实质。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>copyright.md 第 11–12 行（未改）</summary><div class="text dim">作者：巴育陀比丘（P. A. Payutto）（颂德·帕·菩陀构萨迦利雅，Somdet Phra Buddhaghosacariya）
+</div></details>
+<details class="same"><summary>copyright.md 第 13–14 行（未改）</summary><div class="text dim">佛法基金会出版
+</div></details>
+<details class="same"><summary>copyright.md 第 15–16 行（未改）</summary><div class="text dim">版权所有 © 佛法基金会 2021
+</div></details>
+<details class="same"><summary>copyright.md 第 17–18 行（未改）</summary><div class="text dim">第四版
+</div></details>
+<details class="same"><summary>copyright.md 第 19–20 行（未改）</summary><div class="text dim">英文译者：罗宾·菲利普·摩尔（Robin Philip Moore）
+</div></details>
+<details class="same"><summary>copyright.md 第 21–22 行（未改）</summary><div class="text dim">中文译者：智宁居士
+</div></details>
+<details class="same"><summary>copyright.md 第 23–24 行（未改）</summary><div class="text dim">编辑：科维洛比丘（Bhikkhu Kovilo），排版：甘比罗比丘（Bhikkhu Gambhīro）
+</div></details>
+<details class="same"><summary>copyright.md 第 25–26 行（未改）</summary><div class="text dim">本书的 PDF、EPUB 和 MOBI 格式可在以下网址下载：
+</div></details>
+<details class="same"><summary>copyright.md 第 27–28 行（未改）</summary><div class="text dim">英文版：buddhadhamma.github.io
+</div></details>
+<details class="same"><summary>copyright.md 第 29–30 行（未改）</summary><div class="text dim">中文版：true-dhamma.com
+</div></details>
+<details class="same"><summary>copyright.md 第 31–32 行（未改）</summary><div class="text dim">流通权及商业权利归佛法基金会所有。如欲在您的网站上流通本书，请向佛法基金会提出申请。
+</div></details>
+<details class="same"><summary>copyright.md 第 33–35 行（未改）</summary><div class="text dim">电子邮件：buddhadhammafoundationthai1987@gmail.com  
+电子邮件：yongyutthanapura@gmail.com
+</div></details>
+<details class="same"><summary>copyright.md 第 36 行（未改）</summary><div class="text dim">![Buddhadhamma (back cover)](./images/cover/buddhadhamma-cover-back.jpg)</div></details>
+<h2 id="index.md">index.md</h2><details class="same"><summary>index.md 第 1–10 行（未改）</summary><div class="text dim">---
+title: 佛法：自然法则及其对生命的利益
+permalink: &quot;/buddhadhamma/&quot;
+layout: doc
+feature_text: 
+feature_image: &quot;/uploads/top_banner_p.a.payutto.jpg&quot;
+excerpt: 
+collection: buddhadhamma
+---
+</div></details>
+<details class="same"><summary>index.md 第 11 行（未改）</summary><div class="text dim">![“佛法：自然法则及其对生命的利益 \| Buddhadhamma The Laws of Nature and Their Benefits to Life 中文版 \| 巴育陀尊者 \| P. A. Payutto”](./images/cover/buddhadhamma-cover-front.jpg)</div></details>
+<h2 id="nav.md">nav.md</h2><details class="same"><summary>nav.md 第 1–4 行（未改）</summary><div class="text dim">---
+title: 目录
+---
+</div></details>
+<details class="same"><summary>nav.md 第 5–6 行（未改）</summary><div class="text dim"># 目录
+</div></details>
+<details class="same"><summary>nav.md 第 7–47 行（未改）</summary><div class="text dim">1.  [佛法](titlepage.md)
+2.  [随喜](anumodana.md)
+3.  [缩写](abbreviations.md)
+4.  [尊者阿姜查雅萨罗前言](foreword-by-ajahn-jayasaro.md)
+5.  [佛法基金会主席前言](foreword-by-khun-yongyuth.md)
+6.  [译者前言](foreword-by-translator.md)
+7.  [导论](introduction.md)
+8.  [第一部：中道法义](middle-teaching.md)
+9.  [第一篇：生命是什么？](nature-of-human-life.md)
+    1.  [第一章：五蕴](five-aggregates.md)
+    2.  [第二章：六处](six-sense-spheres.md)
+10.  [第二篇：生命是怎样的？](attributes-of-life.md)
+    1.  [第三章：三法印](three-characteristics.md)
+11.  [第三篇：生命如何运作？](process-of-life.md)
+    1.  [第四章：缘起](dependent-origination.md)
+    2.  [第五章：业的法则](law-of-kamma.md)
+12.  [第四篇：生命应成为什么？](goal-of-life.md)
+    1.  [第六章：涅槃](nibbana-supreme-peace.md)
+    2.  [第七章：觉悟者](awakened-beings.md)
+    3.  [第八章：止与观](calm-and-insight.md)
+13.  [第五篇：生命应如何度过？](a-noble-life.md)
+    1.  [第九章：神通与天人](the-supernatural-and-the-divine.md)
+    2.  [第十章：佛陀关于欲望的教导](the-buddhist-teachings-on-desire.md)
+    3.  [第十一章：乐](happiness.md)
+14.  [第二部：中道](middle-way.md)
+15.  [第六篇：美好的生命是怎样的？](a-worthy-life.md)
+    1.  [第十二章：中道导论](introduction-to-the-middle-way.md)
+    2.  [第十三章：善友](virtuous-friendship.md)
+    3.  [第十四章：信心](faith-and-confidence.md)
+    4.  [第十五章：如理作意](wise-reflection.md)
+16.  [第七篇：道支](path-factors.md)
+    1.  [第十六章：智慧道支](path-factors-of-wisdom.md)
+    2.  [第十七章：戒行道支](path-factors-of-virtuous-conduct.md)
+    3.  [第十八章：禅定道支](path-factors-of-concentration.md)
+    4.  [第十九章：四圣谛](four-noble-truths.md)
+17.  [附录：心（Citta）、识（Viññāṇa）、意（Mano）](appendix-citta-vinnana-mano.md)
+18.  [作者后记](authors-postscript.md)
+19.  [参考书目](bibliography.md)
+20.  [巴育陀](p-a-payutto.md)
+21.  [佛法基金会主席](president-of-the-buddhadhamma-foundation.md)
+22.  [版权](copyright.md)</div></details>
+<h2 id="titlepage.md">titlepage.md</h2><details class="same"><summary>titlepage.md 第 1–4 行（未改）</summary><div class="text dim">---
+title: 佛法：自然法则及其对生命的利益 | 佛法 | Buddhadhamma
+---
+</div></details>
+<details class="same"><summary>titlepage.md 第 5–6 行（未改）</summary><div class="text dim">佛法中文版
+</div></details>
+<details class="same"><summary>titlepage.md 第 7–8 行（未改）</summary><div class="text dim">Buddhadhamma
+</div></details>
+<details class="same"><summary>titlepage.md 第 9–10 行（未改）</summary><div class="text dim"># 佛法：自然法则及其对生命的利益
+</div></details>
+<details class="same"><summary>titlepage.md 第 11–12 行（未改）</summary><div class="text dim">巴育陀比丘（P. A. Payutto）著
+</div></details>
+<details class="same"><summary>titlepage.md 第 13–14 行（未改）</summary><div class="text dim">![Buddhadhamma](./images/cover/buddhadhamma-cover-front.jpg)
+</div></details>
+<details class="same"><summary>titlepage.md 第 15–17 行（未改）</summary><div class="text dim">英文翻译：[https://buddhadhamma.github.io](https://buddhadhamma.github.io)  
+中文翻译：[https://true-dhamma.com](https://true-dhamma.com)
+</div></details>
+<details class="same"><summary>titlepage.md 第 18–19 行（未改）</summary><div class="text dim">最后更新：2025-08-26
+</div></details>
+<details class="same"><summary>titlepage.md 第 20–21 行（未改）</summary><div class="text dim">版权所有 © 佛法基金会 2021
+</div></details>
+<article class="chg"><h3>titlepage.md 第 22–23 行</h3><p class="meta">应用遍：不顺（C04A-048）</p><div class="pair"><div><div class="lab">改前（起点 edf7b75）</div><div class="text">本电子书可从 buddhadhamma.github.io 免费下载。<span class="diff-del">分发和</span>商业权利<span class="diff-del">由</span>佛法基金会<span class="diff-del">保留</span>。如<span class="diff-del">果您希望</span>在您的网站上<span class="diff-del">分发此</span>书，请向佛法基金会<span class="diff-del">发送您的</span>请<span class="diff-del">求</span>。
+</div></div><div><div class="lab">改后（应用遍 b705f2d）</div><div class="text">本电子书可从 buddhadhamma.github.io 免费下载。<span class="diff-ins">流通权及</span>商业权利<span class="diff-ins">归</span>佛法基金会<span class="diff-ins">所有</span>。如<span class="diff-ins">欲</span>在您的网站上<span class="diff-ins">流通本</span>书，请向佛法基金会<span class="diff-ins">提出申</span>请。
+</div></div></div><div class="fv"><div class="lab">四视角</div><p class="fv-id"><code>C04A-048</code>　不顺：扉页权利说明译腔明显，与版权页已有表述同义，仅顺中文，不改权利归属与申请途径。版权页本文另核。</p><ul class="fv-list"><li><b>TH／Pali</b>：无需对照</li><li><b>EN</b>：This ebook may be downloaded free of charge from buddhadhamma.github.io. Distribution and commercial rights are reserved by the Buddhadhamma Foundation. If you wish to distribute this book on your website, please send your request to the Buddhadhamma Foundation</li><li><b>规范</b>：不顺。不改实质权利。</li><li><b>CN 读者</b>：与版权页一致：「流通权及商业权利归佛法基金会所有。如欲在您的网站上流通本书，请向佛法基金会提出申请」。</li></ul></div><p class="nx dim">N1 校未改</p><p class="nx dim">N2 校未改</p><p class="nx dim">N3 校未改（0 处，N 校结束）</p></article>
+<details class="same"><summary>titlepage.md 第 24–25 行（未改）</summary><div class="text dim">电子邮件：buddhadhammafoundationthai1987@gmail.com  
+电子邮件：yongyutthanapura@gmail.com</div></details>
+</body></html>

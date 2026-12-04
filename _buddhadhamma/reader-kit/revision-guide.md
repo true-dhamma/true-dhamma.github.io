@@ -15,12 +15,12 @@
 
 ### 1.1 标题格式
 - 部/篇/章一律写成：`第一部：xxx`、`第二篇：xxx`、`第三章：xxx`（用中文数字，接全角冒号“：”，不留空格）。
-- 附录写成 `附录一：xxx`、`附录二：xxx`；书末附录写成 `附录：心（Citta）、识（Viññāṇa）、意（Mano）`（G4 例外，见下条）。
+- 附录写成 `附录一：xxx`、`附录二：xxx`；书末附录的**页内**主标题与 front matter `title:` 写成 `附录：心（Citta）、识（Viññāṇa）、意（Mano）`（G4 例外）；**目录**（`nav.md`、`_data/docs/buddhadhamma.yml` 及其他目录源）写成纯中文 `附录：心、识、意`（t135u 方案 C）。
 - 非源标的编辑式 `#n` 须按语境重译：小节可用“一、二、”，既定题名如“二元论之一”可保留；修习/道的分阶段须说明其实际所指，不机械改“道之一”。原典卷章标识（如 Pariccheda #28）仍按冻结源标保留。详见 m-review-numbering-01。
 - **目录和所有标题里都不放巴利文、英文**，只放准确的中文（正文首次出现时可以括注巴利文）。
-  - **例外（G4）**：书末附录“心（Citta）、识（Viññāṇa）、意（Mano）”整篇都在解释这些巴利词，所以它的标题（h1、导航 yml、nav.md、页面 title）和小标题保留巴利括注，例如“识界（Viññāṇa-dhātu）与涅槃界（Nibbāna-dhātu）”“关于“知者”（Phoo Roo）的讨论”；正文中说明所讨论词语的巴利括注也保留。只适用于这一篇。
+  - **例外（G4，t135u 方案 C 修订）**：书末附录整篇都在解释这些巴利词，故**页内**主标题（h1）、页面 `title:` 以及文内小标题仍保留巴利括注，例如“识界（Viññāṇa-dhātu）与涅槃界（Nibbāna-dhātu）”“关于“知者”（Phoo Roo）的讨论”；正文中说明所讨论词语的巴利括注也保留。只适用于这一篇。**目录**（`nav.md`、导航 yml 及其他目录源）改用纯中文「附录：心、识、意」，不再随页内标题保留巴利（t135u）。
 - 篇名保留问句风格（跟泰文原版一致），如 `第二篇：生命是怎样的？`。
-- `nav.md` 的标题必须和各页 h1 逐字相同。
+- `nav.md` 的标题必须和各页 h1 逐字相同。**例外（t135u 方案 C）**：书末附录目录作「附录：心、识、意」，与页内 h1「附录：心（Citta）、识（Viññāṇa）、意（Mano）」不同，属已授权例外。
 - **目录定稿不得改动（B8-r2，用户决定）**：第二节“定稿目录对照表”的“定稿”列（含所有“保留”项）是用户确认的最终标题；批次校对中一律不得改动这些标题（h1–h4、nav、yml），即使觉得译文可改，也只能列为“待定”请用户决定。每批交付前用 `b9/toccheck.py` 核对标题与定稿列一致。
 
 ### 1.2 巴利文括注
@@ -63,6 +63,7 @@
 - 避免带一神教色彩的词：恶（不用“罪”），信心（不用“信仰”，指其他宗教时除外）；God 译作“上帝”，deva 译作“天人”。
 - “Dhamma”**从不**译作“达摩”。经核查，目前的“达摩”只出现在“阿毗达摩”“乔达摩”“苏达摩”中，属于正确用法；修订时要防止新出错。
 - practical application 按所指用“实际运用”“落实于修行／实践”等；不硬译成“修行福祉方面的实践应用”，也不一律缩成“实修”。本批只落实已审语境，不扩展为全文替换。
+- **t130u（Reader-Cxx）**：「即」与「之」都不算文言（style-guide RC-2、RT34-1），不为避开它们改写。
 
 
 ### 1.7 全书标点、句式、出处与注释体例（t40u S1 整合；t42u 增补 T40-14；t48u 澄清 T40-6；现行）
@@ -584,7 +585,7 @@
 | h2 | Appendix 1: Jhāna | 附录一：禅那 | 附录一：禅那 | 保留 |
 | h2 | Appendix 2: Is It Possible To Develop Insight or to Become Enlightened in Jhāna? | 附录二：能否在禅那中修观或证悟？ | 附录二：能否在禅那中修观或证悟？ | 保留 |
 | h2 | Appendix 3: Is It Possible To Develop Insight While Dwelling In the Realm of Neither-Perception-Nor-Non-Perception? | 附录三：能否在非想非非想处定中修观？ | 附录三：能否在非想非非想处定中修观？ | 保留 |
-| h2 | Appendix 4: The Mind-Moment at Realization of Path and Fruit | 附录四：证得道果时的心识刹那 | 附录四：证得道果时的心刹那 | **修改** |
+| h2 | Appendix 4: The Mind-Moment at Realization of Path and Fruit | 附录四：证得道果时的心识刹那 | 附录四：证得道果时的心识刹那 | **t135u 解锁**：与正文术语统一为心识刹那 |
 | h2 | Appendix 5: Non-returners After Death | 附录五：不还者死后 | 附录五：阿那含死后 | **修改** |
 | h2 | Appendix 6: Attainment of Cessation (nirodha-samāpatti) | 附录六：想受灭尽定 | 附录六：想受灭尽定 | 保留 |
 
@@ -975,7 +976,7 @@
 | h3 | Magga: the Path Leading to the Cessation of Suffering | 道：导向苦灭之道 | 道：导向苦灭之道 | 保留 |
 | h3 | Path of the Noble Ones: Self-Mastery and Mutual Assistance | 圣者之道：自律与互助 | 圣者之道：自律与互助 | 保留 |
 | h3 | Confidence in the Triple Gem Leads to the Threefold Training | 对三宝的信心导向三学 | 对三宝的信心导向三学 | 保留 |
-| h2 | Buddhist Way of Solving Problems | 佛教解决问题的方式 | 佛教解决问题的方式 | 保留 |
+| h2 | Buddhist Way of Solving Problems | 佛教解决问题的方式 | 佛法解决问题的方式 | **t135u 解锁**：与本章正文已有表述统一 |
 | h3 | The constancy of human nature | 人性的恒常不变 | 人性的恒常不变 | 保留 |
 | h3 | Prioritization and unique understanding | 优先次序和独特理解 | 优先次序和独特理解 | 保留 |
 | h3 | Profundity, complexity, and true importance | 深奥性、复杂性和重要性 | 深奥性、复杂性和重要性 | 保留 |
@@ -1306,7 +1307,7 @@
 
 1. **尊者名字**：见 1.3 新增两条。巴利三藏人名一律译出；后期论师与现代僧人在每个章节文件第一次出现时写成“中文（原名）”，敬称在前（`尊者那拉达（U Narada）`）。“只有阿姜不加间隔号”的规则不变。G4 全书已执行（正文、脚注、书目、前后附文）。目录和导航中没有未译的人名。
 2. **标准偈（取代 G3-2）**：vayadhammā saṅkhārā, appamādena sampādetha 统一作“**一切有为法皆是坏灭法，当不放逸以成道业**”（中间是全角逗号，不是分号）；经文中的呼格（诸比丘/比丘们）和分行偈的分行保留。aniccā vata saṅkhārā 偈不含这句，维持 G3 的写法。
-3. **“心、识、意”附录**：标题恢复原形“附录：心（Citta）、识（Viññāṇa）、意（Mano）”（h1、页面 title、nav.md、导航 yml 一致）；小标题对照英文恢复或补上巴利括注；属于“标题不放巴利文”规则的例外（见 1.1）。正文核对后，没有发现前几轮删去的巴利括注；也没有漏译（中英比例低，是因为英文把引文拆成 20 多个单独段落，并有巴利原文行）。
+3. **“心、识、意”附录**：标题恢复原形“附录：心（Citta）、识（Viññāṇa）、意（Mano）”（h1、页面 title、nav.md、导航 yml 一致）；小标题对照英文恢复或补上巴利括注；属于“标题不放巴利文”规则的例外（见 1.1）。正文核对后，没有发现前几轮删去的巴利括注；也没有漏译（中英比例低，是因为英文把引文拆成 20 多个单独段落，并有巴利原文行）。**〔t135u 方案 C〕**此后目录（nav.md、yml）改为纯中文「附录：心、识、意」；页内 h1 与 `title:` 仍保留巴利。现行规则以 1.1 为准。
 4. **词表**：glossary-final.csv 与指南全部决定同步（见 G4 审阅表“词表变更”一节）。
 5. **书目**：《附件》（Parivāra）→《附随》。
 
@@ -2218,3 +2219,15 @@ concepts05 的措辞反馈，独立于引用专项
 ## t40u S1 规范整合（指针）
 
 本轮（`m-review-reader-S1-t40u`，基线 c59d219）只改 reader-kit，不改书稿。用户 t40u 任务 1、3、4、5、6 与同轮决定写入本文件 1.7（T40-1～T40-13），style-guide 只留指针；上网例外写入 `reader-workflow.md` 第一节；十六观智列表的结构解冻（t40u／t41u）与子批次 S1–S6 写入 `PROJECT-PLAN.md`。被修订或废止的旧条已在原处标注。规范对照见 `rounds/m-review-reader-S1-t40u/spec-diff.md`。
+
+## t135u 已决并写入（解锁改标题／目录、术语统一；分支 `m-review-outstanding-unlock`）
+
+用户 t135u：『全部按推荐，可以解锁修改。改过后如果需要修改 guide gloss 等也一并修改。』已授权暂时解开本批确需改动的标题／目录锁定；改完后更新冻结基线并重新锁上。下列已写入书稿与词表／指南。未改配图、未改 URL／ID／脚注数量／经号／AIPali（目录或回指文本须跟新标题走者除外）。
+
+1. **附录四标题与术语**：`calm-and-insight.md` 标题改为「附录四：证得道果时的心识刹那」；同章正文残留「心刹那」改为「心识刹那」（不误伤已是「心识刹那」的写法）。本节目录定稿列已与现状一致。
+2. **「佛法解决问题的方式」**：`four-noble-truths.md` 标题由「佛教解决问题的方式」改为此，与本章正文已有表述一致。
+3. **sappurisa = 善士**：全书术语统一为「善士／非善士／善士之法」。仅在确认对应 Pali（sappurisa / asappurisa / sappurisa-dhamma / sappurisa-saṁseva / sappurisa-dāna 等）时改。「善人」「贤人」「正人」「正直的人」若译的是别的词（普通好人、paṇḍita、sataṃ、santo、kalyāṇamitta 等）一律不改。词表取消「正人（善士亦可，依所在章节）」一类分章灵活说明。
+4. **Dhamma / dhamma 等头字母（原则 B）**：普通术语、中文括注和词头用小写；书名、仪式名、专名和完整巴利引句保留出处大写；不模仿英文句首大写；不把 Dhamma/dhamma 与「佛法／真理」一一对应。只落实有把握处；两可不强改。拉丁形式改动已登记 `tools/latin-allow.json`。不借机改译义。十一组称谓逐类判断，不一刀切改小写。
+5. **目录附录（方案 C）**：仅 `nav.md` 与 `_data/docs/buddhadhamma.yml`（及其他目录源，若有）作「附录：心、识、意」。附录页内主标题与 front matter `title:` 仍保留「附录：心（Citta）、识（Viññāṇa）、意（Mano）」。
+6. **已决结案、不改书稿或已是现状**：标题「培养对真相的热爱」「人类活动的机制」「人类的活动与成就」「解脱地受用欲乐」「附录五：无取般涅槃」保留。第十一章已是「乐」，yml/nav 已同步。nibbuta：正文已是「寂灭（nibbuta）」，结案；不动经名 URL（nibbutasutta）。P432：结案不改书（无法与原 PDF 唯一对齐，非正文错误）。
+7. **仍开放、待后续短核（本批不做）**：说话人标记、图与文不匹配、括注体例调研。不冒充结案。

@@ -1,0 +1,5 @@
+C09 已交付且无开放待决，按 t130u 约定自动续做 C10。不要重做 C00–C09。只本地提交（git -c user.name=bd -c user.email=bd@local），绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip（工作区可能有既有 pyc 脏文件，不要暂存或提交）。
+
+从 C09 交付最终提交（应为 `a934c77`，以实际 HEAD 为准）拉出新分支 `m-review-reader-C10`。
+
+范围（同 PROJECT-PLAN B00 / PROJECT-PLAN-C.md）：`three-characteristics.md` 全篇。标题冻结。不要自己开 C11。

@@ -1,0 +1,850 @@
+[
+ {
+  "id": "C21-001",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   19
+  ],
+  "line": 19,
+  "old": "涉及",
+  "new": "关乎",
+  "cat": "翻译腔",
+  "reason": "「涉及」按语境改为「关乎／包含／有／关于」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-002",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   25
+  ],
+  "line": 25,
+  "old": "至关",
+  "new": "极为",
+  "cat": "翻译腔",
+  "reason": "「至关重要」改为「极为重要」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-003",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   27
+  ],
+  "line": 27,
+  "old": "类",
+  "new": "的",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-004",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   43
+  ],
+  "line": 43,
+  "old": "涉及",
+  "new": "关乎",
+  "cat": "翻译腔",
+  "reason": "「涉及」按语境改为「关乎／包含／有／关于」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-005",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   71
+  ],
+  "line": 71,
+  "old": "对于",
+  "new": "对",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-006",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   179
+  ],
+  "line": 179,
+  "old": "通过舍弃欲（chanda）、贪（rāga）、喜（nandi）、渴爱（taṇhā）和取（upādāna）……关于眼、色、眼识，以及通过",
+  "new": "以舍弃欲（chanda）、贪（rāga）、喜（nandi）、渴爱（taṇhā）和取（upādāna）……关于眼、色、眼识，以及由",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-007",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   202
+  ],
+  "line": 202,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-008",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   217
+  ],
+  "line": 217,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-009",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   225
+  ],
+  "line": 225,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-010",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   229
+  ],
+  "line": 229,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-011",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   255
+  ],
+  "line": 255,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-012",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   261
+  ],
+  "line": 261,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-013",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   280
+  ],
+  "line": 280,
+  "old": "至关",
+  "new": "极为",
+  "cat": "翻译腔",
+  "reason": "「至关重要」改为「极为重要」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-014",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   294
+  ],
+  "line": 294,
+  "old": "类",
+  "new": "的",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-015",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   302
+  ],
+  "line": 302,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-016",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   328
+  ],
+  "line": 328,
+  "old": "于仍有欲望的人，对于",
+  "new": "仍有欲望的人，对",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-017",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   338
+  ],
+  "line": 338,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-018",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   388
+  ],
+  "line": 388,
+  "old": "涉及",
+  "new": "包含",
+  "cat": "翻译腔",
+  "reason": "「涉及」按语境改为「关乎／包含／有／关于」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-019",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   575
+  ],
+  "line": 575,
+  "old": "于",
+  "new": "",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-020",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   586
+  ],
+  "line": 586,
+  "old": "发挥",
+  "new": "起",
+  "cat": "翻译腔",
+  "reason": "「发挥作用」改为「起作用」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-021",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   611
+  ],
+  "line": 611,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-022",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   637
+  ],
+  "line": 637,
+  "old": "意味着物种的延续；对人来说，它意味着",
+  "new": "是指物种的延续；对人来说，它是指",
+  "cat": "翻译腔",
+  "reason": "「意味着」改为「是指」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-023",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   736
+  ],
+  "line": 736,
+  "old": "被称为 sineha，意思是针对特定个体",
+  "new": "称为 sineha，意思是针对特定个人",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」；「个体」改为「个人」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5；「个体」改「个人」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-024",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   738
+  ],
+  "line": 738,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-025",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   756
+  ],
+  "line": 756,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-026",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   762
+  ],
+  "line": 762,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-027",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   786
+  ],
+  "line": 786,
+  "old": "涉及",
+  "new": "包含",
+  "cat": "翻译腔",
+  "reason": "「涉及」按语境改为「关乎／包含／有／关于」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-028",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   788
+  ],
+  "line": 788,
+  "old": "赖于",
+  "new": "赖",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-029",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   790
+  ],
+  "line": 790,
+  "old": "涉及",
+  "new": "包含",
+  "cat": "翻译腔",
+  "reason": "「涉及」按语境改为「关乎／包含／有／关于」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-030",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   870
+  ],
+  "line": 870,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-031",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   873
+  ],
+  "line": 873,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-032",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   902
+  ],
+  "line": 902,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-033",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   906
+  ],
+  "line": 906,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-034",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   938
+  ],
+  "line": 938,
+  "old": "意味着人过梵行是为了舍离渴爱；而他随后解释人以“欲”舍“欲”，就必然意味着",
+  "new": "是指人过梵行是为了舍离渴爱；而他随后解释人以“欲”舍“欲”，就必然是指",
+  "cat": "翻译腔",
+  "reason": "「意味着」改为「是指」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-035",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   942
+  ],
+  "line": 942,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-036",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   944
+  ],
+  "line": 944,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-037",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   952
+  ],
+  "line": 952,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-038",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   955
+  ],
+  "line": 955,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-039",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   965
+  ],
+  "line": 965,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-040",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   979
+  ],
+  "line": 979,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-041",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   991
+  ],
+  "line": 991,
+  "old": "发挥",
+  "new": "起",
+  "cat": "翻译腔",
+  "reason": "「发挥作用」改为「起作用」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-042",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   995
+  ],
+  "line": 995,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-043",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1025
+  ],
+  "line": 1025,
+  "old": "至关",
+  "new": "极为",
+  "cat": "翻译腔",
+  "reason": "「至关重要」改为「极为重要」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-044",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1063
+  ],
+  "line": 1063,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／以／由」等。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-045",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1100
+  ],
+  "line": 1100,
+  "old": "涉及",
+  "new": "有",
+  "cat": "翻译腔",
+  "reason": "「涉及」按语境改为「关乎／包含／有／关于」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-046",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1115
+  ],
+  "line": 1115,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-047",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1117
+  ],
+  "line": 1117,
+  "old": "类",
+  "new": "的",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-048",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1245
+  ],
+  "line": 1245,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-049",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1320
+  ],
+  "line": 1320,
+  "old": "涉及",
+  "new": "关于",
+  "cat": "翻译腔",
+  "reason": "「涉及」按语境改为「关乎／包含／有／关于」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-050",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1353
+  ],
+  "line": 1353,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-051",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1377
+  ],
+  "line": 1377,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-052",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1398
+  ],
+  "line": 1398,
+  "old": "涉及",
+  "new": "关乎",
+  "cat": "翻译腔",
+  "reason": "「涉及」按语境改为「关乎／包含／有／关于」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C21-053",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   1416
+  ],
+  "line": 1416,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ }
+]

@@ -39,7 +39,7 @@ title: 目录
     2.  [第十七章：戒行道支](path-factors-of-virtuous-conduct.md)
     3.  [第十八章：禅定道支](path-factors-of-concentration.md)
     4.  [第十九章：四圣谛](four-noble-truths.md)
-17.  [附录：心（Citta）、识（Viññāṇa）、意（Mano）](appendix-citta-vinnana-mano.md)
+17.  [附录：心、识、意](appendix-citta-vinnana-mano.md)
 18.  [作者后记](authors-postscript.md)
 19.  [参考书目](bibliography.md)
 20.  [巴育陀](p-a-payutto.md)

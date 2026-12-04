@@ -1,0 +1,4 @@
+t130u：C20 已交付且无开放待决，按约定自动续做 C21。C21 是 Reader-Cxx（C00–C21）的最后一批，完成后不要开 C22 或任何后续批次，只把本批交付并汇报。
+范围（同 PROJECT-PLAN B11 / PROJECT-PLAN-C.md，约 33.6k 汉字）：the-buddhist-teachings-on-desire.md（第十章）全篇。标题冻结。若出现「培养对真相的热爱」，保持此题，不要改为「培育善法欲」。人名、地名用已统一的传统汉译。B11 是当时发现力较好的批次，本批是二次润，改动可能较少，但须逐句品读，不要只对照规则扫描，也不要为凑数而改两可之句。
+不要重做 C00–C20。只本地提交（git -c user.name=bd -c user.email=bd@local），绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip。
+按 reader 流程：应用遍 → N 校（N<5；即使某遍为 0 处，也要单独提交标明 N 校结束）→ 每遍全套检测。过程放在 rounds/m-review-reader-C21/。不要自己开任何下一批。

@@ -1,0 +1,2418 @@
+[
+ {
+  "id": "C14-001",
+  "file": "law-of-kamma.md",
+  "lines": [
+   30
+  ],
+  "line": 30,
+  "old": "缘起就以被称为“业的法则”",
+  "new": "缘起就以称为“业的法则”",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "Dependent Origination appears in the form called the law of kamma",
+  "norms": "T40-5",
+  "cn_reader": "「称为‘业的法则’」更像中文。"
+ },
+ {
+  "id": "C14-002",
+  "file": "law-of-kamma.md",
+  "lines": [
+   117
+  ],
+  "line": 117,
+  "old": "或被称为“行”（saṅkhāra）",
+  "new": "或称为“行”（saṅkhāra）",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "saṅkhāra",
+  "en": "or is called saṅkhāra",
+  "norms": "T40-5",
+  "cn_reader": "「称为‘行’”」更像中文。"
+ },
+ {
+  "id": "C14-003",
+  "file": "law-of-kamma.md",
+  "lines": [
+   131
+  ],
+  "line": 131,
+  "old": "被称为农夫；他不是婆罗门……凡以各种技艺为生者，被称为匠人……凡以贸易为生者，被称为商人……凡以服务他人为生者，被称为仆人……凡以盗窃为生者，被称为盗贼……凡以弓箭刀剑为生者，被称为士兵……凡以祭司之术为生者，被称为祭司……凡在人中治理城镇和国土者，被称为国王",
+  "new": "称为农夫；他不是婆罗门……凡以各种技艺为生者，称为匠人……凡以贸易为生者，称为商人……凡以服务他人为生者，称为仆人……凡以盗窃为生者，称为盗贼……凡以弓箭刀剑为生者，称为士兵……凡以祭司之术为生者，称为祭司……凡在人中治理城镇和国土者，称为国王",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」（经文连用八处一并改）。",
+  "th_pali": "kamma",
+  "en": "is called a farmer … a craftsman … a merchant …",
+  "norms": "T40-5",
+  "cn_reader": "经文中「称为农夫／匠人／商人」等更像中文。"
+ },
+ {
+  "id": "C14-004",
+  "file": "law-of-kamma.md",
+  "lines": [
+   228
+  ],
+  "line": 228,
+  "old": "画作可以因画得美而被称为“好”，也可以因卖价高而被称为“好”；学校则可能因管理得当、教学有成效、学生表现出色而被称为“好”",
+  "new": "画作可以因画得美而称为“好”，也可以因卖价高而称为“好”；学校则可能因管理得当、教学有成效、学生表现出色而称为“好”",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "a painting may be called “good”",
+  "norms": "T40-5",
+  "cn_reader": "「称为‘好’”」更像中文。"
+ },
+ {
+  "id": "C14-005",
+  "file": "law-of-kamma.md",
+  "lines": [
+   380
+  ],
+  "line": 380,
+  "old": "都被称为“福德”（puñña）。所有不善法都被称为“非福”",
+  "new": "都称为“福德”（puñña）。所有不善法都称为“非福”",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "puñña / apuñña",
+  "en": "is called puñña … is called apuñña",
+  "norms": "T40-5",
+  "cn_reader": "「称为‘福德’／‘非福’”」更像中文。"
+ },
+ {
+  "id": "C14-006",
+  "file": "law-of-kamma.md",
+  "lines": [
+   585
+  ],
+  "line": 585,
+  "old": "这些被称为显露的危险。",
+  "new": "这些称为显露的危险。",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "These are called evident dangers.",
+  "norms": "T40-5",
+  "cn_reader": "「这些称为显露的危险」。"
+ },
+ {
+  "id": "C14-007",
+  "file": "law-of-kamma.md",
+  "lines": [
+   587
+  ],
+  "line": 587,
+  "old": "这些被称为隐蔽的危险。事物因何被称为危险？",
+  "new": "这些称为隐蔽的危险。事物因何称为危险？",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "These are called concealed dangers. Why are things called dangers?",
+  "norms": "T40-5",
+  "cn_reader": "「称为隐蔽的危险／因何称为危险」。"
+ },
+ {
+  "id": "C14-008",
+  "file": "law-of-kamma.md",
+  "lines": [
+   589
+  ],
+  "line": 589,
+  "old": "因何事物被称为因支配性而产生的危险？",
+  "new": "因何事物称为因支配性而产生的危险？",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "Why are things called dangers through domination?",
+  "norms": "T40-5",
+  "cn_reader": "「因何事物称为……危险」。"
+ },
+ {
+  "id": "C14-009",
+  "file": "law-of-kamma.md",
+  "lines": [
+   591
+  ],
+  "line": 591,
+  "old": "因何事物被称为因导致衰退而产生的危险？",
+  "new": "因何事物称为因导致衰退而产生的危险？",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "Why are things called dangers through decline?",
+  "norms": "T40-5",
+  "cn_reader": "「因何事物称为……危险」。"
+ },
+ {
+  "id": "C14-010",
+  "file": "law-of-kamma.md",
+  "lines": [
+   593
+  ],
+  "line": 593,
+  "old": "因何事物被称为因成为住处而产生的危险？",
+  "new": "因何事物称为因成为住处而产生的危险？",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "Why are things called dangers through being a dwelling?",
+  "norms": "T40-5",
+  "cn_reader": "「因何事物称为……危险」。"
+ },
+ {
+  "id": "C14-011",
+  "file": "law-of-kamma.md",
+  "lines": [
+   597
+  ],
+  "line": 597,
+  "old": "因此他被称为“有学生的人”。那些恶不善法刺激他。因此他被称为“有老师的人”。",
+  "new": "因此他称为“有学生的人”。那些恶不善法刺激他。因此他称为“有老师的人”。",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "therefore he is called one who has students … one who has a teacher",
+  "norms": "T40-5",
+  "cn_reader": "「他称为‘有学生的人’／‘有老师的人’」。"
+ },
+ {
+  "id": "C14-012",
+  "file": "law-of-kamma.md",
+  "lines": [
+   2216
+  ],
+  "line": 2216,
+  "old": "得失、毁誉、称讥、苦乐被称为八种",
+  "new": "得失、毁誉、称讥、苦乐称为八种",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "loka-dhamma",
+  "en": "gain and loss, etc., are called the eight worldly conditions",
+  "norms": "T40-5",
+  "cn_reader": "「称为八种世间法」。"
+ },
+ {
+  "id": "C14-013",
+  "file": "law-of-kamma.md",
+  "lines": [
+   2261
+  ],
+  "line": 2261,
+  "old": "这被称为对三宝的坚定信心。",
+  "new": "这称为对三宝的坚定信心。",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "this is called firm confidence in the Triple Gem",
+  "norms": "T40-5",
+  "cn_reader": "「这称为对三宝的坚定信心」。"
+ },
+ {
+  "id": "C14-014",
+  "file": "law-of-kamma.md",
+  "lines": [
+   299
+  ],
+  "line": 299,
+  "old": "那些被定义为善法或不善法的品质",
+  "new": "那些定义为善法或不善法的品质",
+  "cat": "翻译腔",
+  "reason": "「被定义为」改为「定义为」。",
+  "th_pali": "无需对照",
+  "en": "qualities defined as wholesome or unwholesome",
+  "norms": "「被定义为」",
+  "cn_reader": "「定义为善法或不善法」更顺。"
+ },
+ {
+  "id": "C14-015",
+  "file": "law-of-kamma.md",
+  "lines": [
+   150
+  ],
+  "line": 150,
+  "old": "它们被视为等同于山体滑坡或树枝从树上掉落。",
+  "new": "它们被看作等同于山体滑坡或树枝从树上掉落。",
+  "cat": "翻译腔",
+  "reason": "「被视为」改为「被看作」。",
+  "th_pali": "无需对照",
+  "en": "they are regarded as equivalent to a landslide or a branch falling",
+  "norms": "「被视为」",
+  "cn_reader": "「被看作等同于」更像中文。"
+ },
+ {
+  "id": "C14-016",
+  "file": "law-of-kamma.md",
+  "lines": [
+   230
+  ],
+  "line": 230,
+  "old": "换一个社会却可能被视为不好。",
+  "new": "换一个社会却可能被看作不好。",
+  "cat": "翻译腔",
+  "reason": "「被视为」改为「被看作」。",
+  "th_pali": "无需对照",
+  "en": "in another society it may be regarded as not good",
+  "norms": "「被视为」",
+  "cn_reader": "「被看作不好」更像中文。"
+ },
+ {
+  "id": "C14-017",
+  "file": "law-of-kamma.md",
+  "lines": [
+   240
+  ],
+  "line": 240,
+  "old": "善和不善的概念因此被视为自然现象（sabhāva）。",
+  "new": "善和不善的概念因此被看作自然现象（sabhāva）。",
+  "cat": "翻译腔",
+  "reason": "「被视为」改为「被看作」。",
+  "th_pali": "sabhāva",
+  "en": "the concepts of kusala and akusala are thus regarded as natural phenomena",
+  "norms": "「被视为」",
+  "cn_reader": "「被看作自然现象」更像中文。"
+ },
+ {
+  "id": "C14-018",
+  "file": "law-of-kamma.md",
+  "lines": [
+   520
+  ],
+  "line": 520,
+  "old": "他们常常摧毁那些被视为过时和阻碍进步的存在方式。",
+  "new": "他们常常摧毁那些被看作过时和阻碍进步的存在方式。",
+  "cat": "翻译腔",
+  "reason": "「被视为」改为「被看作」。",
+  "th_pali": "无需对照",
+  "en": "they often destroy ways of life regarded as outdated",
+  "norms": "「被视为」",
+  "cn_reader": "「被看作过时」更像中文。"
+ },
+ {
+  "id": "C14-019",
+  "file": "law-of-kamma.md",
+  "lines": [
+   794
+  ],
+  "line": 794,
+  "old": "这些偈颂可被视为对佛教业原则的清晰而简洁的描述。",
+  "new": "这些偈颂可被看作对佛教业原则的清晰而简洁的描述。",
+  "cat": "翻译腔",
+  "reason": "「被视为」改为「被看作」。",
+  "th_pali": "无需对照",
+  "en": "these verses may be regarded as a clear, concise account",
+  "norms": "「被视为」",
+  "cn_reader": "「可被看作」更像中文。"
+ },
+ {
+  "id": "C14-020",
+  "file": "law-of-kamma.md",
+  "lines": [
+   465
+  ],
+  "line": 465,
+  "old": "其成员会被外界视为残忍和不可信。",
+  "new": "其成员会被外界看作残忍和不可信。",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "its members will be seen by outsiders as cruel and untrustworthy",
+  "norms": "「视为」",
+  "cn_reader": "「被外界看作」更像中文。"
+ },
+ {
+  "id": "C14-021",
+  "file": "law-of-kamma.md",
+  "lines": [
+   79
+  ],
+  "line": 79,
+  "old": "互动本身就依赖于业的法则。",
+  "new": "互动本身就依赖业的法则。",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "interaction itself depends on the law of kamma",
+  "norms": "「依赖于」",
+  "cn_reader": "「依赖业的法则」更像中文。"
+ },
+ {
+  "id": "C14-022",
+  "file": "law-of-kamma.md",
+  "lines": [
+   567
+  ],
+  "line": 567,
+  "old": "这些规范依赖于特定社会中智者的审视和审查",
+  "new": "这些规范依赖特定社会中智者的审视和审查",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "these norms depend on scrutiny by the wise",
+  "norms": "「依赖于」",
+  "cn_reader": "「依赖……智者的审视」更像中文。"
+ },
+ {
+  "id": "C14-023",
+  "file": "law-of-kamma.md",
+  "lines": [
+   804
+  ],
+  "line": 804,
+  "old": "被概述为依赖于四对因素",
+  "new": "被概述为依赖四对因素",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "outlined as depending on four pairs of factors",
+  "norms": "「依赖于」",
+  "cn_reader": "「依赖四对因素」更像中文。"
+ },
+ {
+  "id": "C14-024",
+  "file": "law-of-kamma.md",
+  "lines": [
+   1013
+  ],
+  "line": 1013,
+  "old": "应基于对这些结果依赖于此生所建立的心性与行为品质的信心和理解。",
+  "new": "应基于对这些结果依赖此生所建立的心性与行为品质的信心和理解。",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "confidence that those results depend on qualities established in this life",
+  "norms": "「依赖于」",
+  "cn_reader": "「依赖此生所建立的心性」更像中文。"
+ },
+ {
+  "id": "C14-025",
+  "file": "law-of-kamma.md",
+  "lines": [
+   85
+  ],
+  "line": 85,
+  "old": "业因此是佛教中至关重要的教义。",
+  "new": "业因此是佛教中极为重要的教义。",
+  "cat": "翻译腔",
+  "reason": "「至关重要」改为「极为重要」。",
+  "th_pali": "无需对照",
+  "en": "kamma is thus a teaching of crucial importance in Buddhism",
+  "norms": "「至关重要」",
+  "cn_reader": "「极为重要的教义」更像中文。"
+ },
+ {
+  "id": "C14-026",
+  "file": "law-of-kamma.md",
+  "lines": [
+   103
+  ],
+  "line": 103,
+  "old": "因此指出它们的独特属性至关重要。",
+  "new": "因此指出它们的独特属性极为重要。",
+  "cat": "翻译腔",
+  "reason": "「至关重要」改为「极为重要」。",
+  "th_pali": "无需对照",
+  "en": "it is therefore crucial to point out their distinctive features",
+  "norms": "「至关重要」",
+  "cn_reader": "「极为重要」更像中文。"
+ },
+ {
+  "id": "C14-027",
+  "file": "law-of-kamma.md",
+  "lines": [
+   346
+  ],
+  "line": 346,
+  "old": "来理解它们的真实含义也至关重要。",
+  "new": "来理解它们的真实含义也极为重要。",
+  "cat": "翻译腔",
+  "reason": "「至关重要」改为「极为重要」。",
+  "th_pali": "无需对照",
+  "en": "it is also crucial to understand their true meaning from the Dhamma",
+  "norms": "「至关重要」",
+  "cn_reader": "「极为重要」更像中文。"
+ },
+ {
+  "id": "C14-028",
+  "file": "law-of-kamma.md",
+  "lines": [
+   763
+  ],
+  "line": 763,
+  "old": "尽管这些结果至关重要。",
+  "new": "尽管这些结果极为重要。",
+  "cat": "翻译腔",
+  "reason": "「至关重要」改为「极为重要」。",
+  "th_pali": "无需对照",
+  "en": "even though these results are of vital importance",
+  "norms": "「至关重要」",
+  "cn_reader": "「极为重要」更像中文。"
+ },
+ {
+  "id": "C14-029",
+  "file": "law-of-kamma.md",
+  "lines": [
+   117
+  ],
+  "line": 117,
+  "old": "在塑造人们生命的结构和路径中发挥作用。",
+  "new": "在塑造人们生命的结构和路径中起作用。",
+  "cat": "翻译腔",
+  "reason": "「发挥作用」改为「起作用」。",
+  "th_pali": "无需对照",
+  "en": "functions as the leading factor in shaping the structure and path of people’s lives",
+  "norms": "「发挥作用」",
+  "cn_reader": "「起作用」更像中文。"
+ },
+ {
+  "id": "C14-030",
+  "file": "law-of-kamma.md",
+  "lines": [
+   15
+  ],
+  "line": 15,
+  "old": "描述了人类存在的整个过程",
+  "new": "描述了人的整个存在过程",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "describes the entire process of human existence",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的整个存在过程」更像中文。"
+ },
+ {
+  "id": "C14-031",
+  "file": "law-of-kamma.md",
+  "lines": [
+   28
+  ],
+  "line": 28,
+  "old": "直接关乎人类行为并与人类责任相关的部分就是业。",
+  "new": "直接关乎人的行为并与人的责任相关的部分就是业。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "the part most directly concerned with human action and human responsibility is kamma",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的行为／人的责任」更像中文。"
+ },
+ {
+  "id": "C14-032",
+  "file": "law-of-kamma.md",
+  "lines": [
+   30
+  ],
+  "line": 30,
+  "old": "对业的讨论涉及人类行为，这些行为相对粗重",
+  "new": "对业的讨论关乎人的行为，这些行为相对粗重",
+  "cat": "翻译腔",
+  "reason": "「涉及」改为「关乎」，非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "discussion of kamma concerns human action",
+  "norms": "「涉及」；非术语「人类」",
+  "cn_reader": "「关乎人的行为」更像中文。"
+ },
+ {
+  "id": "C14-033",
+  "file": "law-of-kamma.md",
+  "lines": [
+   32
+  ],
+  "line": 32,
+  "old": "与业相关的独特人类境况或活动",
+  "new": "与业相关的人所特有的境况或活动",
+  "cat": "用词",
+  "reason": "「独特人类境况」改为「人所特有的境况」。",
+  "th_pali": "无需对照",
+  "en": "distinctively human situations or activities connected with kamma",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人所特有的境况或活动」更像中文。"
+ },
+ {
+  "id": "C14-034",
+  "file": "law-of-kamma.md",
+  "lines": [
+   50
+  ],
+  "line": 50,
+  "old": "与人类行为相关的自然法则。",
+  "new": "与人的行为相关的自然法则。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "the natural law connected with human action",
+  "norms": "非术语「人类」",
+  "cn_reader": "「与人的行为相关」更像中文。"
+ },
+ {
+  "id": "C14-035",
+  "file": "law-of-kamma.md",
+  "lines": [
+   52
+  ],
+  "line": 52,
+  "old": "这个时代人类的正常寿命大约是一百年",
+  "new": "这个时代人的正常寿命大约是一百年",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "in this age a normal human lifespan is about a hundred years",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的正常寿命」更像中文。"
+ },
+ {
+  "id": "C14-036",
+  "file": "law-of-kamma.md",
+  "lines": [
+   65
+  ],
+  "line": 65,
+  "old": "人类观察并理解这些模式和过程，并将它们称为自然法则。",
+  "new": "人观察并理解这些模式和过程，并将它们称为自然法则。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "human beings observe and understand these patterns",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人观察并理解」更像中文。"
+ },
+ {
+  "id": "C14-037",
+  "file": "law-of-kamma.md",
+  "lines": [
+   67
+  ],
+  "line": 67,
+  "old": "给人类带来混乱。",
+  "new": "给人带来混乱。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "bring chaos upon human beings",
+  "norms": "非术语「人类」",
+  "cn_reader": "「给人带来混乱」更像中文。"
+ },
+ {
+  "id": "C14-038",
+  "file": "law-of-kamma.md",
+  "lines": [
+   73
+  ],
+  "line": 73,
+  "old": "就人类而言，业的法则是这些分支法则中最重要的，因为它直接影响到每个人。人类造作业，而业反过来决定他们的命运。",
+  "new": "对人而言，业的法则是这些分支法则中最重要的，因为它直接影响到每个人。人造作业，而业反过来决定他们的命运。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "As far as human beings are concerned … human beings create kamma",
+  "norms": "非术语「人类」",
+  "cn_reader": "「对人而言」「人造作业」更像中文。"
+ },
+ {
+  "id": "C14-039",
+  "file": "law-of-kamma.md",
+  "lines": [
+   75
+  ],
+  "line": 75,
+  "old": "将自然与人类对立起来。根据这种划分，业的法则属于人类活动范畴。",
+  "new": "将自然与人对立起来。根据这种划分，业的法则属于人的活动范畴。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "oppose nature to humanity … the law of kamma belongs to the sphere of human activity",
+  "norms": "非术语「人类」",
+  "cn_reader": "「与人对立」「人的活动范畴」更像中文。"
+ },
+ {
+  "id": "C14-040",
+  "file": "law-of-kamma.md",
+  "lines": [
+   77
+  ],
+  "line": 77,
+  "old": "人类是自然的产物，也是自然的一部分。但人类拥有一种独特的能力",
+  "new": "人是自然的产物，也是自然的一部分。但人拥有一种独特的能力",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "Human beings are a product of nature … but they possess a distinctive capacity",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人是自然的产物……但人拥有」更像中文。"
+ },
+ {
+  "id": "C14-041",
+  "file": "law-of-kamma.md",
+  "lines": [
+   79
+  ],
+  "line": 79,
+  "old": "业的法则是人类的主导法则，无论他们是否与其他法则互动。",
+  "new": "业的法则是人的主导法则，无论他们是否与其他法则互动。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "the law of kamma is the dominant law for human beings",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的主导法则」更像中文。"
+ },
+ {
+  "id": "C14-042",
+  "file": "law-of-kamma.md",
+  "lines": [
+   81
+  ],
+  "line": 81,
+  "old": "正是在业（有意造作）的领域里，人类得以影响、改变和创造事物。更准确地说，人类作为自然过程中的一个因缘参与其中",
+  "new": "正是在业（有意造作）的领域里，人得以影响、改变和创造事物。更准确地说，人作为自然过程中的一个因缘参与其中",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "it is in the field of kamma that human beings can influence, change, and create",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人得以影响……人作为……因缘」更像中文。"
+ },
+ {
+  "id": "C14-043",
+  "file": "law-of-kamma.md",
+  "lines": [
+   81
+  ],
+  "line": 81,
+  "old": "此外，人类的思决定了社会互动。",
+  "new": "此外，人的思决定了社会互动。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "cetanā",
+  "en": "moreover, human cetanā determines social interaction",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的思」更像中文。"
+ },
+ {
+  "id": "C14-044",
+  "file": "law-of-kamma.md",
+  "lines": [
+   83
+  ],
+  "line": 83,
+  "old": "人类，更准确地说，人类的思，对人类自身也有影响",
+  "new": "人，更准确地说，人的思，对人自身也有影响",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "cetanā",
+  "en": "human beings, or more precisely human cetanā, also affect human beings themselves",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人……人的思，对人自身」更像中文。"
+ },
+ {
+  "id": "C14-045",
+  "file": "law-of-kamma.md",
+  "lines": [
+   85
+  ],
+  "line": 85,
+  "old": "所有形式的人类创造力。",
+  "new": "所有形式的人的创造力。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "all forms of human creativity",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的创造力」更像中文。"
+ },
+ {
+  "id": "C14-046",
+  "file": "law-of-kamma.md",
+  "lines": [
+   85
+  ],
+  "line": 85,
+  "old": "人类社会以及所有人类创造性和破坏性活动的进程。",
+  "new": "人类社会以及所有人的创造性和破坏性活动的进程。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」；习语「人类社会」保留。",
+  "th_pali": "无需对照",
+  "en": "the course of human society and of all human creative and destructive activity",
+  "norms": "非术语「人类」；「人类社会」保留",
+  "cn_reader": "保留「人类社会」，其余改为「人的创造性」。"
+ },
+ {
+  "id": "C14-047",
+  "file": "law-of-kamma.md",
+  "lines": [
+   89
+  ],
+  "line": 89,
+  "old": "或者说是人类世界。换句话说，业主导并决定着人类社会。",
+  "new": "或者说是人的世界。换句话说，业主导并决定着人类社会。",
+  "cat": "用词",
+  "reason": "「人类世界」改为「人的世界」；习语「人类社会」保留。",
+  "th_pali": "无需对照",
+  "en": "the world of beings, or the human world. In other words, kamma governs human society",
+  "norms": "非术语「人类」；「人类社会」保留",
+  "cn_reader": "「人的世界」与「有情世界」相对；「人类社会」保留。"
+ },
+ {
+  "id": "C14-048",
+  "file": "law-of-kamma.md",
+  "lines": [
+   91
+  ],
+  "line": 91,
+  "old": "但它是对人类最重要的法则。",
+  "new": "但它是对人最重要的法则。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "but it is the law of greatest importance for human beings",
+  "norms": "非术语「人类」",
+  "cn_reader": "「对人最重要」更像中文。"
+ },
+ {
+  "id": "C14-049",
+  "file": "law-of-kamma.md",
+  "lines": [
+   93
+  ],
+  "line": 93,
+  "old": "还存在另一种专属于人类的法则。它并非自然固有的，也与自然没有直接联系。这指的是人类自身为了规范社会行为",
+  "new": "还存在另一种专属于人的法则。它并非自然固有的，也与自然没有直接联系。这指的是人自身为了规范社会行为",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "there is another law belonging specifically to human beings … laid down by human beings themselves",
+  "norms": "非术语「人类」",
+  "cn_reader": "「专属于人的法则」「人自身」更像中文。"
+ },
+ {
+  "id": "C14-050",
+  "file": "law-of-kamma.md",
+  "lines": [
+   97
+  ],
+  "line": 97,
+  "old": "它们指的是人类法则而非自然法则。前两个术语指社会规约。第三个术语指人类惯例，即社会中建立的那些相互协议。第四个术语指人类的规定和条款。",
+  "new": "它们指的是人的法则而非自然法则。前两个术语指社会规约。第三个术语指人的惯例，即社会中建立的那些相互协议。第四个术语指人的规定和条款。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "they refer to human law rather than natural law … human conventions … human prescriptions",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的法则／惯例／规定」更像中文。"
+ },
+ {
+  "id": "C14-051",
+  "file": "law-of-kamma.md",
+  "lines": [
+   103
+  ],
+  "line": 103,
+  "old": "对人类影响最大",
+  "new": "对人影响最大",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "these two laws have the greatest effect on human beings",
+  "norms": "非术语「人类」",
+  "cn_reader": "「对人影响最大」更像中文。"
+ },
+ {
+  "id": "C14-052",
+  "file": "law-of-kamma.md",
+  "lines": [
+   105
+  ],
+  "line": 105,
+  "old": "业的法则是关于人类行为的自然法则",
+  "new": "业的法则是关于人的行为的自然法则",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "the law of kamma is the natural law concerning human action",
+  "norms": "非术语「人类」",
+  "cn_reader": "「关于人的行为的自然法则」更像中文。"
+ },
+ {
+  "id": "C14-053",
+  "file": "law-of-kamma.md",
+  "lines": [
+   115
+  ],
+  "line": 115,
+  "old": "并决定了所有人类行动的方向。",
+  "new": "并决定了人的一切行动的方向。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "and determines the direction of all human action",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的一切行动」更像中文。"
+ },
+ {
+  "id": "C14-054",
+  "file": "law-of-kamma.md",
+  "lines": [
+   117
+  ],
+  "line": 117,
+  "old": "综合考察人类行为及其相关条件",
+  "new": "综合考察人的行为及其相关条件",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "examining human action and its related conditions more comprehensively",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的行为及其相关条件」更像中文。"
+ },
+ {
+  "id": "C14-055",
+  "file": "law-of-kamma.md",
+  "lines": [
+   119
+  ],
+  "line": 119,
+  "old": "更广泛的视角将人类作为一个整体来审视，传统上被称为个体的人，他们与外部世界互动并对其自身行为负责。",
+  "new": "更广泛的视角将人作为整体来审视，即传统上称为个人的那些人，他们与外部世界互动并对自己的行为负责。",
+  "cat": "用词",
+  "reason": "非术语「人类／个体」理顺，并落实「称为」。",
+  "th_pali": "无需对照",
+  "en": "a broader perspective examines human beings as a whole—those traditionally called individuals—who interact with the external world and are responsible for their own actions",
+  "norms": "T40-5；非术语「人类／个体」",
+  "cn_reader": "「将人作为整体……称为个人的那些人……对自己的行为负责」读来更顺。"
+ },
+ {
+  "id": "C14-056",
+  "file": "law-of-kamma.md",
+  "lines": [
+   121
+  ],
+  "line": 121,
+  "old": "出现在针对特定个体的教导中。",
+  "new": "出现在针对特定的人的教导中。",
+  "cat": "用词",
+  "reason": "非术语「个体」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "appearing in teachings addressed to particular individuals",
+  "norms": "非术语「个体」",
+  "cn_reader": "「针对特定的人」更像中文。"
+ },
+ {
+  "id": "C14-057",
+  "file": "law-of-kamma.md",
+  "lines": [
+   129
+  ],
+  "line": 129,
+  "old": "审视人类社会中显而易见的一般人类活动。",
+  "new": "审视人类社会中显而易见的一般人的活动。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」；习语「人类社会」保留。",
+  "th_pali": "无需对照",
+  "en": "examining general human activities evident in human society",
+  "norms": "非术语「人类」；「人类社会」保留",
+  "cn_reader": "保留「人类社会」，「一般人的活动」更像中文。"
+ },
+ {
+  "id": "C14-058",
+  "file": "law-of-kamma.md",
+  "lines": [
+   178
+  ],
+  "line": 178,
+  "old": "大多数人类行为属于这一类别。",
+  "new": "大多数人的行为属于这一类别。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "most human actions fall into this category",
+  "norms": "非术语「人类」",
+  "cn_reader": "「大多数人的行为」更像中文。"
+ },
+ {
+  "id": "C14-059",
+  "file": "law-of-kamma.md",
+  "lines": [
+   391
+  ],
+  "line": 391,
+  "old": "福德有利于天人、人类和出家众。",
+  "new": "福德有利于天人、人和出家众。",
+  "cat": "用词",
+  "reason": "与天人对举的「人类」改为「人」。",
+  "th_pali": "deva",
+  "en": "merit is of benefit to devas, humans, and those who have gone forth",
+  "norms": "C11／C13：与天人等对举作「人」",
+  "cn_reader": "「天人、人和出家众」与既有译法一致。"
+ },
+ {
+  "id": "C14-060",
+  "file": "law-of-kamma.md",
+  "lines": [
+   423
+  ],
+  "line": 423,
+  "old": "杀死所有人类是错误的。",
+  "new": "杀死所有人是错误的。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "killing all human beings is wrong",
+  "norms": "非术语「人类」",
+  "cn_reader": "「杀死所有人」更像中文。"
+ },
+ {
+  "id": "C14-061",
+  "file": "law-of-kamma.md",
+  "lines": [
+   445
+  ],
+  "line": 445,
+  "old": "它们揭示了人类法则与自然法则之间的联系",
+  "new": "它们揭示了人的法则与自然法则之间的联系",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "they reveal the connection between human law and natural law",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的法则与自然法则」更像中文。"
+ },
+ {
+  "id": "C14-062",
+  "file": "law-of-kamma.md",
+  "lines": [
+   465
+  ],
+  "line": 465,
+  "old": "在一个纵容杀害其他人类的社会中",
+  "new": "在一个纵容杀害其他人的社会中",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "in a society that condones killing other human beings",
+  "norms": "非术语「人类」",
+  "cn_reader": "「杀害其他人」更像中文。"
+ },
+ {
+  "id": "C14-063",
+  "file": "law-of-kamma.md",
+  "lines": [
+   510
+  ],
+  "line": 510,
+  "old": "判断什么对人类真正有益，什么没有。",
+  "new": "判断什么对人真正有益，什么没有。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "to judge what is truly beneficial for human beings",
+  "norms": "非术语「人类」",
+  "cn_reader": "「对人真正有益」更像中文。"
+ },
+ {
+  "id": "C14-064",
+  "file": "law-of-kamma.md",
+  "lines": [
+   557
+  ],
+  "line": 557,
+  "old": "以及从人类赋予行为的价值观的角度来审视行为。",
+  "new": "以及从人赋予行为的价值观的角度来审视行为。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "and from the perspective of values that human beings assign to actions",
+  "norms": "非术语「人类」",
+  "cn_reader": "「从人赋予行为的价值观」更像中文。"
+ },
+ {
+  "id": "C14-065",
+  "file": "law-of-kamma.md",
+  "lines": [
+   777
+  ],
+  "line": 777,
+  "old": "对于人类来说，业的法则是决定其生活中积极和消极结果的基本指导因素。",
+  "new": "对人来说，业的法则是决定其生活中积极和消极结果的基本指导因素。",
+  "cat": "翻译腔",
+  "reason": "「对于人类来说」改为「对人来说」。",
+  "th_pali": "无需对照",
+  "en": "for human beings, the law of kamma is the basic guiding factor",
+  "norms": "「对于」；非术语「人类」",
+  "cn_reader": "「对人来说」更像中文。"
+ },
+ {
+  "id": "C14-066",
+  "file": "law-of-kamma.md",
+  "lines": [
+   898
+  ],
+  "line": 898,
+  "old": "对自己、对社会、对人类造成了无尽的伤害。",
+  "new": "对自己、对社会、对人造成了无尽的伤害。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "they cause endless harm to themselves, to society, and to humanity",
+  "norms": "非术语「人类」",
+  "cn_reader": "「对人造成了无尽的伤害」更像中文。"
+ },
+ {
+  "id": "C14-067",
+  "file": "law-of-kamma.md",
+  "lines": [
+   914
+  ],
+  "line": 914,
+  "old": "而忽略人类今生应获得的利益和祝福。",
+  "new": "而忽略人今生应获得的利益和祝福。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "neglecting the benefits and blessings people should gain in this very life",
+  "norms": "非术语「人类」",
+  "cn_reader": "「忽略人今生应获得的利益」更像中文。"
+ },
+ {
+  "id": "C14-068",
+  "file": "law-of-kamma.md",
+  "lines": [
+   918
+  ],
+  "line": 918,
+  "old": "这是一种对人类能力的否定或谴责",
+  "new": "这是一种对人的能力的否定或谴责",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "this is a denial or condemnation of human capacity",
+  "norms": "非术语「人类」",
+  "cn_reader": "「对人的能力的否定」更像中文。"
+ },
+ {
+  "id": "C14-069",
+  "file": "law-of-kamma.md",
+  "lines": [
+   934
+  ],
+  "line": 934,
+  "old": "即使是人类眼睛十倍的能力也无法看见；同样，蝙蝠所听的一些事物，即使是人类耳朵十倍的能力也无法听见。",
+  "new": "即使是人的眼睛十倍的能力也无法看见；同样，蝙蝠所听的一些事物，即使是人的耳朵十倍的能力也无法听见。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "even with ten times the capacity of the human eye … the human ear",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人的眼睛／人的耳朵」更像中文。"
+ },
+ {
+  "id": "C14-070",
+  "file": "law-of-kamma.md",
+  "lines": [
+   1009
+  ],
+  "line": 1009,
+  "old": "该教义认为大梵天是人类和世间万物的创造者。",
+  "new": "该教义认为大梵天是人和世间万物的创造者。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "the doctrine that Great Brahmā is the creator of human beings and of all things in the world",
+  "norms": "非术语「人类」",
+  "cn_reader": "「人和世间万物的创造者」更像中文。"
+ },
+ {
+  "id": "C14-071",
+  "file": "law-of-kamma.md",
+  "lines": [
+   2036
+  ],
+  "line": 2036,
+  "old": "虽然由五蕴组成的人类受制于所有自然法则",
+  "new": "虽然由五蕴组成的人受制于所有自然法则",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "pañcakkhandha",
+  "en": "although a human being composed of the five aggregates is subject to all natural laws",
+  "norms": "非术语「人类」",
+  "cn_reader": "「由五蕴组成的人」更像中文。"
+ },
+ {
+  "id": "C14-072",
+  "file": "law-of-kamma.md",
+  "lines": [
+   2084
+  ],
+  "line": 2084,
+  "old": "而非人类赋予的价值。",
+  "new": "而非人赋予的价值。",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "not a value assigned by human beings",
+  "norms": "非术语「人类」",
+  "cn_reader": "「而非人赋予的价值」更像中文。"
+ },
+ {
+  "id": "C14-073",
+  "file": "law-of-kamma.md",
+  "lines": [
+   59
+  ],
+  "line": 59,
+  "old": "这两个词可以指社会中的所有个体。公务员、商人、士兵和学生都是普通大众的一部分。之所以将这些个体与其余的人区分开来，是因为他们拥有独特的属性，而作此区分的人希望根据其目的来强调这些属性。每一次，术语“平民百姓”或类似的术语被用来涵盖所有其余的个体。",
+  "new": "这两个词可以指社会中的所有人。公务员、商人、士兵和学生都是普通大众的一部分。之所以将这些人与其余的人区分开来，是因为他们拥有独特的属性，而作此区分的人希望根据其目的来强调这些属性。每一次，术语“平民百姓”或类似的术语被用来涵盖所有其余的人。",
+  "cat": "用词",
+  "reason": "非术语「个体」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "these words can refer to all individuals in society … distinguish these individuals … cover all the remaining individuals",
+  "norms": "非术语「个体」",
+  "cn_reader": "「所有人／这些人／其余的人」更像中文。"
+ },
+ {
+  "id": "C14-074",
+  "file": "law-of-kamma.md",
+  "lines": [
+   242
+  ],
+  "line": 242,
+  "old": "即在个体之内，业的法则是以心的法则（citta-niyāma）为基础的",
+  "new": "即在人自身之内，业的法则是以心的法则（citta-niyāma）为基础的",
+  "cat": "用词",
+  "reason": "非术语「个体」改为「人自身」。",
+  "th_pali": "citta-niyāma",
+  "en": "internally, that is, within the individual, the law of kamma is based on the law of mind",
+  "norms": "非术语「个体」",
+  "cn_reader": "「在人自身之内」更像中文。"
+ },
+ {
+  "id": "C14-075",
+  "file": "law-of-kamma.md",
+  "lines": [
+   561
+  ],
+  "line": 561,
+  "old": "关于个体层面的利弊：",
+  "new": "关于个人层面的利弊：",
+  "cat": "用词",
+  "reason": "「个体层面」改为「个人层面」，与「社会层面」对举。",
+  "th_pali": "无需对照",
+  "en": "benefits and harms at the individual level",
+  "norms": "非术语「个体」",
+  "cn_reader": "「个人层面」与「社会层面」对举更自然。"
+ },
+ {
+  "id": "C14-076",
+  "file": "law-of-kamma.md",
+  "lines": [
+   505
+  ],
+  "line": 505,
+  "old": "这关系到人如何运用心智，以及能否达到人类可企及的卓越境界。",
+  "new": "这关系到人如何用心，以及能否达到人可企及的卓越境界。",
+  "cat": "用词",
+  "reason": "非术语「心智」改为「心」，「人类」改为「人」。",
+  "th_pali": "无需对照",
+  "en": "how a person uses the mind, and whether the excellence attainable by human beings can be reached",
+  "norms": "非术语「心智／人类」",
+  "cn_reader": "「如何用心」「人可企及的卓越境界」更像中文。"
+ },
+ {
+  "id": "C14-077",
+  "file": "law-of-kamma.md",
+  "lines": [
+   691
+  ],
+  "line": 691,
+  "old": "他会体验到心智的痛苦和苦难。但当贪欲被舍弃时，他不会意图为自己带来苦恼，不为他人带来苦恼，也不为双方带来苦恼，他也不会体验到心智的痛苦和苦难。",
+  "new": "他会体验到心的痛苦和苦难。但当贪欲被舍弃时，他不会意图为自己带来苦恼，不为他人带来苦恼，也不为双方带来苦恼，他也不会体验到心的痛苦和苦难。",
+  "cat": "用词",
+  "reason": "非术语「心智」改为「心」。",
+  "th_pali": "cetasika-dukkha",
+  "en": "he experiences mental suffering and distress",
+  "norms": "非术语「心智」",
+  "cn_reader": "「心的痛苦和苦难」更像中文。"
+ },
+ {
+  "id": "C14-078",
+  "file": "law-of-kamma.md",
+  "lines": [
+   695
+  ],
+  "line": 695,
+  "old": "体验到心智的痛苦和苦难……但当痴迷被舍弃时",
+  "new": "体验到心的痛苦和苦难……但当痴迷被舍弃时",
+  "cat": "用词",
+  "reason": "非术语「心智」改为「心」。",
+  "th_pali": "cetasika-dukkha",
+  "en": "experiences mental suffering and distress",
+  "norms": "非术语「心智」",
+  "cn_reader": "「心的痛苦和苦难」更像中文。"
+ },
+ {
+  "id": "C14-079",
+  "file": "law-of-kamma.md",
+  "lines": [
+   748
+  ],
+  "line": 748,
+  "old": "1.  心智层次：在此，人们思考行为如何通过善与不善的特质的积累，以及力量和能力的积累来影响心智；",
+  "new": "1.  心的层次：在此，人们思考行为如何凭善与不善的特质的积累，以及力量和能力的积累来影响心；",
+  "cat": "用词",
+  "reason": "本节层次名「心智层次」统一为「心的层次」；「通过」改为「凭」。",
+  "th_pali": "无需对照",
+  "en": "1. The mental level: how actions affect the mind through the accumulation of wholesome and unwholesome qualities",
+  "norms": "非术语「心智」；「通过」",
+  "cn_reader": "「心的层次」「凭……积累来影响心」更像中文，并与后文层次名统一。"
+ },
+ {
+  "id": "C14-080",
+  "file": "law-of-kamma.md",
+  "lines": [
+   750
+  ],
+  "line": 750,
+  "old": "这个层次与心智层次相关联，但被区分开来是为了突出果报的特定方面。",
+  "new": "这个层次与心的层次相关联，但被区分开来是为了突出果报的特定方面。",
+  "cat": "用词",
+  "reason": "「心智层次」统一为「心的层次」。",
+  "th_pali": "无需对照",
+  "en": "this level is connected with the mental level",
+  "norms": "非术语「心智」",
+  "cn_reader": "与上条层次名统一。"
+ },
+ {
+  "id": "C14-081",
+  "file": "law-of-kamma.md",
+  "lines": [
+   763
+  ],
+  "line": 763,
+  "old": "例如快乐和不快乐的因素、心智的强弱、心智能力，以及精神能力的熟练或不足",
+  "new": "例如快乐和不快乐的因素、心的强弱、心的能力，以及精神能力的熟练或不足",
+  "cat": "用词",
+  "reason": "非术语「心智」改为「心」。",
+  "th_pali": "无需对照",
+  "en": "such as factors of happiness and unhappiness, strength or weakness of mind, and mental capacity",
+  "norms": "非术语「心智」",
+  "cn_reader": "「心的强弱、心的能力」更像中文。"
+ },
+ {
+  "id": "C14-082",
+  "file": "law-of-kamma.md",
+  "lines": [
+   765
+  ],
+  "line": 765,
+  "old": "第一和第二层次（心智和性格）的结果相互增强，它们进而影响人如何生活（第三个层次）。属于业的法则（kamma-niyāma）范畴的第三个层次的方面与第一和第二层次的结果——即人的整体心境——相关联，包括兴趣、偏好和倾向。例如，人追求安乐或宣泄挫折的方式，这与心智层次相关，影响着人如何感知和回应事物",
+  "new": "第一和第二层次（心和性格）的结果相互增强，它们进而影响人如何生活（第三个层次）。属于业的法则（kamma-niyāma）范畴的第三个层次的方面与第一和第二层次的结果——即人的整体心境——相关联，包括兴趣、偏好和倾向。例如，人追求安乐或宣泄挫折的方式，这与心的层次相关，影响着人如何感知和回应事物",
+  "cat": "用词",
+  "reason": "「心智」统一为「心／心的层次」。",
+  "th_pali": "无需对照",
+  "en": "results at the first and second levels (mind and character) … this is connected with the mental level",
+  "norms": "非术语「心智」",
+  "cn_reader": "「心和性格」「与心的层次相关」与本节层次名统一。"
+ },
+ {
+  "id": "C14-083",
+  "file": "law-of-kamma.md",
+  "lines": [
+   773
+  ],
+  "line": 773,
+  "old": "显现的业果与心智和性格有关。",
+  "new": "显现的业果与心和性格有关。",
+  "cat": "用词",
+  "reason": "非术语「心智」改为「心」。",
+  "th_pali": "无需对照",
+  "en": "kammic results manifested at the third level are connected with mind and character",
+  "norms": "非术语「心智」",
+  "cn_reader": "「与心和性格有关」与上条统一。"
+ },
+ {
+  "id": "C14-084",
+  "file": "law-of-kamma.md",
+  "lines": [
+   880
+  ],
+  "line": 880,
+  "old": "人类对由心智创造并源于思的各种发明和社会系统的历史和发展拥有丰富的知识。然而，在心智的本质以及心智如何受思制约方面，我们却明显缺乏理解。可以说，心智的运作对人类来说仍然是一个巨大的谜，尽管它们直接影响我们并对我们的生活产生最重要的影响。",
+  "new": "人对由心创造并源于思的各种发明和社会系统的历史和发展拥有丰富的知识。然而，在心的本质以及心如何受思制约方面，我们却明显缺乏理解。可以说，心的运作对人来说仍然是一个巨大的谜，尽管它们直接影响我们并对我们的生活产生最重要的影响。",
+  "cat": "用词",
+  "reason": "非术语「人类／心智」改为「人／心」。",
+  "th_pali": "cetanā",
+  "en": "Human beings have abundant knowledge of inventions created by the mind … the nature of the mind and how it is conditioned by cetanā remains poorly understood. The workings of the mind are still a great mystery for human beings",
+  "norms": "非术语「人类／心智」",
+  "cn_reader": "「人对由心创造……心的本质……心的运作对人来说」更像中文。"
+ },
+ {
+  "id": "C14-085",
+  "file": "law-of-kamma.md",
+  "lines": [
+   2051
+  ],
+  "line": 2051,
+  "old": "巴利语 satta（“有情”）通常指人类。佛陀在觉悟前被称为 bodhisatta 或 mahāsatta。即使在觉悟后，他有时也被称为“超越一切妄想的有情”",
+  "new": "巴利语 satta（“有情”）通常指人。佛陀在觉悟前称为 bodhisatta 或 mahāsatta。即使在觉悟后，他有时也称为“超越一切妄想的有情”",
+  "cat": "用词",
+  "reason": "非术语「人类」改为「人」，并落实「称为」。",
+  "th_pali": "satta / bodhisatta",
+  "en": "Pali satta (“a being”) usually refers to a human being. Before his awakening the Buddha was called bodhisatta or mahāsatta; even afterwards he is sometimes called “a being who has gone beyond all conceivings”",
+  "norms": "T40-5；非术语「人类」",
+  "cn_reader": "「通常指人」「称为 bodhisatta」更像中文。"
+ },
+ {
+  "id": "C14-086",
+  "file": "law-of-kamma.md",
+  "lines": [
+   201
+  ],
+  "line": 201,
+  "old": "比丘们，对于一个怀有邪见的人，",
+  "new": "比丘们，对一个怀有邪见的人，",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "micchā-diṭṭhi",
+  "en": "Bhikkhus, for a person who holds wrong view",
+  "norms": "「对于」",
+  "cn_reader": "「对一个怀有邪见的人」更像中文。"
+ },
+ {
+  "id": "C14-087",
+  "file": "law-of-kamma.md",
+  "lines": [
+   203
+  ],
+  "line": 203,
+  "old": "比丘们，对于一个怀有正见的人，",
+  "new": "比丘们，对一个怀有正见的人，",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "sammā-diṭṭhi",
+  "en": "Bhikkhus, for a person who holds right view",
+  "norms": "「对于」",
+  "cn_reader": "「对一个怀有正见的人」更像中文。"
+ },
+ {
+  "id": "C14-088",
+  "file": "law-of-kamma.md",
+  "lines": [
+   499
+  ],
+  "line": 499,
+  "old": "对于一般用途，自来水足以满足人们的整体需求，",
+  "new": "对一般用途，自来水足以满足人们的整体需求，",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "for ordinary purposes, tap water is sufficient",
+  "norms": "「对于」",
+  "cn_reader": "「对一般用途」更像中文。"
+ },
+ {
+  "id": "C14-089",
+  "file": "law-of-kamma.md",
+  "lines": [
+   920
+  ],
+  "line": 920,
+  "old": "严格来说，对于此事，我们无法有效地使用“提供清晰的证据”这个表达",
+  "new": "严格来说，对此事，我们无法有效地使用“提供清晰的证据”这个表达",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "strictly speaking, with regard to this matter we cannot effectively use the expression “provide clear evidence”",
+  "norms": "「对于」",
+  "cn_reader": "「对此事」更像中文。"
+ },
+ {
+  "id": "C14-090",
+  "file": "law-of-kamma.md",
+  "lines": [
+   957
+  ],
+  "line": 957,
+  "old": "对于那些否认再生的人来说，",
+  "new": "对那些否认再生的人来说，",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "for those who deny rebirth",
+  "norms": "「对于」",
+  "cn_reader": "「对那些否认再生的人来说」更像中文。"
+ },
+ {
+  "id": "C14-091",
+  "file": "law-of-kamma.md",
+  "lines": [
+   344
+  ],
+  "line": 344,
+  "old": "在这种情况下，它意味着“痛苦的”（dukkha）或“不可乐的”（aniṭṭha）。",
+  "new": "在这种情况下，它是指“痛苦的”（dukkha）或“不可乐的”（aniṭṭha）。",
+  "cat": "翻译腔",
+  "reason": "「意味着」改为「是指」。",
+  "th_pali": "dukkha / aniṭṭha",
+  "en": "in this case it means “painful” or “undesirable”",
+  "norms": "「意味着」",
+  "cn_reader": "「它是指‘痛苦的’”」更像中文。"
+ },
+ {
+  "id": "C14-092",
+  "file": "law-of-kamma.md",
+  "lines": [
+   356
+  ],
+  "line": 356,
+  "old": "这意味着 anopadhika-puñña",
+  "new": "也就是说 anopadhika-puñña",
+  "cat": "翻译腔",
+  "reason": "「这意味着」改为「也就是说」。",
+  "th_pali": "anopadhika-puñña",
+  "en": "this means that the term anopadhika-puñña … should appear as its pair",
+  "norms": "「意味着」",
+  "cn_reader": "「也就是说」更像中文论述。"
+ },
+ {
+  "id": "C14-093",
+  "file": "law-of-kamma.md",
+  "lines": [
+   387
+  ],
+  "line": 387,
+  "old": "请注意，这种远离善恶意味着远离或舍弃世间善；它并不意味着阿罗汉已经舍弃了出世间善。",
+  "new": "请注意，这种远离善恶是指远离或舍弃世间善；并不是说阿罗汉已经舍弃了出世间善。",
+  "cat": "翻译腔",
+  "reason": "「意味着」改为「是指／并不是说」。",
+  "th_pali": "lokuttara-kusala",
+  "en": "this being beyond merit and evil means being beyond mundane wholesome states; it does not mean that an arahant has abandoned the supramundane wholesome",
+  "norms": "「意味着」",
+  "cn_reader": "「是指……并不是说」更像中文。"
+ },
+ {
+  "id": "C14-094",
+  "file": "law-of-kamma.md",
+  "lines": [
+   886
+  ],
+  "line": 886,
+  "old": "但这并不意味着我们不应该对它感兴趣。",
+  "new": "但这并不是说我们不应该对它感兴趣。",
+  "cat": "翻译腔",
+  "reason": "「并不意味着」改为「并不是说」。",
+  "th_pali": "无需对照",
+  "en": "this does not mean that we should not be interested in it",
+  "norms": "「意味着」",
+  "cn_reader": "「并不是说」更像中文。"
+ },
+ {
+  "id": "C14-095",
+  "file": "law-of-kamma.md",
+  "lines": [
+   965
+  ],
+  "line": 965,
+  "old": "这是因为对来世的真正信念意味着对自己善行的信念。",
+  "new": "这是因为对来世的真正信念是指对自己善行的信念。",
+  "cat": "翻译腔",
+  "reason": "「意味着」改为「是指」。",
+  "th_pali": "无需对照",
+  "en": "genuine belief in a future life means belief in one’s own good actions",
+  "norms": "「意味着」",
+  "cn_reader": "「是指对自己善行的信念」更像中文。"
+ },
+ {
+  "id": "C14-096",
+  "file": "law-of-kamma.md",
+  "lines": [
+   232
+  ],
+  "line": 232,
+  "old": "是因为这些说法涉及不同的价值判断。",
+  "new": "是因为这些说法关乎不同的价值判断。",
+  "cat": "翻译腔",
+  "reason": "「涉及」改为「关乎」。",
+  "th_pali": "无需对照",
+  "en": "because these statements involve different value judgements",
+  "norms": "「涉及」",
+  "cn_reader": "「关乎不同的价值判断」更像中文。"
+ },
+ {
+  "id": "C14-097",
+  "file": "law-of-kamma.md",
+  "lines": [
+   308
+  ],
+  "line": 308,
+  "old": "它不涉及个人满足的愿望，也不会导向一个获取或消费事物的孤立自我感。",
+  "new": "它无关个人满足的愿望，也不会导向一个获取或消费事物的孤立自我感。",
+  "cat": "翻译腔",
+  "reason": "「不涉及」改为「无关」。",
+  "th_pali": "无需对照",
+  "en": "it does not involve a wish for personal gratification",
+  "norms": "「涉及」",
+  "cn_reader": "「无关个人满足的愿望」更像中文。"
+ },
+ {
+  "id": "C14-098",
+  "file": "law-of-kamma.md",
+  "lines": [
+   459
+  ],
+  "line": 459,
+  "old": "与业的法则所涉及的确定、明确的善与不善问题之间的关系和区别。",
+  "new": "与业的法则所关乎的确定、明确的善与不善问题之间的关系和区别。",
+  "cat": "翻译腔",
+  "reason": "「所涉及」改为「所关乎」。",
+  "th_pali": "无需对照",
+  "en": "the definite, clear-cut questions of kusala and akusala involved in the law of kamma",
+  "norms": "「涉及」",
+  "cn_reader": "「所关乎的……善与不善问题」更像中文。"
+ },
+ {
+  "id": "C14-099",
+  "file": "law-of-kamma.md",
+  "lines": [
+   761
+  ],
+  "line": 761,
+  "old": "前两个层次主要涉及业的法则（kamma-niyāma）。第三个层次涉及业的法则和世俗规约（sammati-niyāma）之间的关系，这常常使人感到困惑。",
+  "new": "前两个层次主要关乎业的法则（kamma-niyāma）。第三个层次关乎业的法则和世俗规约（sammati-niyāma）之间的关系，这常常使人感到困惑。",
+  "cat": "翻译腔",
+  "reason": "「涉及」改为「关乎」。",
+  "th_pali": "无需对照",
+  "en": "the first two levels mainly involve the law of kamma. The third level involves the relationship between the law of kamma and social conventions",
+  "norms": "「涉及」",
+  "cn_reader": "「主要关乎／关乎……之间的关系」更像中文。"
+ },
+ {
+  "id": "C14-100",
+  "file": "law-of-kamma.md",
+  "lines": [
+   866
+  ],
+  "line": 866,
+  "old": "各种法则（niyāma）所涉及的因素，我们未必都已审视清楚。",
+  "new": "各种法则（niyāma）所关乎的因素，我们未必都已审视清楚。",
+  "cat": "翻译腔",
+  "reason": "「所涉及」改为「所关乎」。",
+  "th_pali": "niyāma",
+  "en": "we may not yet have clearly examined the factors involved in the various niyāma",
+  "norms": "「涉及」",
+  "cn_reader": "「所关乎的因素」更像中文。"
+ },
+ {
+  "id": "C14-101",
+  "file": "law-of-kamma.md",
+  "lines": [
+   872
+  ],
+  "line": 872,
+  "old": "这在很大程度上已在前一节中涉及。",
+  "new": "这在很大程度上已在前一节中谈过。",
+  "cat": "翻译腔",
+  "reason": "「涉及」改为「谈过」。",
+  "th_pali": "无需对照",
+  "en": "this has already been dealt with to a large extent in the previous section",
+  "norms": "「涉及」",
+  "cn_reader": "「已在前一节中谈过」更像中文。"
+ },
+ {
+  "id": "C14-102",
+  "file": "law-of-kamma.md",
+  "lines": [
+   874
+  ],
+  "line": 874,
+  "old": "甚至对这种思的力量如何运作以及涉及哪些其他条件不感兴趣。",
+  "new": "甚至对这种思的力量如何运作以及还有哪些其他条件不感兴趣。",
+  "cat": "翻译腔",
+  "reason": "「以及涉及哪些」改为「以及还有哪些」。",
+  "th_pali": "cetanā",
+  "en": "uninterested in how this power of cetanā works and which other conditions are involved",
+  "norms": "「涉及」",
+  "cn_reader": "「以及还有哪些其他条件」更像中文。"
+ },
+ {
+  "id": "C14-103",
+  "file": "law-of-kamma.md",
+  "lines": [
+   882
+  ],
+  "line": 882,
+  "old": "他们没有识别出其中涉及的相关因素，或者至少没有全面地识别",
+  "new": "他们没有识别出其中的相关因素，或者至少没有全面地识别",
+  "cat": "翻译腔",
+  "reason": "删去赘余的「涉及」。",
+  "th_pali": "无需对照",
+  "en": "they fail to identify the relevant factors involved, or at least fail to identify them comprehensively",
+  "norms": "「涉及」",
+  "cn_reader": "「其中的相关因素」已够清楚。"
+ },
+ {
+  "id": "C14-104",
+  "file": "law-of-kamma.md",
+  "lines": [
+   888
+  ],
+  "line": 888,
+  "old": "对涉及思的自然因果过程的信心，正是对业的法则的信心和信任。",
+  "new": "对有思参与的自然因果过程的信心，正是对业的法则的信心和信任。",
+  "cat": "翻译腔",
+  "reason": "「涉及思」改为「有思参与」。",
+  "th_pali": "cetanā",
+  "en": "confidence in the natural causal process involving cetanā is precisely confidence in the law of kamma",
+  "norms": "「涉及」",
+  "cn_reader": "「有思参与的自然因果过程」更像中文。"
+ },
+ {
+  "id": "C14-105",
+  "file": "law-of-kamma.md",
+  "lines": [
+   890
+  ],
+  "line": 890,
+  "old": "然后，他会按照因缘条件行事，并彻底了解所涉及的因素。如果希望得到积极的结果，无论是在业的法则方面还是在世间法（loka-dhamma）方面，都会对所涉及的各种因素作全面的分析",
+  "new": "然后，他会按照因缘条件行事，并彻底了解其中的因素。如果希望得到积极的结果，无论是在业的法则方面还是在世间法（loka-dhamma）方面，都会对其中的各种因素作全面的分析",
+  "cat": "翻译腔",
+  "reason": "「所涉及」改为「其中」。",
+  "th_pali": "无需对照",
+  "en": "and thoroughly understand the factors involved … make a comprehensive analysis of the various factors involved",
+  "norms": "「涉及」",
+  "cn_reader": "「其中的因素／其中的各种因素」更像中文。"
+ },
+ {
+  "id": "C14-106",
+  "file": "law-of-kamma.md",
+  "lines": [
+   951
+  ],
+  "line": 951,
+  "old": "如果将这些与涉及今生的教导，例如道德、禅定和智慧的发展相比较",
+  "new": "如果将这些与关乎今生的教导，例如道德、禅定和智慧的发展相比较",
+  "cat": "翻译腔",
+  "reason": "「涉及」改为「关乎」。",
+  "th_pali": "无需对照",
+  "en": "if one compares these with teachings concerned with this life, such as the development of virtue, concentration, and wisdom",
+  "norms": "「涉及」",
+  "cn_reader": "「关乎今生的教导」更像中文。"
+ },
+ {
+  "id": "C14-107",
+  "file": "law-of-kamma.md",
+  "lines": [
+   2177
+  ],
+  "line": 2177,
+  "old": "事情可能更为复杂，涉及其他因素。",
+  "new": "事情可能更为复杂，关乎其他因素。",
+  "cat": "翻译腔",
+  "reason": "「涉及」改为「关乎」。",
+  "th_pali": "无需对照",
+  "en": "matters may be more complex and involve other factors",
+  "norms": "「涉及」",
+  "cn_reader": "「关乎其他因素」更像中文。"
+ },
+ {
+  "id": "C14-108",
+  "file": "law-of-kamma.md",
+  "lines": [
+   26
+  ],
+  "line": 26,
+  "old": "人们可能会声称，通过理解缘起，也就获得了对业的清晰理解。",
+  "new": "人们可能会声称，理解了缘起，也就获得了对业的清晰理解。",
+  "cat": "翻译腔",
+  "reason": "删去工具义「通过」。",
+  "th_pali": "无需对照",
+  "en": "people may claim that by understanding dependent origination one also gains a clear understanding of kamma",
+  "norms": "「通过」",
+  "cn_reader": "「理解了缘起，也就获得了」更像中文。"
+ },
+ {
+  "id": "C14-109",
+  "file": "law-of-kamma.md",
+  "lines": [
+   65
+  ],
+  "line": 65,
+  "old": "除了通过相互制约，它们不可能以其他方式运行。",
+  "new": "除了凭相互制约，它们不可能以其他方式运行。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭」。",
+  "th_pali": "无需对照",
+  "en": "they cannot operate in any other way except through mutual conditionality",
+  "norms": "「通过」",
+  "cn_reader": "「除了凭相互制约」更像中文。"
+ },
+ {
+  "id": "C14-110",
+  "file": "law-of-kamma.md",
+  "lines": [
+   115
+  ],
+  "line": 115,
+  "old": "有了思，人们便通过身、语、意而行动。",
+  "new": "有了思，人们便由身、语、意而行动。",
+  "cat": "翻译腔",
+  "reason": "「通过身、语、意」改为「由身、语、意」。",
+  "th_pali": "kāya / vacī / mano",
+  "en": "having cetanā, people act by way of body, speech, and mind",
+  "norms": "「通过」",
+  "cn_reader": "「由身、语、意而行动」更合业门习惯表述。"
+ },
+ {
+  "id": "C14-111",
+  "file": "law-of-kamma.md",
+  "lines": [
+   133
+  ],
+  "line": 133,
+  "old": "通过他们的业（kamma：工作、职业、行为、生活方式），人们成为农夫",
+  "new": "凭他们的业（kamma：工作、职业、行为、生活方式），人们成为农夫",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭」。",
+  "th_pali": "kammunā",
+  "en": "it is by their kamma that people become farmers",
+  "norms": "「通过」",
+  "cn_reader": "「凭他们的业」更像中文，亦合 kammunā。"
+ },
+ {
+  "id": "C14-112",
+  "file": "law-of-kamma.md",
+  "lines": [
+   163
+  ],
+  "line": 163,
+  "old": "通过身体的行动。",
+  "new": "由身体所作的行动。",
+  "cat": "翻译腔",
+  "reason": "「通过身体的行动」改为「由身体所作的行动」。",
+  "th_pali": "kāya-kamma",
+  "en": "action through the body",
+  "norms": "「通过」",
+  "cn_reader": "「由身体所作的行动」更合身业的习惯表述。"
+ },
+ {
+  "id": "C14-113",
+  "file": "law-of-kamma.md",
+  "lines": [
+   165
+  ],
+  "line": 165,
+  "old": "通过言语的行动。",
+  "new": "由言语所作的行动。",
+  "cat": "翻译腔",
+  "reason": "「通过言语的行动」改为「由言语所作的行动」。",
+  "th_pali": "vacī-kamma",
+  "en": "action through speech",
+  "norms": "「通过」",
+  "cn_reader": "「由言语所作的行动」更合语业的习惯表述。"
+ },
+ {
+  "id": "C14-114",
+  "file": "law-of-kamma.md",
+  "lines": [
+   167
+  ],
+  "line": 167,
+  "old": "通过心的行动。",
+  "new": "由心所作的行动。",
+  "cat": "翻译腔",
+  "reason": "「通过心的行动」改为「由心所作的行动」。",
+  "th_pali": "mano-kamma",
+  "en": "action through the mind",
+  "norms": "「通过」",
+  "cn_reader": "「由心所作的行动」更合意业的习惯表述。"
+ },
+ {
+  "id": "C14-115",
+  "file": "law-of-kamma.md",
+  "lines": [
+   190
+  ],
+  "line": 190,
+  "old": "他们在通过言语或身体行动表达自己之前先思考。",
+  "new": "他们在用言语或身体行动表达自己之前先思考。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「用」。",
+  "th_pali": "无需对照",
+  "en": "they think before expressing themselves through speech or bodily action",
+  "norms": "「通过」",
+  "cn_reader": "「用言语或身体行动表达」更像中文。"
+ },
+ {
+  "id": "C14-116",
+  "file": "law-of-kamma.md",
+  "lines": [
+   316
+  ],
+  "line": 316,
+  "old": "通过理解善与不善的含义，也就能理解善业与恶业",
+  "new": "理解了善与不善的含义，也就能理解善业与恶业",
+  "cat": "翻译腔",
+  "reason": "删去工具义「通过」。",
+  "th_pali": "无需对照",
+  "en": "by understanding the meaning of kusala and akusala, one can also understand wholesome and unwholesome kamma",
+  "norms": "「通过」",
+  "cn_reader": "「理解了……也就能理解」更像中文。"
+ },
+ {
+  "id": "C14-117",
+  "file": "law-of-kamma.md",
+  "lines": [
+   320
+  ],
+  "line": 320,
+  "old": "当善思和不善思通过身、语、意表达时，它们分别被称为善与不善的身业",
+  "new": "当善思和不善思由身、语、意表达时，它们分别称为善与不善的身业",
+  "cat": "翻译腔",
+  "reason": "「通过」改为「由」，并落实「称为」。",
+  "th_pali": "kāya- / vacī- / mano-kamma",
+  "en": "when wholesome and unwholesome cetanā are expressed through body, speech, and mind, they are called wholesome and unwholesome bodily, verbal, and mental kamma",
+  "norms": "「通过」；T40-5",
+  "cn_reader": "「由身、语、意表达」「分别称为」更像中文。"
+ },
+ {
+  "id": "C14-118",
+  "file": "law-of-kamma.md",
+  "lines": [
+   360
+  ],
+  "line": 360,
+  "old": "通过身、语、意，培育出世间、无量的善法。",
+  "new": "以身、语、意培育出世间、无量的善法。",
+  "cat": "翻译腔",
+  "reason": "「通过身、语、意」改为「以身、语、意」。",
+  "th_pali": "无需对照",
+  "en": "through body, speech, and mind one develops the unbounded, supramundane wholesome",
+  "norms": "「通过」",
+  "cn_reader": "「以身、语、意培育」更合经文习惯。"
+ },
+ {
+  "id": "C14-119",
+  "file": "law-of-kamma.md",
+  "lines": [
+   455
+  ],
+  "line": 455,
+  "old": "这可以通过一些简单的例子来说明。",
+  "new": "这可以用一些简单的例子来说明。",
+  "cat": "翻译腔",
+  "reason": "「可以通过」改为「可以用」。",
+  "th_pali": "无需对照",
+  "en": "this can be illustrated by some simple examples",
+  "norms": "「通过」",
+  "cn_reader": "「可以用一些简单的例子来说明」更像中文。"
+ },
+ {
+  "id": "C14-120",
+  "file": "law-of-kamma.md",
+  "lines": [
+   565
+  ],
+  "line": 565,
+  "old": "人会通过运用自己的是非感来考虑行为，通过在行为完成后扪心自问是否会招致自我批评和自责。",
+  "new": "人会用自己的是非感来考虑行为，并在行为完成后扪心自问是否会招致自我批评和自责。",
+  "cat": "翻译腔",
+  "reason": "两处工具义「通过」理顺。",
+  "th_pali": "无需对照",
+  "en": "one considers the action by employing one’s own sense of right and wrong, by asking oneself after the deed whether it would invite self-reproach",
+  "norms": "「通过」",
+  "cn_reader": "「用自己的是非感……并在行为完成后」更像中文。"
+ },
+ {
+  "id": "C14-121",
+  "file": "law-of-kamma.md",
+  "lines": [
+   615
+  ],
+  "line": 615,
+  "old": "一个贪婪的人通过身、语、意所做的任何行为也是不善的。当一个贪婪的人被贪所胜伏，其心被贪所损害，通过杀害、监禁、剥夺、谴责或放逐而给他人带来痛苦",
+  "new": "一个贪婪的人以身、语、意所做的任何行为也是不善的。当一个贪婪的人被贪所胜伏，其心被贪所损害，以杀害、监禁、剥夺、谴责或放逐而给他人带来痛苦",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「以」。",
+  "th_pali": "无需对照",
+  "en": "whatever a greedy person does by body, speech, or mind is also unwholesome … by killing, imprisoning, confiscating, censuring, or banishing, he causes suffering to others",
+  "norms": "「通过」",
+  "cn_reader": "「以身、语、意所做」「以杀害、监禁……」更合经文习惯。"
+ },
+ {
+  "id": "C14-122",
+  "file": "law-of-kamma.md",
+  "lines": [
+   617
+  ],
+  "line": 617,
+  "old": "一个嗔恨的人通过身、语、意所做的任何行为也是不善的。",
+  "new": "一个嗔恨的人以身、语、意所做的任何行为也是不善的。",
+  "cat": "翻译腔",
+  "reason": "「通过身、语、意」改为「以身、语、意」。",
+  "th_pali": "无需对照",
+  "en": "whatever an angry person does by body, speech, or mind is also unwholesome",
+  "norms": "「通过」",
+  "cn_reader": "「以身、语、意所做」更合经文习惯。"
+ },
+ {
+  "id": "C14-123",
+  "file": "law-of-kamma.md",
+  "lines": [
+   619
+  ],
+  "line": 619,
+  "old": "一个愚痴的人通过身、语、意所做的任何行为也是不善的。",
+  "new": "一个愚痴的人以身、语、意所做的任何行为也是不善的。",
+  "cat": "翻译腔",
+  "reason": "「通过身、语、意」改为「以身、语、意」。",
+  "th_pali": "无需对照",
+  "en": "whatever a deluded person does by body, speech, or mind is also unwholesome",
+  "norms": "「通过」",
+  "cn_reader": "「以身、语、意所做」更合经文习惯。"
+ },
+ {
+  "id": "C14-124",
+  "file": "law-of-kamma.md",
+  "lines": [
+   729
+  ],
+  "line": 729,
+  "old": "有些事情要通过身体舍弃，而不是通过言语。有些事情要通过言语舍弃，而不是通过身体。有些事情既不是通过身体也不是通过言语舍弃，而是通过智慧的清晰洞见。",
+  "new": "有些事情要以身体舍弃，而不是以言语。有些事情要以言语舍弃，而不是以身体。有些事情既不是以身体也不是以言语舍弃，而是以智慧的清晰洞见。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「以」。",
+  "th_pali": "kāyena / vācāya / paññāya",
+  "en": "some things are to be abandoned by the body, not by speech … some by speech, not by the body … some neither by body nor by speech, but by clear insight of wisdom",
+  "norms": "「通过」",
+  "cn_reader": "「以身体／以言语／以智慧舍弃」更合经文 kāyena、vācāya、paññāya。"
+ },
+ {
+  "id": "C14-125",
+  "file": "law-of-kamma.md",
+  "lines": [
+   731
+  ],
+  "line": 731,
+  "old": "那么，哪些事情是要通过身体舍弃，而不是通过言语？在此，一位比丘以身体犯下了某种不善的过失。他的智者同修比丘们查究他并如此说：“你以身体犯下了某种不善的过失。如果你能舍弃身恶行，培养身善行，那真是太好了。”当他的智者同修比丘们查究并告诫他时，他舍弃了身恶行，培养了身善行。这些就被称为要通过身体舍弃，而不是通过言语的事情。",
+  "new": "那么，哪些事情是要以身体舍弃，而不是以言语？在此，一位比丘以身体犯下了某种不善的过失。他的智者同修比丘们查究他并如此说：“你以身体犯下了某种不善的过失。如果你能舍弃身恶行，培养身善行，那真是太好了。”当他的智者同修比丘们查究并告诫他时，他舍弃了身恶行，培养了身善行。这些就称为要以身体舍弃，而不是以言语的事情。",
+  "cat": "翻译腔",
+  "reason": "「通过」改为「以」，并落实「称为」。",
+  "th_pali": "kāyena",
+  "en": "these are called things to be abandoned by the body, not by speech",
+  "norms": "「通过」；T40-5",
+  "cn_reader": "「要以身体舍弃」「这些就称为」更像中文。"
+ },
+ {
+  "id": "C14-126",
+  "file": "law-of-kamma.md",
+  "lines": [
+   733
+  ],
+  "line": 733,
+  "old": "那么，哪些事情是要通过言语舍弃，而不是通过身体？在此，一位比丘以言语犯下了某种不善的过失。他的智者同修比丘们查究他并如此说：“你以言语犯下了某种不善的过失。如果你能舍弃语恶行，培养语善行，那真是太好了。”当他的智者同修比丘们查究并告诫他时，他舍弃了语恶行，培养了语善行。这些就被称为要通过言语舍弃，而不是通过身体的事情。",
+  "new": "那么，哪些事情是要以言语舍弃，而不是以身体？在此，一位比丘以言语犯下了某种不善的过失。他的智者同修比丘们查究他并如此说：“你以言语犯下了某种不善的过失。如果你能舍弃语恶行，培养语善行，那真是太好了。”当他的智者同修比丘们查究并告诫他时，他舍弃了语恶行，培养了语善行。这些就称为要以言语舍弃，而不是以身体的事情。",
+  "cat": "翻译腔",
+  "reason": "「通过」改为「以」，并落实「称为」。",
+  "th_pali": "vācāya",
+  "en": "these are called things to be abandoned by speech, not by the body",
+  "norms": "「通过」；T40-5",
+  "cn_reader": "「要以言语舍弃」「这些就称为」更像中文。"
+ },
+ {
+  "id": "C14-127",
+  "file": "law-of-kamma.md",
+  "lines": [
+   735
+  ],
+  "line": 735,
+  "old": "那么，哪些事情既不是通过身体也不是通过言语舍弃，而是通过智慧的清晰洞见？贪……嗔……痴……愤怒……敌意……轻蔑……傲慢……吝啬，这些既不是通过身体也不是通过言语舍弃，而是通过智慧的清晰洞见。",
+  "new": "那么，哪些事情既不是以身体也不是以言语舍弃，而是以智慧的清晰洞见？贪……嗔……痴……愤怒……敌意……轻蔑……傲慢……吝啬，这些既不是以身体也不是以言语舍弃，而是以智慧的清晰洞见。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「以」。",
+  "th_pali": "paññāya",
+  "en": "which things are abandoned neither by body nor by speech, but by clear insight of wisdom?",
+  "norms": "「通过」",
+  "cn_reader": "「以智慧的清晰洞见」更合经文。"
+ },
+ {
+  "id": "C14-128",
+  "file": "law-of-kamma.md",
+  "lines": [
+   744
+  ],
+  "line": 744,
+  "old": "而是将其解释为“通过实践善行，便获得顺遂之物、个人优势或令人满足的物质事物”。",
+  "new": "而是将其解释为“靠实践善行，便获得顺遂之物、个人优势或令人满足的物质事物”。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「靠」。",
+  "th_pali": "无需对照",
+  "en": "instead they interpret it as: “by practising good conduct one obtains agreeable things, personal advantages, or satisfying material things”",
+  "norms": "「通过」",
+  "cn_reader": "「靠实践善行」更像中文。"
+ },
+ {
+  "id": "C14-129",
+  "file": "law-of-kamma.md",
+  "lines": [
+   767
+  ],
+  "line": 767,
+  "old": "例如通过获得合作或面临反对。",
+  "new": "例如因获得合作或面临反对。",
+  "cat": "翻译腔",
+  "reason": "「通过获得」改为「因获得」。",
+  "th_pali": "无需对照",
+  "en": "for example by gaining cooperation or facing opposition",
+  "norms": "「通过」",
+  "cn_reader": "「因获得合作或面临反对」更像中文。"
+ },
+ {
+  "id": "C14-130",
+  "file": "law-of-kamma.md",
+  "lines": [
+   771
+  ],
+  "line": 771,
+  "old": "还可以通过根据合适的住处（paṭirūpadesavāsa）、善友（kalyāṇamittatā）和亲近善人（sappurisūpassaya）的原则提供一个有利的环境，来引导他人向善。",
+  "new": "还可以依照合适的住处（paṭirūpadesavāsa）、善友（kalyāṇamittatā）和亲近善人（sappurisūpassaya）的原则，提供一个有利的环境，来引导他人向善。",
+  "cat": "翻译腔",
+  "reason": "「可以通过根据」理顺为「可以依照……，提供」。",
+  "th_pali": "paṭirūpadesavāsa / kalyāṇamittatā",
+  "en": "one can also, in accordance with the principles of a suitable dwelling-place, good friendship, and association with good people, provide a favourable environment to lead others towards good",
+  "norms": "「通过」",
+  "cn_reader": "「还可以依照……的原则，提供一个有利的环境」去掉叠床架屋的「通过根据」。"
+ },
+ {
+  "id": "C14-131",
+  "file": "law-of-kamma.md",
+  "lines": [
+   779
+  ],
+  "line": 779,
+  "old": "通过这种反思，便会认识到没有任何意愿行为是徒劳的",
+  "new": "作此反思，便会认识到没有任何意愿行为是徒劳的",
+  "cat": "翻译腔",
+  "reason": "「通过这种反思」改为「作此反思」。",
+  "th_pali": "无需对照",
+  "en": "through such reflection one comes to see that no intentional action is in vain",
+  "norms": "「通过」",
+  "cn_reader": "「作此反思，便会认识到」更像中文。"
+ },
+ {
+  "id": "C14-132",
+  "file": "law-of-kamma.md",
+  "lines": [
+   862
+  ],
+  "line": 862,
+  "old": "并通过善行受益，这些善行能为他生活的各个领域带来深刻的稳定。",
+  "new": "并凭善行受益，这些善行能为他生活的各个领域带来深刻的稳定。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭」。",
+  "th_pali": "无需对照",
+  "en": "and benefit through good actions, which can bring profound stability to every area of his life",
+  "norms": "「通过」",
+  "cn_reader": "「并凭善行受益」更像中文。"
+ },
+ {
+  "id": "C14-133",
+  "file": "law-of-kamma.md",
+  "lines": [
+   868
+  ],
+  "line": 868,
+  "old": "他们通过慈悲帮助他人从痛苦中解脱",
+  "new": "他们以慈悲帮助他人从痛苦中解脱",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「以」。",
+  "th_pali": "无需对照",
+  "en": "they help others to be free from suffering through compassion",
+  "norms": "「通过」",
+  "cn_reader": "「以慈悲帮助他人」更像中文。"
+ },
+ {
+  "id": "C14-134",
+  "file": "law-of-kamma.md",
+  "lines": [
+   884
+  ],
+  "line": 884,
+  "old": "人们无法通过思维来理解此事的真相。在《巴利三藏》中，此事被归类为 acinteyya（“不可思议”）：一个不应思考的问题。[\\[72\\]](#fn-fn72){:id=\"fr-fn72\"}如果不听从这个警告，试图通过思考来解开这种复杂性，就有可能发疯。这并不是说佛陀禁止我们思考业果。它只是解释说这种复杂性是“不可思议的”；它不能通过推理完全理解。然而，此事可以通过证悟来理解。",
+  "new": "人们无法靠思维来理解此事的真相。在《巴利三藏》中，此事被归类为 acinteyya（“不可思议”）：一个不应思考的问题。[\\[72\\]](#fn-fn72){:id=\"fr-fn72\"}如果不听从这个警告，试图靠思考来解开这种复杂性，就有可能发疯。这并不是说佛陀禁止我们思考业果。它只是解释说这种复杂性是“不可思议的”；它不能靠推理完全理解。然而，此事可以凭证悟来理解。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「靠／凭」。",
+  "th_pali": "acinteyya",
+  "en": "people cannot understand the truth of this matter through thinking … cannot be fully understood by reasoning. Yet the matter can be understood through realization",
+  "norms": "「通过」",
+  "cn_reader": "「无法靠思维」「试图靠思考」「不能靠推理」「可以凭悟证」更像中文。"
+ },
+ {
+  "id": "C14-135",
+  "file": "law-of-kamma.md",
+  "lines": [
+   890
+  ],
+  "line": 890,
+  "old": "都会期望这些结果通过有意的行动而发生。",
+  "new": "都会期望这些结果因有意的行动而发生。",
+  "cat": "翻译腔",
+  "reason": "「通过有意的行动」改为「因有意的行动」。",
+  "th_pali": "无需对照",
+  "en": "one will expect those results to come about through intentional action",
+  "norms": "「通过」",
+  "cn_reader": "「因有意的行动而发生」更像中文。"
+ },
+ {
+  "id": "C14-136",
+  "file": "law-of-kamma.md",
+  "lines": [
+   904
+  ],
+  "line": 904,
+  "old": "试图通过引用诸如能量守恒定律等科学原理，将其与“思”的心识活动联系起来",
+  "new": "试图引用诸如能量守恒定律等科学原理，将其与“思”的心识活动联系起来",
+  "cat": "翻译腔",
+  "reason": "删去赘余的「通过」。",
+  "th_pali": "cetanā",
+  "en": "they try, by citing scientific principles such as the conservation of energy, to link them with the mental activity of cetanā",
+  "norms": "「通过」",
+  "cn_reader": "「试图引用……科学原理」已够清楚。"
+ },
+ {
+  "id": "C14-137",
+  "file": "law-of-kamma.md",
+  "lines": [
+   908
+  ],
+  "line": 908,
+  "old": "通过向人们证明再生与来世的真实性，以及业如何在长期中结果，将会产生许多实际的好处。",
+  "new": "向人们证明再生与来世的真实性，以及业如何在长期中结果，将会产生许多实际的好处。",
+  "cat": "翻译腔",
+  "reason": "删去赘余的「通过」。",
+  "th_pali": "无需对照",
+  "en": "by proving to people the reality of rebirth and a future life, and how kamma gives results over a long span, many practical benefits will follow",
+  "norms": "「通过」",
+  "cn_reader": "「向人们证明……将会产生」更像中文。"
+ },
+ {
+  "id": "C14-138",
+  "file": "law-of-kamma.md",
+  "lines": [
+   910
+  ],
+  "line": 910,
+  "old": "或者不是通过利用宇宙的奥秘来赋能人们，而是让他们变得更加无力",
+  "new": "或者不是借宇宙的奥秘来赋能人们，而是让他们变得更加无力",
+  "cat": "翻译腔",
+  "reason": "「通过利用」改为「借」。",
+  "th_pali": "无需对照",
+  "en": "or, instead of empowering people by making use of the mysteries of the universe, making them still more powerless",
+  "norms": "「通过」",
+  "cn_reader": "「不是借宇宙的奥秘来赋能人们」更像中文。"
+ },
+ {
+  "id": "C14-139",
+  "file": "law-of-kamma.md",
+  "lines": [
+   922
+  ],
+  "line": 922,
+  "old": "即无法通过逻辑和推理来理解此事；它超出了普通理解的范围。无论你向普通人提供多少关于此事的证据，它仍然停留在信仰或信念的层面。人与人之间唯一的区别在于，有些人可能不相信，而另一些人相信，或者有些人比另一些人更相信。在这种情况下，仍然会有人不相信，甚至那些相信的人也可能心存疑虑或怀疑。而那些不相信的人也停留在信念的层面，即他们相信再生不存在；他们尚未对这件事获得清晰的理解。怀疑和疑虑会一直存在，直到通过证得须陀洹果而消除所有疑虑。",
+  "new": "即无法靠逻辑和推理来理解此事；它超出了普通理解的范围。无论你向普通人提供多少关于此事的证据，它仍然停留在信仰或信念的层面。人与人之间唯一的区别在于，有些人可能不相信，而另一些人相信，或者有些人比另一些人更相信。在这种情况下，仍然会有人不相信，甚至那些相信的人也可能心存疑虑或怀疑。而那些不相信的人也停留在信念的层面，即他们相信再生不存在；他们尚未对这件事获得清晰的理解。怀疑和疑虑会一直存在，直到证得须陀洹果而消除所有疑虑。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「靠」，后一处直接删去。",
+  "th_pali": "sotāpatti",
+  "en": "it cannot be understood through logic and reasoning … doubt remains until all doubt is eliminated by attaining stream-entry",
+  "norms": "「通过」",
+  "cn_reader": "「无法靠逻辑和推理」「直到证得须陀洹果而消除」更像中文。"
+ },
+ {
+  "id": "C14-140",
+  "file": "law-of-kamma.md",
+  "lines": [
+   938
+  ],
+  "line": 938,
+  "old": "通过心来验证：",
+  "new": "以心来验证：",
+  "cat": "翻译腔",
+  "reason": "「通过心来验证」改为「以心来验证」。",
+  "th_pali": "无需对照",
+  "en": "1. Verification through the mind",
+  "norms": "「通过」",
+  "cn_reader": "「以心来验证」更像中文。"
+ },
+ {
+  "id": "C14-141",
+  "file": "law-of-kamma.md",
+  "lines": [
+   940
+  ],
+  "line": 940,
+  "old": "通过牺牲生命来验证：",
+  "new": "以牺牲生命来验证：",
+  "cat": "翻译腔",
+  "reason": "「通过……来验证」改为「以……来验证」。",
+  "th_pali": "无需对照",
+  "en": "2. Verification by sacrificing one’s life",
+  "norms": "「通过」",
+  "cn_reader": "「以牺牲生命来验证」更像中文。"
+ },
+ {
+  "id": "C14-142",
+  "file": "law-of-kamma.md",
+  "lines": [
+   942
+  ],
+  "line": 942,
+  "old": "通过案例史和合理论证来验证：",
+  "new": "以案例史和合理论证来验证：",
+  "cat": "翻译腔",
+  "reason": "「通过……来验证」改为「以……来验证」。",
+  "th_pali": "无需对照",
+  "en": "3. Verification through case histories and reasonable argument",
+  "norms": "「通过」",
+  "cn_reader": "「以案例史和合理论证来验证」更像中文。"
+ },
+ {
+  "id": "C14-143",
+  "file": "law-of-kamma.md",
+  "lines": [
+   967
+  ],
+  "line": 967,
+  "old": "这个阶段可以通过以下方式实践来达到：",
+  "new": "这个阶段可以用以下方式实践来达到：",
+  "cat": "翻译腔",
+  "reason": "「可以通过」改为「可以用」。",
+  "th_pali": "无需对照",
+  "en": "this stage can be reached by practising in the following ways",
+  "norms": "「通过」",
+  "cn_reader": "「可以用以下方式实践来达到」更像中文。"
+ },
+ {
+  "id": "C14-144",
+  "file": "law-of-kamma.md",
+  "lines": [
+   977
+  ],
+  "line": 977,
+  "old": "通过自己的努力，他逐渐将这些智慧和慈悲的原则融入自身。",
+  "new": "凭自己的努力，他逐渐将这些智慧和慈悲的原则融入自身。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭」。",
+  "th_pali": "无需对照",
+  "en": "through his own efforts, he gradually integrates these principles of wisdom and compassion into himself",
+  "norms": "「通过」",
+  "cn_reader": "「凭自己的努力」更像中文。"
+ },
+ {
+  "id": "C14-145",
+  "file": "law-of-kamma.md",
+  "lines": [
+   2024
+  ],
+  "line": 2024,
+  "old": "通过人过去的作为来决定其生命状态及其轮回状态",
+  "new": "凭人过去的作为来决定其生命状态及其轮回状态",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭」。",
+  "th_pali": "无需对照",
+  "en": "a principle of retributive justice by which a person’s state of life and of rebirth is determined through past actions",
+  "norms": "「通过」",
+  "cn_reader": "「凭人过去的作为来决定」更像中文。"
+ },
+ {
+  "id": "C14-146",
+  "file": "law-of-kamma.md",
+  "lines": [
+   2234
+  ],
+  "line": 2234,
+  "old": "通过“慈心解脱”（mettā-cetovimutti）来终止业或消除业的教法。",
+  "new": "以“慈心解脱”（mettā-cetovimutti）来终止业或消除业的教法。",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「以」。",
+  "th_pali": "mettā-cetovimutti",
+  "en": "the teaching on ending or eliminating kamma through “liberation of mind by loving-kindness”",
+  "norms": "「通过」",
+  "cn_reader": "「以‘慈心解脱’来终止业」更像中文。"
+ },
+ {
+  "id": "C14-147",
+  "file": "law-of-kamma.md",
+  "lines": [
+   22
+  ],
+  "line": 22,
+  "old": "对业的透彻解释是使解释缘起这项任务变得更容易的一种方法。",
+  "new": "透彻解释业，也是让缘起更容易说明的一种方法。",
+  "cat": "顺畅",
+  "reason": "收紧「使解释缘起这项任务变得更容易」的翻译腔。",
+  "th_pali": "无需对照",
+  "en": "a thorough explanation of kamma is a way of making the task of explaining dependent origination easier",
+  "norms": "顺畅",
+  "cn_reader": "「透彻解释业，也是让缘起更容易说明」更像中文，意思不变。"
+ },
+ {
+  "id": "C14-148",
+  "file": "law-of-kamma.md",
+  "lines": [
+   117
+  ],
+  "line": 117,
+  "old": "简而言之，“行”可被描述为“心理造作”，然而即使在此，思仍被认为是主要因素。",
+  "new": "简而言之，“行”可描述为“心理造作”，然而即使在此，思仍被认为是主要因素。",
+  "cat": "翻译腔",
+  "reason": "「可被描述为」改为「可描述为」。",
+  "th_pali": "saṅkhāra / cetanā",
+  "en": "in short, saṅkhāra can be described as “mental formations,” yet even here cetanā is still regarded as the chief factor",
+  "norms": "「被描述为」",
+  "cn_reader": "「可描述为」更像中文。"
+ },
+ {
+  "id": "C14-149",
+  "file": "law-of-kamma.md",
+  "lines": [
+   491
+  ],
+  "line": 491,
+  "old": "被标记为业的行为，即使是微不足道的，也不会没有结果。",
+  "new": "称为业的行为，即使是微不足道的，也不会没有结果。",
+  "cat": "翻译腔",
+  "reason": "「被标记为业」改为「称为业」。",
+  "th_pali": "无需对照",
+  "en": "acts marked as kamma, even trivial ones, are not without result",
+  "norms": "「被标记为」／T40-5 同类",
+  "cn_reader": "「称为业的行为」更像中文。"
+ },
+ {
+  "id": "C14-150",
+  "file": "law-of-kamma.md",
+  "lines": [
+   449
+  ],
+  "line": 449,
+  "old": "相反，它源于伴随着智慧的思，旨在改善他人的福祉。",
+  "new": "相反，它源于伴随着智慧的思，意在改善他人的福祉。",
+  "cat": "翻译腔",
+  "reason": "「旨在」改为「意在」。",
+  "th_pali": "cetanā",
+  "en": "rather, it arises from cetanā accompanied by wisdom, aimed at improving the welfare of others",
+  "norms": "「旨在」",
+  "cn_reader": "「意在改善他人的福祉」更像中文。"
+ },
+ {
+  "id": "C14-151",
+  "file": "law-of-kamma.md",
+  "lines": [
+   771
+  ],
+  "line": 771,
+  "old": "上述关于业的法则的教导旨在帮助人们在个人行为领域中提升自己。",
+  "new": "上述关于业的法则的教导是为了帮助人们在个人行为领域中提升自己。",
+  "cat": "翻译腔",
+  "reason": "「旨在」改为「是为了」。",
+  "th_pali": "无需对照",
+  "en": "the above teachings on the law of kamma are intended to help people improve themselves in the sphere of personal conduct",
+  "norms": "「旨在」",
+  "cn_reader": "「是为了帮助人们」更像中文。"
+ }
+]

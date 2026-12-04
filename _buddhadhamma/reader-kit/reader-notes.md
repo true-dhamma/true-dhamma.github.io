@@ -115,3 +115,6 @@
 - 暂停机制：有开放待决则输出完整包并停下，无则输出完整包自动继续；S1–S6 完成前仍不开 B12。写入 workflow 第九节、PROJECT-PLAN 第二十节。
 - 开放待决：无。书稿 43 MD 无改动。
 
+## t135u 解锁批次备忘
+
+用户全部按推荐，解锁有限标题／目录后写入，并更新冻结基线。过程与交付见 `rounds/m-review-outstanding-unlock/`。已决摘要见 `revision-guide.md`「t135u 已决并写入」、`reader-style-guide.md`「t135u 已决」、`pending-items.md` 相应节。说话人标记仍开放。

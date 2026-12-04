@@ -1,0 +1,866 @@
+[
+ {
+  "id": "C04A-001",
+  "lines": [
+   9
+  ],
+  "file": "authors-postscript.md",
+  "line": 9,
+  "old": "这版《佛法》是十年前，即 1971 年，作者以帕·斯里维苏提摩利（Phra Srivisuddhimoli）之名出版的同名节略版的修订和扩充版。",
+  "new": "这版《佛法》是十年前，也就是 1971 年，作者以帕·斯里维苏提摩利（Phra Srivisuddhimoli）之名出版的同名节略版的修订和扩充版。",
+  "cat": "不顺",
+  "reason": "「十年前，即 1971 年」。保留后记第三人称自称「作者」。",
+  "th_pali": "无需对照",
+  "en": "This edition of Buddhadhamma is a revision and expansion of the abbreviated edition of the same name published ten years earlier, in 1971, by the author under the name Phra Srivisuddhimoli",
+  "norms": "不顺。",
+  "cn_reader": "「十年前，也就是 1971 年」。口吻保留。"
+ },
+ {
+  "id": "C04A-002",
+  "lines": [
+   11
+  ],
+  "file": "authors-postscript.md",
+  "line": 11,
+  "old": "即纳拉迪普·蓬色布拉班亲王（Prince Naradhip Bhongseprabhan）八十寿辰",
+  "new": "也就是纳拉迪普·蓬色布拉班亲王（Prince Naradhip Bhongseprabhan）八十寿辰",
+  "cat": "不顺",
+  "reason": "「即纳拉迪普·蓬色布拉班亲王」。纪念文集的正式表述其余不硬改。",
+  "th_pali": "无需对照",
+  "en": "that is, Prince Naradhip Bhongseprabhan",
+  "norms": "不顺。",
+  "cn_reader": "「也就是纳拉迪普·蓬色布拉班亲王」。"
+ },
+ {
+  "id": "C04A-003",
+  "lines": [
+   15
+  ],
+  "file": "authors-postscript.md",
+  "line": 15,
+  "old": "原版文本经过修订和澄清；许多段落得以扩展，同时新增了其他段落。因此，这个版本几乎是一本全新的书。无论如何，新内容比原版内容多得多。",
+  "new": "原版文本经过修订和澄清；许多段落得到扩展，同时也新增了其他段落。因此，这个版本几乎是一本全新的书。无论如何，新内容比原版内容多得多。",
+  "cat": "不顺",
+  "reason": "「许多段落得以扩展，同时新增了其他段落」。后句「无论如何」保留后记口吻。",
+  "th_pali": "无需对照",
+  "en": "The original text has been revised and clarified; many passages have been expanded, while other passages have been newly added",
+  "norms": "不顺。",
+  "cn_reader": "「许多段落得到扩展，同时也新增了其他段落」。"
+ },
+ {
+  "id": "C04A-004",
+  "lines": [
+   17
+  ],
+  "file": "authors-postscript.md",
+  "line": 17,
+  "old": "以便他能将此书作为非营利出版物再版。",
+  "new": "好让他能把此书作为非营利出版物再版。",
+  "cat": "二次翻译腔",
+  "reason": "「以便他能将此书作为非营利出版物再版」。",
+  "th_pali": "无需对照",
+  "en": "so that he could republish this book as a non-profit publication",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「好让他能把此书作为非营利出版物再版」。"
+ },
+ {
+  "id": "C04A-005",
+  "lines": [
+   19
+  ],
+  "file": "authors-postscript.md",
+  "line": 19,
+  "old": "我表达了我的谢意，但请求他能否稍作延迟出版，以便我能利用这个机会对文本进行一些修订。最初撰写此书时，我是赶着截稿期限完成的；而且首次出版后的七年里，我又有了许多想补充进去的新想法。拉维·帕维莱教授慷慨地答应了，尽管他已经为出版此书做了准备，例如预留了必要的资金。我估计完成修订所需时间为三个月。",
+  "new": "我表达了我的谢意，但请他稍作推迟，好让我能利用这个机会对文本做一些修订。最初撰写此书时，我是赶着截稿期限完成的；而且首次出版后的七年里，我又有了许多想补充进去的新想法。拉维·帕维莱教授慷慨地答应了，尽管他已经为出版此书做了准备，例如预留了必要的资金。我估计完成修订需要三个月。",
+  "cat": "二次翻译腔",
+  "reason": "「请求他能否稍作延迟出版，以便我能利用这个机会对文本进行一些修订」「我估计完成修订所需时间为三个月」。中间赶截稿、七年新想法保留口吻。",
+  "th_pali": "无需对照",
+  "en": "I expressed my thanks, but asked whether he could delay publication a little, so that I could take this opportunity to make some revisions to the text. … I estimated that the time needed to complete the revision would be three months",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「请他稍作推迟，好让我能……做一些修订」「我估计完成修订需要三个月」。"
+ },
+ {
+  "id": "C04A-006",
+  "lines": [
+   21
+  ],
+  "file": "authors-postscript.md",
+  "line": 21,
+  "old": "为确保此书的完成，我决定拒绝所有演讲和教学邀请，直到至少这本书完成。因此，修订《佛法》是在我刚写完《佛教百科全书》约 190 页时额外插进来的任务。",
+  "new": "为确保此书的完成，我决定拒绝所有演讲和教学邀请，至少直到这本书完成。因此，修订《佛法》是在我刚写完《佛教百科全书》约 190 页时额外插进来的任务。",
+  "cat": "不顺",
+  "reason": "「直到至少这本书完成」。书名《佛教百科全书》（Buddhist Encyclopaedia）保留。",
+  "th_pali": "无需对照",
+  "en": "To ensure that this book would be completed, I decided to decline all invitations to speak and to teach, at least until this book was finished",
+  "norms": "不顺。",
+  "cn_reader": "「至少直到这本书完成」。"
+ },
+ {
+  "id": "C04A-007",
+  "lines": [
+   23
+  ],
+  "file": "authors-postscript.md",
+  "line": 23,
+  "old": "《佛教百科全书》的工作暂停了，我对那本书的所有决心都转移到了《佛法》的修订上。",
+  "new": "《佛教百科全书》的工作暂停了，我把对那本书的全部决心都转到了《佛法》的修订上。",
+  "cat": "不顺",
+  "reason": "「我对那本书的所有决心都转移到了《佛法》的修订上」。",
+  "th_pali": "无需对照",
+  "en": "work on the Buddhist Encyclopaedia was suspended, and all my determination for that book was transferred to the revision of Buddhadhamma",
+  "norms": "不顺。",
+  "cn_reader": "「我把对那本书的全部决心都转到了《佛法》的修订上」。书名不改。"
+ },
+ {
+  "id": "C04A-008",
+  "lines": [
+   25
+  ],
+  "file": "authors-postscript.md",
+  "line": 25,
+  "old": "并在某种意义上成为一个全新的项目，它产生了几个方面的影响和反响：",
+  "new": "并在某种意义上成为一个全新的项目，在几个方面产生了影响和反响：",
+  "cat": "不顺",
+  "reason": "「它产生了几个方面的影响和反响」。",
+  "th_pali": "无需对照",
+  "en": "and in a sense became an entirely new project, which produced effects and repercussions in several respects",
+  "norms": "不顺。",
+  "cn_reader": "「在几个方面产生了影响和反响」。"
+ },
+ {
+  "id": "C04A-009",
+  "lines": [
+   27
+  ],
+  "file": "authors-postscript.md",
+  "line": 27,
+  "old": "这只是一个优先事项的转换问题。",
+  "new": "这只是优先事项的转换。",
+  "cat": "不顺",
+  "reason": "「这只是一个优先事项的转换问题」。前半「这本身没有造成损害，因为我早已想继续《佛法》的工作」保留口吻。",
+  "th_pali": "无需对照",
+  "en": "This was only a matter of a shift in priorities",
+  "norms": "不顺。",
+  "cn_reader": "「这只是优先事项的转换」。"
+ },
+ {
+  "id": "C04A-010",
+  "lines": [
+   29
+  ],
+  "file": "authors-postscript.md",
+  "line": 29,
+  "old": "并感谢拉维·帕维莱教授的善意和愿意承担这些额外负担。",
+  "new": "并感谢拉维·帕维莱教授的善意，以及他愿意承担这些额外负担。",
+  "cat": "不顺",
+  "reason": "「感谢拉维·帕维莱教授的善意和愿意承担这些额外负担」。",
+  "th_pali": "无需对照",
+  "en": "and I thank Professor Rawee Pawilai for his kindness and his willingness to take on these extra burdens",
+  "norms": "不顺。",
+  "cn_reader": "「感谢……的善意，以及他愿意承担这些额外负担」。"
+ },
+ {
+  "id": "C04A-011",
+  "lines": [
+   31
+  ],
+  "file": "authors-postscript.md",
+  "line": 31,
+  "old": "我没有为这些修订建立一个正式的框架。我只是简单地在各个适当的地方进行修订。如果某些段落显得太短，我就会加以阐述；如果某些主题似乎缺失，我就会撰写新文本并将其插入正文中。",
+  "new": "我没有为这些修订建立正式的框架。我只是在各个适当的地方进行修订。如果某些段落显得太短，我就会加以阐述；如果某些主题似乎缺失，我就会撰写新文本，并把它插入正文中。",
+  "cat": "二次翻译腔",
+  "reason": "「建立一个正式的框架。我只是简单地在各个适当的地方进行修订」「撰写新文本并将其插入正文中」。",
+  "th_pali": "无需对照",
+  "en": "I did not set up a formal framework for these revisions. I simply made revisions in various appropriate places. … if some topics seemed to be missing, I would write new text and insert it into the body",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「建立正式的框架」「我只是在各个适当的地方进行修订」「撰写新文本，并把它插入正文中」。"
+ },
+ {
+  "id": "C04A-012",
+  "lines": [
+   36
+  ],
+  "file": "authors-postscript.md",
+  "line": 36,
+  "old": "所有的修订都是在原书中已经确立并存于作者心中的更全面的框架下进行的。所有的补充都是为了与这个原始模板相契合。",
+  "new": "所有的修订都是在原书中已经确立、并存在于作者心中的更全面的框架下进行的。所有的补充都是为了与这个原始模板相契合。",
+  "cat": "不顺",
+  "reason": "「已经确立并存于作者心中的更全面的框架下进行的」。后句保留口吻。",
+  "th_pali": "无需对照",
+  "en": "All the revisions were carried out within the more comprehensive framework that had already been established in the original book and that existed in the author’s mind",
+  "norms": "不顺。",
+  "cn_reader": "「已经确立、并存在于作者心中的更全面的框架」。"
+ },
+ {
+  "id": "C04A-013",
+  "lines": [
+   46
+  ],
+  "file": "authors-postscript.md",
+  "line": 46,
+  "old": "引用经文是一种承认有价值之物重要性的方式。如果所引经典是后世编纂的，引用它们就表明我们愿意听取这些作者的意见。对于需要证据或确认的事项，我们常常可以在经文中找到这些证据，从而结束任何进一步的争议或辩论。对于需要智者意见或视角的事项，我们可以在这些文本中找到此类意见和分析。",
+  "new": "引用经文，是表示重视有价值之物的一种方式。如果所引经典是后世编纂的，引用它们就表明我们愿意听取这些作者的意见。对需要证据或确认的事项，我们常常可以在经文中找到这些证据，从而结束任何进一步的争议或辩论。对需要智者意见或视角的事项，我们可以在这些文本中找到此类意见和分析。",
+  "cat": "二次翻译腔",
+  "reason": "「引用经文是一种承认有价值之物重要性的方式」「对于需要证据或确认的事项」「对于需要智者意见或视角的事项」。",
+  "th_pali": "无需对照",
+  "en": "Citing the texts is a way of acknowledging the importance of what is of value. … For matters that require evidence or confirmation… For matters that require the opinions or perspectives of the wise",
+  "norms": "二次翻译腔；「对于」。",
+  "cn_reader": "「是表示重视有价值之物的一种方式」「对需要证据或确认的事项」「对需要智者意见或视角的事项」。"
+ },
+ {
+  "id": "C04A-014",
+  "lines": [
+   48
+  ],
+  "file": "authors-postscript.md",
+  "line": 48,
+  "old": "佛教教导不要仅仅因为某事被经文引用就武断且毫无疑问地相信它，也就是说，它教导人们不要盲目和天真地相信经文的权威。有些人将其解释为佛教教导不相信或排斥经文。",
+  "new": "佛法教导不要仅仅因为某事被经文引用就武断且毫无疑问地相信它，也就是说，它教导人们不要盲目和天真地相信经文的权威。有些人把它解释为：佛法教导不相信或排斥经文。",
+  "cat": "用词",
+  "reason": "「佛教教导不要……有些人将其解释为佛教教导不相信或排斥经文」。",
+  "th_pali": "无需对照",
+  "en": "Buddhism teaches not to believe something arbitrarily and without question merely because it is cited in the scriptures… Some people interpret this as Buddhism teaching disbelief in or rejection of the scriptures",
+  "norms": "用词；R13-1。",
+  "cn_reader": "「佛法教导不要……有些人把它解释为：佛法教导不相信或排斥经文」。"
+ },
+ {
+  "id": "C04A-015",
+  "lines": [
+   78
+  ],
+  "file": "authors-postscript.md",
+  "line": 78,
+  "old": "呈现如此多的经文原始资料，或将经证作为支柱和主要支撑的另一个目的是，使本书独立于作者。尽可能地，作者也可以独立于本书。作者是以学者的身份编写本书的。我的任务是研究和汇编佛法（Buddha-Dhamma）的精髓，并将其呈现给读者。",
+  "new": "呈现如此多的经文原始资料，或以经证作为支柱和主要支撑，另一个目的是使本书独立于作者。尽可能地，作者也可以独立于本书。作者是以学者的身份编写本书的。我的任务是研究和汇编佛法（Buddha-Dhamma）的精髓，并把它呈现给读者。",
+  "cat": "二次翻译腔",
+  "reason": "「或将经证作为支柱和主要支撑的另一个目的是」「并将其呈现给读者」。其后「就好比作者引导读者觐见」等保留口吻，不硬改。",
+  "th_pali": "无需对照",
+  "en": "Another purpose of presenting so many original textual sources, or of taking textual evidence as a pillar and principal support, is to make this book independent of the author. … My task is to study and compile the essence of the Buddha-Dhamma and present it to the reader",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「或以经证作为支柱和主要支撑，另一个目的是」「并把它呈现给读者」。"
+ },
+ {
+  "id": "C04A-016",
+  "lines": [
+   84
+  ],
+  "file": "authors-postscript.md",
+  "line": 84,
+  "old": "正是这些普遍原则和实践方法，才是佛教修行种种具体细节的来源和灵感。",
+  "new": "正是这些普遍原则和实践方法，才是佛法修行种种具体细节的来源和灵感。",
+  "cat": "用词",
+  "reason": "「才是佛教修行种种具体细节的来源和灵感」。",
+  "th_pali": "无需对照",
+  "en": "It is precisely these general principles and methods of practice that are the source and inspiration of the various concrete details of Buddhist practice",
+  "norms": "用词；R13-1。",
+  "cn_reader": "「才是佛法修行种种具体细节的来源和灵感」。后文「量身定制」保留。"
+ },
+ {
+  "id": "C04A-017",
+  "lines": [
+   88
+  ],
+  "file": "authors-postscript.md",
+  "line": 88,
+  "old": "但这里也收录了许多对后世文献的经文引证，以便佛法学子了解它们并可以将其作为思考的素材。",
+  "new": "但这里也收录了许多对后世文献的经文引证，好让佛法学子了解它们，并可以把它们作为思考的素材。",
+  "cat": "二次翻译腔",
+  "reason": "「以便佛法学子了解它们并可以将其作为思考的素材」。",
+  "th_pali": "无需对照",
+  "en": "but here many textual citations from later literature have also been included, so that students of the Dhamma may come to know them and may use them as material for reflection",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「好让佛法学子了解它们，并可以把它们作为思考的素材」。"
+ },
+ {
+  "id": "C04A-018",
+  "lines": [
+   90
+  ],
+  "file": "authors-postscript.md",
+  "line": 90,
+  "old": "许多关于佛教的通俗书籍没有提供经证，因此可能给读者造成困惑或误解。",
+  "new": "许多关于佛法的通俗书籍没有给出经证，因此可能给读者造成困惑或误解。",
+  "cat": "用词",
+  "reason": "「许多关于佛教的通俗书籍没有提供经证」。",
+  "th_pali": "无需对照",
+  "en": "Many popular books on Buddhism provide no textual evidence, and thus may cause confusion or misunderstanding for the reader",
+  "norms": "用词；R13-1。",
+  "cn_reader": "「许多关于佛法的通俗书籍没有给出经证」。"
+ },
+ {
+  "id": "C04A-019",
+  "lines": [
+   92
+  ],
+  "file": "authors-postscript.md",
+  "line": 92,
+  "old": "阿毗达摩对缘起的实际呈现（即来自《阿毗达摩藏》〔Abhidhamma Piṭaka〕）是指单一心识刹那的发生。",
+  "new": "阿毗达摩对缘起的实际呈现（也就是来自《阿毗达摩藏》〔Abhidhamma Piṭaka〕）是指单一心识刹那的发生。",
+  "cat": "不顺",
+  "reason": "「实际呈现（即来自《阿毗达摩藏》）」。",
+  "th_pali": "无需对照",
+  "en": "the Abhidhamma’s actual presentation of dependent origination (that is, from the Abhidhamma Piṭaka) refers to the occurrence of a single mind-moment",
+  "norms": "不顺。",
+  "cn_reader": "「也就是来自《阿毗达摩藏》」。"
+ },
+ {
+  "id": "C04A-020",
+  "lines": [
+   100
+  ],
+  "file": "authors-postscript.md",
+  "line": 100,
+  "old": "熟悉佛教经文的人将从缩写中辨认出哪些卷册来自《巴利三藏》，哪些是后世经文。",
+  "new": "熟悉佛典的人，将从缩写中辨认出哪些卷册来自《巴利三藏》，哪些是后世经文。",
+  "cat": "用词",
+  "reason": "「熟悉佛教经文的人将从缩写中辨认出」。",
+  "th_pali": "无需对照",
+  "en": "Those familiar with the Buddhist scriptures will recognize from the abbreviations which volumes come from the Pali Canon and which are later texts",
+  "norms": "用词。",
+  "cn_reader": "「熟悉佛典的人，将从缩写中辨认出」。"
+ },
+ {
+  "id": "C04A-021",
+  "lines": [
+   102
+  ],
+  "file": "authors-postscript.md",
+  "line": 102,
+  "old": "例如后来的文本提供了补充说明，否则没有必要引用次要经文。",
+  "new": "例如后来的文本给出了补充说明，否则没有必要引用次要经文。",
+  "cat": "用词",
+  "reason": "「例如后来的文本提供了补充说明」。",
+  "th_pali": "无需对照",
+  "en": "unless there is a special reason, for example that a later text provides a supplementary explanation, there is no need to cite secondary texts",
+  "norms": "用词。",
+  "cn_reader": "「例如后来的文本给出了补充说明」。"
+ },
+ {
+  "id": "C04A-022",
+  "lines": [
+   109
+  ],
+  "file": "authors-postscript.md",
+  "line": 109,
+  "old": "脚注为主文内容提供了额外信息：如果将这些信息添加到正文中，可能会使材料的呈现过于复杂；它可能高度专业化，只对一小部分读者感兴趣；或者它是宝贵的信息，但与主文内容有些不协调。",
+  "new": "脚注为主文内容给出了额外信息：如果把这些信息加到正文中，可能会使材料的呈现过于复杂；它可能高度专业化，只对一小部分读者感兴趣；或者它是宝贵的信息，但与主文内容有些不协调。",
+  "cat": "二次翻译腔",
+  "reason": "「脚注为主文内容提供了额外信息：如果将这些信息添加到正文中」。后半保留后记说明。",
+  "th_pali": "无需对照",
+  "en": "The footnotes provide additional information for the main text: if this information were added to the body, it might make the presentation of the material overly complicated",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「脚注为主文内容给出了额外信息：如果把这些信息加到正文中」。"
+ },
+ {
+  "id": "C04A-023",
+  "lines": [
+   111
+  ],
+  "file": "authors-postscript.md",
+  "line": 111,
+  "old": "脚注对于希望进行更广泛研究的人尤其有帮助。许多脚注提供了值得进一步研究的参考资料，并有助于引导读者更详尽、全面地求知。这仿佛有许多小书包含在更大的书之内。",
+  "new": "脚注对希望作更广泛研究的人尤其有帮助。许多脚注给出了值得进一步研究的参考资料，并有助于引导读者更详尽、全面地求知。这仿佛有许多小书包含在更大的书之内。",
+  "cat": "二次翻译腔",
+  "reason": "「脚注对于希望进行更广泛研究的人尤其有帮助。许多脚注提供了值得进一步研究的参考资料」。末句比喻保留。",
+  "th_pali": "无需对照",
+  "en": "Footnotes are especially helpful for those who wish to undertake broader research. Many footnotes provide references worthy of further study",
+  "norms": "二次翻译腔；「对于」。",
+  "cn_reader": "「脚注对希望作更广泛研究的人尤其有帮助」「许多脚注给出了值得进一步研究的参考资料」。"
+ },
+ {
+  "id": "C04A-024",
+  "lines": [
+   113
+  ],
+  "file": "authors-postscript.md",
+  "line": 113,
+  "old": "由于本书非常重视经文证据，因此它倾向于学术方法是正常的，或者可以说它直接强调佛教的专业知识。它更多地侧重于教义分析，而非读者的个人性情。",
+  "new": "由于本书非常重视经文证据，因此它倾向于学术方法是正常的，或者可以说它直接强调佛法的专业知识。它更多地侧重于法义分析，而非读者的个人性情。",
+  "cat": "用词",
+  "reason": "「直接强调佛教的专业知识。它更多地侧重于教义分析」。",
+  "th_pali": "无需对照",
+  "en": "or one may say that it directly emphasizes Buddhist specialized knowledge. It focuses more on doctrinal analysis than on the personal disposition of the reader",
+  "norms": "用词；R13-1。",
+  "cn_reader": "「直接强调佛法的专业知识」「更多地侧重于法义分析」。"
+ },
+ {
+  "id": "C04A-025",
+  "lines": [
+   115
+  ],
+  "file": "authors-postscript.md",
+  "line": 115,
+  "old": "因此，本书是为佛法学子而作——为那些希望深入研究佛教、无畏而坚定、并希望掌握这些教义的人而作。它并非通过说服或激动人心地激发人们的兴趣来寻找读者。它以学术知识为基础，而不是侧重于最大化读者群。话虽如此，对于有决心和渴望知识的普通读者来说，它也并非过于困难或深奥。",
+  "new": "因此，本书是为佛法学子而作——为那些希望深入研究佛法、无畏而坚定、并希望掌握这些法义的人而作。它并非靠说服，或靠激动人心地激发人们的兴趣，来寻找读者。它以学术知识为基础，而不是侧重于最大化读者群。话虽如此，对有决心和渴望知识的普通读者来说，它也并非过于困难或深奥。",
+  "cat": "二次翻译腔",
+  "reason": "「希望深入研究佛教……掌握这些教义」「它并非通过说服或激动人心地激发人们的兴趣来寻找读者」「对于有决心和渴望知识的普通读者来说」。",
+  "th_pali": "无需对照",
+  "en": "this book is written for students of the Dhamma—for those who wish to study Buddhism in depth, who are fearless and steadfast, and who wish to master these teachings. It does not seek readers by persuasion or by stirring up interest in an exciting way",
+  "norms": "二次翻译腔；R13-1；「通过」「对于」。",
+  "cn_reader": "「深入研究佛法……掌握这些法义」「并非靠说服，或靠激动人心地激发人们的兴趣」「对有决心和渴望知识的普通读者来说」。"
+ },
+ {
+  "id": "C04A-026",
+  "lines": [
+   117
+  ],
+  "file": "authors-postscript.md",
+  "line": 117,
+  "old": "作为一本学术书籍，《佛法》包含许多佛教专业术语或源自巴利语的法（Dhamma）术语。这对于不熟悉法（Dhamma）术语或巴利语词汇的读者来说是困难的。但为了真正理解佛教教义，这是必要且不可避免的。",
+  "new": "作为一本学术书籍，《佛法》包含许多佛法专业术语或源自巴利语的法（Dhamma）术语。这对不熟悉法（Dhamma）术语或巴利语词汇的读者来说是困难的。但为了真正理解佛法教义，这是必要且不可避免的。",
+  "cat": "用词",
+  "reason": "「包含许多佛教专业术语」「这对于不熟悉……的读者来说是困难的」「为了真正理解佛教教义」。",
+  "th_pali": "无需对照",
+  "en": "As a scholarly book, Buddhadhamma contains many Buddhist technical terms or Dhamma terms derived from Pali. This is difficult for readers who are not familiar with Dhamma terms or Pali vocabulary. But in order to truly understand Buddhist doctrine, this is necessary and unavoidable",
+  "norms": "用词；R13-1；「对于」。",
+  "cn_reader": "「许多佛法专业术语」「这对不熟悉……的读者来说是困难的」「真正理解佛法教义」。"
+ },
+ {
+  "id": "C04A-027",
+  "lines": [
+   121
+  ],
+  "file": "authors-postscript.md",
+  "line": 121,
+  "old": "对于那些有共同理解的人来说，巴利语词汇是方便传达思想的手段。对于那些求知若渴的佛法学子，如果他们有耐心学习一些巴利语，这种词汇可以作为教学媒介，加速他们的理解。",
+  "new": "对那些有共同理解的人来说，巴利语词汇是方便传达思想的手段。对那些求知若渴的佛法学子，如果他们有耐心学习一些巴利语，这种词汇可以作为教学媒介，加速他们的理解。",
+  "cat": "不顺",
+  "reason": "两处句首「对于那些」。",
+  "th_pali": "无需对照",
+  "en": "For those who share a common understanding, Pali terms are a convenient means of conveying ideas. For those eager students of the Dhamma, if they have the patience to learn some Pali, such vocabulary can serve as a medium of teaching and speed their understanding",
+  "norms": "不顺。",
+  "cn_reader": "「对那些有共同理解的人来说」「对那些求知若渴的佛法学子」。"
+ },
+ {
+  "id": "C04A-028",
+  "lines": [
+   129
+  ],
+  "file": "authors-postscript.md",
+  "line": 129,
+  "old": "还有些人是出于充分的理由和正当地批评佛教的某些方面。",
+  "new": "还有些人是出于充分的理由，正当地批评佛教的某些方面。",
+  "cat": "不顺",
+  "reason": "「出于充分的理由和正当地批评佛教的某些方面」。此处「佛教」指作为批评对象的宗教／传统，保留。",
+  "th_pali": "无需对照",
+  "en": "and still others criticize certain aspects of Buddhism for good reasons and justly",
+  "norms": "不顺。",
+  "cn_reader": "「出于充分的理由，正当地批评佛教的某些方面」。「佛教」作被批评的对象，保留。"
+ },
+ {
+  "id": "C04A-029",
+  "lines": [
+   135
+  ],
+  "file": "authors-postscript.md",
+  "line": 135,
+  "old": "然后将重点放在并批评佛教教义中似乎与此行为相符的某个方面。批评者很少攻击真实、本质的佛教教义。",
+  "new": "然后将重点放在佛法教义中似乎与此行为相符的某个方面，并加以批评。批评者很少攻击真实、本质的佛法教义。",
+  "cat": "二次翻译腔",
+  "reason": "「然后将重点放在并批评佛教教义中似乎与此行为相符的某个方面」「真实、本质的佛教教义」。前「佛教徒」保留。",
+  "th_pali": "无需对照",
+  "en": "they then focus on and criticize some aspect of Buddhist doctrine that seems to accord with this behaviour. Critics rarely attack the true, essential Buddhist teachings",
+  "norms": "二次翻译腔；R13-1。",
+  "cn_reader": "「将重点放在佛法教义中……的某个方面，并加以批评」「真实、本质的佛法教义」。"
+ },
+ {
+  "id": "C04A-030",
+  "lines": [
+   137
+  ],
+  "file": "authors-postscript.md",
+  "line": 137,
+  "old": "佛教徒可以利用这些批评进行自我反省，然后调整自己的行为以符合真实教导。",
+  "new": "佛教徒可以利用这些批评作自我反省，然后调整自己的行为以符合真实教导。",
+  "cat": "不顺",
+  "reason": "「可以利用这些批评进行自我反省」。「佛教徒」保留。",
+  "th_pali": "无需对照",
+  "en": "Buddhists can use these criticisms for self-reflection, and then adjust their behaviour to accord with the true teaching",
+  "norms": "不顺。",
+  "cn_reader": "「可以利用这些批评作自我反省」。"
+ },
+ {
+  "id": "C04A-031",
+  "lines": [
+   156
+  ],
+  "file": "authors-postscript.md",
+  "line": 156,
+  "old": "作为佛法学子撰写本书，写作行为促进了我个人的学习。因此，我很乐意回应建议和异议，并在得知错误时本着相互的善意和对法（Dhamma）的共同热爱进行修改，以使本书得以完成。",
+  "new": "作为佛法学子撰写本书，写作也促进了我个人的学习。因此，我很乐意回应建议和异议，并在得知错误时，本着相互的善意和对法（Dhamma）的共同热爱加以修改，以使本书得以完成。",
+  "cat": "不顺",
+  "reason": "「写作行为促进了我个人的学习」「本着相互的善意和对法的共同热爱进行修改」。乐意回应等口吻保留。",
+  "th_pali": "无需对照",
+  "en": "Writing this book as a student of the Dhamma, the act of writing has furthered my own learning. Therefore I am glad to respond to suggestions and objections, and when I learn of errors, to make corrections in a spirit of mutual goodwill and a shared love of the Dhamma, so that the book may be completed",
+  "norms": "不顺。",
+  "cn_reader": "「写作也促进了我个人的学习」「加以修改」。"
+ },
+ {
+  "id": "C04A-032",
+  "lines": [
+   158
+  ],
+  "file": "authors-postscript.md",
+  "line": 158,
+  "old": "并坚持认为其符合佛教。然后极端而狂热地执着于这些信仰或观点，以至于自欺。有时他们甚至不愿意聆听佛陀自己的话语，甚至可能拒绝或诋毁它们，声称它们不代表真正的佛教。",
+  "new": "并坚持认为其符合佛法。然后极端而狂热地执着于这些信仰或观点，以至于自欺。有时他们甚至不愿意聆听佛陀自己的话语，甚至可能拒绝或诋毁它们，声称它们不代表真正的佛法。",
+  "cat": "用词",
+  "reason": "「坚持认为其符合佛教」「声称它们不代表真正的佛教」。",
+  "th_pali": "无需对照",
+  "en": "and insist that these accord with Buddhism. … they may even reject or disparage them, claiming that they do not represent true Buddhism",
+  "norms": "用词；R13-1。",
+  "cn_reader": "「符合佛法」「不代表真正的佛法」。"
+ },
+ {
+  "id": "C04A-033",
+  "lines": [
+   166
+  ],
+  "file": "authors-postscript.md",
+  "line": 166,
+  "old": "因此，seuksah 的含义已被转化为等同于 pariyatti（“正式学习”）这一术语。",
+  "new": "因此，seuksah 的含义已被转成与 pariyatti（“正式学习”）这一术语等同。",
+  "cat": "不顺",
+  "reason": "「seuksah 的含义已被转化为等同于 pariyatti（“正式学习”）这一术语」。",
+  "th_pali": "无需对照",
+  "en": "Thus the meaning of seuksah has been transformed into the equivalent of the term pariyatti (“formal learning”)",
+  "norms": "不顺。",
+  "cn_reader": "「已被转成与 pariyatti……这一术语等同」。"
+ },
+ {
+  "id": "C04A-034",
+  "lines": [
+   168
+  ],
+  "file": "authors-postscript.md",
+  "line": 168,
+  "old": "它也被称为摩揭陀俗语（Magadhi Prakrit，摩揭陀的语言）。",
+  "new": "它也称为摩揭陀俗语（Magadhi Prakrit，摩揭陀的语言）。",
+  "cat": "不顺",
+  "reason": "「它也被称为摩揭陀俗语」。",
+  "th_pali": "无需对照",
+  "en": "it is also called Magadhi Prakrit, the language of Magadha",
+  "norms": "不顺。",
+  "cn_reader": "「它也称为摩揭陀俗语」。括注拉丁不改，无须登记 latin-allow。"
+ },
+ {
+  "id": "C04A-035",
+  "lines": [
+   170
+  ],
+  "file": "authors-postscript.md",
+  "line": 170,
+  "old": "因为我感觉到善友（kalyāṇamitta）和如理作意（yoniso-manasikāra）的主题被佛教徒普遍忽视，我曾专注于通过引用大量佛陀的话语来强调这些原则的重要性，以证明其意义。",
+  "new": "因为我感觉到善友（kalyāṇamitta）和如理作意（yoniso-manasikāra）的主题被佛教徒普遍忽视，我曾专注于引用大量佛陀的话语，来强调这些原则的重要性，以证明其意义。",
+  "cat": "二次翻译腔",
+  "reason": "「我曾专注于通过引用大量佛陀的话语来强调这些原则的重要性」。「佛教徒」保留。",
+  "th_pali": "无需对照",
+  "en": "because I felt that the themes of the good friend (kalyāṇamitta) and wise attention (yoniso-manasikāra) were generally neglected by Buddhists, I had focused on emphasizing the importance of these principles by citing a great many of the Buddha’s own words, in order to demonstrate their significance",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「我曾专注于引用大量佛陀的话语，来强调这些原则的重要性」。"
+ },
+ {
+  "id": "C04A-036",
+  "lines": [
+   176
+  ],
+  "file": "authors-postscript.md",
+  "line": 176,
+  "old": "对于尚未在泰国出版的经文，或尚未在泰国获得的其他经文研究工具，我偶尔会依赖英文或缅甸文版本作为这项工作的辅助。",
+  "new": "对尚未在泰国出版的经文，或尚未在泰国获得的其他经文研究工具，我偶尔会依赖英文或缅甸文版本作为这项工作的辅助。",
+  "cat": "不顺",
+  "reason": "「对于尚未在泰国出版的经文」。后「我在此希望记录我所获得的益处」保留口吻。",
+  "th_pali": "无需对照",
+  "en": "For texts not yet published in Thailand, or other research tools for the texts not yet available in Thailand, I have occasionally relied on English or Burmese editions as an aid to this work",
+  "norms": "不顺。",
+  "cn_reader": "「对尚未在泰国出版的经文」。"
+ },
+ {
+  "id": "C04A-037",
+  "lines": [
+   180
+  ],
+  "file": "authors-postscript.md",
+  "line": 180,
+  "old": "当时他协助规划和联络，因此也为本书的制作提供了大力支持。",
+  "new": "当时他协助规划和联络，因此也为本书的制作给予了大力支持。",
+  "cat": "用词",
+  "reason": "「因此也为本书的制作提供了大力支持」。致谢口吻保留。",
+  "th_pali": "无需对照",
+  "en": "At that time he assisted with planning and liaison, and thus also provided strong support for the making of this book",
+  "norms": "用词。",
+  "cn_reader": "「给予了大力支持」。"
+ },
+ {
+  "id": "C04A-038",
+  "lines": [
+   186
+  ],
+  "file": "authors-postscript.md",
+  "line": 186,
+  "old": "在出版的初期阶段，Bancha Chalermchaikit 先生提供了有益的监督，并帮助为现在奠定了坚实的基础。",
+  "new": "在出版的初期阶段，Bancha Chalermchaikit 先生给予了有益的监督，并帮助为现在奠定了坚实的基础。",
+  "cat": "用词",
+  "reason": "「提供了有益的监督」。人名拉丁不改。",
+  "th_pali": "无需对照",
+  "en": "In the early stages of publication, Mr. Bancha Chalermchaikit provided helpful supervision and helped lay a solid foundation for the present",
+  "norms": "用词。",
+  "cn_reader": "「给予了有益的监督」。"
+ },
+ {
+  "id": "C04A-039",
+  "lines": [
+   192
+  ],
+  "file": "authors-postscript.md",
+  "line": 192,
+  "old": "有许多人每天提供帮助，甚至与我分享他们化缘所得的食物。",
+  "new": "有许多人每天给予帮助，甚至与我分享他们化缘所得的食物。",
+  "cat": "用词",
+  "reason": "「有许多人每天提供帮助」。后文寺名与人名保留。",
+  "th_pali": "无需对照",
+  "en": "there were many people who provided help every day, and even shared with me the food they had received on alms-round",
+  "norms": "用词。",
+  "cn_reader": "「有许多人每天给予帮助」。"
+ },
+ {
+  "id": "C04A-040",
+  "lines": [
+   9
+  ],
+  "file": "bibliography.md",
+  "line": 9,
+  "old": "本参考文献列表主要旨在为希望了解三藏典籍、藏外典籍及其现有英译本的读者提供参考。所列文本以《佛法》中引用者为主，但也有一些未被引用。此外，英文译本列表并非详尽无遗。",
+  "new": "本参考文献列表主要是为希望了解三藏典籍、藏外典籍及其现有英译本的读者而设。所列文本以《佛法》中引用者为主，但也有一些未被引用。此外，英文译本列表并非详尽无遗。",
+  "cat": "不顺",
+  "reason": "「本参考文献列表主要旨在为希望了解……的读者提供参考」。书目条目本身以拉丁／书名为主，不改拉丁。",
+  "th_pali": "无需对照",
+  "en": "This list of references is intended primarily to provide a reference for readers who wish to know about the canonical and extra-canonical texts and their existing English translations",
+  "norms": "不顺。",
+  "cn_reader": "「主要是为希望了解……的读者而设」。"
+ },
+ {
+  "id": "C04A-041",
+  "lines": [
+   235
+  ],
+  "file": "bibliography.md",
+  "line": 235,
+  "old": "上述《暹罗王国巴利三藏》的泰文译本被称为《皇家版三藏》（Royal Tipiṭaka），由宗教事务部于 1971 年出版（第二次印刷）。",
+  "new": "上述《暹罗王国巴利三藏》的泰文译本称为《皇家版三藏》（Royal Tipiṭaka），由宗教事务部于 1971 年出版（第二次印刷）。",
+  "cat": "不顺",
+  "reason": "「泰文译本被称为《皇家版三藏》」。机构名「摩诃蒙固佛教大学」保留。拉丁书名不改。",
+  "th_pali": "无需对照",
+  "en": "The Thai translation of the above Syāmraṭṭhassa Tepiṭakaṁ is called the Royal Tipiṭaka, published by the Department of Religious Affairs in 1971 (second printing)",
+  "norms": "不顺。",
+  "cn_reader": "「泰文译本称为《皇家版三藏》」。"
+ },
+ {
+  "id": "C04A-042",
+  "lines": [
+   159
+  ],
+  "file": "p-a-payutto.md",
+  "line": 159,
+  "old": "他的巨著《佛法》（Buddhadhamma）于 1971 年首次出版；第一版被称为 Wan Waithayakon（或“原始”）版，共 206 页。1982 年，作者增加了更多内容；此版被称为修订增补版，共 1042 页。2012 年，又增加了更多内容；即现行的扩充版，共 1330 页。",
+  "new": "他的巨著《佛法》（Buddhadhamma）于 1971 年首次出版；第一版称为 Wan Waithayakon（或“原始”）版，共 206 页。1982 年，作者增加了更多内容；此版称为修订增补版，共 1042 页。2012 年，又增加了更多内容；也就是现行的扩充版，共 1330 页。",
+  "cat": "不顺",
+  "reason": "「第一版被称为」「此版被称为」「即现行的扩充版」。版次专名 Wan Waithayakon 不改。",
+  "th_pali": "无需对照",
+  "en": "His magnum opus Buddhadhamma was first published in 1971; the first edition is called the Wan Waithayakon (or “original”) edition, 206 pages. In 1982 the author added more material; this edition is called the revised and enlarged edition, 1,042 pages. In 2012 still more material was added; that is, the current expanded edition, 1,330 pages",
+  "norms": "不顺。",
+  "cn_reader": "「第一版称为」「此版称为」「也就是现行的扩充版」。"
+ },
+ {
+  "id": "C04A-043",
+  "lines": [
+   161
+  ],
+  "file": "p-a-payutto.md",
+  "line": 161,
+  "old": "这套录音现以 20 张 MP3 光盘的形式免费流通，也通过网站、应用程序等其他媒介分享。",
+  "new": "这套录音现以 20 张 MP3 光盘的形式免费流通，也经网站、应用程序等其他媒介分享。",
+  "cat": "二次翻译腔",
+  "reason": "「也通过网站、应用程序等其他媒介分享」。",
+  "th_pali": "无需对照",
+  "en": "This set of recordings now circulates freely in the form of 20 MP3 discs, and is also shared through other media such as websites and applications",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「也经网站、应用程序等其他媒介分享」。"
+ },
+ {
+  "id": "C04A-044",
+  "lines": [
+   165
+  ],
+  "file": "p-a-payutto.md",
+  "line": 165,
+  "old": "按主题分类（虽称为“套”，但有些是单张光盘，自成一个主题）：",
+  "new": "按主题分类（虽称“套”，但有些是单张光盘，自成一个主题）：",
+  "cat": "不顺",
+  "reason": "「虽称为“套”」。开示标题本身不改。",
+  "th_pali": "无需对照",
+  "en": "classified by theme (although called a “set,” some are single discs, each a theme in itself)",
+  "norms": "不顺。",
+  "cn_reader": "「虽称“套”」。"
+ },
+ {
+  "id": "C04A-045",
+  "lines": [
+   257
+  ],
+  "file": "p-a-payutto.md",
+  "line": 257,
+  "old": "自 2004 年起（即从获得世界佛教大学授予的“最杰出学者”荣誉开始），尊者巴育陀已请求免于亲自出席相关荣誉典礼。",
+  "new": "自 2004 年起（也就是从获得世界佛教大学授予的“最杰出学者”荣誉开始），尊者巴育陀已请求免于亲自出席相关荣誉典礼。",
+  "cat": "不顺",
+  "reason": "「自 2004 年起（即从获得世界佛教大学……开始）」。「世界佛教大学」为机构专名，保留。",
+  "th_pali": "无需对照",
+  "en": "from 2004 onward (that is, beginning from the honour of “Most Outstanding Scholar” conferred by the World Buddhist University)",
+  "norms": "不顺。",
+  "cn_reader": "「也就是从获得世界佛教大学……开始」。"
+ },
+ {
+  "id": "C04A-046",
+  "lines": [
+   41
+  ],
+  "file": "president-of-the-buddhadhamma-foundation.md",
+  "line": 41,
+  "old": "由尊者帕·贴威提（Phra Debvedi，即 P. A. Payutto）担任住持。",
+  "new": "由尊者帕·贴威提（Phra Debvedi，也就是 P. A. Payutto）担任住持。",
+  "cat": "不顺",
+  "reason": "「帕·贴威提（Phra Debvedi，即 P. A. Payutto）」。",
+  "th_pali": "无需对照",
+  "en": "with Venerable Phra Debvedi (that is, P. A. Payutto) as abbot",
+  "norms": "不顺。",
+  "cn_reader": "「也就是 P. A. Payutto」。"
+ },
+ {
+  "id": "C04A-047",
+  "lines": [
+   45
+  ],
+  "file": "president-of-the-buddhadhamma-foundation.md",
+  "line": 45,
+  "old": "整理帕·达摩毗达迦尊者（Phra Dhammapitaka，即 P. A. Payutto）的生平资料和成就清单，并将其提交给教育部教师培训委员会（现称为 Rajabhat 研究所），以呈报给联合国教科文组织。",
+  "new": "整理帕·达摩毗达迦尊者（Phra Dhammapitaka，也就是 P. A. Payutto）的生平资料和成就清单，并把它提交给教育部教师培训委员会（现称为 Rajabhat 研究所），以呈报给联合国教科文组织。",
+  "cat": "不顺",
+  "reason": "「即 P. A. Payutto」「并将其提交给……（现称为 Rajabhat 研究所）」。机构拉丁名不改。",
+  "th_pali": "无需对照",
+  "en": "compiled biographical materials and a list of accomplishments of Venerable Phra Dhammapitaka (that is, P. A. Payutto) and submitted them to the Teacher Training Committee of the Ministry of Education (now called the Rajabhat Institute) for presentation to UNESCO",
+  "norms": "不顺。",
+  "cn_reader": "「也就是 P. A. Payutto」「并把它提交给」「现称为」保留，因是机构沿革称谓。"
+ },
+ {
+  "id": "C04A-048",
+  "lines": [
+   22
+  ],
+  "file": "titlepage.md",
+  "line": 22,
+  "old": "本电子书可从 buddhadhamma.github.io 免费下载。分发和商业权利由佛法基金会保留。如果您希望在您的网站上分发此书，请向佛法基金会发送您的请求。",
+  "new": "本电子书可从 buddhadhamma.github.io 免费下载。流通权及商业权利归佛法基金会所有。如欲在您的网站上流通本书，请向佛法基金会提出申请。",
+  "cat": "不顺",
+  "reason": "扉页权利说明译腔明显，与版权页已有表述同义，仅顺中文，不改权利归属与申请途径。版权页本文另核。",
+  "th_pali": "无需对照",
+  "en": "This ebook may be downloaded free of charge from buddhadhamma.github.io. Distribution and commercial rights are reserved by the Buddhadhamma Foundation. If you wish to distribute this book on your website, please send your request to the Buddhadhamma Foundation",
+  "norms": "不顺。不改实质权利。",
+  "cn_reader": "与版权页一致：「流通权及商业权利归佛法基金会所有。如欲在您的网站上流通本书，请向佛法基金会提出申请」。"
+ },
+ {
+  "id": "C04A-049",
+  "lines": [
+   9
+  ],
+  "file": "copyright.md",
+  "line": 9,
+  "old": "自然法则及其对生命的益处",
+  "new": "自然法则及其对生命的利益",
+  "cat": "用词",
+  "reason": "版权页正文副题作「益处」，与书名及扉页、index 已冻结或已用之「利益」不一致。只改这一字，不改权利、出版者、年份等实质内容。",
+  "th_pali": "无需对照",
+  "en": "The Laws of Nature and Their Benefits to Life",
+  "norms": "用词。书名统一为「利益」。",
+  "cn_reader": "「自然法则及其对生命的利益」。非改版权实质。"
+ },
+ {
+  "id": "C04A-050",
+  "lines": [
+   186
+  ],
+  "file": "authors-postscript.md",
+  "line": 186,
+  "old": "对于本次出版，Sunai Setboonsarng 先生是促成这项工作完成的关键志愿者。",
+  "new": "对本次出版，Sunai Setboonsarng 先生是促成这项工作完成的关键志愿者。",
+  "cat": "不顺",
+  "reason": "「对于本次出版」。人名拉丁不改。",
+  "th_pali": "无需对照",
+  "en": "For this publication, Mr. Sunai Setboonsarng was the key volunteer who brought the work to completion",
+  "norms": "不顺。",
+  "cn_reader": "「对本次出版」。"
+ },
+ {
+  "id": "C04A-051",
+  "lines": [
+   188
+  ],
+  "file": "authors-postscript.md",
+  "line": 188,
+  "old": "仍然是为《佛法》初版打字手稿的同一个人，即 Choldhi Dhammavarangkun 先生，我此前的手稿几乎都是由他打字的。",
+  "new": "仍然是为《佛法》初版打字手稿的同一个人，也就是 Choldhi Dhammavarangkun 先生，我此前的手稿几乎都是由他打字的。",
+  "cat": "不顺",
+  "reason": "「同一个人，即 Choldhi Dhammavarangkun 先生」。",
+  "th_pali": "无需对照",
+  "en": "still the same person who typed the manuscript for the first edition of Buddhadhamma, namely Mr. Choldhi Dhammavarangkun",
+  "norms": "不顺。",
+  "cn_reader": "「也就是 Choldhi Dhammavarangkun 先生」。"
+ },
+ {
+  "id": "C04A-052",
+  "lines": [
+   219
+  ],
+  "file": "authors-postscript.md",
+  "line": 219,
+  "old": "指前一种含义，即三藏（Tipiṭaka）的原典内容。",
+  "new": "指前一种含义，也就是三藏（Tipiṭaka）的原典内容。",
+  "cat": "不顺",
+  "reason": "脚注7：「指前一种含义，即三藏」。",
+  "th_pali": "无需对照",
+  "en": "refers to the former meaning, namely the original content of the Tipiṭaka",
+  "norms": "不顺。",
+  "cn_reader": "「也就是三藏（Tipiṭaka）的原典内容」。"
+ },
+ {
+  "id": "C04A-053",
+  "lines": [
+   104
+  ],
+  "file": "bibliography.md",
+  "line": 104,
+  "old": "约佛历 236 年，即公元前 307 年",
+  "new": "约佛历 236 年，也就是公元前 307 年",
+  "cat": "不顺",
+  "reason": "「约佛历 236 年，即公元前 307 年」。书目其余拉丁与书名不改。",
+  "th_pali": "无需对照",
+  "en": "around 236 B.E., that is, 307 BCE",
+  "norms": "不顺。",
+  "cn_reader": "「也就是公元前 307 年」。"
+ },
+ {
+  "id": "C04A-054",
+  "lines": [
+   125
+  ],
+  "file": "bibliography.md",
+  "line": 125,
+  "old": "约佛历 500 年，即公元 43 年撰写",
+  "new": "约佛历 500 年，也就是公元 43 年撰写",
+  "cat": "不顺",
+  "reason": "「约佛历 500 年，即公元 43 年」。",
+  "th_pali": "无需对照",
+  "en": "composed around 500 B.E., that is, 43 CE",
+  "norms": "不顺。",
+  "cn_reader": "「也就是公元 43 年撰写」。"
+ }
+]

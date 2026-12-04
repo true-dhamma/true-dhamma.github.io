@@ -1,0 +1,1618 @@
+[
+ {
+  "id": "C18-001",
+  "file": "awakened-beings.md",
+  "lines": [
+   1152
+  ],
+  "line": 1152,
+  "old": "赖于",
+  "new": "赖",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-002",
+  "file": "awakened-beings.md",
+  "lines": [
+   1172
+  ],
+  "line": 1172,
+  "old": "通过无色界等至从色身中解脱，并通过圣道从名身中解脱。他们有两种解脱时刻：通过禅那中的定力压制烦恼（vikkhambhana）时，以及通过",
+  "new": "以无色界等至从色身中解脱，并以圣道从名身中解脱。他们有两种解脱时刻：以禅那中的定力压制烦恼（vikkhambhana）时，以及以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-003",
+  "file": "awakened-beings.md",
+  "lines": [
+   1211
+  ],
+  "line": 1211,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-004",
+  "file": "awakened-beings.md",
+  "lines": [
+   1265
+  ],
+  "line": 1265,
+  "old": "通过对已生成的事物的厌离、离贪及其止息，他不执取而解脱。他以正确的智慧如实观照：“它的生起是以彼为食。”如此观照后，通过对因食而生起的事物的厌离、离贪及其止息，他不执取而解脱。他以正确的智慧如实观照：“随着彼食的止息，已生成的会止息。”如此观照后，通过",
+  "new": "凭对已生成的事物的厌离、离贪及其止息，他不执取而解脱。他以正确的智慧如实观照：“它的生起是以彼为食。”如此观照后，凭对因食而生起的事物的厌离、离贪及其止息，他不执取而解脱。他以正确的智慧如实观照：“随着彼食的止息，已生成的会止息。”如此观照后，凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-005",
+  "file": "awakened-beings.md",
+  "lines": [
+   1275
+  ],
+  "line": 1275,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-006",
+  "file": "awakened-beings.md",
+  "lines": [
+   1288
+  ],
+  "line": 1288,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-007",
+  "file": "awakened-beings.md",
+  "lines": [
+   1290
+  ],
+  "line": 1290,
+  "old": "于以智慧充分思虑后接受此等教法者，被",
+  "new": "以智慧充分思虑后接受此等教法者，",
+  "cat": "翻译腔",
+  "reason": "「被称为」改为「称为」；「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-008",
+  "file": "awakened-beings.md",
+  "lines": [
+   1292
+  ],
+  "line": 1292,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-009",
+  "file": "awakened-beings.md",
+  "lines": [
+   1297
+  ],
+  "line": 1297,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-010",
+  "file": "awakened-beings.md",
+  "lines": [
+   1299
+  ],
+  "line": 1299,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-011",
+  "file": "awakened-beings.md",
+  "lines": [
+   1322
+  ],
+  "line": 1322,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-012",
+  "file": "awakened-beings.md",
+  "lines": [
+   1324
+  ],
+  "line": 1324,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-013",
+  "file": "awakened-beings.md",
+  "lines": [
+   1326
+  ],
+  "line": 1326,
+  "old": "视为自我或属于自我，但我还不是阿罗汉，漏已尽者。贤友们，我心中仍有与这五取蕴相关的“我是”的念头，但我没有将〔它们中的任何一个〕视为",
+  "new": "看作自我或属于自我，但我还不是阿罗汉，漏已尽者。贤友们，我心中仍有与这五取蕴相关的“我是”的念头，但我没有将〔它们中的任何一个〕看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-014",
+  "file": "awakened-beings.md",
+  "lines": [
+   1330
+  ],
+  "line": 1330,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-015",
+  "file": "awakened-beings.md",
+  "lines": [
+   1340
+  ],
+  "line": 1340,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-016",
+  "file": "awakened-beings.md",
+  "lines": [
+   1349
+  ],
+  "line": 1349,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-017",
+  "file": "awakened-beings.md",
+  "lines": [
+   1351
+  ],
+  "line": 1351,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-018",
+  "file": "awakened-beings.md",
+  "lines": [
+   1378
+  ],
+  "line": 1378,
+  "old": "被称为正等正觉者。同样地，慧解脱比丘以对色〔受、想、行、识〕的厌离、离欲、灭尽、无取而解脱，因此被",
+  "new": "称为正等正觉者。同样地，慧解脱比丘以对色〔受、想、行、识〕的厌离、离欲、灭尽、无取而解脱，因此",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-019",
+  "file": "awakened-beings.md",
+  "lines": [
+   1391
+  ],
+  "line": 1391,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-020",
+  "file": "awakened-beings.md",
+  "lines": [
+   1404
+  ],
+  "line": 1404,
+  "old": "类有可能通过",
+  "new": "有可能凭",
+  "cat": "翻译腔",
+  "reason": "非固定搭配的「人类」改为「人／人的」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」；「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-021",
+  "file": "awakened-beings.md",
+  "lines": [
+   1406
+  ],
+  "line": 1406,
+  "old": "意味着",
+  "new": "是指",
+  "cat": "翻译腔",
+  "reason": "「意味着」改为「是指」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-022",
+  "file": "awakened-beings.md",
+  "lines": [
+   1433
+  ],
+  "line": 1433,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-023",
+  "file": "awakened-beings.md",
+  "lines": [
+   1484
+  ],
+  "line": 1484,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-024",
+  "file": "awakened-beings.md",
+  "lines": [
+   1486
+  ],
+  "line": 1486,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-025",
+  "file": "awakened-beings.md",
+  "lines": [
+   1494
+  ],
+  "line": 1494,
+  "old": "于那些觉得涅槃太过遥远、玄奥或虚无的人来说，可以将须陀洹果位作为理解的桥梁，因为须陀洹果更接近他们的经验，也更容易理解。同时，须陀洹果与涅槃直接相关，因为它“进入导向涅槃之流”或对涅槃的“初见”（paṭhama-dassana）。[\\[193\\]](#fn-fn193){:id=\"fr-fn193\"}这种方式对当代人同时有两种益处，并且仍然符合佛陀的原则。须陀洹果应该是修行者和整个佛教界的目标。同时，修行者也可以达到一个中间阶段，成为“随信行者”（saddhānusārī）或“随法行者”（dhammānusārī）（参见附注 7.5“随信行者与随法行者”）。他们被视为",
+  "new": "那些觉得涅槃太过遥远、玄奥或虚无的人来说，可以将须陀洹果位作为理解的桥梁，因为须陀洹果更接近他们的经验，也更容易理解。同时，须陀洹果与涅槃直接相关，因为它“进入导向涅槃之流”或对涅槃的“初见”（paṭhama-dassana）。[\\[193\\]](#fn-fn193){:id=\"fr-fn193\"}这种方式对当代人同时有两种益处，并且仍然符合佛陀的原则。须陀洹果应该是修行者和整个佛教界的目标。同时，修行者也可以达到一个中间阶段，成为“随信行者”（saddhānusārī）或“随法行者”（dhammānusārī）（参见附注 7.5“随信行者与随法行者”）。他们被看作",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」；「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-026",
+  "file": "awakened-beings.md",
+  "lines": [
+   1512
+  ],
+  "line": 1512,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-027",
+  "file": "awakened-beings.md",
+  "lines": [
+   1521
+  ],
+  "line": 1521,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-028",
+  "file": "awakened-beings.md",
+  "lines": [
+   1537
+  ],
+  "line": 1537,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-029",
+  "file": "awakened-beings.md",
+  "lines": [
+   1542
+  ],
+  "line": 1542,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-030",
+  "file": "awakened-beings.md",
+  "lines": [
+   1575
+  ],
+  "line": 1575,
+  "old": "于戒除杀生者，这种恐怖的恶报就止息了……。偷盗者在当下和未来都会遭遇恐怖的恶报……。对于戒除不与取者，这种恐怖的恶报就止息了……。从事性邪行者在当下和未来都会遭遇恐怖的恶报……。对于戒除性邪行者，这种恐怖的恶报就止息了……。说妄语者在当下和未来都会遭遇恐怖的恶报……。对于戒除妄语者，这种恐怖的恶报就止息了……。沉溺于酒、烈酒和麻醉品者在当下和未来都会遭遇恐怖的恶报……。对于",
+  "new": "戒除杀生者，这种恐怖的恶报就止息了……。偷盗者在当下和未来都会遭遇恐怖的恶报……。对戒除不与取者，这种恐怖的恶报就止息了……。从事性邪行者在当下和未来都会遭遇恐怖的恶报……。对戒除性邪行者，这种恐怖的恶报就止息了……。说妄语者在当下和未来都会遭遇恐怖的恶报……。对戒除妄语者，这种恐怖的恶报就止息了……。沉溺于酒、烈酒和麻醉品者在当下和未来都会遭遇恐怖的恶报……。对",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-031",
+  "file": "awakened-beings.md",
+  "lines": [
+   1600
+  ],
+  "line": 1600,
+  "old": "被称为须陀洹用来检视和自我评估的“法镜”或“法之明镜”（dhammādāsa）。[\\[210\\]](#fn-fn210){:id=\"fr-fn210\"}它们有时被称为“福德之海”“善缘之海”和“喜悦之食”。[\\[211\\]](#fn-fn211){:id=\"fr-fn211\"}有时它们也被称为“现法乐住”（diṭṭhadhamma-sukhavihāra）的殊胜住处。[\\[212\\]](#fn-fn212){:id=\"fr-fn212\"}善行有时扩展为三种清净的身业和四种清净的语业，合称为七种本质品质（saddhamma），在这种情况下，入流支被",
+  "new": "称为须陀洹用来检视和自我评估的“法镜”或“法之明镜”（dhammādāsa）。[\\[210\\]](#fn-fn210){:id=\"fr-fn210\"}它们有时称为“福德之海”“善缘之海”和“喜悦之食”。[\\[211\\]](#fn-fn211){:id=\"fr-fn211\"}有时它们也称为“现法乐住”（diṭṭhadhamma-sukhavihāra）的殊胜住处。[\\[212\\]](#fn-fn212){:id=\"fr-fn212\"}善行有时扩展为三种清净的身业和四种清净的语业，合称为七种本质品质（saddhamma），在这种情况下，入流支",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-032",
+  "file": "awakened-beings.md",
+  "lines": [
+   1620
+  ],
+  "line": 1620,
+  "old": "通过亲身证知，就在当下进入并安住于那因诸漏灭尽而无漏的心解脱和慧解脱！”而他通过",
+  "new": "以亲身证知，就在当下进入并安住于那因诸漏灭尽而无漏的心解脱和慧解脱！”而他以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-033",
+  "file": "awakened-beings.md",
+  "lines": [
+   1663
+  ],
+  "line": 1663,
+  "old": "就被",
+  "new": "就",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-034",
+  "file": "awakened-beings.md",
+  "lines": [
+   1682
+  ],
+  "line": 1682,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-035",
+  "file": "awakened-beings.md",
+  "lines": [
+   1712
+  ],
+  "line": 1712,
+  "old": "于",
+  "new": "",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-036",
+  "file": "awakened-beings.md",
+  "lines": [
+   1772
+  ],
+  "line": 1772,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-037",
+  "file": "awakened-beings.md",
+  "lines": [
+   1774
+  ],
+  "line": 1774,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-038",
+  "file": "awakened-beings.md",
+  "lines": [
+   1790
+  ],
+  "line": 1790,
+  "old": "被称为许多其他名称，但因为佛陀在这里强调了它们，所以它们被",
+  "new": "称为许多其他名称，但因为佛陀在这里强调了它们，所以它们",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-039",
+  "file": "awakened-beings.md",
+  "lines": [
+   1807
+  ],
+  "line": 1807,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-040",
+  "file": "awakened-beings.md",
+  "lines": [
+   1813
+  ],
+  "line": 1813,
+  "old": "类通过自身的努力以及正念和智慧，能够证悟最高真理。人类可以在对待外部环境的正确行为以及善法品质方面得到训练和培养。他们能够培育智慧，直至摆脱烦恼的逼迫，终结苦，证悟最高的解脱。通过这种证悟，人类变得高尚而能自主；他们无需祈求神灵（例如：天人、魔罗或梵天）为他们代劳。通过",
+  "new": "凭自身的努力以及正念和智慧，能够证悟最高真理。人可以在对待外部环境的正确行为以及善法品质方面得到训练和培养。他们能够培育智慧，直至摆脱烦恼的逼迫，终结苦，证悟最高的解脱。凭这种证悟，人变得高尚而能自主；他们无需祈求神灵（例如：天人、魔罗或梵天）为他们代劳。因",
+  "cat": "翻译腔",
+  "reason": "非固定搭配的「人类」改为「人／人的」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」；「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-041",
+  "file": "awakened-beings.md",
+  "lines": [
+   1815
+  ],
+  "line": 1815,
+  "old": "于",
+  "new": "",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-042",
+  "file": "awakened-beings.md",
+  "lines": [
+   1817
+  ],
+  "line": 1817,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-043",
+  "file": "awakened-beings.md",
+  "lines": [
+   1820
+  ],
+  "line": 1820,
+  "old": "类有能力证悟这个真理；并且已有崇高的人证得这个真理并与他人分享。那些对这个真理和人类证悟潜力有信心的人，便会努力求得成果，尤其是通过正确的行动。他们相信行动与行动成果之间的因果联系，这种信念导向坚定的伦理行为和扎实的理解。他们不主要依赖外部力量的帮助。而且他们相信人们可以共同建立一个有德或理想的社群，这个社群由那些训练自己并证悟佛陀真理的个人组成。通过",
+  "new": "有能力证悟这个真理；并且已有崇高的人证得这个真理并与他人分享。那些对这个真理和人的证悟潜力有信心的人，便会努力求得成果，尤其是凭正确的行动。他们相信行动与行动成果之间的因果联系，这种信念导向坚定的伦理行为和扎实的理解。他们不主要依赖外部力量的帮助。而且他们相信人们可以共同建立一个有德或理想的社群，这个社群由那些训练自己并证悟佛陀真理的个人组成。经",
+  "cat": "翻译腔",
+  "reason": "非固定搭配的「人类」改为「人／人的」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」；「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-044",
+  "file": "awakened-beings.md",
+  "lines": [
+   1824
+  ],
+  "line": 1824,
+  "old": "通过身体行为和言语与社会互动，包括生计的整个行为体系。制定此行为规范是为了帮助证得最高善。其目的是通过",
+  "new": "以身体行为和言语与社会互动，包括生计的整个行为体系。制定此行为规范是为了帮助证得最高善。其目的是以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-045",
+  "file": "awakened-beings.md",
+  "lines": [
+   1826
+  ],
+  "line": 1826,
+  "old": "于普通大众而言，支持安乐的基本行为准则就是五戒：不侵犯有情众生，不侵犯他人财物，不邪淫，不通过妄语或粗语侵犯真理，不通过",
+  "new": "普通大众而言，支持安乐的基本行为准则就是五戒：不侵犯有情众生，不侵犯他人财物，不邪淫，不以妄语或粗语侵犯真理，不因",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-046",
+  "file": "awakened-beings.md",
+  "lines": [
+   1837
+  ],
+  "line": 1837,
+  "old": "对于",
+  "new": "对",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-047",
+  "file": "awakened-beings.md",
+  "lines": [
+   1841
+  ],
+  "line": 1841,
+  "old": "通过",
+  "new": "由",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-048",
+  "file": "awakened-beings.md",
+  "lines": [
+   1847
+  ],
+  "line": 1847,
+  "old": "通过布施物质财物而外在舍弃，通过放下贪婪而内在舍弃；没有吝啬。圣弟子不寻求回报（物质利益、声望、安乐或天堂）来交换他们的布施。经文中“乐于布施和分享”（dānasaṁvibhāga-rata）的表达，表明圣弟子从布施的行为本身中获得喜悦。他们不会体验到“我已经布施了却一无所获”之类的内心痛苦或失望。圣弟子具足慈悲心。没有获取或拥有的冲动，心变得宽广，对他人的同情之心油然而生。清晰地看到他人的困苦和痛苦，自然而然地倾向于布施。通过减轻他人的痛苦并使他们快乐，便在布施中找到喜悦。布施行为中的善性成为回报。通过",
+  "new": "以布施物质财物而外在舍弃，以放下贪婪而内在舍弃；没有吝啬。圣弟子不寻求回报（物质利益、声望、安乐或天堂）来交换他们的布施。经文中“乐于布施和分享”（dānasaṁvibhāga-rata）的表达，表明圣弟子从布施的行为本身中获得喜悦。他们不会体验到“我已经布施了却一无所获”之类的内心痛苦或失望。圣弟子具足慈悲心。没有获取或拥有的冲动，心变得宽广，对他人的同情之心油然而生。清晰地看到他人的困苦和痛苦，自然而然地倾向于布施。因减轻他人的痛苦并使他们快乐，便在布施中找到喜悦。布施行为中的善性成为回报。凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-049",
+  "file": "awakened-beings.md",
+  "lines": [
+   1877
+  ],
+  "line": 1877,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-050",
+  "file": "awakened-beings.md",
+  "lines": [
+   1892
+  ],
+  "line": 1892,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-051",
+  "file": "awakened-beings.md",
+  "lines": [
+   1894
+  ],
+  "line": 1894,
+  "old": "于",
+  "new": "",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-052",
+  "file": "awakened-beings.md",
+  "lines": [
+   1896
+  ],
+  "line": 1896,
+  "old": "通过运用技术或专业知识，获得了对世界和生命的理解。然而，修行进步的决定性因素是智慧。有些人受过高等教育却无法反思；因此他们不会变得有智慧，也无法真正从他们的知识中受益。有些人只有很少的正规教育，但却非常智慧；他们明智的反思使他们能够解决问题。对于",
+  "new": "运用技术或专业知识，获得了对世界和生命的理解。然而，修行进步的决定性因素是智慧。有些人受过高等教育却无法反思；因此他们不会变得有智慧，也无法真正从他们的知识中受益。有些人只有很少的正规教育，但却非常智慧；他们明智的反思使他们能够解决问题。对",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-053",
+  "file": "awakened-beings.md",
+  "lines": [
+   1902
+  ],
+  "line": 1902,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-054",
+  "file": "awakened-beings.md",
+  "lines": [
+   1911
+  ],
+  "line": 1911,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-055",
+  "file": "awakened-beings.md",
+  "lines": [
+   1913
+  ],
+  "line": 1913,
+  "old": "被称为“对如来菩提的信心”（tathāgatabodhi-saddhā），参见附注 7.13“对如来菩提的信心”。这是对佛陀智慧的信心，佛陀被视为全人类",
+  "new": "称为“对如来菩提的信心”（tathāgatabodhi-saddhā），参见附注 7.13“对如来菩提的信心”。这是对佛陀智慧的信心，佛陀被看作所有人",
+  "cat": "翻译腔",
+  "reason": "「被称为」改为「称为」；非固定搭配的「人类」改为「人／人的」；「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5；「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-056",
+  "file": "awakened-beings.md",
+  "lines": [
+   1915
+  ],
+  "line": 1915,
+  "old": "通过正念、智慧和精进的努力证悟真理，达到最高善。佛陀将自己比作一只小鸡，它是第一个啄破无明蛋壳的，[\\[247\\]](#fn-fn247){:id=\"fr-fn247\"}也是一位古道的发现者，将这条道路揭示给人类。[\\[248\\]](#fn-fn248){:id=\"fr-fn248\"}因此，对佛陀觉悟的信心等同于对人类能力和智慧的信心。或者更简洁地说，它是自信或相信自己。这种自信不是自私的信念或骄傲，而是身为人类的自信或对人类的客观信任。相信人类有智慧的潜力，每个人都能通过修学达到终极目标，并满足人类最伟大的抱负。[\\[249\\]](#fn-fn249){:id=\"fr-fn249\"}佛陀是自信的象征；他是第一个肯定这种人类",
+  "new": "凭正念、智慧和精进的努力证悟真理，达到最高善。佛陀将自己比作一只小鸡，它是第一个啄破无明蛋壳的，[\\[247\\]](#fn-fn247){:id=\"fr-fn247\"}也是一位古道的发现者，将这条道路揭示给人。[\\[248\\]](#fn-fn248){:id=\"fr-fn248\"}因此，对佛陀觉悟的信心等同于对人的能力和智慧的信心。或者更简洁地说，它是自信或相信自己。这种自信不是自私的信念或骄傲，而是作为人的自信或对人的客观信任。相信人有智慧的潜力，每个人都能凭修学达到终极目标，并满足人最伟大的抱负。[\\[249\\]](#fn-fn249){:id=\"fr-fn249\"}佛陀是自信的象征；他是第一个肯定这种人的",
+  "cat": "翻译腔",
+  "reason": "非固定搭配的「人类」改为「人／人的」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」；「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-057",
+  "file": "awakened-beings.md",
+  "lines": [
+   1922
+  ],
+  "line": 1922,
+  "old": "于",
+  "new": "",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-058",
+  "file": "awakened-beings.md",
+  "lines": [
+   1926
+  ],
+  "line": 1926,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-059",
+  "file": "awakened-beings.md",
+  "lines": [
+   1930
+  ],
+  "line": 1930,
+  "old": "类能够追随佛陀的足迹，通过自己的努力和智慧证悟真理的原则之上。不存在超越人类的、外在的、至高无上的力量来源。如果这一原则是错误的，那么整个佛法修行体系和所宣称的目标将毫无意义和空洞。其次，如果佛教弟子不信任这种人类",
+  "new": "能够追随佛陀的足迹，凭自己的努力和智慧证悟真理的原则之上。不存在超越人的、外在的、至高无上的力量来源。如果这一原则是错误的，那么整个佛法修行体系和所宣称的目标将毫无意义和空洞。其次，如果佛教弟子不信任这种人的",
+  "cat": "翻译腔",
+  "reason": "非固定搭配的「人类」改为「人／人的」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」；「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-060",
+  "file": "awakened-beings.md",
+  "lines": [
+   1932
+  ],
+  "line": 1932,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-061",
+  "file": "awakened-beings.md",
+  "lines": [
+   1934
+  ],
+  "line": 1934,
+  "old": "类",
+  "new": "",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-062",
+  "file": "awakened-beings.md",
+  "lines": [
+   1956
+  ],
+  "line": 1956,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-063",
+  "file": "awakened-beings.md",
+  "lines": [
+   1966
+  ],
+  "line": 1966,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-064",
+  "file": "awakened-beings.md",
+  "lines": [
+   1981
+  ],
+  "line": 1981,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-065",
+  "file": "awakened-beings.md",
+  "lines": [
+   1988
+  ],
+  "line": 1988,
+  "old": "通过持守戒律和宗教仪式来获得。[\\[255\\]](#fn-fn255){:id=\"fr-fn255\"}这里所说的“清净”（suddhi）指的是宗教生活的目的，等同于解脱（vimutti）。[\\[256\\]](#fn-fn256){:id=\"fr-fn256\"}这种邪见可能表现为为了升天而遵守戒律和仪式，如同经文中的常见段落所揭示的：“他有这样的见解：‘通过",
+  "new": "凭持守戒律和宗教仪式来获得。[\\[255\\]](#fn-fn255){:id=\"fr-fn255\"}这里所说的“清净”（suddhi）指的是宗教生活的目的，等同于解脱（vimutti）。[\\[256\\]](#fn-fn256){:id=\"fr-fn256\"}这种邪见可能表现为为了升天而遵守戒律和仪式，如同经文中的常见段落所揭示的：“他有这样的见解：‘凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-066",
+  "file": "awakened-beings.md",
+  "lines": [
+   1997
+  ],
+  "line": 1997,
+  "old": "于佛教徒来说，戒的例子是持守五戒，禁的例子是遵守头陀行。[\\[266\\]](#fn-fn266){:id=\"fr-fn266\"}对于",
+  "new": "佛教徒来说，戒的例子是持守五戒，禁的例子是遵守头陀行。[\\[266\\]](#fn-fn266){:id=\"fr-fn266\"}对",
+  "cat": "翻译腔",
+  "reason": "「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-067",
+  "file": "awakened-beings.md",
+  "lines": [
+   2003
+  ],
+  "line": 2003,
+  "old": "德被",
+  "new": "德",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-068",
+  "file": "awakened-beings.md",
+  "lines": [
+   2007
+  ],
+  "line": 2007,
+  "old": "视为神圣或神奇的仪式或典礼。另一些人不情愿地遵循戒律，视之为任意的戒条；他们看不到违反戒律的危害，也看不到自律的益处。还有一些人则通过",
+  "new": "看作神圣或神奇的仪式或典礼。另一些人不情愿地遵循戒律，视之为任意的戒条；他们看不到违反戒律的危害，也看不到自律的益处。还有一些人则靠",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-069",
+  "file": "awakened-beings.md",
+  "lines": [
+   2009
+  ],
+  "line": 2009,
+  "old": "通过",
+  "new": "因",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-070",
+  "file": "awakened-beings.md",
+  "lines": [
+   2011
+  ],
+  "line": 2011,
+  "old": "被称为具足戒行者（sīlavatūpapanna）[\\[281\\]](#fn-fn281){:id=\"fr-fn281\"}或戒行具足者（sīlabbata-sampanna）。[\\[282\\]](#fn-fn282){:id=\"fr-fn282\"}说清净是仅凭戒律获得是不准确的，但说没有戒律也能获得清净也是不准确的。[\\[283\\]](#fn-fn283){:id=\"fr-fn283\"}宗教仪式和典礼可能不是修行的必要部分，特别是对于",
+  "new": "称为具足戒行者（sīlavatūpapanna）[\\[281\\]](#fn-fn281){:id=\"fr-fn281\"}或戒行具足者（sīlabbata-sampanna）。[\\[282\\]](#fn-fn282){:id=\"fr-fn282\"}说清净是仅凭戒律获得是不准确的，但说没有戒律也能获得清净也是不准确的。[\\[283\\]](#fn-fn283){:id=\"fr-fn283\"}宗教仪式和典礼可能不是修行的必要部分，特别是对",
+  "cat": "翻译腔",
+  "reason": "「被称为」改为「称为」；「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-071",
+  "file": "awakened-beings.md",
+  "lines": [
+   2013
+  ],
+  "line": 2013,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-072",
+  "file": "awakened-beings.md",
+  "lines": [
+   2015
+  ],
+  "line": 2015,
+  "old": "于须陀洹来说，粗重烦恼已平息，因此他们被",
+  "new": "须陀洹来说，粗重烦恼已平息，因此他们",
+  "cat": "翻译腔",
+  "reason": "「被称为」改为「称为」；「对于」改为「对」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-073",
+  "file": "awakened-beings.md",
+  "lines": [
+   2019
+  ],
+  "line": 2019,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-074",
+  "file": "awakened-beings.md",
+  "lines": [
+   2021
+  ],
+  "line": 2021,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-075",
+  "file": "awakened-beings.md",
+  "lines": [
+   2029
+  ],
+  "line": 2029,
+  "old": "通过正业和正命，身得以完善；通过正语和正精进，戒得以完善；通过正思惟和正定，心得以完善；通过正见和正念，慧得以完善。通过",
+  "new": "以正业和正命，身得以完善；以正语和正精进，戒得以完善；以正思惟和正定，心得以完善；以正见和正念，慧得以完善。以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-076",
+  "file": "awakened-beings.md",
+  "lines": [
+   2035
+  ],
+  "line": 2035,
+  "old": "通过根律仪（indriya-saṁvara），一个人（五根门之）身的修习圆满（bhāvita-(pañcadvāra)-kāya）；通过",
+  "new": "以根律仪（indriya-saṁvara），一个人（五根门之）身的修习圆满（bhāvita-(pañcadvāra)-kāya）；以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-077",
+  "file": "awakened-beings.md",
+  "lines": [
+   2037
+  ],
+  "line": 2037,
+  "old": "通过身的修习（kāya-bhāvanā），即通过身随观（kāyānupassanā），一个人被称为身的修习圆满（bhāvita-kāya）……此外，通过",
+  "new": "以身的修习（kāya-bhāvanā），即以身随观（kāyānupassanā），一个人称为身的修习圆满（bhāvita-kāya）……此外，以",
+  "cat": "翻译腔",
+  "reason": "「被称为」改为「称为」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5；「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-078",
+  "file": "awakened-beings.md",
+  "lines": [
+   2101
+  ],
+  "line": 2101,
+  "old": "通过",
+  "new": "凭",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-079",
+  "file": "awakened-beings.md",
+  "lines": [
+   2107
+  ],
+  "line": 2107,
+  "old": "类，人生八个阶段……三千地狱……八十四万大劫，愚者和智者漫游流浪，之后他们都将同样终结苦。在这一轮回中，没有这样的情况：‘凭借此行为、此誓愿、此苦行或此梵行，我将使未成熟的业成熟，或通过",
+  "new": "，人生八个阶段……三千地狱……八十四万大劫，愚者和智者漫游流浪，之后他们都将同样终结苦。在这一轮回中，没有这样的情况：‘凭借此行为、此誓愿、此苦行或此梵行，我将使未成熟的业成熟，或经",
+  "cat": "翻译腔",
+  "reason": "非固定搭配的「人类」改为「人／人的」；工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」；「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-080",
+  "file": "awakened-beings.md",
+  "lines": [
+   2125
+  ],
+  "line": 2125,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-081",
+  "file": "awakened-beings.md",
+  "lines": [
+   2154
+  ],
+  "line": 2154,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-082",
+  "file": "awakened-beings.md",
+  "lines": [
+   2156
+  ],
+  "line": 2156,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-083",
+  "file": "awakened-beings.md",
+  "lines": [
+   2231
+  ],
+  "line": 2231,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-084",
+  "file": "awakened-beings.md",
+  "lines": [
+   2233
+  ],
+  "line": 2233,
+  "old": "通过智慧观见圣谛而灭尽了一部分漏的人。他通过",
+  "new": "以智慧观见圣谛而灭尽了一部分漏的人。他以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-085",
+  "file": "awakened-beings.md",
+  "lines": [
+   2235
+  ],
+  "line": 2235,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-086",
+  "file": "awakened-beings.md",
+  "lines": [
+   2237
+  ],
+  "line": 2237,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-087",
+  "file": "awakened-beings.md",
+  "lines": [
+   2239
+  ],
+  "line": 2239,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-088",
+  "file": "awakened-beings.md",
+  "lines": [
+   2241
+  ],
+  "line": 2241,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-089",
+  "file": "awakened-beings.md",
+  "lines": [
+   2243
+  ],
+  "line": 2243,
+  "old": "通过",
+  "new": "以",
+  "cat": "翻译腔",
+  "reason": "工具义「通过」改为「凭／经／由／靠／以」等，或删去。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「通过」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-090",
+  "file": "awakened-beings.md",
+  "lines": [
+   2748
+  ],
+  "line": 2748,
+  "old": "视为‘我就是这个’”是 ayamahamasmīti ca na samanupassāmīti。缅甸版中的第二句是：ayamasmīti na ca na samanupassāmīti。根据缅甸版，这句话被翻译为：我心中仍有“我是”的念头……而且我尚未停止将〔它们〕视为",
+  "new": "看作‘我就是这个’”是 ayamahamasmīti ca na samanupassāmīti。缅甸版中的第二句是：ayamasmīti na ca na samanupassāmīti。根据缅甸版，这句话被翻译为：我心中仍有“我是”的念头……而且我尚未停止将〔它们〕看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-091",
+  "file": "awakened-beings.md",
+  "lines": [
+   2826
+  ],
+  "line": 2826,
+  "old": "被",
+  "new": "",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-092",
+  "file": "awakened-beings.md",
+  "lines": [
+   2835
+  ],
+  "line": 2835,
+  "old": "于",
+  "new": "",
+  "cat": "翻译腔",
+  "reason": "「依赖于」改为「依赖」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-093",
+  "file": "awakened-beings.md",
+  "lines": [
+   2871
+  ],
+  "line": 2871,
+  "old": "被称为“四种增上心的现法乐住”。有许多提及须陀洹特别与理解缘起（“圣理”）相关联的文献，例如：[SN 12.27 / S ii 43](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#7-sn-1227-缘经-paccayasutta){: target=\"_blank\" rel=\"noopener\"}；[SN 12.33 / S ii 59](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#3-sn-1233-智事经-ñāṇavatthusutta){: target=\"_blank\" rel=\"noopener\"}；[SN 12.50 / S ii 80](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#10-sn-1250-圣弟子经之二-dutiyaariyasāvakasutta){: target=\"_blank\" rel=\"noopener\"}（他们在此通常被",
+  "new": "称为“四种增上心的现法乐住”。有许多提及须陀洹特别与理解缘起（“圣理”）相关联的文献，例如：[SN 12.27 / S ii 43](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#7-sn-1227-缘经-paccayasutta){: target=\"_blank\" rel=\"noopener\"}；[SN 12.33 / S ii 59](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#3-sn-1233-智事经-ñāṇavatthusutta){: target=\"_blank\" rel=\"noopener\"}；[SN 12.50 / S ii 80](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#10-sn-1250-圣弟子经之二-dutiyaariyasāvakasutta){: target=\"_blank\" rel=\"noopener\"}（他们在此通常",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-094",
+  "file": "awakened-beings.md",
+  "lines": [
+   2874
+  ],
+  "line": 2874,
+  "old": "常被",
+  "new": "常",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-095",
+  "file": "awakened-beings.md",
+  "lines": [
+   2901
+  ],
+  "line": 2901,
+  "old": "被称为五种“成就”（sampadā）——参见：[AN 5.46 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#6-an-546-五圆足-sampadāsutta){: target=\"_blank\" rel=\"noopener\"}；[AN 5.91 / A iii 118](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-091-100-kakudha/#1-an-591-五圆足之一-paṭhamasampadāsutta){: target=\"_blank\" rel=\"noopener\"}。有时它们被称为五种“财”（dhana）——例如：[AN 5.47 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#7-an-547-五财-dhanasutta){: target=\"_blank\" rel=\"noopener\"}。它们在许多不同的场合被提及，例如：[DN 30 / D iii 164-165](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target=\"_blank\" rel=\"noopener\"}；[MN 96 / M ii 179](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-096-esukari/){: target=\"_blank\" rel=\"noopener\"}；[AN 3.71 / A i 210-211](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target=\"_blank\" rel=\"noopener\"}；[AN 5.157 / A iii 181](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-151-160-saddhamma/#7-an-5157-难言经-dukkathāsutta){: target=\"_blank\" rel=\"noopener\"}；[AN 6.25 / A iii 314](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#5-an-625-六随念住-anussatiṭṭhānasutta){: target=\"_blank\" rel=\"noopener\"}；[AN 11.12 / A v 333-334](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#2-an-1112-摩诃那摩之二-dutiyamahānāmasutta){: target=\"_blank\" rel=\"noopener\"}；[Ud 5.3 / Ud 50](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target=\"_blank\" rel=\"noopener\"}。偶尔，闻（suta）会被省略，其余的品质则被",
+  "new": "称为五种“成就”（sampadā）——参见：[AN 5.46 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#6-an-546-五圆足-sampadāsutta){: target=\"_blank\" rel=\"noopener\"}；[AN 5.91 / A iii 118](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-091-100-kakudha/#1-an-591-五圆足之一-paṭhamasampadāsutta){: target=\"_blank\" rel=\"noopener\"}。有时它们称为五种“财”（dhana）——例如：[AN 5.47 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#7-an-547-五财-dhanasutta){: target=\"_blank\" rel=\"noopener\"}。它们在许多不同的场合被提及，例如：[DN 30 / D iii 164-165](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target=\"_blank\" rel=\"noopener\"}；[MN 96 / M ii 179](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-096-esukari/){: target=\"_blank\" rel=\"noopener\"}；[AN 3.71 / A i 210-211](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target=\"_blank\" rel=\"noopener\"}；[AN 5.157 / A iii 181](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-151-160-saddhamma/#7-an-5157-难言经-dukkathāsutta){: target=\"_blank\" rel=\"noopener\"}；[AN 6.25 / A iii 314](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#5-an-625-六随念住-anussatiṭṭhānasutta){: target=\"_blank\" rel=\"noopener\"}；[AN 11.12 / A v 333-334](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#2-an-1112-摩诃那摩之二-dutiyamahānāmasutta){: target=\"_blank\" rel=\"noopener\"}；[Ud 5.3 / Ud 50](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target=\"_blank\" rel=\"noopener\"}。偶尔，闻（suta）会被省略，其余的品质则",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-096",
+  "file": "awakened-beings.md",
+  "lines": [
+   2916
+  ],
+  "line": 2916,
+  "old": "被称为“成就”（sampadā）。在 [SN 55.33 / S v 392](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#3-sn-5533-润泽之三-tatiyapuññābhisandasutta){: target=\"_blank\" rel=\"noopener\"} 中被",
+  "new": "称为“成就”（sampadā）。在 [SN 55.33 / S v 392](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#3-sn-5533-润泽之三-tatiyapuññābhisandasutta){: target=\"_blank\" rel=\"noopener\"} 中",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-097",
+  "file": "awakened-beings.md",
+  "lines": [
+   2967
+  ],
+  "line": 2967,
+  "old": "被称为“有助于智慧的品质”（paññāvuḍḍhi-dhamma）或简称为四种 vuḍḍhi（或 vuḍḍhi-dhamma）。在 [AN 4.249 / A ii 245-246](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-243-253-apattibhaya/#7-an-4249-大益经-bahukārasutta){: target=\"_blank\" rel=\"noopener\"} 中，这些品质被认为是增进智慧并对人类大有裨益的；它们也可以被",
+  "new": "称为“有助于智慧的品质”（paññāvuḍḍhi-dhamma）或简称为四种 vuḍḍhi（或 vuḍḍhi-dhamma）。在 [AN 4.249 / A ii 245-246](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-243-253-apattibhaya/#7-an-4249-大益经-bahukārasutta){: target=\"_blank\" rel=\"noopener\"} 中，这些品质被认为是增进智慧并对人大有裨益的；它们也可以",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」；非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5；「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-098",
+  "file": "awakened-beings.md",
+  "lines": [
+   2973
+  ],
+  "line": 2973,
+  "old": "旨在非残忍和非压迫，这是建立支持性环境的第一步。更高层次的戒（sīla）旨在",
+  "new": "是为了非残忍和非压迫，这是建立支持性环境的第一步。更高层次的戒（sīla）是为了",
+  "cat": "翻译腔",
+  "reason": "「旨在」改为「是为了」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-099",
+  "file": "awakened-beings.md",
+  "lines": [
+   2994
+  ],
+  "line": 2994,
+  "old": "类知识是否有限的问题，训练有素者的知识是人类智慧可能达到的最高程度。如果这种知识有局限，那么其他地方就不存在超越和增进它的知识；即使是最高神祇的知识也是由人类",
+  "new": "的知识是否有限的问题，训练有素者的知识是人的智慧可能达到的最高程度。如果这种知识有局限，那么其他地方就不存在超越和增进它的知识；即使是最高神祇的知识也是由人",
+  "cat": "用词",
+  "reason": "非固定搭配的「人类」改为「人／人的」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "「人类」非固定搭配改「人／人的」",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-100",
+  "file": "awakened-beings.md",
+  "lines": [
+   3000
+  ],
+  "line": 3000,
+  "old": "视为",
+  "new": "看作",
+  "cat": "翻译腔",
+  "reason": "「视为」改为「看作」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "翻译腔",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ },
+ {
+  "id": "C18-101",
+  "file": "awakened-beings.md",
+  "lines": [
+   3009
+  ],
+  "line": 3009,
+  "old": "就被",
+  "new": "就",
+  "cat": "用词",
+  "reason": "「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "is called / this is called",
+  "norms": "T40-5",
+  "cn_reader": "改后读来像中文论述，不增不减原义。"
+ }
+]

@@ -1,0 +1,15 @@
+frozen rc=0
+kramdown warnings 0 fn 2120 2120
+frozen violations [] totals {'fn_ref': 2120, 'fn_def': 2120, 'aipali': 3300, 'internal_links': 4325, 'hard_breaks': 1540, 'list_items': 2485} latin_allowed 0
+dom_skeleton identical introduction-to-the-middle-way.md
+dom_skeleton identical virtuous-friendship.md
+wenyan candidates 1
+list_patterns IM: 0
+list_patterns VF: 0
+corner_quotes=0
+baseline total=7259 current total=7259 delta=0
+introduction-to-the-middle-way.md refs/defs/backlinks 50 50 50 order_ok True corner 0
+introduction-to-the-middle-way.md line counts 1009 1009
+virtuous-friendship.md refs/defs/backlinks 66 66 66 order_ok True corner 0
+virtuous-friendship.md line counts 896 896
+other md diffs (must be 0): []

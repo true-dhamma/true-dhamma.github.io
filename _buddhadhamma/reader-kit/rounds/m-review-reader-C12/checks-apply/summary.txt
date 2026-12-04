@@ -1,0 +1,18 @@
+frozen rc=0
+kramdown warnings 0 fn 2120 2120
+frozen violations [] totals {'fn_ref': 2120, 'fn_def': 2120, 'aipali': 3300, 'internal_links': 4325, 'hard_breaks': 1540, 'list_items': 2485} latin_allowed 0
+dom_skeleton identical five-aggregates.md
+dom_skeleton identical six-sense-spheres.md
+wenyan candidates 0
+list_patterns C12 files:
+HEAD five-aggregates.md:369: 语表（vacī-viññatti），即言语。
+HEAD five-aggregates.md:371: 命根（jīvitindriya），即活力、生命力。
+HEAD five-aggregates.md:377: 色柔软性（rūpassa mudutā），即弹性。
+HEAD five-aggregates.md:379: 色适业性（rūpassa kammaññatā），即可塑性。
+corner_quotes=0
+baseline total=7259 current total=7259 delta=0
+five-aggregates.md refs/defs/backlinks 30 30 30 order_ok True corner 0
+five-aggregates.md line counts 553 553
+six-sense-spheres.md refs/defs/backlinks 62 62 62 order_ok True corner 0
+six-sense-spheres.md line counts 932 932
+other md diffs (must be 0): []

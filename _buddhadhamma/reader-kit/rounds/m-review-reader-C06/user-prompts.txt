@@ -1,0 +1,7 @@
+C05 已交付且无开放待决，按 t130u 约定自动续做 C06。不要重做 C00–C05。只本地提交（git -c user.name=bd -c user.email=bd@local），绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip。
+
+从 C05 交付最终提交（应为 `f376038`，以实际 HEAD 为准）拉出新分支 `m-review-reader-C06`。
+
+范围：happiness.md L1395 起至文件尾，以及脚注〔74〕以降。C05 已润的 L1–1394 及脚注〔1〕–〔73〕不要改。标题冻结。
+
+按 reader 流程。发现力以 B10/B11 和 C00–C05 为基准。C06 属于 C00–C09，且对应曾是发现力失败案例的 B13。应用遍若少于 200 处须自查（不是凑数）。不补译。RT16-2。四视角。「即」「之」不算文言。过程放在 rounds/m-review-reader-C06/。交付后不要自己开 C07。

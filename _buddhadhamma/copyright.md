@@ -6,7 +6,7 @@ title: 版权 | 佛法 | Buddhadhamma
 
 佛法
 
-自然法则及其对生命的益处
+自然法则及其对生命的利益
 
 作者：巴育陀比丘（P. A. Payutto）（颂德·帕·菩陀构萨迦利雅，Somdet Phra Buddhaghosacariya）
 

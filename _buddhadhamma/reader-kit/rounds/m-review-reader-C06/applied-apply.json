@@ -1,0 +1,3202 @@
+[
+ {
+  "id": "C06-001",
+  "file": "happiness.md",
+  "lines": [
+   1397
+  ],
+  "line": 1397,
+  "old": "以及培育其他方面的修行密不可分。",
+  "new": "以及培育修行的其他方面密不可分。",
+  "cat": "不顺",
+  "reason": "「培育其他方面的修行」语序别扭。",
+  "th_pali": "无需对照",
+  "en": "and developing other aspects of spiritual practice are inseparable",
+  "norms": "不顺。",
+  "cn_reader": "「培育修行的其他方面」。"
+ },
+ {
+  "id": "C06-002",
+  "file": "happiness.md",
+  "lines": [
+   1401
+  ],
+  "line": 1401,
+  "old": "这并不是说戒行不涉及某种形式的约束和自制。它确实涉及约束，这有两类：",
+  "new": "这并不是说戒行不含某种形式的约束和自制。它确实包含约束，这有两类：",
+  "cat": "二次翻译腔",
+  "reason": "两处「涉及」是 involve 的译腔。",
+  "th_pali": "无需对照",
+  "en": "This is not to say that virtuous conduct does not involve some form of restraint and self-discipline. It does involve restraint, of two kinds:",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「不含……确实包含约束」。"
+ },
+ {
+  "id": "C06-003",
+  "file": "happiness.md",
+  "lines": [
+   1403
+  ],
+  "line": 1403,
+  "old": "修行的初期阶段可能涉及一些约束，",
+  "new": "修行的初期阶段可能需要一些约束，",
+  "cat": "二次翻译腔",
+  "reason": "「可能涉及一些约束」译腔。",
+  "th_pali": "无需对照",
+  "en": "The initial stage of practice may involve some restraint",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「可能需要一些约束」。"
+ },
+ {
+  "id": "C06-004",
+  "file": "happiness.md",
+  "lines": [
+   1405
+  ],
+  "line": 1405,
+  "old": "有些人被称为“行道艰难”者",
+  "new": "有些人称为“行道艰难”者",
+  "cat": "用词",
+  "reason": "T40-5：「被称为」改为「称为」。",
+  "th_pali": "无需对照",
+  "en": "Some people are called those of “difficult practice”",
+  "norms": "T40-5。",
+  "cn_reader": "「称为“行道艰难”者」。"
+ },
+ {
+  "id": "C06-005",
+  "file": "happiness.md",
+  "lines": [
+   1408
+  ],
+  "line": 1408,
+  "old": "根据佛陀的教导，人类需要修行；他们只有通过训练才能变得完善而“高尚”。",
+  "new": "根据佛陀的教导，人需要修行；他们只有靠训练才能变得完善而“高尚”。",
+  "cat": "二次翻译腔",
+  "reason": "「人类需要」「只有通过训练才能」译腔。",
+  "th_pali": "无需对照",
+  "en": "According to the Buddha’s teaching, human beings need training; they can become complete and “noble” only through training.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「人需要修行；只有靠训练才能」。"
+ },
+ {
+  "id": "C06-006",
+  "file": "happiness.md",
+  "lines": [
+   1408
+  ],
+  "line": 1408,
+  "old": "人们通过自我训练达到修行上的成就。",
+  "new": "人们靠自我训练达到修行上的成就。",
+  "cat": "二次翻译腔",
+  "reason": "「通过自我训练」译腔。",
+  "th_pali": "无需对照",
+  "en": "People reach accomplishments in practice through training themselves.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠自我训练」。"
+ },
+ {
+  "id": "C06-007",
+  "file": "happiness.md",
+  "lines": [
+   1408
+  ],
+  "line": 1408,
+  "old": "人们只有通过参与修行才能成长和繁荣。",
+  "new": "人们只有参与修行才能成长和繁荣。",
+  "cat": "二次翻译腔",
+  "reason": "「只有通过参与修行才能」译腔。",
+  "th_pali": "无需对照",
+  "en": "People can grow and flourish only through engaging in practice.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「只有参与修行才能」。"
+ },
+ {
+  "id": "C06-008",
+  "file": "happiness.md",
+  "lines": [
+   1412
+  ],
+  "line": 1412,
+  "old": "这种有道德和正直的生活被称为“行持”（cariya-dhamma）",
+  "new": "这种有道德和正直的生活称为“行持”（cariya-dhamma）",
+  "cat": "用词",
+  "reason": "T40-5。",
+  "th_pali": "无需对照",
+  "en": "This moral and upright life is called “conduct” (cariya-dhamma)",
+  "norms": "T40-5。",
+  "cn_reader": "「称为“行持”」。"
+ },
+ {
+  "id": "C06-009",
+  "file": "happiness.md",
+  "lines": [
+   1420
+  ],
+  "line": 1420,
+  "old": "我们看到了人类活动与自然法则之间的联系与区别。",
+  "new": "我们看到了人的活动与自然法则之间的联系与区别。",
+  "cat": "用词",
+  "reason": "「人类活动」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "we see the connection and the distinction between human activities and natural laws",
+  "norms": "用词。",
+  "cn_reader": "「人的活动与自然法则」。"
+ },
+ {
+  "id": "C06-010",
+  "file": "happiness.md",
+  "lines": [
+   1420
+  ],
+  "line": 1420,
+  "old": "让它们与人类活动相辅相成。",
+  "new": "让它们与人的活动相辅相成。",
+  "cat": "用词",
+  "reason": "第二处「人类活动」一并改。",
+  "th_pali": "无需对照",
+  "en": "we must find ways to make them complement human activities",
+  "norms": "用词。",
+  "cn_reader": "「与人的活动相辅相成」。"
+ },
+ {
+  "id": "C06-011",
+  "file": "happiness.md",
+  "lines": [
+   1424
+  ],
+  "line": 1424,
+  "old": "内心修习是一种培养人们获得乐和其他善德的方式。",
+  "new": "内心修习是一种使人获得乐和其他善德的培养方式。",
+  "cat": "不顺",
+  "reason": "「培养人们获得乐」动宾搭配别扭。",
+  "th_pali": "无需对照",
+  "en": "Inner training is a way of cultivating people so that they obtain happiness and other wholesome qualities.",
+  "norms": "不顺。",
+  "cn_reader": "「使人获得乐和其他善德的培养方式」。"
+ },
+ {
+  "id": "C06-012",
+  "file": "happiness.md",
+  "lines": [
+   1430
+  ],
+  "line": 1430,
+  "old": "认为通过煽动渴爱和增加贪婪，人们会更努力地工作以获取消费品。",
+  "new": "认为靠煽动渴爱和增加贪婪，人们会更努力地工作以获取消费品。",
+  "cat": "二次翻译腔",
+  "reason": "「通过煽动渴爱」译腔。",
+  "th_pali": "无需对照",
+  "en": "thinking that by inciting craving and increasing greed, people will work harder to obtain consumer goods",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠煽动渴爱」。"
+ },
+ {
+  "id": "C06-013",
+  "file": "happiness.md",
+  "lines": [
+   1434
+  ],
+  "line": 1434,
+  "old": "举一个日常生活的简单例子，关于照顾自己的身体。",
+  "new": "举一个照顾自己身体的日常生活例子。",
+  "cat": "二次翻译腔",
+  "reason": "「一个……例子，关于……」是 an example about 的译腔。",
+  "th_pali": "无需对照",
+  "en": "Let us take a simple everyday example, concerning looking after one’s own body.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「举一个照顾自己身体的日常生活例子」。"
+ },
+ {
+  "id": "C06-014",
+  "file": "happiness.md",
+  "lines": [
+   1444
+  ],
+  "line": 1444,
+  "old": "希望通过行动带来改善。",
+  "new": "希望靠行动带来改善。",
+  "cat": "二次翻译腔",
+  "reason": "「通过行动带来改善」译腔。",
+  "th_pali": "无需对照",
+  "en": "wishing to bring about improvement through action",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「希望靠行动带来改善」。"
+ },
+ {
+  "id": "C06-015",
+  "file": "happiness.md",
+  "lines": [
+   1448
+  ],
+  "line": 1448,
+  "old": "是因为人类建立了一套层层叠加的附加条件机制。现在的人类几乎完全依赖于一套以附加条件为基础的机制。",
+  "new": "是因为人建立了一套层层叠加的附加条件机制。现在的人们几乎完全依赖于一套以附加条件为基础的机制。",
+  "cat": "用词",
+  "reason": "两处「人类」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "because human beings have established a layered system of additional-condition mechanisms. People today depend almost entirely on a system based on additional conditions.",
+  "norms": "用词。",
+  "cn_reader": "「因为人建立了……现在的人们几乎完全依赖」。"
+ },
+ {
+  "id": "C06-016",
+  "file": "happiness.md",
+  "lines": [
+   1450
+  ],
+  "line": 1450,
+  "old": "约定俗成的法则由人类创造和遵循，",
+  "new": "约定俗成的法则由人创造和遵循，",
+  "cat": "用词",
+  "reason": "「由人类创造」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "Conventional laws are created and followed by human beings",
+  "norms": "用词。",
+  "cn_reader": "「由人创造和遵循」。"
+ },
+ {
+  "id": "C06-017",
+  "file": "happiness.md",
+  "lines": [
+   1465
+  ],
+  "line": 1465,
+  "old": "使其朝着满足人类愿望的方向运行。",
+  "new": "使其朝着满足人的愿望的方向运行。",
+  "cat": "用词",
+  "reason": "「满足人类愿望」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "setting them in motion in the direction of fulfilling human wishes",
+  "norms": "用词。",
+  "cn_reader": "「满足人的愿望」。"
+ },
+ {
+  "id": "C06-018",
+  "file": "happiness.md",
+  "lines": [
+   1471
+  ],
+  "line": 1471,
+  "old": "这笔钱只通过一项附加条件才能得到。",
+  "new": "这笔钱只凭一项附加条件才能得到。",
+  "cat": "二次翻译腔",
+  "reason": "「只通过一项附加条件才能得到」译腔。",
+  "th_pali": "无需对照",
+  "en": "This money is obtained only through an additional condition.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「只凭一项附加条件才能得到」。"
+ },
+ {
+  "id": "C06-019",
+  "file": "happiness.md",
+  "lines": [
+   1488
+  ],
+  "line": 1488,
+  "old": "各种人类问题都由这些烦恼引起，",
+  "new": "各种人事问题都由这些烦恼引起，",
+  "cat": "用词",
+  "reason": "「人类问题」译腔。",
+  "th_pali": "无需对照",
+  "en": "various human problems are all caused by these defilements",
+  "norms": "用词。",
+  "cn_reader": "「各种人事问题」。"
+ },
+ {
+  "id": "C06-020",
+  "file": "happiness.md",
+  "lines": [
+   1490
+  ],
+  "line": 1490,
+  "old": "我们就提供必要的照护，如修剪、浇水和施肥。",
+  "new": "我们就给予必要的照护，如修剪、浇水和施肥。",
+  "cat": "二次翻译腔",
+  "reason": "「提供必要的照护」译腔。",
+  "th_pali": "无需对照",
+  "en": "then we provide the necessary care, such as pruning, watering and fertilizing",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「给予必要的照护」。"
+ },
+ {
+  "id": "C06-021",
+  "file": "happiness.md",
+  "lines": [
+   1490
+  ],
+  "line": 1490,
+  "old": "有智慧的人会通过建立社会规约，安排适当的条件，",
+  "new": "有智慧的人会靠建立社会规约，安排适当的条件，",
+  "cat": "二次翻译腔",
+  "reason": "「会通过建立社会规约」译腔。",
+  "th_pali": "无需对照",
+  "en": "A wise person will, by establishing social conventions, arrange suitable conditions",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠建立社会规约」。"
+ },
+ {
+  "id": "C06-022",
+  "file": "happiness.md",
+  "lines": [
+   1492
+  ],
+  "line": 1492,
+  "old": "通过这种方式，他体验到快乐并获得薪水。工作成功，工人也快乐。通过这种方式，人为制度的安排便与自然的因果规律相协调，",
+  "new": "这样一来，他体验到快乐并获得薪水。工作成功，工人也快乐。这样一来，人为制度的安排便与自然的因果规律相协调，",
+  "cat": "二次翻译腔",
+  "reason": "两处「通过这种方式」译腔。",
+  "th_pali": "无需对照",
+  "en": "In this way he experiences happiness and receives a salary. The work succeeds and the worker is happy. In this way the arrangement of human institutions is brought into harmony with natural causality",
+  "norms": "二次翻译腔。",
+  "cn_reader": "两处改为「这样一来」。"
+ },
+ {
+  "id": "C06-023",
+  "file": "happiness.md",
+  "lines": [
+   1496
+  ],
+  "line": 1496,
+  "old": "所有人类系统和机构都将被扭曲、失衡和腐化。",
+  "new": "人的一切系统和机构都将被扭曲、失衡和腐化。",
+  "cat": "用词",
+  "reason": "「所有人类系统和机构」译腔。",
+  "th_pali": "无需对照",
+  "en": "all human systems and institutions will be distorted, thrown off balance and corrupted",
+  "norms": "用词。",
+  "cn_reader": "「人的一切系统和机构」。"
+ },
+ {
+  "id": "C06-024",
+  "file": "happiness.md",
+  "lines": [
+   1498
+  ],
+  "line": 1498,
+  "old": "最终，人类社会走向毁灭和灾难，",
+  "new": "最终，社会走向毁灭和灾难，",
+  "cat": "用词",
+  "reason": "「人类社会」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "Eventually human society heads towards destruction and disaster",
+  "norms": "用词。",
+  "cn_reader": "「社会走向毁灭和灾难」。"
+ },
+ {
+  "id": "C06-025",
+  "file": "happiness.md",
+  "lines": [
+   1502
+  ],
+  "line": 1502,
+  "old": "至关重要的是，那些负责建立附加条件机制的人应具备善法欲，",
+  "new": "极为重要的是，那些负责建立附加条件机制的人应具备善法欲，",
+  "cat": "二次翻译腔",
+  "reason": "「至关重要的是」译腔。",
+  "th_pali": "无需对照",
+  "en": "It is crucial that those responsible for establishing additional-condition mechanisms possess wholesome desire",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要的是」。"
+ },
+ {
+  "id": "C06-026",
+  "file": "happiness.md",
+  "lines": [
+   1504
+  ],
+  "line": 1504,
+  "old": "能够区分善法欲和不善法欲至关重要。",
+  "new": "能够区分善法欲和不善法欲极为重要。",
+  "cat": "二次翻译腔",
+  "reason": "「至关重要」译腔。",
+  "th_pali": "无需对照",
+  "en": "Being able to distinguish wholesome desire from unwholesome desire is essential.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要」。"
+ },
+ {
+  "id": "C06-027",
+  "file": "happiness.md",
+  "lines": [
+   1513
+  ],
+  "line": 1513,
+  "old": "或者这份工作需要付出很少努力并提供很多空闲时间。",
+  "new": "或者这份工作只需很少努力并有很多空闲时间。",
+  "cat": "二次翻译腔",
+  "reason": "「并提供很多空闲时间」译腔。",
+  "th_pali": "无需对照",
+  "en": "or the job requires little effort and provides a lot of free time",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「并有很多空闲时间」。"
+ },
+ {
+  "id": "C06-028",
+  "file": "happiness.md",
+  "lines": [
+   1517
+  ],
+  "line": 1517,
+  "old": "无论它是否涉及我们喜欢做的事情，都是个人培育的机会。",
+  "new": "无论是否是我们喜欢做的事情，都是个人培育的机会。",
+  "cat": "二次翻译腔",
+  "reason": "「无论它是否涉及」译腔。",
+  "th_pali": "无需对照",
+  "en": "whether or not it involves something we like doing, is an opportunity for personal development",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「无论是否是我们喜欢做的事情」。"
+ },
+ {
+  "id": "C06-029",
+  "file": "happiness.md",
+  "lines": [
+   1521
+  ],
+  "line": 1521,
+  "old": "认识到热爱自己的工作的重要性至关重要。",
+  "new": "认识到热爱自己的工作极为重要。",
+  "cat": "二次翻译腔",
+  "reason": "「重要性至关重要」叠床架屋。",
+  "th_pali": "无需对照",
+  "en": "recognizing the importance of loving one’s work is essential",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「认识到热爱自己的工作极为重要」。"
+ },
+ {
+  "id": "C06-030",
+  "file": "happiness.md",
+  "lines": [
+   1527
+  ],
+  "line": 1527,
+  "old": "通过生起这种求知欲和行欲，就达到了训练的本质。",
+  "new": "生起这种求知欲和行欲，便达到了训练的本质。",
+  "cat": "二次翻译腔",
+  "reason": "「通过生起……就达到」译腔。",
+  "th_pali": "无需对照",
+  "en": "By giving rise to this desire to know and desire to act, one reaches the essence of training.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「生起……便达到了训练的本质」。"
+ },
+ {
+  "id": "C06-031",
+  "file": "happiness.md",
+  "lines": [
+   1536
+  ],
+  "line": 1536,
+  "old": "通过我们的热情和决心，我们寻求带来与这些目标一致的结果。",
+  "new": "凭着热情和决心，我们寻求带来与这些目标一致的结果。",
+  "cat": "二次翻译腔",
+  "reason": "「通过我们的热情和决心」译腔。",
+  "th_pali": "无需对照",
+  "en": "Through our enthusiasm and determination, we seek to bring about results consistent with these goals.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「凭着热情和决心」。"
+ },
+ {
+  "id": "C06-032",
+  "file": "happiness.md",
+  "lines": [
+   1542
+  ],
+  "line": 1542,
+  "old": "这种正确、有德行的修行方式为人们提供了两种乐。",
+  "new": "这种正确、有德行的修行方式给人们带来两种乐。",
+  "cat": "二次翻译腔",
+  "reason": "「为人们提供了两种乐」译腔。",
+  "th_pali": "无需对照",
+  "en": "This correct, virtuous way of practice provides people with two kinds of happiness.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「给人们带来两种乐」。"
+ },
+ {
+  "id": "C06-033",
+  "file": "happiness.md",
+  "lines": [
+   1546
+  ],
+  "line": 1546,
+  "old": "在学习过程中，生起善法欲是至关重要的，",
+  "new": "在学习过程中，生起善法欲极为重要，",
+  "cat": "二次翻译腔",
+  "reason": "「是至关重要的」译腔。",
+  "th_pali": "无需对照",
+  "en": "In the process of learning, the arising of wholesome desire is essential",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要」。"
+ },
+ {
+  "id": "C06-034",
+  "file": "happiness.md",
+  "lines": [
+   1550
+  ],
+  "line": 1550,
+  "old": "孩子拥有这种欲望至关重要。",
+  "new": "孩子拥有这种欲望极为重要。",
+  "cat": "二次翻译腔",
+  "reason": "「至关重要」译腔。",
+  "th_pali": "无需对照",
+  "en": "it is essential that the child possess this desire",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要」。"
+ },
+ {
+  "id": "C06-035",
+  "file": "happiness.md",
+  "lines": [
+   1550
+  ],
+  "line": 1550,
+  "old": "他们需要想出新的方法为学生提供有趣的活动。",
+  "new": "他们需要想出新的方法，给学生安排有趣的活动。",
+  "cat": "二次翻译腔",
+  "reason": "「为学生提供有趣的活动」译腔。",
+  "th_pali": "无需对照",
+  "en": "they need to think up new ways of providing students with interesting activities",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「给学生安排有趣的活动」。"
+ },
+ {
+  "id": "C06-036",
+  "file": "happiness.md",
+  "lines": [
+   1552
+  ],
+  "line": 1552,
+  "old": "而通过乐趣获得的欲乐是一种滋养渴爱的方式。",
+  "new": "而靠乐趣获得的欲乐是一种滋养渴爱的方式。",
+  "cat": "二次翻译腔",
+  "reason": "「通过乐趣获得」译腔。",
+  "th_pali": "无需对照",
+  "en": "and the sensual happiness obtained through amusement is a way of feeding craving",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠乐趣获得的欲乐」。"
+ },
+ {
+  "id": "C06-037",
+  "file": "happiness.md",
+  "lines": [
+   1554
+  ],
+  "line": 1554,
+  "old": "这种通过声色娱乐等方式滋养渴爱，会引起问题，然后需要纠正。",
+  "new": "这种靠声色娱乐等方式滋养渴爱，会引起问题，然后需要纠正。",
+  "cat": "二次翻译腔",
+  "reason": "「这种通过……滋养」译腔。",
+  "th_pali": "无需对照",
+  "en": "This feeding of craving through entertainment of sights and sounds and the like causes problems, which then need to be corrected.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这种靠声色娱乐等方式滋养渴爱」。"
+ },
+ {
+  "id": "C06-038",
+  "file": "happiness.md",
+  "lines": [
+   1556
+  ],
+  "line": 1556,
+  "old": "通过这种方式，渴爱之流反而不断增强。",
+  "new": "这样一来，渴爱之流反而不断增强。",
+  "cat": "二次翻译腔",
+  "reason": "「通过这种方式」译腔。",
+  "th_pali": "无需对照",
+  "en": "In this way the current of craving is instead continually strengthened.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这样一来」。"
+ },
+ {
+  "id": "C06-039",
+  "file": "happiness.md",
+  "lines": [
+   1558
+  ],
+  "line": 1558,
+  "old": "理解娱乐和乐趣在教育中的正确作用至关重要。",
+  "new": "理解娱乐和乐趣在教育中的正确作用极为重要。",
+  "cat": "二次翻译腔",
+  "reason": "「至关重要」译腔。",
+  "th_pali": "无需对照",
+  "en": "Understanding the correct role of entertainment and fun in education is essential.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要」。"
+ },
+ {
+  "id": "C06-040",
+  "file": "happiness.md",
+  "lines": [
+   1564
+  ],
+  "line": 1564,
+  "old": "通过这种方式，学习将自然而然地进行。",
+  "new": "这样一来，学习将自然而然地进行。",
+  "cat": "二次翻译腔",
+  "reason": "「通过这种方式」译腔。",
+  "th_pali": "无需对照",
+  "en": "In this way learning will proceed naturally.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这样一来」。"
+ },
+ {
+  "id": "C06-041",
+  "file": "happiness.md",
+  "lines": [
+   1570
+  ],
+  "line": 1570,
+  "old": "因为它们提供了学习的机会。",
+  "new": "因为它们带来了学习的机会。",
+  "cat": "二次翻译腔",
+  "reason": "「提供了学习的机会」译腔。",
+  "th_pali": "无需对照",
+  "en": "because they provide opportunities for learning",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「带来了学习的机会」。"
+ },
+ {
+  "id": "C06-042",
+  "file": "happiness.md",
+  "lines": [
+   1576
+  ],
+  "line": 1576,
+  "old": "能够提供快乐。",
+  "new": "能够带来快乐。",
+  "cat": "二次翻译腔",
+  "reason": "「能够提供快乐」译腔。",
+  "th_pali": "无需对照",
+  "en": "are able to provide happiness",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「能够带来快乐」。"
+ },
+ {
+  "id": "C06-043",
+  "file": "happiness.md",
+  "lines": [
+   1578
+  ],
+  "line": 1578,
+  "old": "通过这种方式，一个开始真正形式的教育和训练的人，甚至能从那些无法满足渴爱的事物中找到快乐。",
+  "new": "这样一来，一个开始真正教育和训练的人，甚至能从那些无法满足渴爱的事物中找到快乐。",
+  "cat": "二次翻译腔",
+  "reason": "「通过这种方式」「真正形式的教育和训练」译腔。",
+  "th_pali": "无需对照",
+  "en": "In this way, a person who begins a true form of education and training can even find happiness in things that cannot satisfy craving.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这样一来……真正教育和训练」。"
+ },
+ {
+  "id": "C06-044",
+  "file": "happiness.md",
+  "lines": [
+   1582
+  ],
+  "line": 1582,
+  "old": "这个过程涉及对某事物的善性和圆满感到喜悦。",
+  "new": "这个过程是对某事物的善性和圆满感到喜悦。",
+  "cat": "二次翻译腔",
+  "reason": "「这个过程涉及对……感到喜悦」译腔。",
+  "th_pali": "无需对照",
+  "en": "In short, this process involves taking delight in the goodness and completeness of something.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这个过程是对……感到喜悦」。"
+ },
+ {
+  "id": "C06-045",
+  "file": "happiness.md",
+  "lines": [
+   1586
+  ],
+  "line": 1586,
+  "old": "可以扩展为四种内心品质，被称为四梵住（brahmavihāra），",
+  "new": "可以扩展为四种内心品质，称为四梵住（brahmavihāra），",
+  "cat": "用词",
+  "reason": "T40-5。",
+  "th_pali": "无需对照",
+  "en": "can be extended into four mental qualities, called the four divine abidings (brahmavihāra)",
+  "norms": "T40-5。",
+  "cn_reader": "「称为四梵住」。"
+ },
+ {
+  "id": "C06-046",
+  "file": "happiness.md",
+  "lines": [
+   1598
+  ],
+  "line": 1598,
+  "old": "现代教育是为人们提供快乐，还是仅仅让人们渴望和向往快乐？",
+  "new": "现代教育是给人们带来快乐，还是仅仅让人们渴望和向往快乐？",
+  "cat": "二次翻译腔",
+  "reason": "「为人们提供快乐」译腔。",
+  "th_pali": "无需对照",
+  "en": "Does modern education provide people with happiness, or does it merely make people long for and yearn after happiness?",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「给人们带来快乐」。"
+ },
+ {
+  "id": "C06-047",
+  "file": "happiness.md",
+  "lines": [
+   1608
+  ],
+  "line": 1608,
+  "old": "常常将他们的挫折发泄在他人身上，尽管这是一种他们试图找到某种解脱的尝试，但他们的行为却对他人和社会造成伤害。",
+  "new": "常常将挫折发泄在他人身上；尽管这是他们试图求解脱的一种做法，但其行为却对他人和社会造成伤害。",
+  "cat": "不顺",
+  "reason": "「将他们的挫折」「这是一种他们试图找到某种解脱的尝试」译腔且累赘。",
+  "th_pali": "无需对照",
+  "en": "people afflicted by some problem often vent their frustration on others; although this is an attempt to find some kind of relief, their behaviour harms others and society",
+  "norms": "不顺。",
+  "cn_reader": "「将挫折发泄……尽管这是他们试图求解脱的一种做法」。"
+ },
+ {
+  "id": "C06-048",
+  "file": "happiness.md",
+  "lines": [
+   1610
+  ],
+  "line": 1610,
+  "old": "这是我们作为人类的任务：创造一个更快乐的世界，减少压迫，提供相互支持和帮助，并安住于集体、持久的快乐。",
+  "new": "这是我们作为人的任务：创造一个更快乐的世界，减少压迫，彼此支援、互相帮助，并安住于集体、持久的快乐。",
+  "cat": "二次翻译腔",
+  "reason": "「作为人类的任务」「提供相互支持和帮助」译腔。",
+  "th_pali": "无需对照",
+  "en": "This is our task as human beings: to create a happier world, reduce oppression, provide mutual support and help, and dwell in collective, lasting happiness.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「作为人的任务……彼此支援、互相帮助」。"
+ },
+ {
+  "id": "C06-049",
+  "file": "happiness.md",
+  "lines": [
+   1616
+  ],
+  "line": 1616,
+  "old": "那些曾经提供喜悦的事物现在被认为是无聊的，",
+  "new": "那些曾经带来喜悦的事物现在被认为是无聊的，",
+  "cat": "二次翻译腔",
+  "reason": "「曾经提供喜悦的事物」译腔。",
+  "th_pali": "无需对照",
+  "en": "those things that once provided joy are now considered boring",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「曾经带来喜悦的事物」。"
+ },
+ {
+  "id": "C06-050",
+  "file": "happiness.md",
+  "lines": [
+   1620
+  ],
+  "line": 1620,
+  "old": "在人类日常的生活境况或职责范围内，",
+  "new": "在人日常的生活境况或职责范围内，",
+  "cat": "用词",
+  "reason": "「人类日常的生活」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "Within the circumstances or duties of everyday human life",
+  "norms": "用词。",
+  "cn_reader": "「在人日常的生活境况」。"
+ },
+ {
+  "id": "C06-051",
+  "file": "happiness.md",
+  "lines": [
+   1630
+  ],
+  "line": 1630,
+  "old": "人们通过避免或半心半意地顺应自然的直接过程来寻求合意所缘。",
+  "new": "人们靠回避或半心半意地顺应自然的直接过程来寻求合意所缘。",
+  "cat": "二次翻译腔",
+  "reason": "「通过避免或半心半意地顺应」译腔。",
+  "th_pali": "无需对照",
+  "en": "people seek agreeable objects by avoiding or half-heartedly complying with the direct processes of nature",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠回避或半心半意地顺应」。"
+ },
+ {
+  "id": "C06-052",
+  "file": "happiness.md",
+  "lines": [
+   1630
+  ],
+  "line": 1630,
+  "old": "并将人类的法则与自然法则整合起来。",
+  "new": "并将人的法则与自然法则整合起来。",
+  "cat": "用词",
+  "reason": "「人类的法则」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "and to integrate human laws with natural laws",
+  "norms": "用词。",
+  "cn_reader": "「将人的法则与自然法则整合」。"
+ },
+ {
+  "id": "C06-053",
+  "file": "happiness.md",
+  "lines": [
+   1632
+  ],
+  "line": 1632,
+  "old": "要对所有形式的快乐运用“解脱智慧”（nissaraṇa-paññā），",
+  "new": "要对所有形式的快乐运用“出离智慧”（nissaraṇa-paññā），",
+  "cat": "概念统一",
+  "reason": "P-027：nissaraṇa-paññā 统一为「出离智慧」。C05 前半已改，此处应一致。",
+  "th_pali": "无需对照",
+  "en": "to apply “escape-wisdom” (nissaraṇa-paññā) to all forms of happiness",
+  "norms": "P-027。",
+  "cn_reader": "「出离智慧」。"
+ },
+ {
+  "id": "C06-054",
+  "file": "happiness.md",
+  "lines": [
+   1640
+  ],
+  "line": 1640,
+  "old": "因此，培育乐意味着同时减少、消除、消失和止息苦。",
+  "new": "因此，培育乐也就是同时减少、消除、消失和止息苦。",
+  "cat": "二次翻译腔",
+  "reason": "「意味着同时减少」译腔。",
+  "th_pali": "无需对照",
+  "en": "Therefore, cultivating happiness means simultaneously reducing, eliminating, causing to disappear, and stilling suffering.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「也就是同时减少」。"
+ },
+ {
+  "id": "C06-055",
+  "file": "happiness.md",
+  "lines": [
+   1646
+  ],
+  "line": 1646,
+  "old": "“培育乐”这个表达必然意味着对苦的妥善管理。",
+  "new": "“培育乐”这个表达必然包含对苦的妥善管理。",
+  "cat": "二次翻译腔",
+  "reason": "「必然意味着」译腔。",
+  "th_pali": "无需对照",
+  "en": "The expression “cultivating happiness” necessarily means the proper management of suffering.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「必然包含对苦的妥善管理」。"
+ },
+ {
+  "id": "C06-056",
+  "file": "happiness.md",
+  "lines": [
+   1652
+  ],
+  "line": 1652,
+  "old": "作为人类问题的基础；",
+  "new": "作为人事问题的基础；",
+  "cat": "用词",
+  "reason": "「人类问题」译腔。",
+  "th_pali": "无需对照",
+  "en": "as the basis of human problems",
+  "norms": "用词。",
+  "cn_reader": "「作为人事问题的基础」。"
+ },
+ {
+  "id": "C06-057",
+  "file": "happiness.md",
+  "lines": [
+   1663
+  ],
+  "line": 1663,
+  "old": "苦必须通过智慧来理解——苦是为了被理解而存在的。",
+  "new": "苦必须用智慧来理解——苦是为了被理解而存在的。",
+  "cat": "二次翻译腔",
+  "reason": "「必须通过智慧来理解」译腔。",
+  "th_pali": "无需对照",
+  "en": "Suffering must be understood through wisdom—suffering exists in order to be understood.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「必须用智慧来理解」。"
+ },
+ {
+  "id": "C06-058",
+  "file": "happiness.md",
+  "lines": [
+   1673
+  ],
+  "line": 1673,
+  "old": "修行需要准确，通过履行与四圣谛中每一项对应的义务。",
+  "new": "修行需要准确，须履行与四圣谛中每一项对应的义务。",
+  "cat": "二次翻译腔",
+  "reason": "「通过履行……义务」译腔。",
+  "th_pali": "无需对照",
+  "en": "Practice needs to be accurate, by fulfilling the duties corresponding to each of the Four Noble Truths.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「须履行与四圣谛中每一项对应的义务」。"
+ },
+ {
+  "id": "C06-059",
+  "file": "happiness.md",
+  "lines": [
+   1696
+  ],
+  "line": 1696,
+  "old": "对于在家居士而言，有一定程度的心念造作",
+  "new": "对在家居士而言，有一定程度的心念造作",
+  "cat": "二次翻译腔",
+  "reason": "句首「对于……而言」译腔。",
+  "th_pali": "无需对照",
+  "en": "For householders, a certain degree of mental construction",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「对在家居士而言」。"
+ },
+ {
+  "id": "C06-060",
+  "file": "happiness.md",
+  "lines": [
+   1696
+  ],
+  "line": 1696,
+  "old": "消极的造作被称为“非福行”（apuññābhisaṅkhāra），",
+  "new": "消极的造作称为“非福行”（apuññābhisaṅkhāra），",
+  "cat": "用词",
+  "reason": "T40-5。",
+  "th_pali": "无需对照",
+  "en": "Negative construction is called “unwholesome volitional activity” (apuññābhisaṅkhāra)",
+  "norms": "T40-5。",
+  "cn_reader": "「称为“非福行”」。"
+ },
+ {
+  "id": "C06-061",
+  "file": "happiness.md",
+  "lines": [
+   1710
+  ],
+  "line": 1710,
+  "old": "不沉溺于任何形式的乐是一个至关重要的因素，",
+  "new": "不沉溺于任何形式的乐是一个极为重要的因素，",
+  "cat": "二次翻译腔",
+  "reason": "「至关重要的因素」译腔。",
+  "th_pali": "无需对照",
+  "en": "not being addicted to any form of happiness is a crucial factor",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要的因素」。"
+ },
+ {
+  "id": "C06-062",
+  "file": "happiness.md",
+  "lines": [
+   1725
+  ],
+  "line": 1725,
+  "old": "这样，便通过培育戒、定和慧来依道修习。",
+  "new": "这样，便依戒、定、慧的培育来依道修习。",
+  "cat": "二次翻译腔",
+  "reason": "「通过培育戒、定和慧来依道修习」译腔。",
+  "th_pali": "无需对照",
+  "en": "In this way one practises in accordance with the path by cultivating virtue, concentration and wisdom.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「依戒、定、慧的培育来依道修习」。"
+ },
+ {
+  "id": "C06-063",
+  "file": "happiness.md",
+  "lines": [
+   1735
+  ],
+  "line": 1735,
+  "old": "这对于家庭来说是一个至关重要的问题，父母必须格外小心。",
+  "new": "这对家庭来说是一个极为重要的问题，父母必须格外小心。",
+  "cat": "二次翻译腔",
+  "reason": "「这对于家庭来说是一个至关重要的问题」译腔。",
+  "th_pali": "无需对照",
+  "en": "This is a crucial issue for the family, and parents must be especially careful.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这对家庭来说是一个极为重要的问题」。"
+ },
+ {
+  "id": "C06-064",
+  "file": "happiness.md",
+  "lines": [
+   1743
+  ],
+  "line": 1743,
+  "old": "即利用乐所提供的机会来精进完成事情。",
+  "new": "即利用乐所带来的机会来精进完成事情。",
+  "cat": "二次翻译腔",
+  "reason": "「乐所提供的机会」译腔。",
+  "th_pali": "无需对照",
+  "en": "namely, to use the opportunity provided by happiness to diligently get things done",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「乐所带来的机会」。"
+ },
+ {
+  "id": "C06-065",
+  "file": "happiness.md",
+  "lines": [
+   1745
+  ],
+  "line": 1745,
+  "old": "“佛法行者”一词意味着能够运用如理作意，",
+  "new": "“佛法行者”一词是指能够运用如理作意，",
+  "cat": "二次翻译腔",
+  "reason": "「意味着能够运用」译腔。",
+  "th_pali": "无需对照",
+  "en": "the term “Dhamma practitioner” means being able to apply wise attention",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「是指能够运用如理作意」。"
+ },
+ {
+  "id": "C06-066",
+  "file": "happiness.md",
+  "lines": [
+   1747
+  ],
+  "line": 1747,
+  "old": "这提供了最大限度地完成事情的机会。",
+  "new": "这带来了最大限度地完成事情的机会。",
+  "cat": "二次翻译腔",
+  "reason": "「这提供了……机会」译腔。",
+  "th_pali": "无需对照",
+  "en": "This provides the opportunity to get things done to the utmost.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这带来了……机会」。"
+ },
+ {
+  "id": "C06-067",
+  "file": "happiness.md",
+  "lines": [
+   1755
+  ],
+  "line": 1755,
+  "old": "对于那些仍在训练中的个体，建立这种独立性使他们能够进一步培育。",
+  "new": "对那些仍在训练中的人，建立这种独立性使他们能够进一步培育。",
+  "cat": "二次翻译腔",
+  "reason": "「对于那些……个体」译腔。",
+  "th_pali": "无需对照",
+  "en": "For those individuals still in training, establishing this independence enables them to develop further.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「对那些仍在训练中的人」。"
+ },
+ {
+  "id": "C06-068",
+  "file": "happiness.md",
+  "lines": [
+   1764
+  ],
+  "line": 1764,
+  "old": "审视佛陀经常提及的乐的三个方面是很有用的：",
+  "new": "不妨审视佛陀经常提及的乐的三个方面：",
+  "cat": "不顺",
+  "reason": "「审视……是很有用的」是 it is useful to 的译腔。",
+  "th_pali": "无需对照",
+  "en": "For practical application, it is useful to examine the three aspects of happiness the Buddha often mentioned",
+  "norms": "不顺。",
+  "cn_reader": "「不妨审视……三个方面」。"
+ },
+ {
+  "id": "C06-069",
+  "file": "happiness.md",
+  "lines": [
+   1766
+  ],
+  "line": 1766,
+  "old": "欲乐源于通过感官之门的接触；",
+  "new": "欲乐源于经由感官之门的接触；",
+  "cat": "二次翻译腔",
+  "reason": "「源于通过感官之门的接触」译腔。",
+  "th_pali": "无需对照",
+  "en": "Sense-pleasure arises from contact through the sense doors",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「源于经由感官之门的接触」。"
+ },
+ {
+  "id": "C06-070",
+  "file": "happiness.md",
+  "lines": [
+   1766
+  ],
+  "line": 1766,
+  "old": "如果要有效地解决人类问题，就必须解决这个问题；",
+  "new": "如果要有效地解决人事问题，就必须解决这个问题；",
+  "cat": "用词",
+  "reason": "「人类问题」译腔。",
+  "th_pali": "无需对照",
+  "en": "If human problems are to be effectively solved, this issue must be solved",
+  "norms": "用词。",
+  "cn_reader": "「解决人事问题」。"
+ },
+ {
+  "id": "C06-071",
+  "file": "happiness.md",
+  "lines": [
+   1770
+  ],
+  "line": 1770,
+  "old": "我们可以以家庭情境中这些心态如何存在的关键例子来考察，",
+  "new": "我们可以从家庭情境中这些心态如何存在的关键例子来考察，",
+  "cat": "不顺",
+  "reason": "「以……关键例子来考察」介词别扭。",
+  "th_pali": "无需对照",
+  "en": "we can examine key examples of how these states of mind exist in a family setting",
+  "norms": "不顺。",
+  "cn_reader": "「从……关键例子来考察」。"
+ },
+ {
+  "id": "C06-072",
+  "file": "happiness.md",
+  "lines": [
+   1784
+  ],
+  "line": 1784,
+  "old": "就会提供援助——而不是抛弃他们。仍然可以提供指导和建议，",
+  "new": "就会给予援助——而不是抛弃他们。仍然可以给予指导和建议，",
+  "cat": "二次翻译腔",
+  "reason": "两处「提供援助/指导」译腔。",
+  "th_pali": "无需对照",
+  "en": "one will provide assistance—rather than abandoning them. One can still provide guidance and advice",
+  "norms": "二次翻译腔。",
+  "cn_reader": "两处改为「给予」。"
+ },
+ {
+  "id": "C06-073",
+  "file": "happiness.md",
+  "lines": [
+   1792
+  ],
+  "line": 1792,
+  "old": "让他通过尝试和错误来学习。",
+  "new": "让他在试错中学习。",
+  "cat": "二次翻译腔",
+  "reason": "「通过尝试和错误来学习」是 by trial and error 的译腔。",
+  "th_pali": "无需对照",
+  "en": "lets him learn through trial and error",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「在试错中学习」。"
+ },
+ {
+  "id": "C06-074",
+  "file": "happiness.md",
+  "lines": [
+   1794
+  ],
+  "line": 1794,
+  "old": "他们继续运用舍，通过给孩子布置任务或挑战并提供建议。",
+  "new": "他们继续运用舍，给孩子布置任务或挑战，并给予建议。",
+  "cat": "二次翻译腔",
+  "reason": "「通过给孩子布置……并提供建议」译腔。",
+  "th_pali": "无需对照",
+  "en": "they continue to apply equanimity, by assigning tasks or challenges to the child and providing advice",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「给孩子布置任务或挑战，并给予建议」。"
+ },
+ {
+  "id": "C06-075",
+  "file": "happiness.md",
+  "lines": [
+   1798
+  ],
+  "line": 1798,
+  "old": "当个体家庭和家庭成员快乐地生活并确立于正直的原则中时，",
+  "new": "当一个个家庭及其成员快乐地生活并安住于正直的原则中时，",
+  "cat": "不顺",
+  "reason": "「个体家庭和家庭成员」「确立于」译腔。",
+  "th_pali": "无需对照",
+  "en": "When individual families and family members live happily and are established in principles of integrity",
+  "norms": "不顺。",
+  "cn_reader": "「当一个个家庭及其成员……安住于正直的原则中时」。"
+ },
+ {
+  "id": "C06-076",
+  "file": "happiness.md",
+  "lines": [
+   1820
+  ],
+  "line": 1820,
+  "old": "这种感觉被称为慈（mettā）。",
+  "new": "这种感觉称为慈（mettā）。",
+  "cat": "用词",
+  "reason": "T40-5。",
+  "th_pali": "无需对照",
+  "en": "this feeling is called loving-kindness (mettā)",
+  "norms": "T40-5。",
+  "cn_reader": "「称为慈」。"
+ },
+ {
+  "id": "C06-077",
+  "file": "happiness.md",
+  "lines": [
+   1820
+  ],
+  "line": 1820,
+  "old": "这被称为悲（karuṇā）。",
+  "new": "这称为悲（karuṇā）。",
+  "cat": "用词",
+  "reason": "T40-5。",
+  "th_pali": "无需对照",
+  "en": "this is called compassion (karuṇā)",
+  "norms": "T40-5。",
+  "cn_reader": "「称为悲」。"
+ },
+ {
+  "id": "C06-078",
+  "file": "happiness.md",
+  "lines": [
+   1826
+  ],
+  "line": 1826,
+  "old": "我该如何向他们提供帮助？",
+  "new": "我该如何向他们给予帮助？",
+  "cat": "二次翻译腔",
+  "reason": "「向他们提供帮助」译腔。",
+  "th_pali": "无需对照",
+  "en": "How should I provide them with help?",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「向他们给予帮助」。"
+ },
+ {
+  "id": "C06-079",
+  "file": "happiness.md",
+  "lines": [
+   1828
+  ],
+  "line": 1828,
+  "old": "梵住至关重要。",
+  "new": "梵住极为重要。",
+  "cat": "二次翻译腔",
+  "reason": "「至关重要」译腔。",
+  "th_pali": "无需对照",
+  "en": "The divine abidings are of crucial importance.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要」。"
+ },
+ {
+  "id": "C06-080",
+  "file": "happiness.md",
+  "lines": [
+   1830
+  ],
+  "line": 1830,
+  "old": "通过培养对他人慈、悲、喜、舍的善法欲。通过这种方式，人们将与他人分享他们的乐，并被促使互助。",
+  "new": "靠培养对他人慈、悲、喜、舍的善法欲。这样一来，人们将与他人分享他们的乐，并因此彼此互助。",
+  "cat": "二次翻译腔",
+  "reason": "「通过培养」「通过这种方式」「被促使互助」译腔。",
+  "th_pali": "无需对照",
+  "en": "by cultivating wholesome desire of loving-kindness, compassion, sympathetic joy and equanimity towards others. In this way people will share their happiness with others and be impelled to help one another.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠培养……这样一来……并因此彼此互助」。"
+ },
+ {
+  "id": "C06-081",
+  "file": "happiness.md",
+  "lines": [
+   1834
+  ],
+  "line": 1834,
+  "old": "身、戒、心和慧的培育可被称为修行或佛法修习。",
+  "new": "身、戒、心和慧的培育可称为修行或佛法修习。",
+  "cat": "用词",
+  "reason": "T40-5。",
+  "th_pali": "无需对照",
+  "en": "The development of body, virtue, mind and wisdom can be called practice or Dhamma practice",
+  "norms": "T40-5。",
+  "cn_reader": "「可称为修行或佛法修习」。"
+ },
+ {
+  "id": "C06-082",
+  "file": "happiness.md",
+  "lines": [
+   1836
+  ],
+  "line": 1836,
+  "old": "虽然这组因素并非专属地被称为“乐”（sukha），但乐是其中一个因素。",
+  "new": "虽然这组因素并非专门称为“乐”（sukha），但乐是其中一个因素。",
+  "cat": "用词",
+  "reason": "T40-5；「专属地被称为」译腔。",
+  "th_pali": "无需对照",
+  "en": "Although this group of factors is not exclusively called “happiness” (sukha), happiness is one of the factors",
+  "norms": "T40-5。",
+  "cn_reader": "「并非专门称为“乐”」。"
+ },
+ {
+  "id": "C06-083",
+  "file": "happiness.md",
+  "lines": [
+   1860
+  ],
+  "line": 1860,
+  "old": "愉悦是一种至关重要的内在品质，",
+  "new": "愉悦是一种极为重要的内在品质，",
+  "cat": "二次翻译腔",
+  "reason": "「至关重要的内在品质」译腔。",
+  "th_pali": "无需对照",
+  "en": "Rapture is a crucial inner quality",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要的内在品质」。"
+ },
+ {
+  "id": "C06-084",
+  "file": "happiness.md",
+  "lines": [
+   1871
+  ],
+  "line": 1871,
+  "old": "这五个因素的存在对于人类的修行至关重要。",
+  "new": "这五个因素对人的修行极为重要。",
+  "cat": "二次翻译腔",
+  "reason": "「的存在对于人类的修行至关重要」译腔。",
+  "th_pali": "无需对照",
+  "en": "The presence of these five factors is crucial for human spiritual practice",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「对人的修行极为重要」。"
+ },
+ {
+  "id": "C06-085",
+  "file": "happiness.md",
+  "lines": [
+   1875
+  ],
+  "line": 1875,
+  "old": "它们将自动与与社会相关的内心品质，特别是与四梵住结合。",
+  "new": "它们将自动与关乎社会的内心品质，特别是与四梵住结合。",
+  "cat": "不顺",
+  "reason": "原文「与与社会相关」叠字，是与 social-related qualities 的译腔残留。",
+  "th_pali": "无需对照",
+  "en": "they will automatically combine with the socially related inner qualities, especially with the four divine abidings",
+  "norms": "不顺。",
+  "cn_reader": "「与关乎社会的内心品质」。"
+ },
+ {
+  "id": "C06-086",
+  "file": "happiness.md",
+  "lines": [
+   1875
+  ],
+  "line": 1875,
+  "old": "通过友善的行为，便在修行上得到成长。同时，通过散发慈心，内在就会生起悦。",
+  "new": "靠友善的行为，便在修行上得到成长。同时，靠散发慈心，内在就会生起悦。",
+  "cat": "二次翻译腔",
+  "reason": "两处「通过」译腔。",
+  "th_pali": "无需对照",
+  "en": "Through friendly actions one grows in practice. At the same time, through radiating loving-kindness, rapture arises within",
+  "norms": "二次翻译腔。",
+  "cn_reader": "两处改为「靠」。"
+ },
+ {
+  "id": "C06-087",
+  "file": "happiness.md",
+  "lines": [
+   1889
+  ],
+  "line": 1889,
+  "old": "社会层面的乐是通过给他人和社会带来快乐而产生的。",
+  "new": "社会层面的乐，是给他人和社会带来快乐而产生的。",
+  "cat": "二次翻译腔",
+  "reason": "「是通过……而产生的」译腔。",
+  "th_pali": "无需对照",
+  "en": "Social happiness is produced by bringing happiness to others and to society",
+  "norms": "二次翻译腔。",
+  "cn_reader": "去掉「通过」。"
+ },
+ {
+  "id": "C06-088",
+  "file": "happiness.md",
+  "lines": [
+   1889
+  ],
+  "line": 1889,
+  "old": "它们可能通过对他人行善而生起，",
+  "new": "它们可能因对他人行善而生起，",
+  "cat": "二次翻译腔",
+  "reason": "「可能通过对他人行善而生起」译腔。",
+  "th_pali": "无需对照",
+  "en": "They may arise through doing good to others",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「可能因对他人行善而生起」。"
+ },
+ {
+  "id": "C06-089",
+  "file": "happiness.md",
+  "lines": [
+   1895
+  ],
+  "line": 1895,
+  "old": "因为这涉及到与他人竞争，所以必须好好管理并实践节制。",
+  "new": "因为这关乎与他人竞争，所以必须好好管理并实践节制。",
+  "cat": "二次翻译腔",
+  "reason": "「因为这涉及到」译腔。",
+  "th_pali": "无需对照",
+  "en": "but because this involves competing with others, it must be well managed and practised with restraint",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「因为这关乎与他人竞争」。"
+ },
+ {
+  "id": "C06-090",
+  "file": "happiness.md",
+  "lines": [
+   1897
+  ],
+  "line": 1897,
+  "old": "当人类确立五戒时，社会相对稳定，",
+  "new": "当人们确立五戒时，社会相对稳定，",
+  "cat": "用词",
+  "reason": "「当人类确立五戒」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "When human beings establish the five precepts, society is relatively stable",
+  "norms": "用词。",
+  "cn_reader": "「当人们确立五戒时」。"
+ },
+ {
+  "id": "C06-091",
+  "file": "happiness.md",
+  "lines": [
+   1901
+  ],
+  "line": 1901,
+  "old": "都涉及个人，它们不直接关乎他人。",
+  "new": "都关乎个人，它们不直接关乎他人。",
+  "cat": "二次翻译腔",
+  "reason": "「都涉及个人」译腔；后文已用「关乎」，宜一致。",
+  "th_pali": "无需对照",
+  "en": "all concern the individual; they do not directly concern others",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「都关乎个人」。"
+ },
+ {
+  "id": "C06-092",
+  "file": "happiness.md",
+  "lines": [
+   1914
+  ],
+  "line": 1914,
+  "old": "第八天，便通过奉行第六戒来练习，",
+  "new": "第八天，便靠奉行第六戒来练习，",
+  "cat": "二次翻译腔",
+  "reason": "「便通过奉行第六戒来练习」译腔。",
+  "th_pali": "无需对照",
+  "en": "On the eighth day one practises by observing the sixth precept",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「便靠奉行第六戒来练习」。"
+ },
+ {
+  "id": "C06-093",
+  "file": "happiness.md",
+  "lines": [
+   1920
+  ],
+  "line": 1920,
+  "old": "通过持守这些戒律，人们更加警惕，",
+  "new": "靠持守这些戒律，人们更加警惕，",
+  "cat": "二次翻译腔",
+  "reason": "「通过持守这些戒律」译腔。",
+  "th_pali": "无需对照",
+  "en": "By observing these precepts, people become more vigilant",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠持守这些戒律」。"
+ },
+ {
+  "id": "C06-094",
+  "file": "happiness.md",
+  "lines": [
+   1924
+  ],
+  "line": 1924,
+  "old": "因为获取快乐的唯一途径是通过这些物质事物。",
+  "new": "因为获取快乐的唯一途径就是这些物质事物。",
+  "cat": "二次翻译腔",
+  "reason": "「唯一途径是通过这些」译腔。",
+  "th_pali": "无需对照",
+  "en": "because the only way to obtain happiness is through these material things",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「唯一途径就是这些物质事物」。"
+ },
+ {
+  "id": "C06-095",
+  "file": "happiness.md",
+  "lines": [
+   1928
+  ],
+  "line": 1928,
+  "old": "那些通过八戒训练自己的人，能够过着简单的生活，",
+  "new": "那些靠八戒训练自己的人，能够过着简单的生活，",
+  "cat": "二次翻译腔",
+  "reason": "「通过八戒训练自己」译腔。",
+  "th_pali": "无需对照",
+  "en": "Those who train themselves through the eight precepts are able to live a simple life",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠八戒训练自己」。"
+ },
+ {
+  "id": "C06-096",
+  "file": "happiness.md",
+  "lines": [
+   1938
+  ],
+  "line": 1938,
+  "old": "并提供额外的空闲时间从事有益的活动。",
+  "new": "并腾出额外的空闲时间从事有益的活动。",
+  "cat": "二次翻译腔",
+  "reason": "「并提供额外的空闲时间」译腔。",
+  "th_pali": "无需对照",
+  "en": "and provide extra free time for beneficial activities",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「并腾出额外的空闲时间」。"
+ },
+ {
+  "id": "C06-097",
+  "file": "happiness.md",
+  "lines": [
+   1942
+  ],
+  "line": 1942,
+  "old": "通过展示人们的善心如何与社会层面的乐相连并产生影响。",
+  "new": "借展示人们的善心如何与社会层面的乐相连并产生影响。",
+  "cat": "二次翻译腔",
+  "reason": "「通过展示人们的善心如何」译腔。",
+  "th_pali": "无需对照",
+  "en": "by showing how people’s good hearts are connected with social happiness and have an effect",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「借展示人们的善心如何」。"
+ },
+ {
+  "id": "C06-098",
+  "file": "happiness.md",
+  "lines": [
+   1942
+  ],
+  "line": 1942,
+  "old": "我们还需要审视那些涉及更积极参与社会的原则。",
+  "new": "我们还需要审视那些关乎更积极参与社会的原则。",
+  "cat": "二次翻译腔",
+  "reason": "「涉及更积极参与社会的原则」译腔。",
+  "th_pali": "无需对照",
+  "en": "we also need to examine those principles that involve more active participation in society",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「关乎更积极参与社会的原则」。"
+ },
+ {
+  "id": "C06-099",
+  "file": "happiness.md",
+  "lines": [
+   1948
+  ],
+  "line": 1948,
+  "old": "“布施”（dāna）这个词意味着什么？它意味着，一般来说，对于普通人而言，物质事物的追求、占有、分配和消费是主要活动，",
+  "new": "“布施”（dāna）这个词是什么意思？它是指，一般来说，对普通人而言，物质事物的追求、占有、分配和消费是主要活动，",
+  "cat": "二次翻译腔",
+  "reason": "「意味着什么？它意味着，一般来说，对于普通人而言」译腔。",
+  "th_pali": "无需对照",
+  "en": "What does the word “giving” (dāna) mean? It means that, generally speaking, for ordinary people, the pursuit, possession, distribution and consumption of material things are the main activities",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「是什么意思？它是指，一般来说，对普通人而言」。"
+ },
+ {
+  "id": "C06-100",
+  "file": "happiness.md",
+  "lines": [
+   1952
+  ],
+  "line": 1952,
+  "old": "实践布施也至关重要。",
+  "new": "实践布施也极为重要。",
+  "cat": "二次翻译腔",
+  "reason": "「至关重要」译腔。",
+  "th_pali": "无需对照",
+  "en": "practising giving is also essential",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「极为重要」。"
+ },
+ {
+  "id": "C06-101",
+  "file": "happiness.md",
+  "lines": [
+   1952
+  ],
+  "line": 1952,
+  "old": "它被认为是居士生活和人类社会福祉的基本内心品质。",
+  "new": "它被认为是居士生活和社会福祉的基本内心品质。",
+  "cat": "用词",
+  "reason": "「人类社会福祉」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "It is considered a fundamental inner quality for the household life and the welfare of human society",
+  "norms": "用词。",
+  "cn_reader": "「居士生活和社会福祉」。"
+ },
+ {
+  "id": "C06-102",
+  "file": "happiness.md",
+  "lines": [
+   1954
+  ],
+  "line": 1954,
+  "old": "三福业事（puññakiriyā-vatthu）提供了这种培育的广泛轮廓，",
+  "new": "三福业事（puññakiriyā-vatthu）给出了这种培育的广泛轮廓，",
+  "cat": "二次翻译腔",
+  "reason": "「提供了这种培育的广泛轮廓」译腔。",
+  "th_pali": "无需对照",
+  "en": "The three grounds of meritorious action provide a broad outline of this development",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「给出了这种培育的广泛轮廓」。"
+ },
+ {
+  "id": "C06-103",
+  "file": "happiness.md",
+  "lines": [
+   1954
+  ],
+  "line": 1954,
+  "old": "他通常会通过教导所谓的五层“次第教导”（anupubbikathā）来逐步打下基础。",
+  "new": "他通常会以所谓的五层“次第教导”（anupubbikathā）来逐步打下基础。",
+  "cat": "二次翻译腔",
+  "reason": "「通常会通过教导所谓的……来逐步打下基础」译腔。",
+  "th_pali": "无需对照",
+  "en": "he would usually gradually lay the foundation by teaching the so-called five-stage “gradual instruction” (anupubbikathā)",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「以所谓的五层“次第教导”来逐步打下基础」。"
+ },
+ {
+  "id": "C06-104",
+  "file": "happiness.md",
+  "lines": [
+   1962
+  ],
+  "line": 1962,
+  "old": "他们就不太可能通过非法手段去攫取它们。",
+  "new": "他们就不太可能用非法手段去攫取它们。",
+  "cat": "二次翻译腔",
+  "reason": "「通过非法手段去攫取」译腔。",
+  "th_pali": "无需对照",
+  "en": "they are less likely to seize them by illegal means",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「用非法手段去攫取」。"
+ },
+ {
+  "id": "C06-105",
+  "file": "happiness.md",
+  "lines": [
+   1964
+  ],
+  "line": 1964,
+  "old": "当存在相互分享和关爱时，涉及盗窃和侵犯他人财产的事件就会减少。",
+  "new": "当存在相互分享和关爱时，盗窃和侵犯他人财产的事件就会减少。",
+  "cat": "二次翻译腔",
+  "reason": "「涉及盗窃和侵犯……的事件」译腔。",
+  "th_pali": "无需对照",
+  "en": "when there is mutual sharing and care, incidents involving theft and violation of others’ property decrease",
+  "norms": "二次翻译腔。",
+  "cn_reader": "去掉「涉及」。"
+ },
+ {
+  "id": "C06-106",
+  "file": "happiness.md",
+  "lines": [
+   1978
+  ],
+  "line": 1978,
+  "old": "通过考察比丘的生活与戒律（Vinaya）的关系，人们可以看到这种生活的社群性，",
+  "new": "考察比丘的生活与戒律（Vinaya）的关系，人们可以看到这种生活的社群性，",
+  "cat": "二次翻译腔",
+  "reason": "句首「通过考察……人们可以看到」译腔。",
+  "th_pali": "无需对照",
+  "en": "By examining the relationship of a bhikkhu’s life to the Vinaya, one can see the communal nature of this life",
+  "norms": "二次翻译腔。",
+  "cn_reader": "去掉句首「通过」。"
+ },
+ {
+  "id": "C06-107",
+  "file": "happiness.md",
+  "lines": [
+   1978
+  ],
+  "line": 1978,
+  "old": "这种和谐是通过戒律产生和维持的。",
+  "new": "这种和谐是靠戒律产生和维持的。",
+  "cat": "二次翻译腔",
+  "reason": "「是通过戒律产生和维持的」译腔。",
+  "th_pali": "无需对照",
+  "en": "this harmony is produced and maintained through the Vinaya",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「是靠戒律产生和维持的」。"
+ },
+ {
+  "id": "C06-108",
+  "file": "happiness.md",
+  "lines": [
+   1980
+  ],
+  "line": 1980,
+  "old": "是关于有助于社群生活的六种德行（sārāṇīya-dhamma），这些德行直接用于维持僧团的稳定。",
+  "new": "是关于有助于社群生活的六和敬法（sārāṇīya-dhamma），这些法直接用于维持僧团的稳定。",
+  "cat": "概念统一",
+  "reason": "P-028：sārāṇīya-dhamma 统一为「六和敬法」。L1768、L1812 已用此译。",
+  "th_pali": "无需对照",
+  "en": "the teaching often mentioned is about the six qualities conducive to communal life (sārāṇīya-dhamma); these qualities are used directly to maintain the stability of the Sangha",
+  "norms": "P-028。",
+  "cn_reader": "「六和敬法……这些法直接用于」。"
+ },
+ {
+  "id": "C06-109",
+  "file": "happiness.md",
+  "lines": [
+   1980
+  ],
+  "line": 1980,
+  "old": "这六种德行在僧团生活中受到极大的重视。",
+  "new": "这六和敬法在僧团生活中受到极大的重视。",
+  "cat": "概念统一",
+  "reason": "P-028 同一段后文「这六种德行」一并统一。",
+  "th_pali": "无需对照",
+  "en": "These six qualities are greatly emphasized in Sangha life",
+  "norms": "P-028。",
+  "cn_reader": "「这六和敬法」。"
+ },
+ {
+  "id": "C06-110",
+  "file": "happiness.md",
+  "lines": [
+   1984
+  ],
+  "line": 1984,
+  "old": "以礼貌和客气的言辞提供建议和指导。",
+  "new": "以礼貌和客气的言辞给予建议和指导。",
+  "cat": "二次翻译腔",
+  "reason": "「提供建议和指导」译腔。",
+  "th_pali": "无需对照",
+  "en": "offering advice and guidance in polite and courteous speech",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「给予建议和指导」。"
+ },
+ {
+  "id": "C06-111",
+  "file": "happiness.md",
+  "lines": [
+   1995
+  ],
+  "line": 1995,
+  "old": "对于比丘和物质事物，布施或施予的行为由上述有助于社群生活的德行的第四个要素，",
+  "new": "就比丘和物质事物而言，布施或施予的行为由上述有助于社群生活的六和敬法的第四个要素，",
+  "cat": "概念统一",
+  "reason": "「对于比丘和物质事物」译腔；P-028 将此处「德行」与六和敬法对齐。",
+  "th_pali": "无需对照",
+  "en": "For bhikkhus and material things, the act of giving is represented by the fourth factor of the above qualities conducive to communal life",
+  "norms": "P-028；二次翻译腔。",
+  "cn_reader": "「就比丘和物质事物而言……六和敬法的第四个要素」。"
+ },
+ {
+  "id": "C06-112",
+  "file": "happiness.md",
+  "lines": [
+   1997
+  ],
+  "line": 1997,
+  "old": "戒律还涉及一种社群生活系统。",
+  "new": "戒律还包含一种社群生活系统。",
+  "cat": "二次翻译腔",
+  "reason": "「还涉及一种社群生活系统」译腔。",
+  "th_pali": "无需对照",
+  "en": "the Vinaya also involves a system of communal life",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「还包含一种社群生活系统」。"
+ },
+ {
+  "id": "C06-113",
+  "file": "happiness.md",
+  "lines": [
+   1999
+  ],
+  "line": 1999,
+  "old": "它还包括戒律，戒律涉及社会问题和物质关切。通过更全面的了解，便会领会“法与律”（Dhammavinaya）这一术语的核心。",
+  "new": "它还包括戒律，戒律关乎社会问题和物质关切。有了更全面的了解，便会领会“法与律”（Dhammavinaya）这一术语的核心。",
+  "cat": "二次翻译腔",
+  "reason": "「戒律涉及」「通过更全面的了解」译腔。此处「佛教」按 B13 保留（法与律整体）。",
+  "th_pali": "无需对照",
+  "en": "It also includes the Vinaya, which involves social issues and material concerns. Through a more comprehensive understanding, one will grasp the heart of the term “Dhamma-Vinaya”",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「关乎社会问题……有了更全面的了解」。"
+ },
+ {
+  "id": "C06-114",
+  "file": "happiness.md",
+  "lines": [
+   2003
+  ],
+  "line": 2003,
+  "old": "无论是对于僧团还是在家居士社群，社会层面的乐的基本基础都源于同一组内心品质：",
+  "new": "无论是对僧团还是对在家居士社群，社会层面的乐的根本基础都源于同一组内心品质：",
+  "cat": "二次翻译腔",
+  "reason": "「无论是对于」「基本基础」译腔且叠义。",
+  "th_pali": "无需对照",
+  "en": "Whether for the Sangha or for the community of lay followers, the basic foundation of social happiness stems from the same set of inner qualities",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「无论是对……根本基础都源于」。"
+ },
+ {
+  "id": "C06-115",
+  "file": "happiness.md",
+  "lines": [
+   2005
+  ],
+  "line": 2005,
+  "old": "比丘们所修习的六种有助于社群生活的德行（sārāṇīya-dhamma）是建立在四梵住之上的。但是，要在在家生活中建立这同一组六种德行是困难的。",
+  "new": "比丘们所修习的有助于社群生活的六和敬法（sārāṇīya-dhamma）是建立在四梵住之上的。但是，要在在家生活中建立这同一组六和敬法是困难的。",
+  "cat": "概念统一",
+  "reason": "P-028：两处「六种德行」统一为「六和敬法」。",
+  "th_pali": "无需对照",
+  "en": "The six qualities conducive to communal life (sārāṇīya-dhamma) practised by the bhikkhus are established on the four divine abidings. But it is difficult to establish this same set of six qualities in household life",
+  "norms": "P-028。",
+  "cn_reader": "「六和敬法……同一组六和敬法」。"
+ },
+ {
+  "id": "C06-116",
+  "file": "happiness.md",
+  "lines": [
+   2028
+  ],
+  "line": 2028,
+  "old": "布施给那些困苦或生病的人，以提供帮助。",
+  "new": "布施给那些困苦或生病的人，以给予帮助。",
+  "cat": "二次翻译腔",
+  "reason": "「以提供帮助」译腔。",
+  "th_pali": "无需对照",
+  "en": "Giving to those in hardship or illness, in order to provide help",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「以给予帮助」。"
+ },
+ {
+  "id": "C06-117",
+  "file": "happiness.md",
+  "lines": [
+   2030
+  ],
+  "line": 2030,
+  "old": "以提供支持和鼓励。",
+  "new": "以给予支持和鼓励。",
+  "cat": "二次翻译腔",
+  "reason": "「以提供支持和鼓励」译腔。",
+  "th_pali": "无需对照",
+  "en": "in order to provide support and encouragement",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「以给予支持和鼓励」。"
+ },
+ {
+  "id": "C06-118",
+  "file": "happiness.md",
+  "lines": [
+   2036
+  ],
+  "line": 2036,
+  "old": "说安慰的话并提供明智的建议。",
+  "new": "说安慰的话并给予明智的建议。",
+  "cat": "二次翻译腔",
+  "reason": "「并提供明智的建议」译腔。",
+  "th_pali": "无需对照",
+  "en": "speaking comforting words and providing wise advice",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「并给予明智的建议」。"
+ },
+ {
+  "id": "C06-119",
+  "file": "happiness.md",
+  "lines": [
+   2042
+  ],
+  "line": 2042,
+  "old": "通过祝愿他人安乐，来帮助他人并提供支持。",
+  "new": "借祝愿他人安乐，来帮助他人并给予支持。",
+  "cat": "二次翻译腔",
+  "reason": "「通过祝愿……并提供支持」译腔。",
+  "th_pali": "无需对照",
+  "en": "By wishing others well, helping them and providing support",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「借祝愿他人安乐……并给予支持」。"
+ },
+ {
+  "id": "C06-120",
+  "file": "happiness.md",
+  "lines": [
+   2044
+  ],
+  "line": 2044,
+  "old": "通过自己的身体努力，或者通过自己的智慧和能力，帮助他们摆脱困境。",
+  "new": "凭自己的身体努力，或者凭自己的智慧和能力，帮助他们摆脱困境。",
+  "cat": "二次翻译腔",
+  "reason": "两处「通过自己的」译腔。",
+  "th_pali": "无需对照",
+  "en": "by their own physical effort, or through their own wisdom and ability, helping them out of difficulty",
+  "norms": "二次翻译腔。",
+  "cn_reader": "两处改为「凭」。"
+ },
+ {
+  "id": "C06-121",
+  "file": "happiness.md",
+  "lines": [
+   2046
+  ],
+  "line": 2046,
+  "old": "通过伸出援手和鼓励他们的善行来帮助他人。",
+  "new": "靠伸出援手和鼓励他们的善行来帮助他人。",
+  "cat": "二次翻译腔",
+  "reason": "「通过伸出援手……来帮助」译腔。",
+  "th_pali": "无需对照",
+  "en": "helping others by lending a hand and encouraging their good deeds",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠伸出援手和鼓励他们的善行」。"
+ },
+ {
+  "id": "C06-122",
+  "file": "happiness.md",
+  "lines": [
+   2048
+  ],
+  "line": 2048,
+  "old": "舍通过这种公平公正的待遇、不偏袒、不歧视、不贬低或",
+  "new": "舍体现在这种公平公正的待遇、不偏袒、不歧视、不贬低或",
+  "cat": "二次翻译腔",
+  "reason": "「舍通过这种公平公正的待遇」译腔。",
+  "th_pali": "无需对照",
+  "en": "Equanimity operates through this fair and just treatment, without favouritism, discrimination, belittling or",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「舍体现在这种公平公正的待遇」。"
+ },
+ {
+  "id": "C06-123",
+  "file": "happiness.md",
+  "lines": [
+   2053
+  ],
+  "line": 2053,
+  "old": "通过为他人造福，自己也会自动地造福和培育自己。",
+  "new": "为他人造福，自己也会自动地造福和培育自己。",
+  "cat": "二次翻译腔",
+  "reason": "「通过为他人造福」译腔。",
+  "th_pali": "无需对照",
+  "en": "By benefiting others, one automatically benefits and develops oneself as well",
+  "norms": "二次翻译腔。",
+  "cn_reader": "去掉「通过」。"
+ },
+ {
+  "id": "C06-124",
+  "file": "happiness.md",
+  "lines": [
+   2055
+  ],
+  "line": 2055,
+  "old": "他通过帮助他人来修行佛法并培育波罗蜜。",
+  "new": "他靠帮助他人来修行佛法并培育波罗蜜。",
+  "cat": "二次翻译腔",
+  "reason": "「通过帮助他人来修行」译腔。",
+  "th_pali": "无需对照",
+  "en": "he practises the Dhamma and develops the perfections by helping others",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠帮助他人来修行佛法」。"
+ },
+ {
+  "id": "C06-125",
+  "file": "happiness.md",
+  "lines": [
+   2057
+  ],
+  "line": 2057,
+  "old": "通过成功地帮助他人，我们自己也经历了一次内心上的",
+  "new": "成功地帮助他人，我们自己也经历了一次内心上的",
+  "cat": "二次翻译腔",
+  "reason": "「通过成功地帮助他人」译腔。",
+  "th_pali": "无需对照",
+  "en": "By successfully helping others, we ourselves also undergo an inner",
+  "norms": "二次翻译腔。",
+  "cn_reader": "去掉「通过」。"
+ },
+ {
+  "id": "C06-126",
+  "file": "happiness.md",
+  "lines": [
+   2066
+  ],
+  "line": 2066,
+  "old": "对于在家居士社群，佛陀也强调了团结一致的重要性，通过维护四摄事（saṅgaha-vatthu）。",
+  "new": "对在家居士社群，佛陀也强调了团结一致的重要性，靠维护四摄事（saṅgaha-vatthu）。",
+  "cat": "二次翻译腔",
+  "reason": "「对于在家居士社群」「通过维护四摄事」译腔。",
+  "th_pali": "无需对照",
+  "en": "For the community of lay followers, the Buddha also emphasized the importance of unity, by maintaining the four bases of sympathy",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「对在家居士社群……靠维护四摄事」。"
+ },
+ {
+  "id": "C06-127",
+  "file": "happiness.md",
+  "lines": [
+   2074
+  ],
+  "line": 2074,
+  "old": "总而言之，对于僧伽，佛陀强调和谐（sāmaggī）的原则；对于居士社群，他强调四摄事（saṅgaha-vatthu）。在这两种情况下，重点都是社群和谐。对于僧尼，佛陀以更普遍、抽象的意义来说明；而对于居士，他则谈及物质财富。",
+  "new": "总而言之，对僧伽，佛陀强调和谐（sāmaggī）的原则；对居士社群，他强调四摄事（saṅgaha-vatthu）。在这两种情况下，重点都是社群和谐。对僧尼，佛陀以更普遍、抽象的意义来说明；而对居士，他则谈及物质财富。",
+  "cat": "二次翻译腔",
+  "reason": "四处「对于」译腔。此处「佛教非常重视社群」按 B13 保留。",
+  "th_pali": "无需对照",
+  "en": "In short, for the Sangha the Buddha emphasized the principle of harmony (sāmaggī); for the lay community he emphasized the four bases of sympathy. In both cases the emphasis is communal harmony. For monks and nuns he explained in a more general, abstract sense; for lay people he spoke of material wealth.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "四处「对于」改为「对」。"
+ },
+ {
+  "id": "C06-128",
+  "file": "happiness.md",
+  "lines": [
+   2080
+  ],
+  "line": 2080,
+  "old": "这就是他人能够提供帮助的方式。",
+  "new": "这就是他人能够给予帮助的方式。",
+  "cat": "二次翻译腔",
+  "reason": "「能够提供帮助的方式」译腔。",
+  "th_pali": "无需对照",
+  "en": "This is the way others can provide help",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「能够给予帮助的方式」。"
+ },
+ {
+  "id": "C06-129",
+  "file": "happiness.md",
+  "lines": [
+   2084
+  ],
+  "line": 2084,
+  "old": "通过受持戒律，戒德便在个人内心生起。",
+  "new": "靠受持戒律，戒德便在个人内心生起。",
+  "cat": "二次翻译腔",
+  "reason": "「通过受持戒律」译腔。",
+  "th_pali": "无需对照",
+  "en": "By undertaking the precepts, virtue arises in the individual",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠受持戒律」。"
+ },
+ {
+  "id": "C06-130",
+  "file": "happiness.md",
+  "lines": [
+   2084
+  ],
+  "line": 2084,
+  "old": "通过修习这些，你将生起禅定。”",
+  "new": "靠修习这些，你将生起禅定。”",
+  "cat": "二次翻译腔",
+  "reason": "「通过修习这些」译腔。",
+  "th_pali": "无需对照",
+  "en": "By practising these, you will give rise to concentration.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠修习这些」。"
+ },
+ {
+  "id": "C06-131",
+  "file": "happiness.md",
+  "lines": [
+   2084
+  ],
+  "line": 2084,
+  "old": "通过这种方式，你将在自己心中生起智慧。”",
+  "new": "这样一来，你将在自己心中生起智慧。”",
+  "cat": "二次翻译腔",
+  "reason": "「通过这种方式」译腔。",
+  "th_pali": "无需对照",
+  "en": "In this way, you will give rise to wisdom in your own heart.",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这样一来」。"
+ },
+ {
+  "id": "C06-132",
+  "file": "happiness.md",
+  "lines": [
+   2095
+  ],
+  "line": 2095,
+  "old": "例如向他人提供帮助，这些行动本身就构成了修行",
+  "new": "例如向他人给予帮助，这些行动本身就构成了修行",
+  "cat": "二次翻译腔",
+  "reason": "「向他人提供帮助」译腔。",
+  "th_pali": "无需对照",
+  "en": "for example providing help to others, these actions themselves constitute practice",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「向他人给予帮助」。"
+ },
+ {
+  "id": "C06-133",
+  "file": "happiness.md",
+  "lines": [
+   2104
+  ],
+  "line": 2104,
+  "old": "通过帮助他人，他的社会变得更加快乐，他自己的安乐",
+  "new": "帮助他人，他的社会变得更加快乐，他自己的安乐",
+  "cat": "二次翻译腔",
+  "reason": "「通过帮助他人，他的社会变得」译腔。",
+  "th_pali": "无需对照",
+  "en": "By helping others, his society becomes happier, and his own well-being",
+  "norms": "二次翻译腔。",
+  "cn_reader": "去掉「通过」。"
+ },
+ {
+  "id": "C06-134",
+  "file": "happiness.md",
+  "lines": [
+   2124
+  ],
+  "line": 2124,
+  "old": "为他们提供宝贵的人生经验，",
+  "new": "带给他们宝贵的人生经验，",
+  "cat": "二次翻译腔",
+  "reason": "「为他们提供宝贵的人生经验」译腔。",
+  "th_pali": "无需对照",
+  "en": "provides them with valuable life experience",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「带给他们宝贵的人生经验」。"
+ },
+ {
+  "id": "C06-135",
+  "file": "happiness.md",
+  "lines": [
+   1405
+  ],
+  "line": 1405,
+  "old": "他们对约束的意愿和热情导致了自律。",
+  "new": "他们对约束的意愿和热情带来了自律。",
+  "cat": "二次翻译腔",
+  "reason": "「导致了自律」译腔。",
+  "th_pali": "无需对照",
+  "en": "their willingness and enthusiasm for restraint lead to self-discipline",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「带来了自律」。"
+ },
+ {
+  "id": "C06-136",
+  "file": "happiness.md",
+  "lines": [
+   1460
+  ],
+  "line": 1460,
+  "old": "植物只有在有足够各种因素（如肥料和水）的情况下才会生长。",
+  "new": "植物只有在具备充足的各种条件（如肥料和水）时才会生长。",
+  "cat": "不顺",
+  "reason": "「有足够各种因素……的情况下」搭配别扭。",
+  "th_pali": "无需对照",
+  "en": "Plants grow only when there are sufficient various factors (such as fertilizer and water)",
+  "norms": "不顺。",
+  "cn_reader": "「只有在具备充足的各种条件……时才会生长」。"
+ },
+ {
+  "id": "C06-137",
+  "file": "happiness.md",
+  "lines": [
+   1523
+  ],
+  "line": 1523,
+  "old": "正如上面所提到的，就会认识到，至少自己拥有一个宝贵的自我培育机会。",
+  "new": "正如上文所述，就会认识到，至少自己拥有一个宝贵的自我培育机会。",
+  "cat": "二次翻译腔",
+  "reason": "「正如上面所提到的」译腔。",
+  "th_pali": "无需对照",
+  "en": "as mentioned above, one will recognize that at least one has a precious opportunity for self-development",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「正如上文所述」。"
+ },
+ {
+  "id": "C06-138",
+  "file": "happiness.md",
+  "lines": [
+   1608
+  ],
+  "line": 1608,
+  "old": "因此，为了增加世间的快乐，我们需要增加个体的快乐。",
+  "new": "因此，为了增加世间的快乐，我们需要增加个人的快乐。",
+  "cat": "用词",
+  "reason": "「个体的快乐」译腔。",
+  "th_pali": "无需对照",
+  "en": "Therefore, in order to increase happiness in the world, we need to increase the happiness of individuals",
+  "norms": "用词。",
+  "cn_reader": "「增加个人的快乐」。"
+ },
+ {
+  "id": "C06-139",
+  "file": "happiness.md",
+  "lines": [
+   1630
+  ],
+  "line": 1630,
+  "old": "（参见此主题先前内容，该内容与此处相关联。）",
+  "new": "（参见前文相关讨论。）",
+  "cat": "不顺",
+  "reason": "「参见此主题先前内容，该内容与此处相关联」译腔且累赘。",
+  "th_pali": "无需对照",
+  "en": "(See earlier material on this topic, which is connected with what is said here.)",
+  "norms": "不顺。",
+  "cn_reader": "「参见前文相关讨论」。"
+ },
+ {
+  "id": "C06-140",
+  "file": "happiness.md",
+  "lines": [
+   1640
+  ],
+  "line": 1640,
+  "old": "因此，“培育乐”这个表达可以被“苦的止息”这个表达所取代——它们指的是同一个过程。",
+  "new": "因此，“培育乐”这一说法可以用“苦的止息”来替换——它们指的是同一个过程。",
+  "cat": "二次翻译腔",
+  "reason": "两处「这个表达」及「可以被……所取代」译腔。",
+  "th_pali": "无需对照",
+  "en": "Therefore the expression “cultivating happiness” can be replaced by the expression “the cessation of suffering”—they refer to the same process",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这一说法可以用“苦的止息”来替换」。"
+ },
+ {
+  "id": "C06-141",
+  "file": "happiness.md",
+  "lines": [
+   1721
+  ],
+  "line": 1721,
+  "old": "在这里，苦的根源必须被彻底消除。",
+  "new": "在这里，苦的根源必须彻底消除。",
+  "cat": "二次翻译腔",
+  "reason": "「必须被彻底消除」译腔。",
+  "th_pali": "无需对照",
+  "en": "here, the root of suffering must be completely eliminated",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「必须彻底消除」。"
+ },
+ {
+  "id": "C06-142",
+  "file": "happiness.md",
+  "lines": [
+   1723
+  ],
+  "line": 1723,
+  "old": "如前所述，“培育乐”这个表达虽然有用，但它是开放式的；",
+  "new": "如前所述，“培育乐”这一说法虽然有用，但它是开放式的；",
+  "cat": "二次翻译腔",
+  "reason": "「这个表达虽然有用」译腔。",
+  "th_pali": "无需对照",
+  "en": "as mentioned earlier, the expression “cultivating happiness,” though useful, is open-ended",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这一说法虽然有用」。"
+ },
+ {
+  "id": "C06-143",
+  "file": "happiness.md",
+  "lines": [
+   1725
+  ],
+  "line": 1725,
+  "old": "“努力使……终止”这个表达，说明了消除苦的因与精进是相辅相成的。",
+  "new": "“努力使……终止”这一说法，说明了消除苦的因与精进是相辅相成的。",
+  "cat": "二次翻译腔",
+  "reason": "「这个表达」译腔。",
+  "th_pali": "无需对照",
+  "en": "The expression “striving to bring … to an end” shows that eliminating the cause of suffering and energy go hand in hand",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这一说法」。"
+ },
+ {
+  "id": "C06-144",
+  "file": "happiness.md",
+  "lines": [
+   1727
+  ],
+  "line": 1727,
+  "old": "因此，这第四个因素可以被解释为“培育乐”，",
+  "new": "因此，这第四个因素可以解释为“培育乐”，",
+  "cat": "二次翻译腔",
+  "reason": "「可以被解释为」译腔。",
+  "th_pali": "无需对照",
+  "en": "Therefore this fourth factor can be interpreted as “cultivating happiness”",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「可以解释为」。"
+ },
+ {
+  "id": "C06-145",
+  "file": "happiness.md",
+  "lines": [
+   1814
+  ],
+  "line": 1814,
+  "old": "所以它需要被纳入本次讨论。",
+  "new": "所以它需要纳入本次讨论。",
+  "cat": "二次翻译腔",
+  "reason": "「需要被纳入」译腔。",
+  "th_pali": "无需对照",
+  "en": "so it needs to be included in the present discussion",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「需要纳入本次讨论」。"
+ },
+ {
+  "id": "C06-146",
+  "file": "happiness.md",
+  "lines": [
+   1976
+  ],
+  "line": 1976,
+  "old": "到目前为止，重点一直在在家居士社群；",
+  "new": "到目前为止，重点一直放在在家居士社群；",
+  "cat": "不顺",
+  "reason": "「重点一直在在家」缺「放」，且「在在家」叠字别扭。",
+  "th_pali": "无需对照",
+  "en": "So far the emphasis has been on the community of lay followers",
+  "norms": "不顺。",
+  "cn_reader": "「重点一直放在在家居士社群」。"
+ },
+ {
+  "id": "C06-147",
+  "file": "happiness.md",
+  "lines": [
+   1976
+  ],
+  "line": 1976,
+  "old": "“禅修”或“佛法修行”这两个词可以被定义得过于狭窄，或者它们的定义模糊不清，以至于有时需要避免使用这些词或谨慎使用。事实上，比丘的所有正当活动都可以被描述为“佛法修行”，",
+  "new": "“禅修”或“佛法修行”这两个词可能定义得过窄，或者定义模糊不清，以至于有时需要避免使用这些词或谨慎使用。事实上，比丘的所有正当活动都可以称为“佛法修行”，",
+  "cat": "二次翻译腔",
+  "reason": "「可以被定义得过于狭窄」「都可以被描述为」译腔。",
+  "th_pali": "无需对照",
+  "en": "The two words “meditation” or “Dhamma practice” can be defined too narrowly, or their definitions may be so vague that sometimes these words need to be avoided or used with care. In fact all legitimate activities of a bhikkhu can be described as “Dhamma practice”",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「可能定义得过窄……都可以称为」。"
+ },
+ {
+  "id": "C06-148",
+  "file": "happiness.md",
+  "lines": [
+   1978
+  ],
+  "line": 1978,
+  "old": "然而，这种联系需要被准确地辨识。",
+  "new": "然而，这种联系需要准确辨识。",
+  "cat": "二次翻译腔",
+  "reason": "「需要被准确地辨识」译腔。",
+  "th_pali": "无需对照",
+  "en": "However, this connection needs to be accurately recognized",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「需要准确辨识」。"
+ },
+ {
+  "id": "C06-149",
+  "file": "happiness.md",
+  "lines": [
+   2005
+  ],
+  "line": 2005,
+  "old": "但在日常社会中却很难实施。",
+  "new": "但在日常社会中却很难实行。",
+  "cat": "用词",
+  "reason": "「很难实施」书面译腔，宜作「实行」。",
+  "th_pali": "无需对照",
+  "en": "but it is hard to implement in everyday society",
+  "norms": "用词。",
+  "cn_reader": "「很难实行」。"
+ },
+ {
+  "id": "C06-150",
+  "file": "happiness.md",
+  "lines": [
+   2140
+  ],
+  "line": 2140,
+  "old": "即佛法的最高目标是通过乐，或通过充满乐的修行来达到的。它不是通过痛苦，也不是通过痛苦的修行来达到的。",
+  "new": "即佛法的最高目标是靠乐，或靠充满乐的修行来达到的。它不是靠痛苦，也不是靠痛苦的修行来达到的。",
+  "cat": "二次翻译腔",
+  "reason": "四处「通过乐/通过痛苦」译腔；与前半「靠乐获得」一致。",
+  "th_pali": "无需对照",
+  "en": "namely that the highest goal of the Dhamma is reached through happiness, or through a practice full of happiness. It is not reached through pain, nor through a painful practice",
+  "norms": "二次翻译腔。",
+  "cn_reader": "四处改为「靠」。"
+ },
+ {
+  "id": "C06-151",
+  "file": "happiness.md",
+  "lines": [
+   2144
+  ],
+  "line": 2144,
+  "old": "“乐不是通过乐获得的；乐是通过苦获得的。”",
+  "new": "“乐不是靠乐获得的；乐是靠苦获得的。”",
+  "cat": "二次翻译腔",
+  "reason": "经文中「通过乐/通过苦获得」译腔；与前半用语一致。",
+  "th_pali": "无需对照",
+  "en": "“Happiness is not gained through happiness; happiness is gained through suffering.”",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「不是靠乐获得的；乐是靠苦获得的」。"
+ },
+ {
+  "id": "C06-152",
+  "file": "happiness.md",
+  "lines": [
+   2146
+  ],
+  "line": 2146,
+  "old": "“乐不是通过乐获得的；乐是通过苦获得的。”",
+  "new": "“乐不是靠乐获得的；乐是靠苦获得的。”",
+  "cat": "二次翻译腔",
+  "reason": "同上，佛陀复述同一句。",
+  "th_pali": "无需对照",
+  "en": "“Happiness is not gained through happiness; happiness is gained through suffering.”",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「不是靠乐获得的；乐是靠苦获得的」。"
+ },
+ {
+  "id": "C06-153",
+  "file": "happiness.md",
+  "lines": [
+   2167
+  ],
+  "line": 2167,
+  "old": "如果是这样，他们应该被问：‘是什么样的享乐（sukhallikānuyoga；“沉溺于享乐”）？",
+  "new": "如果是这样，就应问他们：‘是什么样的享乐（sukhallikānuyoga；“沉溺于享乐”）？",
+  "cat": "二次翻译腔",
+  "reason": "「他们应该被问」译腔。",
+  "th_pali": "无需对照",
+  "en": "If that is so, they should be asked: “What kind of indulgence in pleasure…?”",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「就应问他们」。"
+ },
+ {
+  "id": "C06-154",
+  "file": "happiness.md",
+  "lines": [
+   2199
+  ],
+  "line": 2199,
+  "old": "但人们对乐的理解的微妙之处和深度有所不同，这是一个需要考虑的因素。例如，对于那些看到欲乐的危险，对其感到幻灭并寻求更精致之乐的人来说，其修行可能涉及艰苦的阶段，",
+  "new": "但人们对乐的理解，其精微程度和深度各有不同，这是需要考虑的因素。例如，对那些看到欲乐的危险，对其感到幻灭并寻求更精致之乐的人来说，其修行可能经历艰苦的阶段，",
+  "cat": "不顺",
+  "reason": "「理解的微妙之处和深度有所不同」「对于那些」「可能涉及艰苦的阶段」译腔或不顺。",
+  "th_pali": "无需对照",
+  "en": "but people’s understanding of happiness differs in subtlety and depth, and this is a factor that needs to be considered. For example, for those who see the danger in sensual happiness, are disenchanted with it and seek a more refined happiness, their practice may involve arduous stages",
+  "norms": "不顺。",
+  "cn_reader": "「其精微程度和深度各有不同……对那些……可能经历艰苦的阶段」。"
+ },
+ {
+  "id": "C06-155",
+  "file": "happiness.md",
+  "lines": [
+   2201
+  ],
+  "line": 2201,
+  "old": "在这样的情况下，对于那些准备好，对欲乐感到厌倦，并视欲乐为一种苦难的修行者，甚至是那些尚未完全准备好，但看到欲乐的危险，并看到更精致、独立之乐的价值并渴望获得的人们，这些艰苦的修行形式成为了他们训练自己的手段。",
+  "new": "在这样的情形下，对那些已有准备、对欲乐感到厌倦、并视欲乐为一种苦难的修行者，甚至对那些尚未完全准备好、但已看到欲乐的危险、也看到更精致、独立之乐的价值并渴望获得的人们，这些艰苦的修行形式成了他们训练自己的手段。",
+  "cat": "不顺",
+  "reason": "长句标点和「对于那些准备好，……的人们」译腔，读来费力。",
+  "th_pali": "无需对照",
+  "en": "In such a situation, for those practitioners who are ready, weary of sensual happiness and regard it as a kind of suffering, and even for those not yet fully ready but who see the danger in sensual happiness and see the value of a more refined, independent happiness and long to obtain it, these arduous forms of practice become a means of training themselves",
+  "norms": "不顺。",
+  "cn_reader": "重排逗号与「对那些已有准备……」。"
+ },
+ {
+  "id": "C06-156",
+  "file": "happiness.md",
+  "lines": [
+   2232
+  ],
+  "line": 2232,
+  "old": "人们会被煽动起超越人类自然愤怒和愤慨的仇恨和怨恨。",
+  "new": "人们会被煽动起超越人的自然愤怒和愤慨的仇恨和怨恨。",
+  "cat": "用词",
+  "reason": "「人类自然愤怒」赘「类」且搭配别扭。",
+  "th_pali": "无需对照",
+  "en": "people are incited to hatred and resentment beyond natural human anger and indignation",
+  "norms": "用词。",
+  "cn_reader": "「超越人的自然愤怒和愤慨」。"
+ },
+ {
+  "id": "C06-157",
+  "file": "happiness.md",
+  "lines": [
+   2234
+  ],
+  "line": 2234,
+  "old": "感官欲望对人类情感的这种升级是相似的。",
+  "new": "感官欲望对人的情感的这种升级是相似的。",
+  "cat": "用词",
+  "reason": "「对人类情感」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "This escalation of human emotions by sensual desire is similar",
+  "norms": "用词。",
+  "cn_reader": "「对人的情感的这种升级」。"
+ },
+ {
+  "id": "C06-158",
+  "file": "happiness.md",
+  "lines": [
+   2234
+  ],
+  "line": 2234,
+  "old": "这超越了人类固有的自然欲望。",
+  "new": "这超越了人固有的自然欲望。",
+  "cat": "用词",
+  "reason": "「人类固有的自然欲望」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "this goes beyond the natural desire inherent in human beings",
+  "norms": "用词。",
+  "cn_reader": "「超越了人固有的自然欲望」。"
+ },
+ {
+  "id": "C06-159",
+  "file": "happiness.md",
+  "lines": [
+   2236
+  ],
+  "line": 2236,
+  "old": "直到他们能找到的唯一满足就是通过破坏。",
+  "new": "直到他们能找到的唯一满足就是靠破坏。",
+  "cat": "二次翻译腔",
+  "reason": "「唯一满足就是通过破坏」译腔。",
+  "th_pali": "无需对照",
+  "en": "until the only satisfaction they can find is through destruction",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「就是靠破坏」。"
+ },
+ {
+  "id": "C06-160",
+  "file": "happiness.md",
+  "lines": [
+   2238
+  ],
+  "line": 2238,
+  "old": "人们就会倾向于不把他人视为人类同伴，甚至不视为人。",
+  "new": "人们就会倾向于不把他人视为同类，甚至不视为人。",
+  "cat": "用词",
+  "reason": "「视为人类同伴」译腔。",
+  "th_pali": "无需对照",
+  "en": "people tend not to regard others as fellow human beings, or even as persons",
+  "norms": "用词。",
+  "cn_reader": "「不把他人视为同类」。"
+ },
+ {
+  "id": "C06-161",
+  "file": "happiness.md",
+  "lines": [
+   2238
+  ],
+  "line": 2238,
+  "old": "如果他人没有提供这种预期的快乐，他们就会把他人视为竞争对手或障碍，",
+  "new": "如果他人没有给予这种预期的快乐，他们就会把他人视为竞争对手或障碍，",
+  "cat": "二次翻译腔",
+  "reason": "「没有提供这种预期的快乐」译腔。",
+  "th_pali": "无需对照",
+  "en": "if others do not provide this expected happiness, they will regard others as rivals or obstacles",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「没有给予这种预期的快乐」。"
+ },
+ {
+  "id": "C06-162",
+  "file": "happiness.md",
+  "lines": [
+   2240
+  ],
+  "line": 2240,
+  "old": "此外，他们将通过捷径寻求欲乐，这些捷径无需任何努力，并导致不道德行为和犯罪。",
+  "new": "此外，他们将走捷径寻求欲乐，这些捷径无需任何努力，并导致不道德行为和犯罪。",
+  "cat": "二次翻译腔",
+  "reason": "「将通过捷径寻求欲乐」译腔。",
+  "th_pali": "无需对照",
+  "en": "Furthermore, they will seek sensual happiness through shortcuts that require no effort and lead to immoral conduct and crime",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「将走捷径寻求欲乐」。"
+ },
+ {
+  "id": "C06-163",
+  "file": "happiness.md",
+  "lines": [
+   2250
+  ],
+  "line": 2250,
+  "old": "他们可能会寻求通过使用麻醉剂或成瘾物质来逃避，从而给社会带来更多问题。",
+  "new": "他们可能会靠使用麻醉剂或成瘾物质来逃避，从而给社会带来更多问题。",
+  "cat": "二次翻译腔",
+  "reason": "「寻求通过使用……来逃避」译腔。",
+  "th_pali": "无需对照",
+  "en": "they may seek to escape by using narcotics or addictive substances, thereby causing more problems for society",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「可能会靠使用麻醉剂或成瘾物质来逃避」。"
+ },
+ {
+  "id": "C06-164",
+  "file": "happiness.md",
+  "lines": [
+   2285
+  ],
+  "line": 2285,
+  "old": "通过培育独立之乐，内心便得自由，无需与任何人竞争。",
+  "new": "靠培育独立之乐，内心便得自由，无需与任何人竞争。",
+  "cat": "二次翻译腔",
+  "reason": "「通过培育独立之乐」译腔。",
+  "th_pali": "无需对照",
+  "en": "By cultivating independent happiness, the heart is free and need not compete with anyone",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠培育独立之乐」。"
+ },
+ {
+  "id": "C06-165",
+  "file": "happiness.md",
+  "lines": [
+   2293
+  ],
+  "line": 2293,
+  "old": "就绝不会考虑通过欲乐来寻求满足。",
+  "new": "就绝不会考虑靠欲乐来寻求满足。",
+  "cat": "二次翻译腔",
+  "reason": "「通过欲乐来寻求满足」译腔。",
+  "th_pali": "无需对照",
+  "en": "one would never consider seeking satisfaction through sensual happiness",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠欲乐来寻求满足」。"
+ },
+ {
+  "id": "C06-166",
+  "file": "happiness.md",
+  "lines": [
+   2313
+  ],
+  "line": 2313,
+  "old": "这表明人类根据修行而获得的快乐潜力。",
+  "new": "这表明人根据修行而获得的快乐潜力。",
+  "cat": "用词",
+  "reason": "「这表明人类根据修行」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "This indicates the potential for happiness that human beings obtain according to their practice",
+  "norms": "用词。",
+  "cn_reader": "「这表明人根据修行而获得的快乐潜力」。"
+ },
+ {
+  "id": "C06-167",
+  "file": "happiness.md",
+  "lines": [
+   2327
+  ],
+  "line": 2327,
+  "old": "并希望提供帮助。",
+  "new": "并希望给予帮助。",
+  "cat": "二次翻译腔",
+  "reason": "「希望提供帮助」译腔。",
+  "th_pali": "无需对照",
+  "en": "and wish to provide help",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「希望给予帮助」。"
+ },
+ {
+  "id": "C06-168",
+  "file": "happiness.md",
+  "lines": [
+   2331
+  ],
+  "line": 2331,
+  "old": "从一开始，修行就是双重的：它既涉及自我约束，也涉及帮助他人。",
+  "new": "从一开始，修行就是双重的：它既包含自我约束，也包含帮助他人。",
+  "cat": "二次翻译腔",
+  "reason": "两处「涉及」译腔。",
+  "th_pali": "无需对照",
+  "en": "From the beginning, practice is twofold: it involves both self-restraint and helping others",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「既包含自我约束，也包含帮助他人」。"
+ },
+ {
+  "id": "C06-169",
+  "file": "happiness.md",
+  "lines": [
+   2333
+  ],
+  "line": 2333,
+  "old": "在这里，个体固有的完整而圆满的安乐向外辐射，成为所有人的安乐。",
+  "new": "在这里，个人固有的完整而圆满的安乐向外辐射，成为所有人的安乐。",
+  "cat": "用词",
+  "reason": "「个体固有的」译腔。",
+  "th_pali": "无需对照",
+  "en": "Here the complete and perfect well-being inherent in the individual radiates outward and becomes the well-being of all",
+  "norms": "用词。",
+  "cn_reader": "「个人固有的完整而圆满的安乐」。"
+ },
+ {
+  "id": "C06-170",
+  "file": "happiness.md",
+  "lines": [
+   2402
+  ],
+  "line": 2402,
+  "old": "从须陀洹向上，通过将涅槃设定为所缘，都可达到此乐。",
+  "new": "从须陀洹向上，将涅槃设定为所缘，都可达到此乐。",
+  "cat": "二次翻译腔",
+  "reason": "「通过将涅槃设定为所缘」译腔。",
+  "th_pali": "无需对照",
+  "en": "from the stream-enterer upwards, all can reach this happiness by setting Nibbāna as the object",
+  "norms": "二次翻译腔。",
+  "cn_reader": "去掉「通过」。"
+ },
+ {
+  "id": "C06-171",
+  "file": "happiness.md",
+  "lines": [
+   2410
+  ],
+  "line": 2410,
+  "old": "在某些地方，这被称为天人之乐（divya-sukha），",
+  "new": "在某些地方，这称为天人之乐（divya-sukha），",
+  "cat": "用词",
+  "reason": "T40-5。",
+  "th_pali": "无需对照",
+  "en": "In some places this is called divine happiness (divya-sukha)",
+  "norms": "T40-5。",
+  "cn_reader": "「这称为天人之乐」。"
+ },
+ {
+  "id": "C06-172",
+  "file": "happiness.md",
+  "lines": [
+   2419
+  ],
+  "line": 2419,
+  "old": "除了为那些准备训练自己以体验更精细之乐的人提供机会外，这种出家也是一种向更广泛人群提供教育的方式，通过向年轻人提供学术知识、戒行道德和文化传统方面的培训。",
+  "new": "除了为那些准备训练自己以体验更精细之乐的人带来机会外，这种出家也是一种向更广泛人群施教的方式，向年轻人传授学术知识、戒行道德和文化传统方面的培训。",
+  "cat": "二次翻译腔",
+  "reason": "三处「提供机会/提供教育/通过向年轻人提供」译腔。",
+  "th_pali": "无需对照",
+  "en": "Besides providing an opportunity for those preparing to train themselves to experience a more refined happiness, this ordination is also a way of providing education to a wider public, by providing young people with training in academic knowledge, virtuous conduct and cultural traditions",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「带来机会……向更广泛人群施教……向年轻人传授」。"
+ },
+ {
+  "id": "C06-173",
+  "file": "happiness.md",
+  "lines": [
+   2427
+  ],
+  "line": 2427,
+  "old": "这是对这些个体的公平对待，并将有益于更广泛的社会。",
+  "new": "这是对这些人的公平对待，并将有益于更广泛的社会。",
+  "cat": "用词",
+  "reason": "「对这些个体的公平对待」译腔。",
+  "th_pali": "无需对照",
+  "en": "This is fair treatment of these individuals, and will benefit the wider society",
+  "norms": "用词。",
+  "cn_reader": "「对这些人的公平对待」。"
+ },
+ {
+  "id": "C06-174",
+  "file": "happiness.md",
+  "lines": [
+   2662
+  ],
+  "line": 2662,
+  "old": "它们有时被称为十福业事。",
+  "new": "它们有时称为十福业事。",
+  "cat": "用词",
+  "reason": "T40-5。",
+  "th_pali": "无需对照",
+  "en": "They are sometimes called the ten grounds of meritorious action",
+  "norms": "T40-5。",
+  "cn_reader": "「有时称为十福业事」。"
+ },
+ {
+  "id": "C06-175",
+  "file": "happiness.md",
+  "lines": [
+   2671
+  ],
+  "line": 2671,
+  "old": "但我认为此看法对于全世界的佛教徒而言是有效的。",
+  "new": "但我认为此看法对全世界的佛教徒而言也是有效的。",
+  "cat": "二次翻译腔",
+  "reason": "「对于全世界的佛教徒而言」译腔。",
+  "th_pali": "无需对照",
+  "en": "but I think this view is valid for Buddhists throughout the world",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「对全世界的佛教徒而言也是有效的」。"
+ },
+ {
+  "id": "C06-176",
+  "file": "happiness.md",
+  "lines": [
+   2677
+  ],
+  "line": 2677,
+  "old": "相信乐只能通过痛苦获得，",
+  "new": "相信乐只能靠痛苦获得，",
+  "cat": "二次翻译腔",
+  "reason": "「只能通过痛苦获得」译腔；与正文「靠苦获得」一致。",
+  "th_pali": "无需对照",
+  "en": "believe that happiness can be obtained only through pain",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「只能靠痛苦获得」。"
+ },
+ {
+  "id": "C06-177",
+  "file": "happiness.md",
+  "lines": [
+   2689
+  ],
+  "line": 2689,
+  "old": "而是为了所有人类的利益和福祉，",
+  "new": "而是为了所有人的利益和福祉，",
+  "cat": "用词",
+  "reason": "「所有人类的利益」赘「类」。",
+  "th_pali": "无需对照",
+  "en": "but rather for the benefit and welfare of all humankind",
+  "norms": "用词。",
+  "cn_reader": "「为了所有人的利益和福祉」。"
+ },
+ {
+  "id": "C06-178",
+  "file": "happiness.md",
+  "lines": [
+   1465
+  ],
+  "line": 1465,
+  "old": "涉及人为法则的因素有助于推动自然中固有的因素，",
+  "new": "关乎人为法则的因素有助于推动自然中固有的因素，",
+  "cat": "二次翻译腔",
+  "reason": "「涉及人为法则的因素」译腔。",
+  "th_pali": "无需对照",
+  "en": "Factors involving man-made laws help to set in motion factors inherent in nature",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「关乎人为法则的因素」。"
+ },
+ {
+  "id": "C06-179",
+  "file": "happiness.md",
+  "lines": [
+   1490
+  ],
+  "line": 1490,
+  "old": "通过劳动分工，安排一名园丁投入时间和精力完成这项任务。",
+  "new": "靠劳动分工，安排一名园丁投入时间和精力完成这项任务。",
+  "cat": "二次翻译腔",
+  "reason": "「通过劳动分工」译腔。",
+  "th_pali": "无需对照",
+  "en": "Through division of labour, a gardener is assigned to devote time and energy to this task",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠劳动分工」。"
+ },
+ {
+  "id": "C06-180",
+  "file": "happiness.md",
+  "lines": [
+   1490
+  ],
+  "line": 1490,
+  "old": "通过这种方式，就在人为约定与自然法则之间建立了一座桥梁，",
+  "new": "这样一来，就在人为约定与自然法则之间建立了一座桥梁，",
+  "cat": "二次翻译腔",
+  "reason": "「通过这种方式」译腔。",
+  "th_pali": "无需对照",
+  "en": "In this way a bridge is built between human conventions and natural laws",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「这样一来」。"
+ },
+ {
+  "id": "C06-181",
+  "file": "happiness.md",
+  "lines": [
+   1525
+  ],
+  "line": 1525,
+  "old": "例如，可以在言语方面加以训练。",
+  "new": "例如，可以在言语方面训练。",
+  "cat": "二次翻译腔",
+  "reason": "「加以训练」译腔。",
+  "th_pali": "无需对照",
+  "en": "For example, one can train in regard to speech",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「可以在言语方面训练」。"
+ },
+ {
+  "id": "C06-182",
+  "file": "happiness.md",
+  "lines": [
+   1540
+  ],
+  "line": 1540,
+  "old": "人们将会辨识出它旨在促进善法欲，以便人们能够全身心投入工作，并摆脱财务担忧。如果人们拥有善法欲，决心完成他们的工作以达成其真正目的，",
+  "new": "人们便会看出，它旨在促进善法欲，好让人们能够全身心投入工作，并摆脱财务担忧。如果人们拥有善法欲，决心完成自己的工作以达成其真正目的，",
+  "cat": "二次翻译腔",
+  "reason": "「将会辨识出它旨在」「以便人们能够」「完成他们的工作」译腔。",
+  "th_pali": "无需对照",
+  "en": "People will recognize that it is intended to foster wholesome desire, so that people can devote themselves fully to their work and be free from financial worry. If people have wholesome desire and are determined to complete their work in order to achieve its true purpose",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「便会看出……好让人们能够……完成自己的工作」。"
+ },
+ {
+  "id": "C06-183",
+  "file": "happiness.md",
+  "lines": [
+   1566
+  ],
+  "line": 1566,
+  "old": "以前，我们只依赖于渴爱，寻求获取和受用事物。我们兴奋地追逐令人愉悦的色、声、香、味和触可供消费。",
+  "new": "以前，我们只依赖渴爱，寻求获取和受用事物。我们兴奋地追逐令人愉悦、可供受用的色、声、香、味和触。",
+  "cat": "不顺",
+  "reason": "「只依赖于渴爱」译腔；「味和触可供消费」语序别扭。",
+  "th_pali": "无需对照",
+  "en": "Previously we relied only on craving, seeking to obtain and enjoy things. We excitedly chased after pleasing forms, sounds, smells, tastes and touches available for consumption",
+  "norms": "不顺。",
+  "cn_reader": "「只依赖渴爱……追逐令人愉悦、可供受用的色、声、香、味和触」。"
+ },
+ {
+  "id": "C06-184",
+  "file": "happiness.md",
+  "lines": [
+   1600
+  ],
+  "line": 1600,
+  "old": "并给他人制造痛苦和困境。",
+  "new": "并给他人带来痛苦和困境。",
+  "cat": "用词",
+  "reason": "「给他人制造痛苦」搭配生硬。",
+  "th_pali": "无需对照",
+  "en": "and create suffering and hardship for others",
+  "norms": "用词。",
+  "cn_reader": "「给他人带来痛苦和困境」。"
+ },
+ {
+  "id": "C06-185",
+  "file": "happiness.md",
+  "lines": [
+   1628
+  ],
+  "line": 1628,
+  "old": "重要的心理因素是自然连接和整合的。",
+  "new": "重要的心理因素是自然相连、彼此整合的。",
+  "cat": "不顺",
+  "reason": "「是自然连接和整合的」译腔。",
+  "th_pali": "无需对照",
+  "en": "the important mental factors are naturally connected and integrated",
+  "norms": "不顺。",
+  "cn_reader": "「是自然相连、彼此整合的」。"
+ },
+ {
+  "id": "C06-186",
+  "file": "happiness.md",
+  "lines": [
+   1642
+  ],
+  "line": 1642,
+  "old": "为避免将“培育乐”理解为没有明确终点的开放过程，",
+  "new": "为避免将“培育乐”理解为没有明确终点、可以一直延续下去的过程，",
+  "cat": "二次翻译腔",
+  "reason": "「开放过程」是 open-ended process 的译腔。",
+  "th_pali": "无需对照",
+  "en": "To avoid understanding “cultivating happiness” as an open-ended process with no clear end-point",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「没有明确终点、可以一直延续下去的过程」。"
+ },
+ {
+  "id": "C06-187",
+  "file": "happiness.md",
+  "lines": [
+   1642
+  ],
+  "line": 1642,
+  "old": "他们可能会理解为指心中存在的苦的逐渐而持续的消除或移除。",
+  "new": "他们可能会把它理解成：心中已有的苦被逐渐、持续地消除或移除。",
+  "cat": "不顺",
+  "reason": "「理解为指心中存在的苦的逐渐而持续的消除或移除」译腔且拗口。",
+  "th_pali": "无需对照",
+  "en": "they may understand it as referring to the gradual and continual elimination or removal of suffering present in the mind",
+  "norms": "不顺。",
+  "cn_reader": "「把它理解成：心中已有的苦被逐渐、持续地消除或移除」。"
+ },
+ {
+  "id": "C06-188",
+  "file": "happiness.md",
+  "lines": [
+   1675
+  ],
+  "line": 1675,
+  "old": "这种乐的培育应该作为生活中常规且持续的一部分来加以关注。",
+  "new": "这种乐的培育应该作为生活中常规且持续的一部分来关注。",
+  "cat": "二次翻译腔",
+  "reason": "「来加以关注」译腔。",
+  "th_pali": "无需对照",
+  "en": "This cultivation of happiness should be attended to as a regular and continual part of life",
+  "norms": "二次翻译腔。",
+  "cn_reader": "去掉「加以」。"
+ },
+ {
+  "id": "C06-189",
+  "file": "happiness.md",
+  "lines": [
+   1782
+  ],
+  "line": 1782,
+  "old": "否则，他们会成为孩子痛苦的根源，给他们和他们的配偶制造冲突和不安。",
+  "new": "否则，他们会成为孩子痛苦的根源，给孩子和他们的配偶带来冲突和不安。",
+  "cat": "不顺",
+  "reason": "「给他们和他们的配偶制造冲突」指代含混且「制造冲突」生硬。",
+  "th_pali": "无需对照",
+  "en": "Otherwise they will become a source of suffering for the children, creating conflict and unease for them and their spouses",
+  "norms": "不顺。",
+  "cn_reader": "「给孩子和他们的配偶带来冲突和不安」。"
+ },
+ {
+  "id": "C06-190",
+  "file": "happiness.md",
+  "lines": [
+   1796
+  ],
+  "line": 1796,
+  "old": "他们会体验到看到孩子快乐的即时和暂时的满足，",
+  "new": "他们会体验到看到孩子快乐时那眼前而短暂的满足，",
+  "cat": "不顺",
+  "reason": "「即时和暂时的满足」是 immediate and temporary 的译腔。",
+  "th_pali": "无需对照",
+  "en": "they experience the immediate and temporary satisfaction of seeing the child happy",
+  "norms": "不顺。",
+  "cn_reader": "「眼前而短暂的满足」。"
+ },
+ {
+  "id": "C06-191",
+  "file": "happiness.md",
+  "lines": [
+   1802
+  ],
+  "line": 1802,
+  "old": "当人们培育四梵住并且他们的心开始向外散发这些品质时，他们的自私就会减少。",
+  "new": "当人们培育四梵住，心开始向外散发这些品质时，他们的自私就会减少。",
+  "cat": "不顺",
+  "reason": "「并且他们的心开始」译腔，主语重复。",
+  "th_pali": "无需对照",
+  "en": "when people cultivate the four divine abidings and their hearts begin to radiate these qualities outward, their selfishness decreases",
+  "norms": "不顺。",
+  "cn_reader": "「当人们培育四梵住，心开始向外散发这些品质时」。"
+ },
+ {
+  "id": "C06-192",
+  "file": "happiness.md",
+  "lines": [
+   1922
+  ],
+  "line": 1922,
+  "old": "自己的快乐在多大程度上不依赖于物质事物。",
+  "new": "自己的快乐在多大程度上不依赖物质事物。",
+  "cat": "二次翻译腔",
+  "reason": "「不依赖于」译腔。",
+  "th_pali": "无需对照",
+  "en": "to what extent one’s happiness does not depend on material things",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「不依赖物质事物」。"
+ },
+ {
+  "id": "C06-193",
+  "file": "happiness.md",
+  "lines": [
+   2018
+  ],
+  "line": 2018,
+  "old": "如上所述，六种有助于社群生活的德行是建立在四梵住之上的。",
+  "new": "如上所述，有助于社群生活的六和敬法是建立在四梵住之上的。",
+  "cat": "概念统一",
+  "reason": "P-028：此处「六种有助于社群生活的德行」与前文明示的 sārāṇīya-dhamma 统一。",
+  "th_pali": "无需对照",
+  "en": "As mentioned above, the six qualities conducive to communal life are established on the four divine abidings",
+  "norms": "P-028。",
+  "cn_reader": "「有助于社群生活的六和敬法」。"
+ },
+ {
+  "id": "C06-194",
+  "file": "happiness.md",
+  "lines": [
+   2018
+  ],
+  "line": 2018,
+  "old": "在居士的社会生活中，四梵住通过四摄事（saṅgaha-vatthu）落实于具体的待人处事。",
+  "new": "在居士的社会生活中，四梵住靠四摄事（saṅgaha-vatthu）落实于具体的待人处事。",
+  "cat": "二次翻译腔",
+  "reason": "「通过四摄事……落实」译腔。",
+  "th_pali": "无需对照",
+  "en": "In the social life of lay people, the four divine abidings are applied in concrete dealings with others through the four bases of sympathy (saṅgaha-vatthu)",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠四摄事落实于具体的待人处事」。"
+ },
+ {
+  "id": "C06-195",
+  "file": "happiness.md",
+  "lines": [
+   2080
+  ],
+  "line": 2080,
+  "old": "例如，老师提供指导以培养学生的智慧，",
+  "new": "例如，老师给予指导以培养学生的智慧，",
+  "cat": "二次翻译腔",
+  "reason": "「老师提供指导」译腔。",
+  "th_pali": "无需对照",
+  "en": "For example, a teacher provides guidance in order to cultivate the student’s wisdom",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「老师给予指导」。"
+ },
+ {
+  "id": "C06-196",
+  "file": "happiness.md",
+  "lines": [
+   2154
+  ],
+  "line": 2154,
+  "old": "但通过这种折磨的自苦行，我并没有获得任何超人境界，",
+  "new": "但靠这种折磨的自苦行，我并没有获得任何超人境界，",
+  "cat": "二次翻译腔",
+  "reason": "「通过这种折磨的自苦行」译腔；与「靠苦获得」一致。",
+  "th_pali": "无需对照",
+  "en": "But through this tormenting self-mortification I did not obtain any superhuman state",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「靠这种折磨的自苦行」。"
+ },
+ {
+  "id": "C06-197",
+  "file": "happiness.md",
+  "lines": [
+   2205
+  ],
+  "line": 2205,
+  "old": "人面临着在欲乐（依赖于外物）与更精致之乐（内在的、自我产生的、独立的）之间的选择。",
+  "new": "人面临着在欲乐（依赖外物）与更精致之乐（内在的、自生的、独立的）之间的选择。",
+  "cat": "二次翻译腔",
+  "reason": "「依赖于外物」「自我产生的」译腔。",
+  "th_pali": "无需对照",
+  "en": "a person faces a choice between sensual happiness (dependent on external things) and more refined happiness (inner, self-generated, independent)",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「依赖外物……内在的、自生的、独立的」。"
+ },
+ {
+  "id": "C06-198",
+  "file": "happiness.md",
+  "lines": [
+   2278
+  ],
+  "line": 2278,
+  "old": "它不依赖于任何其他事物；例如，它不依赖于感官所缘。",
+  "new": "它不依赖任何其他事物；例如，它不依赖感官所缘。",
+  "cat": "二次翻译腔",
+  "reason": "两处「不依赖于」译腔。",
+  "th_pali": "无需对照",
+  "en": "it does not depend on anything else; for example, it does not depend on sense objects",
+  "norms": "二次翻译腔。",
+  "cn_reader": "两处改为「不依赖」。"
+ },
+ {
+  "id": "C06-199",
+  "file": "happiness.md",
+  "lines": [
+   2400
+  ],
+  "line": 2400,
+  "old": "天人之乐在义注中被定义为禅那之乐（特指世间禅那之乐——lokiyajhāna-sukha）。",
+  "new": "天人之乐，义注定义为禅那之乐（特指世间禅那之乐——lokiyajhāna-sukha）。",
+  "cat": "二次翻译腔",
+  "reason": "「在义注中被定义为」译腔。",
+  "th_pali": "无需对照",
+  "en": "Divine happiness is defined in the commentaries as jhāna-happiness",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「义注定义为禅那之乐」。"
+ },
+ {
+  "id": "C06-200",
+  "file": "happiness.md",
+  "lines": [
+   1887
+  ],
+  "line": 1887,
+  "old": "每个独立的个体都渴望或贪求这些事物，因此感官欲望滋生竞争和冲突。因此它需要谨慎和约束。五戒的目的是规范感官欲望，管理物质事物的追求和消费，并防止人们相互制造过多的麻烦和压迫。无论人们消费或争夺多少物质事物，人们都可以希望它不会达到世界陷入火海的程度。",
+  "new": "每个独立的人都渴望或贪求这些事物，因此感官欲望滋生竞争和冲突。因此它需要谨慎和约束。五戒的目的是规范感官欲望，管理物质事物的追求和消费，并防止人们彼此制造过多的麻烦和压迫。无论人们消费或争夺多少物质事物，但愿还不至于让世界陷入火海。",
+  "cat": "不顺",
+  "reason": "「独立的个体」「相互制造过多的麻烦」「人们都可以希望它不会达到世界陷入火海的程度」译腔或不顺。",
+  "th_pali": "无需对照",
+  "en": "Each independent individual desires or craves these things, so sensual desire breeds competition and conflict. Therefore it needs care and restraint. The purpose of the five precepts is to regulate sensual desire, manage the pursuit and consumption of material things, and prevent people from creating too much trouble and oppression for one another. However much people consume or contend for material things, one can hope it will not reach the point of the world going up in flames.",
+  "norms": "不顺。",
+  "cn_reader": "「每个独立的人……彼此制造……但愿还不至于让世界陷入火海」。"
+ }
+]

@@ -1,0 +1,53 @@
+frozen rc=0
+kramdown warnings 0 fn 2120 2120
+frozen violations [] totals {'fn_ref': 2120, 'fn_def': 2120, 'aipali': 3300, 'internal_links': 4325, 'hard_breaks': 1540, 'list_items': 2485} latin_allowed 0
+dom_skeleton identical anumodana.md
+dom_skeleton identical abbreviations.md
+dom_skeleton identical foreword-by-ajahn-jayasaro.md
+dom_skeleton identical foreword-by-translator.md
+dom_skeleton identical foreword-by-khun-yongyuth.md
+dom_skeleton identical introduction.md
+dom_skeleton identical middle-teaching.md
+dom_skeleton identical nature-of-human-life.md
+dom_skeleton identical attributes-of-life.md
+dom_skeleton identical process-of-life.md
+dom_skeleton identical goal-of-life.md
+dom_skeleton identical a-noble-life.md
+dom_skeleton identical middle-way.md
+dom_skeleton identical a-worthy-life.md
+dom_skeleton identical path-factors.md
+wenyan candidates 0
+list_patterns C11 files:
+corner_quotes=0
+baseline total=7259 current total=7259 delta=0
+anumodana.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+anumodana.md line counts 40 40
+abbreviations.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+abbreviations.md line counts 100 100
+foreword-by-ajahn-jayasaro.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+foreword-by-ajahn-jayasaro.md line counts 19 19
+foreword-by-translator.md refs/defs/backlinks 1 1 1 order_ok True corner 0
+foreword-by-translator.md line counts 99 99
+foreword-by-khun-yongyuth.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+foreword-by-khun-yongyuth.md line counts 44 44
+introduction.md refs/defs/backlinks 19 19 19 order_ok True corner 0
+introduction.md line counts 205 205
+middle-teaching.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+middle-teaching.md line counts 9 9
+nature-of-human-life.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+nature-of-human-life.md line counts 19 19
+attributes-of-life.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+attributes-of-life.md line counts 24 24
+process-of-life.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+process-of-life.md line counts 33 33
+goal-of-life.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+goal-of-life.md line counts 16 16
+a-noble-life.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+a-noble-life.md line counts 16 16
+middle-way.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+middle-way.md line counts 9 9
+a-worthy-life.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+a-worthy-life.md line counts 16 16
+path-factors.md refs/defs/backlinks 0 0 0 order_ok True corner 0
+path-factors.md line counts 14 14
+other md diffs (must be 0): []

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "C21N1-001",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   27
+  ],
+  "line": 27,
+  "old": "先来看看人的活动的一些机制",
+  "new": "先来看看人活动的一些机制",
+  "cat": "顺畅",
+  "reason": "应用遍将「人类活动」改为「人的活动」后叠用「的」，改为「人活动」。",
+  "th_pali": "无需对照",
+  "en": "first let us look at some of the mechanisms of human activity",
+  "norms": "顺畅",
+  "cn_reader": "「先来看看人活动的一些机制」不再叠用「的」，仍与未改的标题「人类活动的机制」相应。"
+ },
+ {
+  "id": "C21N1-002",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "lines": [
+   965
+  ],
+  "line": 965,
+  "old": "他至少应当希望，以引诱孩子打扫或阅读，孩子会逐渐看到这些行动的有益结果",
+  "new": "他至少应当希望，引诱孩子打扫或阅读之后，孩子会逐渐看到这些行动的有益结果",
+  "cat": "顺畅",
+  "reason": "应用遍将「通过引诱」改为「以引诱」后仍拗口，改为「引诱……之后」。",
+  "th_pali": "无需对照",
+  "en": "he should at least hope that, by enticing the child to clean or to read, the child will gradually see the beneficial results of these actions",
+  "norms": "顺畅",
+  "cn_reader": "「引诱孩子打扫或阅读之后，孩子会逐渐看到……」更像中文。"
+ }
+]

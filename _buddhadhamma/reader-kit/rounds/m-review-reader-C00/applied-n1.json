@@ -1,0 +1,546 @@
+[
+ {
+  "id": "C00-N1-001",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   212
+  ],
+  "line": 212,
+  "old": "怎样保持信仰；以及人们自由运用智慧的机会变少。",
+  "new": "怎样保持信仰；人们自由运用智慧的机会变少。",
+  "cat": "标点",
+  "reason": "分号列举末项去「以及」（T40-3）。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-3。",
+  "cn_reader": "末项「以及」是英式 and，去掉后列举一口气读完。"
+ },
+ {
+  "id": "C00-N1-002",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   243
+  ],
+  "line": 243,
+  "old": "“诸法统一”（dhamma-sāmaggī）",
+  "new": "“诸法和合”（dhamma-sāmaggī）",
+  "cat": "概念统一",
+  "reason": "与本章 L237 及词表 dhamma-sāmaggī＝诸法和合统一。",
+  "th_pali": "无需对照",
+  "en": "EN unity of Dhammas；本章已定译诸法和合。",
+  "norms": "概念统一；glossary-final dhamma-sāmaggī。",
+  "cn_reader": "与上文已见的「诸法和合」一致，读者不会以为是两个词。"
+ },
+ {
+  "id": "C00-N1-003",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   245
+  ],
+  "line": 245,
+  "old": "通常包含四项：信、戒、施、慧（偶尔加上第五项：多闻）。",
+  "new": "通常包含四项：信、戒、施、慧（偶尔再加上多闻）。",
+  "cat": "标点",
+  "reason": "一句两个冒号（T40-7）；括注内冒号改为「再加上」。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-7。",
+  "cn_reader": "括注读作补充，不再另起定义。"
+ },
+ {
+  "id": "C00-N1-004",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   260
+  ],
+  "line": 260,
+  "old": "闻（suta）",
+  "new": "多闻（suta）",
+  "cat": "概念统一",
+  "reason": "suta 按词表与本章 L258 统一作「多闻」。",
+  "th_pali": "无需对照",
+  "en": "EN learning (suta)。",
+  "norms": "概念统一；vuḍḍhi-dhamma 条 suta＝多闻。",
+  "cn_reader": "与前后「多闻」一致。"
+ },
+ {
+  "id": "C00-N1-005",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   328
+  ],
+  "line": 328,
+  "old": "如果我去夺走他人的生命——夺走一个渴望生存、不愿死去、珍爱快乐、厌恶痛苦的人的生命——那对他来说也将是不愉快的，不可接受的。",
+  "new": "如果我去夺走他人的生命，夺走一个渴望生存、不愿死去、珍爱快乐、厌恶痛苦的人的生命，那对他来说也将是不愉快的，不可接受的。",
+  "cat": "标点",
+  "reason": "成对夹注双破折号改为逗号（T40-2／RT28-1）；此段原有两处破折号。",
+  "th_pali": "无需对照",
+  "en": "EN 此处为破折号夹注；意思不变。",
+  "norms": "T40-2；RT28-1。",
+  "cn_reader": "插入语改逗号后，反省的思路不断开。"
+ },
+ {
+  "id": "C00-N1-006",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   387
+  ],
+  "line": 387,
+  "old": "（4）“有通路”：性器官相接触。",
+  "new": "（4）“有通路”，即性器官相接触。",
+  "cat": "标点",
+  "reason": "一句两个冒号（T40-7）；第二处改「即」（RC-1，「即」可用）。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-7；RC-1。",
+  "cn_reader": "第四项的解释紧接术语，不再另起冒号。"
+ },
+ {
+  "id": "C00-N1-007",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   908
+  ],
+  "line": 908,
+  "old": "samparāyikattha＝“未来利益”“更高利益”",
+  "new": "samparāyikattha＝“后世利益”",
+  "cat": "概念统一",
+  "reason": "按词表统一 samparāyikattha＝后世利益；括注不再保留英译「未来利益」「更高利益」。",
+  "th_pali": "无需对照",
+  "en": "EN future benefit / higher benefit；词表已定后世利益。",
+  "norms": "概念统一；glossary samparāyikattha。",
+  "cn_reader": "与全书「后世利益」一致。"
+ },
+ {
+  "id": "C00-N1-008",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1106
+  ],
+  "line": 1106,
+  "old": "建立一个独立的社群",
+  "new": "建立一个独立的团体",
+  "cat": "用词",
+  "reason": "R12-10：社群改为团体；此处指独立于广大社会的僧伽团体。",
+  "th_pali": "无需对照",
+  "en": "EN an independent community。",
+  "norms": "R12-10。",
+  "cn_reader": "「团体」贴合僧伽这一独立集体，不似现代「社群」。"
+ },
+ {
+  "id": "C00-N1-009",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1108
+  ],
+  "line": 1108,
+  "old": "这个社群既有物质形态，也有理想形态。作为物质实体的独立社群，是比丘僧伽，有时称为“世俗僧伽”（sammati-saṅgha），它与更广大的在家居士群体并存，又独立于其外。",
+  "new": "这个团体既有物质形态，也有理想形态。作为物质实体的独立团体，是比丘僧伽，有时称为“世俗僧伽”（sammati-saṅgha），它与更广大的在家居士群体并存，又独立于其外。",
+  "cat": "用词",
+  "reason": "R12-10：社群改为团体；与脚注〔57〕「独立团体」一致。",
+  "th_pali": "无需对照",
+  "en": "EN this community / independent community as a physical entity。",
+  "norms": "R12-10。",
+  "cn_reader": "与下文「在家居士群体」并列，用「团体」清楚。"
+ },
+ {
+  "id": "C00-N1-010",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1108
+  ],
+  "line": 1108,
+  "old": "作为理想的独立社群，是“真实弟子社群”（sāvaka-saṅgha），有时称为“圣者社群”（ariya-saṅgha）",
+  "new": "作为理想的独立团体，是“声闻僧团”（sāvaka-saṅgha），有时称为“圣僧团”（ariya-saṅgha）",
+  "cat": "概念统一",
+  "reason": "sāvaka-saṅgha／ariya-saṅgha 按词表及他章（awakened-beings、faith-and-confidence）统一为声闻僧团／圣僧团；社群改团体。",
+  "th_pali": "无需对照",
+  "en": "EN community of true disciples / noble community。",
+  "norms": "概念统一；glossary sāvaka-saṅgha、ariya-saṅgha；R12-10。",
+  "cn_reader": "与他章用语一致，读者可对上「僧团」。"
+ },
+ {
+  "id": "C00-N1-011",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1110
+  ],
+  "line": 1110,
+  "old": "一个独立的比丘社群",
+  "new": "一个独立的比丘僧团",
+  "cat": "用词",
+  "reason": "R12-10：此处即比丘僧伽，改「比丘僧团」。",
+  "th_pali": "无需对照",
+  "en": "EN an independent community of bhikkhus。",
+  "norms": "R12-10。",
+  "cn_reader": "直接点明是僧团。"
+ },
+ {
+  "id": "C00-N1-012",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1170
+  ],
+  "line": 1170,
+  "old": "；[\\[67\\]](#fn-fn67){:id=\"fr-fn67\"}以及防止剥削等不道德、不义的行为。",
+  "new": "；[\\[67\\]](#fn-fn67){:id=\"fr-fn67\"}防止剥削等不道德、不义的行为。",
+  "cat": "标点",
+  "reason": "分号列举末项去「以及」（T40-3）。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-3。",
+  "cn_reader": "末项直接接上，列举整齐。"
+ },
+ {
+  "id": "C00-N1-013",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1217
+  ],
+  "line": 1217,
+  "old": "称为比丘 Vinaya。遵守 Vinaya 的比丘（正确依循学处的比丘），被认为安住于戒。比丘尼遵守由 311 条学处组成的比丘尼 Vinaya，也是如此。",
+  "new": "称为比丘律。遵守律的比丘（正确依循学处的比丘），被认为安住于戒。比丘尼遵守由 311 条学处组成的比丘尼律，也是如此。",
+  "cat": "概念统一",
+  "reason": "正文中的英文 Vinaya 改为「律／比丘律／比丘尼律」，与本章用语一致。",
+  "th_pali": "无需对照",
+  "en": "EN the bhikkhu Vinaya / uphold the Vinaya / bhikkhuni Vinaya。",
+  "norms": "概念统一。",
+  "cn_reader": "中文句子不再夹英文词。"
+ },
+ {
+  "id": "C00-N1-014",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1219
+  ],
+  "line": 1219,
+  "old": "有五条学处，也就是五戒（pañca-sikkhāpada）",
+  "new": "有五条学处，即五学处（pañca-sikkhāpada）",
+  "cat": "概念统一",
+  "reason": "pañca-sikkhāpada 是五学处，与五戒（pañca-sīla）分开；「也就是五戒」易混二者。L1221 再说明通称五戒。",
+  "th_pali": "无需对照",
+  "en": "EN the five training rules or five precepts (pañca-sikkhāpada)；此处取严格定义。",
+  "norms": "概念统一；pañca-sikkhāpada＝五学处。",
+  "cn_reader": "与下句「把五学处称为五戒」的层次分开。"
+ },
+ {
+  "id": "C00-N1-015",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1247
+  ],
+  "line": 1247,
+  "old": "管理和指导特定社群或团体中的个人",
+  "new": "管理和指导特定团体中的个人",
+  "cat": "用词",
+  "reason": "R12-10：社群改为团体；原「社群或团体」同义叠用。",
+  "th_pali": "无需对照",
+  "en": "EN a particular community or group。",
+  "norms": "R12-10。",
+  "cn_reader": "一个「团体」足够。"
+ },
+ {
+  "id": "C00-N1-016",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1271
+  ],
+  "line": 1271,
+  "old": "指依人的行为理想而自然的状态所教导的道德行为原则",
+  "new": "指就人的行为应有的理想而自然的状态所教导的道德行为原则",
+  "cat": "不顺",
+  "reason": "「依人的行为理想而自然的状态所教导」结构拧：理想而自然的状态本修饰行为；补「应有的」，「依」改「就」。",
+  "th_pali": "无需对照",
+  "en": "EN taught in connection to an ideal and natural state of human conduct；意思不变。",
+  "norms": "不顺；第四视角从严。",
+  "cn_reader": "读来是「就……状态所教导的原则」，主干清楚。"
+ },
+ {
+  "id": "C00-N1-017",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1273
+  ],
+  "line": 1273,
+  "old": "合乎特定社群或社会的目标",
+  "new": "合乎特定团体或社会的目标",
+  "cat": "用词",
+  "reason": "R12-10：社群改为团体。",
+  "th_pali": "无需对照",
+  "en": "EN a particular community or society。",
+  "norms": "R12-10。",
+  "cn_reader": "与「社会」对举，用「团体」清楚。"
+ },
+ {
+  "id": "C00-N1-018",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1299
+  ],
+  "line": 1299,
+  "old": "是特定社群的成员依自己的情况和目标",
+  "new": "是特定团体的成员依自己的情况和目标",
+  "cat": "用词",
+  "reason": "R12-10：社群改为团体。",
+  "th_pali": "无需对照",
+  "en": "EN members of a particular community。",
+  "norms": "R12-10。",
+  "cn_reader": "与上下文「团体」一致。"
+ },
+ {
+  "id": "C00-N1-019",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1349
+  ],
+  "line": 1349,
+  "old": "戒除四种偏私，",
+  "new": "戒除四种偏袒，",
+  "cat": "概念统一",
+  "reason": "与本章 L457–466 列表及 L1299「四种偏袒」（agati）统一。",
+  "th_pali": "无需对照",
+  "en": "EN the four biases。",
+  "norms": "概念统一；agati＝偏袒。",
+  "cn_reader": "同一份在家戒律条目不再前后用两个词。"
+ },
+ {
+  "id": "C00-N1-020",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1362
+  ],
+  "line": 1362,
+  "old": "因为这个社群是佛陀亲自依预定的原则和目标建立的",
+  "new": "因为这个僧团是佛陀亲自依预定的原则和目标建立的",
+  "cat": "用词",
+  "reason": "上文已称比丘僧团，这里的社群即僧团。",
+  "th_pali": "无需对照",
+  "en": "EN this community（比丘僧伽）。",
+  "norms": "R12-10。",
+  "cn_reader": "与本句开头「比丘僧团」衔接。"
+ },
+ {
+  "id": "C00-N1-021",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1364
+  ],
+  "line": 1364,
+  "old": "这个社群的成员",
+  "new": "这个僧团的成员",
+  "cat": "用词",
+  "reason": "承接上句，社群即比丘僧团。",
+  "th_pali": "无需对照",
+  "en": "EN the members of this community。",
+  "norms": "R12-10。",
+  "cn_reader": "上下句都称僧团。"
+ },
+ {
+  "id": "C00-N1-022",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1366
+  ],
+  "line": 1366,
+  "old": "比丘尼社群也有一套类似的戒律",
+  "new": "比丘尼僧团也有一套类似的戒律",
+  "cat": "用词",
+  "reason": "R12-10：比丘尼社群改比丘尼僧团。",
+  "th_pali": "无需对照",
+  "en": "EN the bhikkhuni community。",
+  "norms": "R12-10。",
+  "cn_reader": "与比丘僧团对举。"
+ },
+ {
+  "id": "C00-N1-023",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1392
+  ],
+  "line": 1392,
+  "old": "出于利益社群的理由和意图",
+  "new": "出于利益团体的理由和意图",
+  "cat": "用词",
+  "reason": "R12-10：社群改为团体。",
+  "th_pali": "无需对照",
+  "en": "EN for the benefit of the community。",
+  "norms": "R12-10。",
+  "cn_reader": "泛指集体，用「团体」。"
+ },
+ {
+  "id": "C00-N1-024",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1392
+  ],
+  "line": 1392,
+  "old": "有助于团结社群，弘扬佛法",
+  "new": "有助于团结团体，弘扬佛法",
+  "cat": "用词",
+  "reason": "同上。",
+  "th_pali": "无需对照",
+  "en": "EN helps to unify the community。",
+  "norms": "R12-10。",
+  "cn_reader": "两处「团体」并列，不跳词。"
+ },
+ {
+  "id": "C00-N1-025",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1480
+  ],
+  "line": 1480,
+  "old": "由社群或社会决定",
+  "new": "由团体或社会决定",
+  "cat": "用词",
+  "reason": "R12-10：社群改为团体。",
+  "th_pali": "无需对照",
+  "en": "EN determined by the community or society。",
+  "norms": "R12-10。",
+  "cn_reader": "与「社会」对举自然。"
+ },
+ {
+  "id": "C00-N1-026",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1490
+  ],
+  "line": 1490,
+  "old": "属于一个与佛法直接相关的社群",
+  "new": "属于一个与佛法直接相关的僧团",
+  "cat": "用词",
+  "reason": "此处即比丘僧伽，改「僧团」。",
+  "th_pali": "无需对照",
+  "en": "EN a community directly related to the Dhamma。",
+  "norms": "R12-10。",
+  "cn_reader": "与后文「比丘僧伽」「比丘僧团」一致。"
+ },
+ {
+  "id": "C00-N1-027",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1499
+  ],
+  "line": 1499,
+  "old": "“善巧能干的比丘”）对于这类正式行事，比丘们应当一致推举",
+  "new": "“善巧能干的比丘”）这类正式行事，比丘们应当一致推举",
+  "cat": "二次翻译腔",
+  "reason": "句首「对于……」是英文 as for / for 的骨架，去掉后主语直接接上。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "二次翻译腔；「对于」残留。",
+  "cn_reader": "「这类正式行事，比丘们应当……」像中文句。"
+ },
+ {
+  "id": "C00-N1-028",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1506
+  ],
+  "line": 1506,
+  "old": "）；以及举行正式的教法诵念集会（",
+  "new": "）；举行正式的教法诵念集会（",
+  "cat": "标点",
+  "reason": "分号列举末项去「以及」（T40-3）。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-3。",
+  "cn_reader": "正式行事清单末项不再加「以及」。"
+ },
+ {
+  "id": "C00-N1-029",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1512
+  ],
+  "line": 1512,
+  "old": "前一条戒律缘起于一次饥荒：当时一群比丘为了不费力地得到食物，商定互相称赞对方的德行，有时属实，有时不实，例如说：",
+  "new": "前一条戒律缘起于一次饥荒。当时一群比丘为了不费力地得到食物，商定互相称赞对方的德行，有时属实，有时不实，例如说：",
+  "cat": "标点",
+  "reason": "一句两个冒号（T40-7）；前一处改为句号。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-7。",
+  "cn_reader": "缘起先说完，再举称赞的例子。"
+ },
+ {
+  "id": "C00-N1-030",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1654
+  ],
+  "line": 1654,
+  "old": "通过颁布宪法、章程、法律体系或一套法令而达成正式约定",
+  "new": "颁布宪法、章程、法律体系或一套法令，据此达成正式约定",
+  "cat": "二次翻译腔",
+  "reason": "「通过……而」是英文 by / through 的骨架。",
+  "th_pali": "无需对照",
+  "en": "EN by enacting a constitution…。",
+  "norms": "二次翻译腔；「通过」。",
+  "cn_reader": "「颁布……，据此达成」顺着说下来。"
+ },
+ {
+  "id": "C00-N1-031",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1906
+  ],
+  "line": 1906,
+  "old": "译者注：ājīvaṭṭhamaka-sīla：前七项与善业道（kusala-kammapatha）的前七项相同，第八项是正命（sammā-ājīva）。",
+  "new": "译者注：ājīvaṭṭhamaka-sīla 的前七项与善业道（kusala-kammapatha）的前七项相同，第八项是正命（sammā-ājīva）。",
+  "cat": "标点",
+  "reason": "一句两个冒号（T40-7）。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-7。",
+  "cn_reader": "术语直接作主语，不再套冒号。"
+ },
+ {
+  "id": "C00-N1-032",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1918
+  ],
+  "line": 1918,
+  "old": "DhsA. 97-101；以及后来文本中的引用",
+  "new": "DhsA. 97-101；后来文本中的引用",
+  "cat": "标点",
+  "reason": "分号列举末项去「以及」（T40-3）。前一处「解释，以及其余」是两项并列，保留。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-3。",
+  "cn_reader": "出处清单末项不再加「以及」。"
+ },
+ {
+  "id": "C00-N1-033",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   1984
+  ],
+  "line": 1984,
+  "old": "《夷利沙本生经》（JA. I. 345）；以及富商比拉拉巴达卡",
+  "new": "《夷利沙本生经》（JA. I. 345）；富商比拉拉巴达卡",
+  "cat": "标点",
+  "reason": "分号列举末项去「以及」（T40-3）。",
+  "th_pali": "无需对照",
+  "en": "无需对照",
+  "norms": "T40-3。",
+  "cn_reader": "故事清单末项直接接上。"
+ },
+ {
+  "id": "C00-N1-034",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "lines": [
+   2359
+  ],
+  "line": 2359,
+  "old": "“真正的弟子众”（sāvaka-saṅgha，有时称为“圣僧”ariya-saṅgha）",
+  "new": "“声闻僧团”（sāvaka-saṅgha，有时称为“圣僧团”ariya-saṅgha）",
+  "cat": "概念统一",
+  "reason": "与正文 L1108 及词表、他章统一为声闻僧团／圣僧团。",
+  "th_pali": "无需对照",
+  "en": "EN community of true disciples / noble community。",
+  "norms": "概念统一；glossary sāvaka-saṅgha、ariya-saṅgha。",
+  "cn_reader": "脚注与正文、他章用词一致。"
+ }
+]

@@ -1,0 +1,5 @@
+[t130u 续做 C04]
+C03 已交付且无开放待决，按 t130u 约定自动续做 C04。不要重做 C00–C03。只本地提交，绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip。不要自己开 C05。
+范围：authors-postscript.md、bibliography.md、p-a-payutto.md、president-of-the-buddhadhamma-foundation.md、copyright.md；另核 index.md、nav.md、titlepage.md。
+保留作者后记的口吻；版权页不改实质内容；书目以拉丁为主，可改但拉丁改动须先经规范并登记 tools/latin-allow.json。标题冻结。
+zip 必须保持仓库相对布局：_buddhadhamma/*.md（恰好 43 个）+ _buddhadhamma/reader-kit/...。用 git archive --format=zip，不要把 43 个 MD 平铺到 zip 根目录。

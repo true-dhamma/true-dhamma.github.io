@@ -1,0 +1,1 @@
+dom_skeleton: 与基线无差异（rc=0）

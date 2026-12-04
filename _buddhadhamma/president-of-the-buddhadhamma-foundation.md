@@ -38,11 +38,11 @@ title: 佛法基金会主席 | 佛法 | Buddhadhamma
 
 1987 年：创立佛法基金会并任主席，出版、流通法宝书籍，尤其是尊者巴育陀（P. A. Payutto）的著作。
 
-捐赠 11 莱土地（4.35 英亩）用于在佛统府（Nakhon Pathom Province）建造念慧寺（Wat Nyanavesakavan），由尊者帕·贴威提（Phra Debvedi，即 P. A. Payutto）担任住持。在早期开发阶段，协助设计和规划寺院，填土平整场地，并监督各项工程，包括打桩，以及停车场、僧寮和水塔的建造。
+捐赠 11 莱土地（4.35 英亩）用于在佛统府（Nakhon Pathom Province）建造念慧寺（Wat Nyanavesakavan），由尊者帕·贴威提（Phra Debvedi，也就是 P. A. Payutto）担任住持。在早期开发阶段，协助设计和规划寺院，填土平整场地，并监督各项工程，包括打桩，以及停车场、僧寮和水塔的建造。
 
 1988 年：向宗教事务部提交申请，申请批准念慧寺成为正式寺院，并于 1989 年 1 月 11 日获得正式授权。
 
-1993 年：与农业大学（Kasetsart University）教育学院副院长 Apa Suvarna-apa 博士和 Bruce Evans 先生合作，整理帕·达摩毗达迦尊者（Phra Dhammapitaka，即 P. A. Payutto）的生平资料和成就清单，并将其提交给教育部教师培训委员会（现称为 Rajabhat 研究所），以呈报给联合国教科文组织。最终，帕·达摩毗达迦尊者在巴黎荣获联合国教科文组织和平教育奖。
+1993 年：与农业大学（Kasetsart University）教育学院副院长 Apa Suvarna-apa 博士和 Bruce Evans 先生合作，整理帕·达摩毗达迦尊者（Phra Dhammapitaka，也就是 P. A. Payutto）的生平资料和成就清单，并把它提交给教育部教师培训委员会（现称为 Rajabhat 研究所），以呈报给联合国教科文组织。最终，帕·达摩毗达迦尊者在巴黎荣获联合国教科文组织和平教育奖。
 
 1998 年：成为世界佛教徒联谊会成员。（总部设在泰国曼谷空堤区〔Klong Toey〕素坤逸路〔Sukhumvit Road〕Soi Medhinivet 旁的素坤逸 24 号 Benjasiri 公园 616 号，邮编 10110。）
 

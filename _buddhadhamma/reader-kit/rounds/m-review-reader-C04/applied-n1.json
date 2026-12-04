@@ -1,0 +1,66 @@
+[
+ {
+  "id": "C04N1-001",
+  "lines": [
+   48
+  ],
+  "file": "authors-postscript.md",
+  "line": 48,
+  "old": "有些人把它解释为：佛法教导不相信或排斥经文。",
+  "new": "有些人把它解释为佛法教导不相信或排斥经文。",
+  "cat": "不顺",
+  "reason": "应用遍加冒号后略顿；去掉冒号更顺，意思不变。",
+  "th_pali": "无需对照",
+  "en": "Some people interpret this as Buddhism teaching disbelief in or rejection of the scriptures",
+  "norms": "不顺。",
+  "cn_reader": "「有些人把它解释为佛法教导不相信或排斥经文」。"
+ },
+ {
+  "id": "C04N1-002",
+  "lines": [
+   78
+  ],
+  "file": "authors-postscript.md",
+  "line": 78,
+  "old": "或以经证作为支柱和主要支撑，另一个目的是使本书独立于作者。",
+  "new": "或以经证作为支柱和主要支撑。另一个目的，是使本书独立于作者。",
+  "cat": "不顺",
+  "reason": "应用遍改「或将经证」后，逗号连接两层目的仍略挤。",
+  "th_pali": "无需对照",
+  "en": "or of taking textual evidence as a pillar and principal support. Another purpose is to make this book independent of the author",
+  "norms": "不顺。",
+  "cn_reader": "拆成两句：「或以经证作为支柱和主要支撑。另一个目的，是使本书独立于作者。」"
+ },
+ {
+  "id": "C04N1-003",
+  "lines": [
+   88
+  ],
+  "file": "authors-postscript.md",
+  "line": 88,
+  "old": "将这些包含在后世文献（例如义注）中的观点和解释混入，可能会产生不利影响。",
+  "new": "将这些包含在后世文献（例如义注）中的观点和解释混入其中，可能会产生不利影响。",
+  "cat": "不顺",
+  "reason": "应用遍已改同行「以便」；「将这些……混入」缺着落。",
+  "th_pali": "无需对照",
+  "en": "if one is not careful, mixing in the views and explanations contained in later literature (for example the commentaries) may have adverse effects",
+  "norms": "不顺。",
+  "cn_reader": "「混入其中，可能会产生不利影响」。"
+ },
+ {
+  "id": "C04N1-004",
+  "lines": [
+   166
+  ],
+  "file": "authors-postscript.md",
+  "line": 166,
+  "old": "因此，seuksah 的含义已被转成与 pariyatti（“正式学习”）这一术语等同。",
+  "new": "因此，seuksah 的含义已转成与 pariyatti（“正式学习”）等同。",
+  "cat": "不顺",
+  "reason": "应用遍「已被转成与……这一术语等同」仍绕。",
+  "th_pali": "无需对照",
+  "en": "Thus the meaning of seuksah has been turned into the equivalent of pariyatti (“formal learning”)",
+  "norms": "不顺。",
+  "cn_reader": "「已转成与 pariyatti（“正式学习”）等同」。"
+ }
+]

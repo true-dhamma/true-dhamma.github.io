@@ -1,0 +1,8 @@
+<h1 id="section">
+</h1>
+<p>
+<img src="./images/illustrations/part-1-buddha-trade.jpg" alt="image" />
+</p>
+<p>
+<img src="./images/opening-pages/middle-teaching-p73.jpg" alt="第一部扉页（题词）" />
+</p>

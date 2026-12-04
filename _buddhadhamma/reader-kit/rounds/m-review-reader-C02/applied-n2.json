@@ -1,0 +1,18 @@
+[
+ {
+  "id": "C02N2-001",
+  "file": "path-factors-of-concentration.md",
+  "lines": [
+   970
+  ],
+  "line": 970,
+  "old": "他心通（cetopariyañāṇa）：他心通；读心术。",
+  "new": "他心通（cetopariyañāṇa）：知晓他心；读心术。",
+  "cat": "不顺",
+  "reason": "N1 已顺同列表「：即天耳／天眼」；本条「他心通：他心通；读心术」同语反复，属必要上下文。不补译，只去掉重复的词头。",
+  "th_pali": "无需对照",
+  "en": "the knowledge of others’ minds: knowledge of others’ minds; mind-reading",
+  "norms": "不顺。",
+  "cn_reader": "「知晓他心；读心术」。"
+ }
+]

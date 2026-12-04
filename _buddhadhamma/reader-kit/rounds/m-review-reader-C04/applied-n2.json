@@ -1,0 +1,18 @@
+[
+ {
+  "id": "C04N2-001",
+  "lines": [
+   78
+  ],
+  "file": "authors-postscript.md",
+  "line": 78,
+  "old": "呈现如此多的经文原始资料，或以经证作为支柱和主要支撑。另一个目的，是使本书独立于作者。",
+  "new": "呈现如此多的经文原始资料，或以经证作为支柱和主要支撑，也是为了使本书独立于作者。",
+  "cat": "不顺",
+  "reason": "N1 将此句拆开后，前半成了不完整句。改回一句，用「也是为了」承接。",
+  "th_pali": "无需对照",
+  "en": "Presenting so many original textual sources, or taking textual evidence as a pillar and principal support, is also in order to make this book independent of the author",
+  "norms": "不顺。",
+  "cn_reader": "「……作为支柱和主要支撑，也是为了使本书独立于作者。」"
+ }
+]

@@ -1,0 +1,7 @@
+C16 已交付且无开放待决，按 t130u 约定自动续做 C17。不要重做 C00–C16。只本地提交（git -c user.name=bd -c user.email=bd@local），绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip。
+
+从 C16 交付最终提交（应为 `b482523`，以实际 HEAD 为准）拉出新分支 `m-review-reader-C17`。
+
+范围（同 PROJECT-PLAN B07 / PROJECT-PLAN-C.md，约 34.2k 汉字）：`awakened-beings.md` 第 1–1145 行，以及该段所引脚注。第 1146 行起为 C18（开批时再核一次：当前 HEAD 上 L1146 仍是 `## 阿罗汉的种类`）。C18 范围（L1146 至文末及相应后半脚注）不要改。标题冻结。人名、地名用已统一的传统汉译，不要留下单独的巴利专名。已决：最后心（carimaka-citta）／临终心（maraṇāsanna）；无余依涅槃。
+
+按 reader 流程：应用遍 → N 校（N<5）→ 每遍全套检测。发现力以 B10/B11 和 C00–C16 为基准。C17 属 C10–C21，不以「应用遍少于 200 处须自查」为指标，不为凑数而改两可之句。质检顺序：中文顺 → TH/EN 法义 → 巴利/南传。不补译。英文解释词可换成中文的，登 P- 待决，不直接改（RT16-2）。四视角必填。「即」「之」不算文言。过程放在 rounds/m-review-reader-C17/。交付 zip/HTML/SHA256SUMS。更新 PROJECT-PLAN-C.md（只改 C17 节与总表状态）。不要自己开 C18。

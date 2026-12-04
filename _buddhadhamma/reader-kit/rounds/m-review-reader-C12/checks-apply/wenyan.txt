@@ -1,0 +1,2 @@
+APPLY-008 five-aggregates.md 184 ['其'] | 个体之外的，则称为 
+    => 其外的，则称为

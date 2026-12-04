@@ -1,0 +1,82 @@
+[
+ {
+  "id": "C03N1-001",
+  "lines": [
+   165
+  ],
+  "file": "four-noble-truths.md",
+  "line": 165,
+  "old": "因此，他确定了需要关注的具体要点，并为自己设定了一个明确的目标。最终，他采取了必要的措施来解决问题，直到达到他期望的目标。",
+  "new": "因此，他确定了需要关注的具体要点，并为自己设定了明确的目标。最终，他采取必要的步骤来解决问题，直到达到他期望的目标。",
+  "cat": "二次翻译腔",
+  "reason": "应用遍已改段末「一个系统化的法义」为「一套」；同行仍留「设定了一个明确的目标」「采取了必要的措施来解决问题」。",
+  "th_pali": "无需对照",
+  "en": "Therefore he determined the specific points that needed attention and set himself a clear goal. Finally he took the necessary steps to solve the problem, until he reached the goal he had hoped for",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「设定了明确的目标」「采取必要的步骤来解决问题」。"
+ },
+ {
+  "id": "C03N1-002",
+  "lines": [
+   391
+  ],
+  "file": "four-noble-truths.md",
+  "line": 391,
+  "old": "一条令人向往的出路是存在的，因为苦的起因可以被消除并终结。",
+  "new": "有一条令人向往的出路，因为苦的起因可以被消除并终结。",
+  "cat": "二次翻译腔",
+  "reason": "应用遍已改本段前半；句末「一条令人向往的出路是存在的」仍是存在句式翻译腔。",
+  "th_pali": "无需对照",
+  "en": "A desirable way out exists, because the causes of suffering can be eliminated and brought to an end",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「有一条令人向往的出路」。"
+ },
+ {
+  "id": "C03N1-003",
+  "lines": [
+   457
+  ],
+  "file": "four-noble-truths.md",
+  "line": 457,
+  "old": "每个人都通过理解和依照法修习，来参与建设这个僧团。",
+  "new": "每个人都凭着理解、并依照法修习，来参与建设这个僧团。",
+  "cat": "二次翻译腔",
+  "reason": "应用遍仅加逗号；「通过理解和依照法修习」仍叠用「通过」。",
+  "th_pali": "无需对照",
+  "en": "Each person participates in building this community of monastics through understanding and through practising in accordance with the Dhamma",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「凭着理解、并依照法修习」。"
+ },
+ {
+  "id": "C03N1-004",
+  "lines": [
+   841
+  ],
+  "file": "four-noble-truths.md",
+  "line": 841,
+  "old": "制定出一种在有形世界的真相中能收真正有效之果的实践体系。",
+  "new": "制定出一种在有形世界的真相中能产生真正有效结果的实践体系。",
+  "cat": "不顺",
+  "reason": "应用遍将「提供真正有效结果」改为「能收真正有效之果」，「收……之果」偏书面。",
+  "th_pali": "无需对照",
+  "en": "one formulates a system of practice that can produce truly effective results within the truth of the tangible world",
+  "norms": "不顺。",
+  "cn_reader": "「能产生真正有效结果的实践体系」。"
+ },
+ {
+  "id": "C03N1-005",
+  "lines": [
+   47
+  ],
+  "file": "appendix-citta-vinnana-mano.md",
+  "line": 47,
+  "old": "因此，对于是否存在超越五蕴的心这个问题，可以简明地回答：不存在超越五蕴的心。",
+  "new": "因此，是否存在超越五蕴的心，可以简明地回答：不存在超越五蕴的心。",
+  "cat": "不顺",
+  "reason": "应用遍只改了同行「即受」为「也就是受」；「对于是否存在……这个问题」仍绕。",
+  "th_pali": "无需对照",
+  "en": "Therefore, as to the question whether there is a mind that transcends the five aggregates, one can answer briefly: there is no mind that transcends the five aggregates",
+  "norms": "不顺。",
+  "cn_reader": "「因此，是否存在超越五蕴的心，可以简明地回答」。"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "C03N2-001",
+  "lines": [
+   165
+  ],
+  "file": "four-noble-truths.md",
+  "line": 165,
+  "old": "他发现这种探寻并非徒劳；确实存在解决方案。",
+  "new": "他发现这种探寻并非徒劳；确实有解决的办法。",
+  "cat": "二次翻译腔",
+  "reason": "N1 已改同行「设定了明确的目标／采取必要的步骤」；同段「确实存在解决方案」仍是存在句式翻译腔。",
+  "th_pali": "无需对照",
+  "en": "He found that this search was not in vain; there really was a solution",
+  "norms": "二次翻译腔。",
+  "cn_reader": "「确实有解决的办法」。"
+ },
+ {
+  "id": "C03N2-002",
+  "lines": [
+   457
+  ],
+  "file": "four-noble-truths.md",
+  "line": 457,
+  "old": "每个人都凭着理解、并依照法修习，来参与建设这个僧团。",
+  "new": "每个人都凭着理解，并依照法修习，来参与建设这个僧团。",
+  "cat": "不顺",
+  "reason": "N1 将「通过理解」改为「凭着理解、并依照法修习」，顿号与「并」连用略硬。",
+  "th_pali": "无需对照",
+  "en": "Each person participates in building this community of monastics by understanding, and by practising in accordance with the Dhamma",
+  "norms": "不顺。",
+  "cn_reader": "「凭着理解，并依照法修习」。"
+ },
+ {
+  "id": "C03N2-003",
+  "lines": [
+   47
+  ],
+  "file": "appendix-citta-vinnana-mano.md",
+  "line": 47,
+  "old": "因此，是否存在超越五蕴的心，可以简明地回答：不存在超越五蕴的心。",
+  "new": "因此可以简明地回答：不存在超越五蕴的心。",
+  "cat": "不顺",
+  "reason": "N1 去掉「对于……这个问题」后，主语仍悬空。前文已说明论题，此处直接作答即可。",
+  "th_pali": "无需对照",
+  "en": "Therefore one can answer briefly: there is no mind that transcends the five aggregates",
+  "norms": "不顺。",
+  "cn_reader": "「因此可以简明地回答：不存在超越五蕴的心」。"
+ }
+]

@@ -1,0 +1,5 @@
+C08 已交付且无开放待决，按 t130u 约定自动续做 C09。不要重做 C00–C08。只本地提交（git -c user.name=bd -c user.email=bd@local），绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip。
+
+从 C08 交付最终提交（应为 `bcbc905`，以实际 HEAD 为准）拉出新分支 `m-review-reader-C09`。
+
+范围（同 PROJECT-PLAN B16 / PROJECT-PLAN-C.md）：`wise-reflection.md` 全篇。标题冻结。注意：用户已定标题「培养对真相的热爱」不得改为「培育善法欲」。不要自己开 C10。

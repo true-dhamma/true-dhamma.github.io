@@ -1,0 +1,98 @@
+[
+ {
+  "id": "C19N1-001",
+  "file": "calm-and-insight.md",
+  "lines": [
+   740
+  ],
+  "line": 740,
+  "old": "是否有一种东西，凭舍弃它，比丘就能舍弃无明，生起明？",
+  "new": "是否有一种东西，比丘一经舍弃它，就能舍弃无明，生起明？",
+  "cat": "顺畅",
+  "reason": "应用遍将「通过舍弃它」改为「凭舍弃它」后仍拗口，改为「比丘一经舍弃它，就能」。",
+  "th_pali": "无需对照",
+  "en": "is there one thing by abandoning which a bhikkhu can abandon ignorance and give rise to true knowledge?",
+  "norms": "顺畅",
+  "cn_reader": "「是否有一种东西，比丘一经舍弃它，就能舍弃无明，生起明？」更像中文，原义不变。"
+ },
+ {
+  "id": "C19N1-002",
+  "file": "calm-and-insight.md",
+  "lines": [
+   750
+  ],
+  "line": 750,
+  "old": "凭执取什么，乐和苦才会于内生起",
+  "new": "因执取什么，乐和苦才会于内生起",
+  "cat": "顺畅",
+  "reason": "应用遍将「通过执取」改为「凭执取」后略硬，改为「因执取」。",
+  "th_pali": "upādāna",
+  "en": "by clinging to what do pleasure and pain arise internally?",
+  "norms": "顺畅",
+  "cn_reader": "「因执取什么，乐和苦才会于内生起」更顺。"
+ },
+ {
+  "id": "C19N1-003",
+  "file": "calm-and-insight.md",
+  "lines": [
+   750
+  ],
+  "line": 750,
+  "old": "凭执取色蕴，乐和苦就会于内生起",
+  "new": "因执取色蕴，乐和苦就会于内生起",
+  "cat": "顺畅",
+  "reason": "与上句同一结构，收紧「凭执取」。",
+  "th_pali": "upādāna",
+  "en": "by clinging to form, pleasure and pain arise internally",
+  "norms": "顺畅",
+  "cn_reader": "同一句式统一为「因执取」。"
+ },
+ {
+  "id": "C19N1-004",
+  "file": "calm-and-insight.md",
+  "lines": [
+   750
+  ],
+  "line": 750,
+  "old": "凭执取识蕴，乐和苦就会于内生起",
+  "new": "因执取识蕴，乐和苦就会于内生起",
+  "cat": "顺畅",
+  "reason": "与上句同一结构，收紧「凭执取」。",
+  "th_pali": "upādāna",
+  "en": "by clinging to consciousness, pleasure and pain arise internally",
+  "norms": "顺畅",
+  "cn_reader": "同一句式统一为「因执取」。"
+ },
+ {
+  "id": "C19N1-005",
+  "file": "calm-and-insight.md",
+  "lines": [
+   965
+  ],
+  "line": 965,
+  "old": "这是指从禅那出定",
+  "new": "也就是从禅那出定",
+  "cat": "顺畅",
+  "reason": "应用遍将「这就意味着」改为「这是指」后，与下句「这就等于从禅那出定」衔接略平，改为「也就是」。",
+  "th_pali": "jhāna",
+  "en": "this means emerging from jhāna",
+  "norms": "顺畅",
+  "cn_reader": "「也就是从禅那出定」与下文「这就等于从禅那出定」衔接更自然。"
+ },
+ {
+  "id": "C19N1-006",
+  "file": "calm-and-insight.md",
+  "lines": [
+   1216
+  ],
+  "line": 1216,
+  "old": "对无色禅，去除了“色”字",
+  "new": "就无色禅而言，去除了“色”字",
+  "cat": "顺畅",
+  "reason": "应用遍将「对于无色禅」改为「对无色禅」后略秃，改为「就无色禅而言」。",
+  "th_pali": "arūpa-jhāna",
+  "en": "with respect to the formless jhānas, the word “form” is omitted",
+  "norms": "顺畅",
+  "cn_reader": "「就无色禅而言，去除了“色”字」更完整。"
+ }
+]

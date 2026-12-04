@@ -19,7 +19,7 @@ Buddhadhamma
 
 版权所有 © 佛法基金会 2021
 
-本电子书可从 buddhadhamma.github.io 免费下载。分发和商业权利由佛法基金会保留。如果您希望在您的网站上分发此书，请向佛法基金会发送您的请求。
+本电子书可从 buddhadhamma.github.io 免费下载。流通权及商业权利归佛法基金会所有。如欲在您的网站上流通本书，请向佛法基金会提出申请。
 
 电子邮件：buddhadhammafoundationthai1987@gmail.com  
 电子邮件：yongyutthanapura@gmail.com

@@ -860,5 +860,760 @@
     "round": "m-review-reader-S6-t48u",
     "approved_by": "用户 t48u（S6：T40-11 并列名相加注对称／T40-12 脚注译名对齐）",
     "why": "补充遍 S6-57（T40-11：无明、渴爱、执取、业、食五项中删“业（kamma）”，只保留罕见单字词“食（āhāra）”的例外括注）；详见 rounds/m-review-reader-S6-t48u/applied.json。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1275,
+    "before": [
+      "Dhamma",
+      "sīla",
+      "sīla",
+      "sīla",
+      "vinaya",
+      "vinaya",
+      "vinaya"
+    ],
+    "after": [
+      "Dhamma",
+      "sīla",
+      "vinaya"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 vinaya、sīla 已括注，删去重复括注。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1295,
+    "before": [
+      "sīla",
+      "sīla"
+    ],
+    "after": [
+      "sīla"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 sīla 重复括注删去。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1297,
+    "before": [
+      "sīla",
+      "sīla"
+    ],
+    "after": [
+      "sīla"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 sīla 重复括注删去。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1370,
+    "before": [
+      "Vinaya",
+      "sīla",
+      "sīla",
+      "vinaya"
+    ],
+    "after": [
+      "Vinaya",
+      "sīla",
+      "vinaya"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 sīla 重复括注删去。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1398,
+    "before": [
+      "Vinaya",
+      "Vinaya"
+    ],
+    "after": [
+      "Vinaya"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 Vinaya 重复括注删去。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1520,
+    "before": [
+      "Dhammavinaya",
+      "Dhammavinaya",
+      "Dhammavinaya"
+    ],
+    "after": [
+      "Dhammavinaya"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 Dhammavinaya 连续三次括注，保留首处，删去后两处。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1599,
+    "before": [
+      "Gotamī",
+      "Gotamī",
+      "Mahāpajāpatī"
+    ],
+    "after": [
+      "Gotamī",
+      "Mahāpajāpatī"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "乔达弥（Gotamī）同段已括注，删去称呼处的重复括注。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1765,
+    "before": [
+      "dhamma-cariyā",
+      "dhamma-cariyā",
+      "kusala-kammapatha",
+      "sīla",
+      "sīla-dhamma",
+      "sīla-dhamma",
+      "sīla-dhamma",
+      "sīla-dhamma"
+    ],
+    "after": [
+      "dhamma-cariyā",
+      "kusala-kammapatha",
+      "sīla",
+      "sīla-dhamma",
+      "sīla-dhamma",
+      "sīla-dhamma",
+      "sīla-dhamma"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 dhamma-cariyā 重复括注删去。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1789,
+    "before": [
+      "A",
+      "AN",
+      "abhijjhā",
+      "abyāpāda",
+      "adhicitta-sikkhā",
+      "anabhijjhā",
+      "appanā-samādhi",
+      "byāpāda",
+      "citta-sampadā",
+      "dhamma-cariyā",
+      "diṭṭhi-sampadā",
+      "i",
+      "kusala-kammapatha",
+      "nīvaraṇa",
+      "samādhi",
+      "samādhi",
+      "sīla-sampadā"
+    ],
+    "after": [
+      "A",
+      "AN",
+      "abhijjhā",
+      "abyāpāda",
+      "adhicitta-sikkhā",
+      "anabhijjhā",
+      "appanā-samādhi",
+      "byāpāda",
+      "citta-sampadā",
+      "dhamma-cariyā",
+      "diṭṭhi-sampadā",
+      "i",
+      "kusala-kammapatha",
+      "nīvaraṇa",
+      "samādhi",
+      "sīla-sampadā"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 samādhi 重复括注删去（“定”已括注）。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1872,
+    "before": [
+      "Mahāniddesa",
+      "Vinaya",
+      "bhikkhu",
+      "dhutaṅga",
+      "sīla",
+      "sīla",
+      "sīla",
+      "sīla",
+      "vata",
+      "vata",
+      "vata",
+      "vata"
+    ],
+    "after": [
+      "Mahāniddesa",
+      "Vinaya",
+      "bhikkhu",
+      "dhutaṅga",
+      "sīla",
+      "vata"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 sīla／vata 四次括注，保留首处，删去其余三处。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1874,
+    "before": [
+      "mūga-vata",
+      "vata"
+    ],
+    "after": [
+      "mūga-vata"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 vata 重复括注删去。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1876,
+    "before": [
+      "sīla",
+      "vata",
+      "vatta",
+      "vatta"
+    ],
+    "after": [
+      "vata",
+      "vatta",
+      "vatta"
+    ],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 R12-6（重复括注删去）",
+    "why": "同段 sīla 重复括注删去（“戒行”已在本附录首段括注）。"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1217,
+    "before": [
+      "Vinaya",
+      "Vinaya",
+      "Vinaya"
+    ],
+    "after": [],
+    "round": "m-review-reader-C00",
+    "approved_by": "规范 概念统一（正文英文 Vinaya 改作律）",
+    "why": "N1：将句中三处英文 Vinaya 改为「比丘律／律／比丘尼律」，拉丁词减少。"
+  },
+  {
+    "file": "path-factors-of-concentration.md",
+    "line": 181,
+    "before": [
+      "cittānupassanā",
+      "dhammānupassanā",
+      "satipaṭṭhāna"
+    ],
+    "after": [
+      "cittānupassanā",
+      "dhammānupassanā"
+    ],
+    "round": "m-review-reader-C01",
+    "approved_by": "规范：已有汉译处不重复写出巴利专名",
+    "why": "应用遍：将「第四个 satipaṭṭhāna 与第三个」改为「第四念住与第三念住」，句中 satipaṭṭhāna 去掉，拉丁词减少。"
+  },
+  {
+    "file": "path-factors-of-concentration.md",
+    "line": 183,
+    "before": [
+      "khandha",
+      "satipaṭṭhāna"
+    ],
+    "after": [
+      "khandha"
+    ],
+    "round": "m-review-reader-C01",
+    "approved_by": "规范：已有汉译处不重复写出巴利专名",
+    "why": "应用遍：将「这四种 satipaṭṭhāna 更为实用」改为「这四念住更为实用」，句中 satipaṭṭhāna 去掉，拉丁词减少。"
+  },
+  {
+    "file": "authors-postscript.md",
+    "line": 38,
+    "before": [
+      "Dhamma"
+    ],
+    "after": [
+      "dhamma"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "authors-postscript.md",
+    "line": 117,
+    "before": [
+      "Dhamma",
+      "Dhamma"
+    ],
+    "after": [
+      "dhamma",
+      "dhamma"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "authors-postscript.md",
+    "line": 121,
+    "before": [
+      "Dhamma"
+    ],
+    "after": [
+      "dhamma"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "authors-postscript.md",
+    "line": 123,
+    "before": [
+      "Buddha-Dhamma",
+      "Dhamma"
+    ],
+    "after": [
+      "Buddha-Dhamma",
+      "dhamma"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "authors-postscript.md",
+    "line": 137,
+    "before": [
+      "Dhamma",
+      "Dhamma"
+    ],
+    "after": [
+      "Dhamma",
+      "dhamma"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "faith-and-confidence.md",
+    "line": 60,
+    "before": [
+      "Pacceka-Buddha",
+      "yoniso-manasikāra"
+    ],
+    "after": [
+      "pacceka-buddha",
+      "yoniso-manasikāra"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "faith-and-confidence.md",
+    "line": 173,
+    "before": [
+      "Nibbāna"
+    ],
+    "after": [
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "four-noble-truths.md",
+    "line": 108,
+    "before": [
+      "Nibbāna",
+      "dukkha-nirodha",
+      "nirodha"
+    ],
+    "after": [
+      "dukkha-nirodha",
+      "nibbāna",
+      "nirodha"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "four-noble-truths.md",
+    "line": 123,
+    "before": [
+      "Dhamma",
+      "Nibbāna"
+    ],
+    "after": [
+      "Dhamma",
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 910,
+    "before": [
+      "Nibbāna"
+    ],
+    "after": [
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "happiness.md",
+    "line": 1232,
+    "before": [
+      "Nibbāna"
+    ],
+    "after": [
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "introduction.md",
+    "line": 165,
+    "before": [
+      "Dhamma",
+      "dharma",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "dhamma",
+      "dharma",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "nav.md",
+    "line": 42,
+    "before": [
+      "Citta",
+      "Mano",
+      "Viññāṇa"
+    ],
+    "after": [],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "目录附录方案 C：nav 条目改为纯中文「附录：心、识、意」，页内标题仍保留巴利。"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 149,
+    "before": [
+      "Nibbāna",
+      "ni-",
+      "vāna"
+    ],
+    "after": [
+      "ni-",
+      "nibbāna",
+      "vāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 297,
+    "before": [
+      "Nibbāna"
+    ],
+    "after": [
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "path-factors-of-concentration.md",
+    "line": 1228,
+    "before": [
+      "Nibbāna",
+      "deva-dhamma",
+      "sīla"
+    ],
+    "after": [
+      "deva-dhamma",
+      "nibbāna",
+      "sīla"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 579,
+    "before": [
+      "Nibbāna"
+    ],
+    "after": [
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 581,
+    "before": [
+      "Nibbāna"
+    ],
+    "after": [
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 585,
+    "before": [
+      "Nibbāna"
+    ],
+    "after": [
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 587,
+    "before": [
+      "Nibbāna"
+    ],
+    "after": [
+      "nibbāna"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 744,
+    "before": [
+      "Nibbāna",
+      "dhammāyatana",
+      "khandha-vinimutta",
+      "sukhuma-rūpa",
+      "ākāsa-dhātu"
+    ],
+    "after": [
+      "dhammāyatana",
+      "khandha-vinimutta",
+      "nibbāna",
+      "sukhuma-rūpa",
+      "ākāsa-dhātu"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 422,
+    "before": [
+      "Dhamma",
+      "dhamma-chanda"
+    ],
+    "after": [
+      "dhamma",
+      "dhamma-chanda"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 980,
+    "before": [
+      "Bodhisatta",
+      "JA",
+      "VI",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "JA",
+      "VI",
+      "bodhisatta",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 79,
+    "before": [
+      "Nibbāna",
+      "attā",
+      "ātman"
+    ],
+    "after": [
+      "attā",
+      "nibbāna",
+      "ātman"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 113,
+    "before": [
+      "Nibbāna",
+      "anattatā",
+      "aniccatā",
+      "asaṅkhata-dhamma",
+      "dhamma",
+      "dukkhatā",
+      "saṅkhata-dhamma",
+      "saṅkhāra",
+      "saṅkhāra"
+    ],
+    "after": [
+      "anattatā",
+      "aniccatā",
+      "asaṅkhata-dhamma",
+      "dhamma",
+      "dukkhatā",
+      "nibbāna",
+      "saṅkhata-dhamma",
+      "saṅkhāra",
+      "saṅkhāra"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 548,
+    "before": [
+      "Nibbāna",
+      "asaṅkhata-dhamma",
+      "paccaya",
+      "saṅkhata-dhamma",
+      "saṅkhāra",
+      "visaṅkhāra"
+    ],
+    "after": [
+      "asaṅkhata-dhamma",
+      "nibbāna",
+      "paccaya",
+      "saṅkhata-dhamma",
+      "saṅkhāra",
+      "visaṅkhāra"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 1807,
+    "before": [
+      "Dhamma",
+      "Dhamma",
+      "Nibbāna",
+      "anudhamma",
+      "anudhamma",
+      "anudhamma-paṭipadā",
+      "ariya-dhamma",
+      "ariya-dhamma",
+      "dhammānudhamma",
+      "dhammānudhamma",
+      "dhammānudhamma-paṭipatti",
+      "lokuttara-dhamma",
+      "lokuttara-dhamma",
+      "sīla",
+      "sīla",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā-bhāvanā",
+      "vipassanā-dhamma",
+      "vipassanā-magga"
+    ],
+    "after": [
+      "Dhamma",
+      "Dhamma",
+      "anudhamma",
+      "anudhamma",
+      "anudhamma-paṭipadā",
+      "ariya-dhamma",
+      "ariya-dhamma",
+      "dhammānudhamma",
+      "dhammānudhamma",
+      "dhammānudhamma-paṭipatti",
+      "lokuttara-dhamma",
+      "lokuttara-dhamma",
+      "nibbāna",
+      "sīla",
+      "sīla",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā-bhāvanā",
+      "vipassanā-dhamma",
+      "vipassanā-magga"
+    ],
+    "round": "m-review-outstanding-unlock",
+    "approved_by": "用户 t135u（pt135u）",
+    "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
   }
 ]
