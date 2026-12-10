@@ -1,0 +1,594 @@
+[
+  {
+    "id": "D02-001",
+    "file": "five-aggregates.md",
+    "lines": [
+      392
+    ],
+    "line": 392,
+    "old": "请注意，hadaya-vatthu 这个词译为“心”，被认为是 citta 的所在，但这种解释出自后来的文献，并未见于《巴利三藏》（Tipiṭaka）。",
+    "new": "请注意，hadaya-vatthu 这个词字面指“心脏”，在阿毗达摩中作“心所依处”，被认为是心（citta）的所依，但这种解释出自后来的文献，并未见于巴利三藏（Tipiṭaka）。",
+    "cat": "法义",
+    "reason": "专家1/2/3：hadaya-vatthu 误译为“心”，与 citta 撞车；词表定心所依处；《巴利三藏》与 Tipiṭaka 混用一并理顺。",
+    "th_pali": "hadaya＝心脏；vatthu＝所依处",
+    "en": "",
+    "norms": "reader-d-s1 hadaya-vatthu；notation-04；G6 Tipiṭaka＝三藏",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-003",
+    "file": "five-aggregates.md",
+    "lines": [
+      438
+    ],
+    "line": 438,
+    "old": "身轻安指心所组成的轻安。",
+    "new": "这里的“身”指名身（诸心所之聚），不是肉体；身轻安即名身的轻安。",
+    "cat": "法义",
+    "reason": "专家1/2/3：身轻安被误释为“心所组成的轻安”；kāya-passaddhi 之 kāya＝名身。",
+    "th_pali": "kāya＝名身",
+    "en": "",
+    "norms": "reader-d-s1 kāya-passaddhi",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-004",
+    "file": "five-aggregates.md",
+    "lines": [
+      424
+    ],
+    "line": 424,
+    "old": "1.  十一种杂心所（aññasamāna-cetasika）：能与善、不善及无记心相应。这一组共有十三种心所，但受与想不属于行蕴，所以这里只列出属于行蕴的十一种。",
+    "new": "1.  十一种通他心所（aññasamāna-cetasika）：能与善、不善及无记心相应。这一组共有十三种心所，但受与想不属于行蕴，所以这里只列出属于行蕴的十一种。",
+    "cat": "术语",
+    "reason": "专家2：aññasamāna 误作“杂心所”；应作通他心所（或通一切心所）。",
+    "th_pali": "aññasamāna＝通他",
+    "en": "",
+    "norms": "专家2 宏观一；阿毗达摩通称",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-005",
+    "file": "five-aggregates.md",
+    "lines": [
+      428
+    ],
+    "line": 428,
+    "old": "2.  六别境心所（pakiṇṇaka-cetasika）：通善、不善与无记，但并非每个心识生起时都有，包括寻（vitakka）、伺（vicāra）、胜解（adhimokkha）、精进（viriya）、喜（pīti）和欲（chanda）。",
+    "new": "2.  六杂心所（pakiṇṇaka-cetasika）：通善、不善与无记，但并非每个心识生起时都有，包括寻（vitakka）、伺（vicāra）、胜解（adhimokkha）、精进（viriya）、喜（pīti）和欲（chanda）。",
+    "cat": "术语",
+    "reason": "专家2：pakiṇṇaka 借用唯识“别境心所”；南传作杂心所。",
+    "th_pali": "pakiṇṇaka＝杂",
+    "en": "",
+    "norms": "专家2 宏观一",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-006",
+    "file": "five-aggregates.md",
+    "lines": [
+      438
+    ],
+    "line": 438,
+    "old": "2.  六种杂美心所（pakiṇṇakasobhaṇa-cetasika）：",
+    "new": "2.  六种杂美心所（pakiṇṇaka-sobhaṇa-cetasika）：",
+    "cat": "术语",
+    "reason": "与上一处 pakiṇṇaka＝杂 对齐；连写形式保留可读拼写。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "专家2",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-008",
+    "file": "five-aggregates.md",
+    "lines": [
+      250
+    ],
+    "line": 250,
+    "old": "行的种类繁多（《阿毗达摩》〔Abhidhamma〕列举了五十种心所），包含善与不善两类。",
+    "new": "行的种类繁多（阿毗达摩列举了属于行蕴的五十种心所），包含善与不善两类。",
+    "cat": "法义/体例",
+    "reason": "专家0 Q-D-021：漏“属于行蕴的”；专家1/2/3：阿毗达摩非书名，去书名号；括注内中文亦理顺。",
+    "th_pali": "行蕴心所五十",
+    "en": "",
+    "norms": "notation-04；Q-D-021",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-009",
+    "file": "five-aggregates.md",
+    "lines": [
+      303
+    ],
+    "line": 303,
+    "old": "依照《阿毗达摩》（Abhidhamma）的高阶分析体系",
+    "new": "依照阿毗达摩的更精细分析体系",
+    "cat": "体例",
+    "reason": "专家3 P0-6：阿毗达摩去书名号；“高阶”略职场腔。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "notation-04",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-010",
+    "file": "five-aggregates.md",
+    "lines": [
+      519
+    ],
+    "line": 519,
+    "old": "身体像碗，感受像主食，想像配菜，心行像厨师，识像吃饭的人。同样，身体像监狱，感受像刑罚，想像罪行，行像判刑的法官，识像囚犯。",
+    "new": "身体如同碗，感受如同主食，想如同配菜，行如同厨师，识如同吃饭的人。同样，身体如同监狱，感受如同刑罚，想如同罪行，行如同判刑的法官，识如同囚犯。",
+    "cat": "法义/可读",
+    "reason": "专家0/1/2/3/5：想＋像连写读成“想象”；想蕴 saññā 非虚构想像。",
+    "th_pali": "saññā＝想",
+    "en": "",
+    "norms": "Q-D-021；sp5-misc1-019",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-011",
+    "file": "five-aggregates.md",
+    "lines": [
+      70
+    ],
+    "line": 70,
+    "old": "也就是意志活动或对感官印象的反应",
+    "new": "也就是思造作或对感官印象的反应",
+    "cat": "词表",
+    "reason": "专家5 P1-7；词表 t19u：意志活动→思造作。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "reader-t19u",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-012",
+    "file": "five-aggregates.md",
+    "lines": [
+      447
+    ],
+    "line": 447,
+    "old": "识按生起的途径分为六种，即通过眼（cakkhu-viññāṇa）、耳（sota-viññāṇa）、鼻（ghāna-viññāṇa）、舌（jivhā-viññāṇa）、身（kāya-viññāṇa）和意（mano-viññāṇa）觉知对象。",
+    "new": "识按生起的途径分为六种，即分别通过眼、耳、鼻、舌、身、意觉知对象：眼识（cakkhu-viññāṇa）、耳识（sota-viññāṇa）、鼻识（ghāna-viññāṇa）、舌识（jivhā-viññāṇa）、身识（kāya-viññāṇa）和意识（mano-viññāṇa）。",
+    "cat": "体例",
+    "reason": "专家2/3：巴利括注错贴在“眼/耳”上，实为眼识等。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "R12-6",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-013",
+    "file": "five-aggregates.md",
+    "lines": [
+      325
+    ],
+    "line": 325,
+    "old": "凡是作为执取基础的（upādāniya）",
+    "new": "凡是可成为执取对象的（upādāniya）",
+    "cat": "词表",
+    "reason": "专家3 P0-3：upādāniya≠执取的基础。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "glossary R022 / manual-reader02",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-014",
+    "file": "five-aggregates.md",
+    "lines": [
+      328
+    ],
+    "line": 328,
+    "old": "比丘们，我将教导你们执取的基础和执取本身。听着……",
+    "new": "比丘们，我将教导你们可成为执取对象的法，以及执取本身。听着……",
+    "cat": "词表",
+    "reason": "同上，经文 upādāniya。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "glossary upādāniya",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-015",
+    "file": "five-aggregates.md",
+    "lines": [
+      328
+    ],
+    "line": 328,
+    "old": "色蕴……受蕴……想蕴……行蕴……识蕴是执取的基础。",
+    "new": "色蕴……受蕴……想蕴……行蕴……识蕴是可成为执取对象的。",
+    "cat": "词表",
+    "reason": "同上。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "glossary upādāniya",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-016",
+    "file": "five-aggregates.md",
+    "lines": [
+      460
+    ],
+    "line": 460,
+    "old": "它的结果是执取这些已确立的相，就像盲人摸象，把自己摸到的那个部位当成大象。",
+    "new": "它的结果是执着于这些已确立的相，就像盲人摸象，把自己摸到的那个部位当成大象。",
+    "cat": "词表",
+    "reason": "专家2/3：abhinivesa／attachment 误作执取（upādāna 专词）。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "reader-d-s1 abhinivesa；R12-10",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-017",
+    "file": "five-aggregates.md",
+    "lines": [
+      23
+    ],
+    "line": 23,
+    "old": "在佛法中，人的生命实体，也就是所谓的“人”或“有情众生”，分为五组或五类：",
+    "new": "在佛法中，所谓的“人”或“有情众生”，分为五组或五类：",
+    "cat": "法义",
+    "reason": "专家2/3：刚破“实体”又说“生命实体”。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "R12-10",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-018",
+    "file": "five-aggregates.md",
+    "lines": [
+      13
+    ],
+    "line": 13,
+    "old": "都依其本质而存在。",
+    "new": "都依其自身的条件与性质而存在。",
+    "cat": "词表",
+    "reason": "专家1/2/3：正面“本质”易读成固定自性；concepts-04。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "concepts-04 sabhāva",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-019",
+    "file": "five-aggregates.md",
+    "lines": [
+      465
+    ],
+    "line": 465,
+    "old": "或实相的面向（sabhāva）。",
+    "new": "或实际情形／性质（sabhāva）。",
+    "cat": "词表",
+    "reason": "专家5 P1-6；专家0/2：涅槃外语境慎用“实相”。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "concepts-04；sp5-misc1-018",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-020",
+    "file": "five-aggregates.md",
+    "lines": [
+      516
+    ],
+    "line": 516,
+    "old": "请参阅下一章“六处”。",
+    "new": "请参阅第二章“六处”。",
+    "cat": "体例",
+    "reason": "专家0/3；R4-16。Q-D-021。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "R4-16",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-021",
+    "file": "five-aggregates.md",
+    "lines": [
+      552
+    ],
+    "line": 552,
+    "old": "有关 citta、viññāṇa 和 mano 术语的更多信息，请参阅本书末尾的特别附录。",
+    "new": "有关心（citta）、识（viññāṇa）和意（mano）术语的更多信息，请参阅本书末尾的“附录：心、识、意”。",
+    "cat": "体例",
+    "reason": "专家0/3/5（sp5-misc1-027 之第一章侧）；R4-16。参照 D01 对特别附录的处置。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "R4-16；notation-02",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-022",
+    "file": "five-aggregates.md",
+    "lines": [
+      174
+    ],
+    "line": 174,
+    "old": "### 一切现象——心与物——唯由五蕴构成",
+    "new": "### 一切现象（心与物）唯由五蕴构成",
+    "cat": "标题解冻",
+    "reason": "专家0/1/2/3 点名双破折号标题；改括注，保留“心与物”。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "T40-2；h2–h4 ≥2专家",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-023",
+    "file": "five-aggregates.md",
+    "lines": [
+      117
+    ],
+    "line": 117,
+    "old": "## “想”、“识”和“慧”",
+    "new": "## “想”“识”和“慧”",
+    "cat": "标题解冻",
+    "reason": "专家1/2/3：并列引号间不得顿号。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "GB/T 15834 4.5.3.5；T40-4",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-024",
+    "file": "five-aggregates.md",
+    "lines": [
+      46
+    ],
+    "line": 46,
+    "old": "用于 saññā 的各种术语，例如“识别”“记忆”“界定”“归属”“归因”和“构想”，描述的都是想蕴的不同方面。",
+    "new": "英文里用来翻译 saññā 的各种说法，例如“识别”“记忆”“界定”“归属”“归因”和“构想”，描述的都是想蕴的不同方面。",
+    "cat": "可读",
+    "reason": "专家0/1/2：英文同义词表未标明英文语境。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "format-language-01",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-025",
+    "file": "five-aggregates.md",
+    "lines": [
+      190
+    ],
+    "line": 190,
+    "old": "法所缘简称“法”（dhamma），常译作“思想”。",
+    "new": "法所缘简称“法”（dhamma）；在英文中常译作“思想”（thoughts）。",
+    "cat": "可读",
+    "reason": "专家0/1/2/3：中文佛学不把法所缘叫“思想”。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "format-language-01；RT32-1",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-026",
+    "file": "five-aggregates.md",
+    "lines": [
+      537
+    ],
+    "line": 537,
+    "old": "译者注：巴利语作 kamma，梵语作 karma。英语读者更熟悉梵语拼法。",
+    "new": "译者注：巴利语作 kamma，梵语作 karma。",
+    "cat": "可读",
+    "reason": "专家1/2：面向英语读者的说明对中文版无益。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "RT32-1",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-027",
+    "file": "five-aggregates.md",
+    "lines": [
+      449
+    ],
+    "line": 449,
+    "old": "阿毗达摩将识蕴称为 citta，并将 citta 分为 89 种或 121 种心：",
+    "new": "阿毗达摩将识蕴称为“心”（citta），并将心分为八十九种或一百二十一种：",
+    "cat": "体例",
+    "reason": "专家0/2：裸巴利；同节汉字数字；阿拉伯数字混用。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "notation-02；数词统一",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-028",
+    "file": "five-aggregates.md",
+    "lines": [
+      443
+    ],
+    "line": 443,
+    "old": "在经中，行蕴（saṅkhāra）通常定义为六种思（sañcetanā）：即“意图”“思想”，包括色思（rūpa-sañcetanā）、声思（sadda-sañcetanā）、香思（gandha-sañcetanā）、味思（rasa-sañcetanā）、触思（phoṭṭhabba-sañcetanā）和法思（dhamma-sañcetanā）。",
+    "new": "在经中，行蕴（saṅkhāra）通常定义为六种思（sañcetanā）——意即“意图”或“思想”——包括色思（rūpa-sañcetanā）、声思（sadda-sañcetanā）、香思（gandha-sañcetanā）、味思（rasa-sañcetanā）、触思（phoṭṭhabba-sañcetanā）和法思（dhamma-sañcetanā）。",
+    "cat": "标点",
+    "reason": "专家0/1/2/3：冒号后先释义再列举，读者以为冒号后即六种思。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "T40-5",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-029",
+    "file": "five-aggregates.md",
+    "lines": [
+      31
+    ],
+    "line": 31,
+    "old": "把心造作成善、不善或中性，并塑造人的思想、省思以及言语和身体行为。",
+    "new": "把心造作成善、不善或无记，并塑造人的思想、省思以及言语和身体行为。",
+    "cat": "词表",
+    "reason": "专家1/2：导论“中性”与附录“无记”分裂；词表 abyākata＝无记。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "reader-d-s1 abyākata",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-030",
+    "file": "five-aggregates.md",
+    "lines": [
+      52
+    ],
+    "line": 52,
+    "old": "经过复杂离奇的戏论而产生的想",
+    "new": "经过繁复纷纭的戏论而产生的想",
+    "cat": "可读",
+    "reason": "专家1/3：“离奇”偏小说风。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "papañca 语境",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-031",
+    "file": "five-aggregates.md",
+    "lines": [
+      15
+    ],
+    "line": 15,
+    "old": "例如，“汽车”这个词只是一个约定俗成的名称。",
+    "new": "同样，在现代，“汽车”这个词也只是一个约定俗成的名称。",
+    "cat": "可读",
+    "reason": "专家1/2：第2段马车、第3段汽车突兀。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "专家1",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-032",
+    "file": "five-aggregates.md",
+    "lines": [
+      56
+    ],
+    "line": 56,
+    "old": "知道这是明亮、美丽、靛蓝色的午后天空（想）",
+    "new": "辨认出这是明亮、美丽、靛蓝色的午后天空（想）",
+    "cat": "可读",
+    "reason": "专家1：识/想区分处，“知道”撞识的用语。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "专家1",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-033a",
+    "file": "five-aggregates.md",
+    "lines": [
+      21
+    ],
+    "line": 21,
+    "old": "划分为“五蕴”（pañca-khandha）",
+    "new": "划分为五蕴（pañca-khandha）",
+    "cat": "体例",
+    "reason": "专家3 P1-2：R12-2 去冗余引号。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "R12-2",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-033b",
+    "file": "five-aggregates.md",
+    "lines": [
+      52
+    ],
+    "line": 52,
+    "old": "特别是“戏论想”（papañca-saññā）",
+    "new": "特别是戏论想（papañca-saññā）",
+    "cat": "体例",
+    "reason": "专家3 P1-2：R12-2 去冗余引号。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "R12-2",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-033c",
+    "file": "five-aggregates.md",
+    "lines": [
+      58
+    ],
+    "line": 58,
+    "old": "就叫作“识”（viññāṇa）",
+    "new": "就叫作识（viññāṇa）",
+    "cat": "体例",
+    "reason": "专家3 P1-2：R12-2 去冗余引号。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "R12-2",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-034",
+    "file": "five-aggregates.md",
+    "lines": [
+      15
+    ],
+    "line": 15,
+    "old": "就找不到马车的本质，剩下的只是各个部件，各有各的名称。",
+    "new": "就找不到所谓马车的固定本质，剩下的只是各个部件，各有各的名称。",
+    "cat": "可读",
+    "reason": "否定语境保留“本质”，加“所谓…固定”更贴破执。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "concepts-04",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-035",
+    "file": "five-aggregates.md",
+    "lines": [
+      17
+    ],
+    "line": 17,
+    "old": "这些部分也都没有稳定、固定的本质。",
+    "new": "这些部分也都没有稳定、固定的自性。",
+    "cat": "词表",
+    "reason": "否定实体性可用自性；与正面“本质”区分。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "concepts-04 允许无自性",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-036",
+    "file": "five-aggregates.md",
+    "lines": [
+      62
+    ],
+    "line": 62,
+    "old": "例如感到这味道可意或不可意（= vedanā），或把这味道认作某种甜或酸（= saññā）。",
+    "new": "例如感到这味道可意或不可意（受，vedanā），或把这味道认作某种甜或酸（想，saññā）。",
+    "cat": "体例",
+    "reason": "专家1/2：英文讲义式（= xxx）。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "notation-02",
+    "cn_reader": ""
+  },
+  {
+    "id": "D02-002",
+    "file": "five-aggregates.md",
+    "lines": [
+      534
+    ],
+    "line": 534,
+    "old": "这第三种感受也可以称为舍（upekkhā），但我建议不用这个词，因为 upekkhā 也指一种极其殊胜的善心，即“平等心”，属于行蕴。我认为最好把 upekkhā 一词留给“平等心”。",
+    "new": "这第三种感受也可以称为舍（upekkhā）。不过 upekkhā 亦可指行蕴中极为殊胜的心所，即中舍性（tatramajjhattatā）。为免混淆，受蕴语境用“舍受”，行蕴／美心所语境用“舍／中舍性”，不另译作“平等心”。",
+    "cat": "法义",
+    "reason": "专家0/1/2/3：脚注[24]把 upekkhā 改称“平等心”。",
+    "th_pali": "upekkhā 三义",
+    "en": "",
+    "norms": "glossary upekkhā＝舍",
+    "cn_reader": ""
+  }
+]

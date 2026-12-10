@@ -1615,5 +1615,853 @@
     "round": "m-review-outstanding-unlock",
     "approved_by": "用户 t135u（pt135u）",
     "why": "原则 B：普通术语、中文括注和词头改小写；书名、专名、完整引文保留出处大写。t135u 按推荐落实有把握处。"
+  },
+  {
+    "file": "abbreviations.md",
+    "line": 35,
+    "before": [
+      "Aṭṭhakathā",
+      "Aṭṭhasālinī",
+      "Dhammasaṅgaṇī",
+      "DhsA"
+    ],
+    "after": [
+      "Atthasālinī",
+      "Aṭṭhakathā",
+      "Dhammasaṅgaṇī",
+      "DhsA"
+    ],
+    "round": "reader-d-D01",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "第二级拼写：Atthasālinī 误作 Aṭṭhasālinī。"
+  },
+  {
+    "file": "introduction.md",
+    "line": 21,
+    "before": [
+      "Siddhattha",
+      "Suddhodana",
+      "khattiya",
+      "kṣatriyaḥ"
+    ],
+    "after": [
+      "Siddhattha",
+      "Suddhodana",
+      "khattiya",
+      "kṣatriya"
+    ],
+    "round": "reader-d-D01",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D01 行内拉丁调整"
+  },
+  {
+    "file": "introduction.md",
+    "line": 165,
+    "before": [
+      "dhamma",
+      "dharma",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "Dhamma",
+      "dharma",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-D01",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D01 行内拉丁调整"
+  },
+  {
+    "file": "introduction.md",
+    "line": 171,
+    "before": [
+      "bhikkhuni",
+      "bhikkhunī",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "bhikkhunī",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-D01",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D01 行内拉丁调整"
+  },
+  {
+    "file": "introduction.md",
+    "line": 204,
+    "before": [
+      "M",
+      "MA",
+      "MN",
+      "Mahāhatthipadopama",
+      "Sutta",
+      "Vaṇṇanā",
+      "desanānukkama",
+      "dukkha",
+      "i",
+      "ii",
+      "magga",
+      "nbsp",
+      "nbsp",
+      "nirodha",
+      "samudaya"
+    ],
+    "after": [
+      "II",
+      "M",
+      "MA",
+      "MN",
+      "Mahāhatthipadopama",
+      "Sutta",
+      "Vaṇṇanā",
+      "desanānukkama",
+      "dukkha",
+      "i",
+      "magga",
+      "nbsp",
+      "nbsp",
+      "nirodha",
+      "samudaya"
+    ],
+    "round": "reader-d-D01",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D01 行内拉丁调整"
+  },
+  {
+    "file": "titlepage.md",
+    "line": 22,
+    "before": [
+      "buddhadhamma",
+      "github",
+      "io"
+    ],
+    "after": [],
+    "round": "reader-d-D01",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "体例：下载说明与邮箱标签调整。"
+  },
+  {
+    "file": "attributes-of-life.md",
+    "line": 18,
+    "before": [],
+    "after": [
+      "quotation-boundary"
+    ],
+    "round": "reader-d-D01",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "结构：插入 quotation-boundary（专家3 P0），行号位移。"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 168,
+    "before": [
+      "dukkha-vedanā",
+      "saññā",
+      "saṅkhāra",
+      "saṅkhāra",
+      "sukha-vedanā",
+      "vedanā",
+      "viññāṇa"
+    ],
+    "after": [
+      "saññā",
+      "vedanā",
+      "viññāṇa"
+    ],
+    "round": "reader-d-D02",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D02 应用遍实改"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 190,
+    "before": [
+      "dhamma",
+      "dhammārammaṇa",
+      "gandha",
+      "nāma",
+      "phoṭṭhabba",
+      "rasa",
+      "rūpa",
+      "rūpa",
+      "sadda",
+      "ālambaṇa",
+      "ārammaṇa"
+    ],
+    "after": [
+      "dhamma",
+      "dhammārammaṇa",
+      "gandha",
+      "nāma",
+      "phoṭṭhabba",
+      "rasa",
+      "rūpa",
+      "rūpa",
+      "sadda",
+      "thoughts",
+      "ālambaṇa",
+      "ārammaṇa"
+    ],
+    "round": "reader-d-D02",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D02 应用遍实改"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 206,
+    "before": [
+      "citta",
+      "viññāṇa",
+      "viññāṇa"
+    ],
+    "after": [
+      "citta",
+      "viññāṇa"
+    ],
+    "round": "reader-d-D02",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D02 应用遍实改"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 250,
+    "before": [
+      "Abhidhamma",
+      "cetanā",
+      "cetanā",
+      "dosa",
+      "issā",
+      "lobha",
+      "macchariya",
+      "mettā",
+      "moha",
+      "muditā",
+      "paññā",
+      "saddhā",
+      "sati",
+      "saṅkhāra",
+      "thīna"
+    ],
+    "after": [
+      "cetanā",
+      "cetanā",
+      "dosa",
+      "issā",
+      "lobha",
+      "macchariya",
+      "mettā",
+      "moha",
+      "muditā",
+      "paññā",
+      "saddhā",
+      "sati",
+      "saṅkhāra",
+      "thīna"
+    ],
+    "round": "reader-d-D02",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D02 应用遍实改"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 301,
+    "before": [
+      "Abhidhamma",
+      "paramattha-dhamma"
+    ],
+    "after": [
+      "paramattha-dhamma"
+    ],
+    "round": "reader-d-D02",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D02 应用遍实改"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 440,
+    "before": [
+      "appamaññā-cetasika",
+      "karuṇā",
+      "muditā",
+      "pakiṇṇakasobhaṇa-cetasika",
+      "paññā",
+      "sammā-kammanta",
+      "sammā-vācā",
+      "sammā-ājīva",
+      "viratī-cetasika"
+    ],
+    "after": [
+      "appamaññā-cetasika",
+      "karuṇā",
+      "muditā",
+      "pakiṇṇaka-sobhaṇa-cetasika",
+      "paññā",
+      "sammā-kammanta",
+      "sammā-vācā",
+      "sammā-ājīva",
+      "viratī-cetasika"
+    ],
+    "round": "reader-d-D02",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D02 应用遍实改"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 449,
+    "before": [
+      "citta",
+      "citta"
+    ],
+    "after": [
+      "citta"
+    ],
+    "round": "reader-d-D02",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D02 应用遍实改"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 534,
+    "before": [
+      "nbsp",
+      "nbsp",
+      "upekkhā",
+      "upekkhā",
+      "upekkhā"
+    ],
+    "after": [
+      "nbsp",
+      "nbsp",
+      "tatramajjhattatā",
+      "upekkhā",
+      "upekkhā"
+    ],
+    "round": "reader-d-D02",
+    "approved_by": "阶段一拉丁四类免请示（t139u）",
+    "why": "D02 应用遍实改"
+  },
+  {
+    "file": "five-aggregates.md",
+    "line": 168,
+    "before": [
+      "saññā",
+      "vedanā",
+      "viññāṇa"
+    ],
+    "after": [
+      "dukkha-vedanā",
+      "saññā",
+      "saṅkhāra",
+      "saṅkhāra",
+      "sukha-vedanā",
+      "vedanā",
+      "viññāṇa"
+    ],
+    "round": "reader-d-D02-followup",
+    "approved_by": "t144u 按建议",
+    "why": "用户批准恢复放学铃括注中的原文巴利公式 sukha-vedanā + saṅkhāra／dukkha-vedanā + saṅkhāra，与同句「识，viññāṇa」括注对称"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 24,
+    "before": [
+      "dvāra",
+      "dvāra",
+      "āyatana",
+      "āyatana"
+    ],
+    "after": [
+      "dvāra",
+      "āyatana"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 74,
+    "before": [
+      "cakkhu-samphassa",
+      "ghāna-samphassa",
+      "jivhā-samphassa",
+      "kāya-samphassa",
+      "mano-samphassa",
+      "phassa",
+      "phassa",
+      "samphassa",
+      "sota-samphassa",
+      "viññāṇa",
+      "ārammaṇa",
+      "āyatana"
+    ],
+    "after": [
+      "cakkhu-samphassa",
+      "ghāna-samphassa",
+      "jivhā-samphassa",
+      "kāya-samphassa",
+      "mano-samphassa",
+      "phassa",
+      "samphassa",
+      "sota-samphassa",
+      "viññāṇa",
+      "ārammaṇa",
+      "āyatana"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 86,
+    "before": [
+      "adukkhamasukha",
+      "upekkha"
+    ],
+    "after": [
+      "adukkhamasukha",
+      "upekkhā"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 281,
+    "before": [
+      "aniccatā",
+      "anidassana-appaṭigha-rūpa",
+      "hadaya-rūpa",
+      "itthī-bhāva",
+      "jaratā",
+      "jīvitindriya",
+      "kammaññatā",
+      "kāya-viññatti",
+      "lahutā",
+      "lakkhaṇa-rūpa",
+      "mudutā",
+      "ojā",
+      "purisa-bhāva",
+      "santati",
+      "sukhuma-rūpa",
+      "upacaya",
+      "vacī-viññatti",
+      "vikāra-rūpa",
+      "āhāra-rūpa",
+      "ākāsa",
+      "āpo-dhātu"
+    ],
+    "after": [
+      "aniccatā",
+      "anidassana-appaṭigha-rūpa",
+      "hadaya-rūpa",
+      "itthindriya",
+      "jaratā",
+      "jīvitindriya",
+      "kammaññatā",
+      "kāya-viññatti",
+      "lahutā",
+      "lakkhaṇa-rūpa",
+      "mudutā",
+      "ojā",
+      "purisindriya",
+      "santati",
+      "sukhuma-rūpa",
+      "upacaya",
+      "vacī-viññatti",
+      "vikāra-rūpa",
+      "āhāra-rūpa",
+      "ākāsa-dhātu",
+      "āpo-dhātu"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 412,
+    "before": [
+      "Veda",
+      "suta",
+      "suti",
+      "ṡruti"
+    ],
+    "after": [
+      "Veda",
+      "suta",
+      "suti",
+      "śruti"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 416,
+    "before": [
+      "diṭṭhi",
+      "dṛishṭi",
+      "khanti",
+      "laddhi",
+      "ruci"
+    ],
+    "after": [
+      "diṭṭhi",
+      "dṛṣṭi",
+      "khanti",
+      "laddhi",
+      "ruci"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 427,
+    "before": [
+      "anumāna",
+      "naya",
+      "takka",
+      "takka",
+      "ākāraparivitaka"
+    ],
+    "after": [
+      "anumāna",
+      "naya",
+      "takka",
+      "takka",
+      "ākāraparivitakka"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 455,
+    "before": [
+      "Anuṭīkā",
+      "Brahmavihāraniddesavaṇṇanā",
+      "CompṬ",
+      "DhA",
+      "I",
+      "I",
+      "II",
+      "III",
+      "ItA",
+      "MA",
+      "Mūlaṭīkā",
+      "Paccayaparicchedavaṇṇanā",
+      "Pakiṇṇakakathāvaṇṇanā",
+      "PañcA",
+      "Paññattibhedavaṇṇanā",
+      "SA",
+      "Saṅganī",
+      "Saṅgaṇī",
+      "UdA",
+      "VismṬ"
+    ],
+    "after": [
+      "Anuṭīkā",
+      "Brahmavihāraniddesavaṇṇanā",
+      "CompṬ",
+      "DhA",
+      "I",
+      "I",
+      "II",
+      "III",
+      "ItA",
+      "MA",
+      "Mūlaṭīkā",
+      "Paccayaparicchedavaṇṇanā",
+      "Pakiṇṇakakathāvaṇṇanā",
+      "PañcA",
+      "Paññattibhedavaṇṇanā",
+      "SA",
+      "Saṅgaṇī",
+      "Saṅgaṇī",
+      "UdA",
+      "VismṬ"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 667,
+    "before": [
+      "Abhidhamma",
+      "Nettipakaraṇa",
+      "bhāvanāmaya-ñāṇa",
+      "cintāmaya-paññā",
+      "cintāmaya-ñāṇa",
+      "sutamaya-paññā",
+      "sutamaya-paññā",
+      "sutamaya-ñāṇa",
+      "suttas"
+    ],
+    "after": [
+      "Abhidhamma",
+      "Nettipakaraṇa",
+      "Piṭaka",
+      "Sutta",
+      "bhāvanāmaya-ñāṇa",
+      "cintāmaya-paññā",
+      "cintāmaya-ñāṇa",
+      "sutamaya-paññā",
+      "sutamaya-paññā",
+      "sutamaya-ñāṇa"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 688,
+    "before": [
+      "Paramatthamañjusā",
+      "Vibhaṅga",
+      "bhāvanāmaya-paññā",
+      "jhāna-samāpatti",
+      "magga-paññā",
+      "vipassanā"
+    ],
+    "after": [
+      "Paramatthamañjūsā",
+      "Vibhaṅga",
+      "bhāvanāmaya-paññā",
+      "jhāna-samāpatti",
+      "magga-paññā",
+      "vipassanā"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 757,
+    "before": [
+      "cognizable",
+      "nbsp",
+      "nbsp",
+      "objects"
+    ],
+    "after": [
+      "cognizable",
+      "mind-objects",
+      "nbsp",
+      "nbsp",
+      "objects"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 787,
+    "before": [
+      "D",
+      "DN",
+      "i",
+      "nbsp",
+      "nbsp",
+      "ākiñcaññāyatana"
+    ],
+    "after": [
+      "D",
+      "DN",
+      "i",
+      "nbsp",
+      "nbsp",
+      "saññagga"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "six-sense-spheres.md",
+    "line": 874,
+    "before": [
+      "DA",
+      "DhsA",
+      "I",
+      "I",
+      "I",
+      "MA",
+      "SA",
+      "VinA",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "DA",
+      "DhsA",
+      "I",
+      "I",
+      "I",
+      "II",
+      "MA",
+      "SA",
+      "VinA",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-D03",
+    "approved_by": "stage1 四类免批",
+    "why": "D03 应用遍实改行（拼写纠错／括注调整／去英文复数／术语替换）"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 19,
+    "before": [
+      "Tathāgatas",
+      "dhātu"
+    ],
+    "after": [
+      "dhātu",
+      "tathāgata"
+    ],
+    "round": "m-review-reader-d-d04",
+    "approved_by": "workflow-d 拉丁四类（t139u）",
+    "why": "③/④ D04 实改行自动对齐冻结基线"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 444,
+    "before": [
+      "attupakkamamūlaka-dukkha"
+    ],
+    "after": [
+      "attūpakkamamūlaka-dukkha"
+    ],
+    "round": "m-review-reader-d-d04",
+    "approved_by": "workflow-d 拉丁四类（t139u）",
+    "why": "③/④ D04 实改行自动对齐冻结基线"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 446,
+    "before": [
+      "parupakkamamūlaka-dukkha"
+    ],
+    "after": [
+      "parūpakkamamūlaka-dukkha"
+    ],
+    "round": "m-review-reader-d-d04",
+    "approved_by": "workflow-d 拉丁四类（t139u）",
+    "why": "③/④ D04 实改行自动对齐冻结基线"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 674,
+    "before": [
+      "Bhikkhunī",
+      "Māra",
+      "Vajirā"
+    ],
+    "after": [
+      "Māra",
+      "Vajirā"
+    ],
+    "round": "m-review-reader-d-d04",
+    "approved_by": "workflow-d 拉丁四类（t139u）",
+    "why": "③/④ D04 实改行自动对齐冻结基线"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 683,
+    "before": [
+      "Bhikkhunī",
+      "Māra",
+      "Selā"
+    ],
+    "after": [
+      "Māra",
+      "Selā"
+    ],
+    "round": "m-review-reader-d-d04",
+    "approved_by": "workflow-d 拉丁四类（t139u）",
+    "why": "③/④ D04 实改行自动对齐冻结基线"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 886,
+    "before": [
+      "attā",
+      "attā",
+      "nirattā",
+      "nirattā",
+      "nirattā"
+    ],
+    "after": [
+      "attā",
+      "nirattā",
+      "nirattā"
+    ],
+    "round": "m-review-reader-d-d04",
+    "approved_by": "workflow-d 拉丁四类（t139u）",
+    "why": "③/④ D04 实改行自动对齐冻结基线"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 911,
+    "before": [
+      "avitthatā",
+      "tathatā"
+    ],
+    "after": [
+      "avitathatā",
+      "tathatā"
+    ],
+    "round": "m-review-reader-d-d04",
+    "approved_by": "workflow-d 拉丁四类（t139u）",
+    "why": "③/④ D04 实改行自动对齐冻结基线"
+  },
+  {
+    "file": "three-characteristics.md",
+    "line": 2138,
+    "before": [
+      "S",
+      "SN",
+      "iv",
+      "kāma-sukha",
+      "nbsp",
+      "nbsp",
+      "nirāmisa-sukha",
+      "nirāmisatara-sukha",
+      "nirāmisatara-sukha",
+      "nirāmisatara-sukha",
+      "sāmisa-sukha"
+    ],
+    "after": [
+      "S",
+      "SN",
+      "iv",
+      "kāma-sukha",
+      "nbsp",
+      "nbsp",
+      "nirāmisa-sukha",
+      "nirāmisatara-sukha",
+      "nirāmisatara-sukha",
+      "sāmisa-sukha"
+    ],
+    "round": "m-review-reader-d-d04",
+    "approved_by": "workflow-d 拉丁四类（t139u）",
+    "why": "③/④ D04 实改行自动对齐冻结基线"
   }
 ]

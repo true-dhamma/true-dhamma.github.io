@@ -1,0 +1,8 @@
+D03 校验摘要（Asia/Shanghai）
+
+kramdown：0 warnings；全书脚注 2120/2120；本章 fn_ref/fn_def = 62/62。
+frozen_check：相对开批基线 31afd99，仅 six-sense-spheres.md 变更。latin_per_line 13 处实改行已登记 latin-allow；images 报警因图 2.1／2.3 的 markdown alt 文本获准修改（条数仍 6）。无标题解冻。交付提交后以该提交为新冻结基线自检。
+标点／列表：本批改了三种受并列顿号等；未引入新的 HEAD/MIX 异常（check_list_patterns 对本文件无新增 MIX）。
+内部链接／脚注编号：未改总数。
+nav/h1/yml：未改。SVG 图内文字未改（仅 alt）。
+D01／D02 书稿与审阅 HTML：未改。

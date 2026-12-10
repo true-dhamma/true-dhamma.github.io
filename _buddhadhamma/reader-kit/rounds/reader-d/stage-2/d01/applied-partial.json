@@ -1,0 +1,1218 @@
+[
+ {
+  "id": "D01-001",
+  "file": "titlepage.md",
+  "lines": [
+   15
+  ],
+  "line": 15,
+  "old": "英文翻译：[https://buddhadhamma.github.io](https://buddhadhamma.github.io)  \n中文翻译：[https://true-dhamma.com](https://true-dhamma.com)",
+  "new": "英文版：[https://buddhadhamma.github.io](https://buddhadhamma.github.io)  \n中文版：[https://true-dhamma.com](https://true-dhamma.com)",
+  "cat": "体例",
+  "reason": "专家2/3：标签「翻译」改为「版」与 copyright 一致。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "revision-guide 体例；专家共识",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-002",
+  "file": "titlepage.md",
+  "lines": [
+   21
+  ],
+  "line": 21,
+  "old": "本电子书可从 buddhadhamma.github.io 免费下载。流通权及商业权利归佛法基金会所有。如欲在您的网站上流通本书，请向佛法基金会提出申请。",
+  "new": "本电子书可从上述网站免费下载。流通权及商业权利归佛法基金会所有。如欲在您的网站上流通本书，请向佛法基金会提出申请。",
+  "cat": "事实核对",
+  "reason": "专家3：仅提英文站、漏 true-dhamma.com；改为「上述网站」涵盖两行链接。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家3 titlepage",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-003",
+  "file": "titlepage.md",
+  "lines": [
+   23
+  ],
+  "line": 23,
+  "old": "电子邮件：buddhadhammafoundationthai1987@gmail.com  \n电子邮件：yongyutthanapura@gmail.com",
+  "new": "联系邮箱：  \nbuddhadhammafoundationthai1987@gmail.com  \nyongyutthanapura@gmail.com",
+  "cat": "体例",
+  "reason": "专家3：连续两行「电子邮件：」合并。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家3 P2",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-004",
+  "file": "copyright.md",
+  "lines": [
+   15
+  ],
+  "line": 15,
+  "old": "第四版",
+  "new": "英文版第四版（2021）",
+  "cat": "事实核对",
+  "reason": "多家：孤立「第四版」易误解为中文版次；中文译者前言为第七版。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "Q-D-041；专家0/1/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-005",
+  "file": "copyright.md",
+  "lines": [
+   19
+  ],
+  "line": 19,
+  "old": "编辑：科维洛比丘（Bhikkhu Kovilo），排版：甘比罗比丘（Bhikkhu Gambhīro）",
+  "new": "编辑：科维洛比丘（Bhikkhu Kovilo）；排版：甘比罗比丘（Bhikkhu Gambhīro）",
+  "cat": "标点",
+  "reason": "一句双冒号改分号并列。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-7；专家0",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-006",
+  "file": "attributes-of-life.md",
+  "lines": [
+   14
+  ],
+  "line": 14,
+  "old": "> [DN 17 / D ii 199](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-17-mahasudassana/){: target=\"_blank\" rel=\"noopener\"}\n>\n> 比丘们，一切有为法皆是坏灭法，",
+  "new": "> [DN 17 / D ii 199](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-17-mahasudassana/){: target=\"_blank\" rel=\"noopener\"}\n\n<!-- quotation-boundary -->\n\n> 比丘们，一切有为法皆是坏灭法，",
+  "cat": "结构",
+  "reason": "两段不同经文之间缺 quotation-boundary，DOM 会合并。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家3 P0",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-007",
+  "file": "nature-of-human-life.md",
+  "lines": [
+   17
+  ],
+  "line": 17,
+  "old": "便生起这样的见：“那就是我，那就是世间；",
+  "new": "便生起这样的见解：“那就是我，那就是世间；",
+  "cat": "词表",
+  "reason": "独立名词 diṭṭhi 作「见解」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1；词表",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-008",
+  "file": "process-of-life.md",
+  "lines": [
+   11
+  ],
+  "line": 11,
+  "old": "人因行为和职业而成为农民、工匠、商人、仆人、盗贼、士兵……以及国王。",
+  "new": "人因行为和职业而成为农民、工匠、商人、仆人、盗贼、士兵、祭司，以及国王。",
+  "cat": "经文",
+  "reason": "巴利 yājako 漏译；省略号后「以及」亦不顺。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家3 P0；Pali yājako",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-009",
+  "file": "a-worthy-life.md",
+  "lines": [
+   9
+  ],
+  "line": 9,
+  "old": "我亲自了知它能拔除利箭。",
+  "new": "我亲知拔除利箭之道。",
+  "cat": "经文",
+  "reason": "aññāya 为绝对分词：亲知拔箭之道后，非「它能拔箭」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家0；Dhp 275–276",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-010",
+  "file": "foreword-by-khun-yongyuth.md",
+  "lines": [
+   15
+  ],
+  "line": 15,
+  "old": "例如：教育；社会；经济；政治；政府；法学；文化；历史；健康；医学；家庭生活；青少年；个人成长；佛法修行；心的培育；僧伽管理；解决僧伽中的问题等。",
+  "new": "例如：教育、社会、经济、政治、政府、法学、文化、历史、健康、医学、家庭生活、青少年、个人成长、佛法修行、心的培育、僧伽管理、解决僧伽中的问题等。",
+  "cat": "标点",
+  "reason": "短名词并列误用 16 个分号，改顿号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-3；专家0/1/2/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-011",
+  "file": "foreword-by-khun-yongyuth.md",
+  "lines": [
+   25
+  ],
+  "line": 25,
+  "old": "电脑排版和图形制作",
+  "new": "排版与插图制作",
+  "cat": "二次翻译腔",
+  "reason": "英文直译腔。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-012",
+  "file": "anumodana.md",
+  "lines": [
+   11
+  ],
+  "line": 11,
+  "old": "“知者”——也就是佛陀——只是鼓励人们留意这一自然真理，让他们自己去体证。",
+  "new": "“知者”（也就是佛陀）只是鼓励人们留意这一自然真理，让他们自己去体证。",
+  "cat": "标点",
+  "reason": "成对破折号夹注改为括号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-2；专家1/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-013",
+  "file": "anumodana.md",
+  "lines": [
+   13
+  ],
+  "line": 13,
+  "old": "也不因有人拒绝教法而烦恼。",
+  "new": "也不因有人拒绝教法而困扰。",
+  "cat": "法义",
+  "reason": "烦恼易读成 kilesa；EN troubled 宜作困扰。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家0",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-014",
+  "file": "anumodana.md",
+  "lines": [
+   29
+  ],
+  "line": 29,
+  "old": "出于对译者的关爱、对佛法的热爱，以及利益佛法学人的心愿",
+  "new": "出于对译者的关爱、对佛法的热爱以及利益佛法学人的心愿",
+  "cat": "标点",
+  "reason": "牛津逗号腔：以及前多余逗号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-9；专家3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-015",
+  "file": "abbreviations.md",
+  "lines": [
+   36
+  ],
+  "line": 36,
+  "old": "|  | J. | 《本生经》（Jātaka） |",
+  "new": "|  | _J._ | 《本生经》（Jātaka）（《小部》） |",
+  "cat": "体例",
+  "reason": "三藏缩写应斜体；补（《小部》）。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-016",
+  "file": "abbreviations.md",
+  "lines": [
+   30
+  ],
+  "line": 30,
+  "old": "（《阿毗达摩》）",
+  "new": "（《论藏》）",
+  "cat": "词表",
+  "reason": "Abhidhamma Piṭaka＝论藏，不当标阿毗达摩。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "G6；专家3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-017",
+  "file": "abbreviations.md",
+  "lines": [
+   33
+  ],
+  "line": 33,
+  "old": "（Aṭṭhasālinī）",
+  "new": "（Atthasālinī）",
+  "cat": "拼写",
+  "reason": "Atthasālinī 误作 Aṭṭhasālinī。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家0；G6；Q-D-041",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-018",
+  "file": "abbreviations.md",
+  "lines": [
+   40
+  ],
+  "line": 40,
+  "old": "|  | ApA. | 《譬喻义注》（Apadāna Aṭṭhakathā）（Visuddhajanavilāsinī） |",
+  "new": "|  | ApA. | 《譬喻经义注》（Apadāna Aṭṭhakathā）（Visuddhajanavilāsinī） |",
+  "cat": "词表",
+  "reason": "漏「经」字。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家0",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-019",
+  "file": "abbreviations.md",
+  "lines": [
+   47
+  ],
+  "line": 47,
+  "old": "|  | Nd1A. | 《义释义注——大义释注释》（Niddesa Aṭṭhakathā – Mahāniddesavaṇṇanā）（Saddhammapajjotikā） |",
+  "new": "|  | Nd1A. | 《大义释义注》（Niddesa Aṭṭhakathā – Mahāniddesavaṇṇanā）（Saddhammapajjotikā） |",
+  "cat": "词表",
+  "reason": "冗余「义注……注释」；靠拢 G6。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家0；G6",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-020",
+  "file": "abbreviations.md",
+  "lines": [
+   48
+  ],
+  "line": 48,
+  "old": "|  | Nd2A. | 《义释义注——小义释注释》（Niddesa Aṭṭhakathā – Cūḷaniddesavaṇṇanā）（Saddhammapajjotikā） |",
+  "new": "|  | Nd2A. | 《小义释义注》（Niddesa Aṭṭhakathā – Cūḷaniddesavaṇṇanā）（Saddhammapajjotikā） |",
+  "cat": "词表",
+  "reason": "同上。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家0；G6",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-021",
+  "file": "abbreviations.md",
+  "lines": [
+   20
+  ],
+  "line": 20,
+  "old": "《书名》（Pali）（Alias）×N",
+  "new": "《书名》（Pali，即 Alias）",
+  "cat": "标点",
+  "reason": "缩写表相邻双括号共合并 69 处。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "Style #13 / T40；专家0/2/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-022",
+  "file": "foreword-by-ajahn-jayasaro.md",
+  "lines": [
+   7
+  ],
+  "line": 7,
+  "old": "颂德·帕·菩陀构萨迦利雅（P. A. Payutto，巴育陀）",
+  "new": "颂德·帕·菩陀构萨迦利雅（巴育陀，P. A. Payutto）",
+  "cat": "体例",
+  "reason": "括注内中文在前、拉丁在后。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "R12-6；专家0/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-023",
+  "file": "foreword-by-ajahn-jayasaro.md",
+  "lines": [
+   9
+  ],
+  "line": 9,
+  "old": "它本身也恰如其分地走了一条中道：既不对古代义注的诠释照单全收，也不过于笼统地否定其价值。",
+  "new": "它本身也恰如其分地走了一条中道：既不全盘接受古代义注的诠释，也不笼统否定其价值。",
+  "cat": "二次翻译腔",
+  "reason": "「不对……照单全收」「过于笼统地」偏译腔。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家2/3 部分采纳",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-024",
+  "file": "foreword-by-translator.md",
+  "lines": [
+   17
+  ],
+  "line": 17,
+  "old": "阿姜布达达萨〔Ajahn Buddhadasa〕",
+  "new": "佛使比丘〔Ajahn Buddhadasa〕",
+  "cat": "词表",
+  "reason": "词表定名佛使比丘。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "glossary；专家0/3/5",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-025",
+  "file": "foreword-by-translator.md",
+  "lines": [
+   41
+  ],
+  "line": 41,
+  "old": "尊者嘎维萨哥比丘（Gavesako Bhikkhu）",
+  "new": "嘎维萨哥比丘（Gavesako Bhikkhu）",
+  "cat": "敬称",
+  "reason": "禁双重敬称「尊者…比丘」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "1.3；专家0/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-026",
+  "file": "foreword-by-translator.md",
+  "lines": [
+   41
+  ],
+  "line": 41,
+  "old": "尊者吉塔三瓦罗比丘（Cittasaṁvaro Bhikkhu）",
+  "new": "吉塔三瓦罗比丘（Cittasaṁvaro Bhikkhu）",
+  "cat": "敬称",
+  "reason": "同上。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "1.3；专家0/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-027",
+  "file": "foreword-by-translator.md",
+  "lines": [
+   55
+  ],
+  "line": 55,
+  "old": "巴育陀尊者",
+  "new": "尊者巴育陀",
+  "cat": "敬称",
+  "reason": "敬称前置。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "1.3；专家0/3/5",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-028",
+  "file": "foreword-by-translator.md",
+  "lines": [
+   63
+  ],
+  "line": 63,
+  "old": "离欲修习之乐为“出离之乐”（nekkhamma-sukha）",
+  "new": "出离修习之乐为“出离之乐”（nekkhamma-sukha）",
+  "cat": "词表",
+  "reason": "nekkhamma 不作离欲。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家0；词表",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-029",
+  "file": "introduction.md",
+  "lines": [
+   13
+  ],
+  "line": 13,
+  "old": "这本《佛法》（Buddhadhamma）虽然被编在哲学类中，但我不参与上述辩论。[\\[1\\]](#fn-fn1){:id=\"fr-fn1\"}我只讲佛法教的是什么、内容是什么。至于佛法是不是哲学，就让各种哲学体系自己去判定佛法是否符合它们的标准。佛法就是佛法，不受这些评判和解释的影响。我在这里只想说明一点：任何关于真理的教导或学说，如果只是逻辑或理性上的智力推演，而没有讲如何落实于日常生活，就不是佛教，尤其不是佛陀亲自传授的原始、纯正的教法，也就是所说的佛法（Buddha-Dhamma）。",
+  "new": "这本《佛法》（Buddhadhamma）虽然被编在哲学类中，却无意参与上述辩论。[\\[1\\]](#fn-fn1){:id=\"fr-fn1\"}这里只讲佛法教的是什么、内容是什么。至于佛法是不是哲学，就让各种哲学体系自己去判定佛法是否符合它们的标准。佛法就是佛法，不受这些评判和解释的影响。这里只想说明一点：任何关于真理的教导或学说，如果只是逻辑或理性上的智力推演，而没有讲如何落实于日常生活，就不是佛教，尤其不是佛陀亲自传授的原始、纯正的教法，也就是所谓的佛法（Buddha-Dhamma）。",
+  "cat": "人称",
+  "reason": "英译者加入的第一人称还原为无人称；「所说的」改「所谓的」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "Q-D-015/019；Rule 31",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-030",
+  "file": "introduction.md",
+  "lines": [
+   111
+  ],
+  "line": 111,
+  "old": "但我们每个人也都是帮助他人修行的重要助力。",
+  "new": "但每个人也都是帮助他人修行的重要助力。",
+  "cat": "人称",
+  "reason": "去掉英译加入的「我们」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "Q-D-015/019",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-031",
+  "file": "introduction.md",
+  "lines": [
+   139
+  ],
+  "line": 139,
+  "old": "我们姑且这样说：这是作者依据自己最有信心的特定治学方法，尽可能准确地阐述佛陀教法的一次尝试。",
+  "new": "不妨这样说：这是作者依据自己最有信心的特定治学方法，尽可能准确地阐述佛陀教法的一次尝试。",
+  "cat": "人称",
+  "reason": "「我们」为英译加入。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "Q-D-015/019",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-032",
+  "file": "introduction.md",
+  "lines": [
+   201
+  ],
+  "line": 201,
+  "old": "\\[18\\] 译者注：在《佛法》的泰文原著中，作者从不用第一人称代词称呼自己，以此与文本保持距离。正如他在“作者后记”中所说，他希望尽可能客观地呈现佛陀的教法，在这方面，让读者忘掉他的存在。由于这种写法在英语中不常见，英译者偶尔加入了第一人称代词。",
+  "new": "\\[18\\] 译者注：泰文原著中，作者从不用第一人称代词自称，以期尽可能客观地呈现佛陀的教法，让读者忘掉作者本人的存在（参见“作者后记”）。英译本偶有加入第一人称；中文版已按原著体例改回无人称表述。",
+  "cat": "脚注",
+  "reason": "保号改写：与人称还原一致，去掉对中文读者失效的英译说明口吻。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "Q-D-019；4.1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-033",
+  "file": "introduction.md",
+  "lines": [
+   175
+  ],
+  "line": 175,
+  "old": "\\[8\\] 译者注：巴利语：bhikkhunī，指出家的女性修行者。为简便起见，英译本中拼作“bhikkhuni”。",
+  "new": "\\[8\\] 译者注：巴利语为 bhikkhunī，指出家的女性修行者。",
+  "cat": "脚注",
+  "reason": "保号改写：删对中文读者无意义的英拼省长音说明；去双冒号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "Q-D-019；专家0/1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-034",
+  "file": "introduction.md",
+  "lines": [
+   173
+  ],
+  "line": 173,
+  "old": "\\[7\\] 译者注：deva = 神；天人。",
+  "new": "\\[7\\] 译者注：deva 指天人。",
+  "cat": "词表",
+  "reason": "deva＝天人，不作神；去等号分号腔。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "glossary；专家0/1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-035",
+  "file": "introduction.md",
+  "lines": [
+   21
+  ],
+  "line": 21,
+  "old": "刹帝利（kṣatriyaḥ/khattiya）",
+  "new": "刹帝利（khattiya；梵语：kṣatriya）",
+  "cat": "体例",
+  "reason": "禁斜杠；巴利在前。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-13/14；专家1/2",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-036",
+  "file": "introduction.md",
+  "lines": [
+   27
+  ],
+  "line": 27,
+  "old": "首陀罗（śūdra/sudda）",
+  "new": "首陀罗（sudda；梵语：śūdra）",
+  "cat": "体例",
+  "reason": "同上。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-13/14；专家1/2",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-037",
+  "file": "introduction.md",
+  "lines": [
+   119
+  ],
+  "line": 119,
+  "old": "brahma/brahmā（“梵天”“神圣”“崇高”“圣洁”）",
+  "new": "brahma 或 brahmā（“梵天”“神圣”“崇高”“圣洁”）",
+  "cat": "体例",
+  "reason": "括号外成对词形用「或」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "阶段一斜杠四类；专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-038",
+  "file": "introduction.md",
+  "lines": [
+   131
+  ],
+  "line": 131,
+  "old": "业（kamma，梵语：karma）",
+  "new": "业（kamma；梵语：karma）",
+  "cat": "体例",
+  "reason": "语言标签用分号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-13；专家1/5",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-039",
+  "file": "introduction.md",
+  "lines": [
+   71
+  ],
+  "line": 71,
+  "old": "“梵行”（brahmacariya = 佛教）",
+  "new": "“梵行”（brahmacariya，即佛教）",
+  "cat": "体例",
+  "reason": "数学等号改「即」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1/2",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-040",
+  "file": "introduction.md",
+  "lines": [
+   71
+  ],
+  "line": 71,
+  "old": "也就是称作“为天人[\\[7\\]](#fn-fn7){:id=\"fr-fn7\"}及人所善说”：",
+  "new": "也就是达到被称为“向天人[\\[7\\]](#fn-fn7){:id=\"fr-fn7\"}及人善加开显”的境地：",
+  "cat": "经文",
+  "reason": "sadevamanussānaṁ suppakāsitaṁ 是向人天善加开显，非「为天人及人所善说」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家0；Pali；Q-D 相关",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-041",
+  "file": "introduction.md",
+  "lines": [
+   111
+  ],
+  "line": 111,
+  "old": "善友（kalyāṇamittatā）",
+  "new": "善友之谊（kalyāṇamittatā）",
+  "cat": "词表",
+  "reason": "kalyāṇamittatā＝善友之谊。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "glossary reader-d-s1；专家5",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-042",
+  "file": "introduction.md",
+  "lines": [
+   55
+  ],
+  "line": 55,
+  "old": "中道真理（majjhena-dhamma）",
+  "new": "中道法（majjhena-dhamma）",
+  "cat": "词表",
+  "reason": "词表 majjhena-dhamma＝中道法。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家5",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-043",
+  "file": "introduction.md",
+  "lines": [
+   115
+  ],
+  "line": 115,
+  "old": "以至于在佛陀之后约 1,400-1,700 年",
+  "new": "以至于大约在佛陀灭度后 1400～1700 年间",
+  "cat": "体例",
+  "reason": "去千分位；范围用浪纹号；表意更清。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "GB/T；专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-044",
+  "file": "introduction.md",
+  "lines": [
+   15
+  ],
+  "line": 15,
+  "old": "尤其是要呈现真实、纯正的教法时；即使引用公认为佛陀言教的《巴利三藏》（Tipiṭaka）原文，也是如此。",
+  "new": "尤其是要呈现真实、纯正的教法时，即使引用公认为佛陀言教的《巴利三藏》（Tipiṭaka）原文，也是如此。",
+  "cat": "标点",
+  "reason": "非并列分号改逗号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1/2",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-045",
+  "file": "introduction.md",
+  "lines": [
+   17
+  ],
+  "line": 17,
+  "old": "有人或许会说，佛陀的事迹和正式的教法出自同一来源；即便如此，它们对思考仍然非常有益。",
+  "new": "有人或许会说，佛陀的事迹和正式的教法出自同一来源，即便如此，它们仍极有助于思考。",
+  "cat": "标点",
+  "reason": "分号改逗号；略去译腔。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1/2",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-046",
+  "file": "introduction.md",
+  "lines": [
+   17
+  ],
+  "line": 17,
+  "old": "审视教法的源头，即最高导师佛陀的生平和行谊，很有帮助。",
+  "new": "审视教法的源头（即最高导师佛陀的生平和行谊）很有帮助。",
+  "cat": "标点",
+  "reason": "句中「，即…，」改括号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-6；专家1/2",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-047",
+  "file": "introduction.md",
+  "lines": [
+   27
+  ],
+  "line": 27,
+  "old": "体力劳动者阶层，即首陀罗（sudda；梵语：śūdra），无权",
+  "new": "属于体力劳动者阶层的首陀罗（sudda；梵语：śūdra）无权",
+  "cat": "标点",
+  "reason": "插入语融入主语。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-6；专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-048",
+  "file": "introduction.md",
+  "lines": [
+   31
+  ],
+  "line": 31,
+  "old": "也给受压迫的下层民众，即奴隶、仆役和劳工，带来了痛苦",
+  "new": "也给奴隶、仆役和劳工等受压迫的下层民众带来了痛苦",
+  "cat": "标点",
+  "reason": "同上。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-6；专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-049",
+  "file": "introduction.md",
+  "lines": [
+   47
+  ],
+  "line": 47,
+  "old": "人的种种问题和苦恼，最明显的是老、病、死，一直困扰着王子",
+  "new": "人生的种种困境与苦恼（最明显的是老、病、死）一直困扰着王子",
+  "cat": "标点",
+  "reason": "T40-6。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-050",
+  "file": "introduction.md",
+  "lines": [
+   49
+  ],
+  "line": 49,
+  "old": "另一群人，也就是弱势的人，没有",
+  "new": "另一群弱势的人没有",
+  "cat": "标点",
+  "reason": "T40-6。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-051",
+  "file": "introduction.md",
+  "lines": [
+   51
+  ],
+  "line": 51,
+  "old": "开始寻找解决的办法，也就是能获得持久而有意义的安乐的方法，起初并没有找到。",
+  "new": "开始寻找能获得持久而有意义的安乐的办法，起初并没有找到。",
+  "cat": "标点",
+  "reason": "严重断裂的插入语融入。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-6；专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-052",
+  "file": "introduction.md",
+  "lines": [
+   53
+  ],
+  "line": 53,
+  "old": "直至证得禅那（jhāna-samāpatti），包括最高的无色界定（arūpa-samāpatti），并精通",
+  "new": "直至证得禅那（jhāna-samāpatti）——包括最高的无色界定（arūpa-samāpatti）——并精通",
+  "cat": "标点",
+  "reason": "插入说明改破折号夹注（本句仅此一处）。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1 部分",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-053",
+  "file": "introduction.md",
+  "lines": [
+   55
+  ],
+  "line": 55,
+  "old": "宣说自己所发现的真理，即法（Dhamma）",
+  "new": "宣说自己所发现的真理——法（Dhamma）",
+  "cat": "标点",
+  "reason": "即链改破折号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-054",
+  "file": "introduction.md",
+  "lines": [
+   119
+  ],
+  "line": 119,
+  "old": "佛陀在婆罗门文化中教法，周围有各种宗教信仰体系",
+  "new": "佛陀在婆罗门文化中教导佛法，周围有各种宗教信仰体系",
+  "cat": "语法",
+  "reason": "「教法」缺动词。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-055",
+  "file": "introduction.md",
+  "lines": [
+   141
+  ],
+  "line": 141,
+  "old": "行为之法等同于懂得如何依这些真理而行动。",
+  "new": "行为之法等于懂得如何依这些真理而行动。",
+  "cat": "措辞",
+  "reason": "「等同于懂得」主宾略拧，收紧。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1 部分",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-056",
+  "file": "introduction.md",
+  "lines": [
+   97
+  ],
+  "line": 97,
+  "old": "它不是靠祈求的宗教，也不是寄托于希望的宗教。",
+  "new": "它不是祈求式的宗教，也不是寄托于希望的宗教。",
+  "cat": "避词",
+  "reason": "禁机械「靠」。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "RC-1；专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-057",
+  "file": "introduction.md",
+  "lines": [
+   119
+  ],
+  "line": 119,
+  "old": "定义为指一种天人",
+  "new": "界定为一种天人",
+  "cat": "措辞",
+  "reason": "「定义为指」别扭。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-058",
+  "file": "introduction.md",
+  "lines": [
+   171
+  ],
+  "line": 171,
+  "old": "译者注：dhamma（梵语：dharma）一词有多种定义",
+  "new": "译者注：Dhamma（梵语 dharma）一词有多种定义",
+  "cat": "标点",
+  "reason": "去双冒号结构。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1；若原文不同则 MISS",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-059",
+  "file": "introduction.md",
+  "lines": [
+   181
+  ],
+  "line": 181,
+  "old": "参见，例如：",
+  "new": "例如参见：",
+  "cat": "标点",
+  "reason": "英文 See, for example 硬译。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-060",
+  "file": "introduction.md",
+  "lines": [
+   185
+  ],
+  "line": 185,
+  "old": "第 335 页，以及：S. Dutt",
+  "new": "第 335 页；另见 S. Dutt",
+  "cat": "标点",
+  "reason": "以及：腔。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-061",
+  "file": "introduction.md",
+  "lines": [
+   203
+  ],
+  "line": 203,
+  "old": "位于：MA ii 219",
+  "new": "见 MA II 219",
+  "cat": "标点",
+  "reason": "英文冒号腔。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-063",
+  "file": "introduction.md",
+  "lines": [
+   35
+  ],
+  "line": 35,
+  "old": "梵（Brahman；神性；神圣本质）",
+  "new": "梵（Brahman，意为神性、神圣本质）",
+  "cat": "体例",
+  "reason": "括注内中文短释用逗号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-064",
+  "file": "introduction.md",
+  "lines": [
+   55
+  ],
+  "line": 55,
+  "old": "中道（majjhimā-paṭipadā；“中道修行之路”）",
+  "new": "中道（majjhimā-paṭipadā，意为“中道修行之路”）",
+  "cat": "体例",
+  "reason": "同上。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-065",
+  "file": "introduction.md",
+  "lines": [
+   119
+  ],
+  "line": 119,
+  "old": "婆罗门（brāhmaṇa；“神圣者”“具有梵智者”）",
+  "new": "婆罗门（brāhmaṇa，“神圣者”“具有梵智者”）",
+  "cat": "体例",
+  "reason": "同上。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-066",
+  "file": "introduction.md",
+  "lines": [
+   119
+  ],
+  "line": 119,
+  "old": "圣者（ariya；“有教养的”“文明的”）",
+  "new": "圣者（ariya，“有教养的”“文明的”）",
+  "cat": "体例",
+  "reason": "同上。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-067",
+  "file": "introduction.md",
+  "lines": [
+   93
+  ],
+  "line": 93,
+  "old": "中道真理（majjhena-dhamma）",
+  "new": "中道法（majjhena-dhamma）",
+  "cat": "词表",
+  "reason": "第二处 majjhena-dhamma。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家5",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-068",
+  "file": "introduction.md",
+  "lines": [
+   204
+  ],
+  "line": 204,
+  "old": "（指：[MN 28",
+  "new": "（即 [MN 28",
+  "cat": "标点",
+  "reason": "英文冒号腔。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家1",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-069",
+  "file": "introduction.md",
+  "lines": [
+   127
+  ],
+  "line": 127,
+  "old": "以及牛津逗号两处",
+  "new": "删以及前逗号",
+  "cat": "标点",
+  "reason": "牛津逗号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-9",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-070",
+  "file": "foreword-by-translator.md",
+  "lines": [
+   31
+  ],
+  "line": 31,
+  "old": "巴利圣典协会（PTS）（或其他罗马字母版）",
+  "new": "巴利圣典协会（PTS）或其他罗马字母版",
+  "cat": "标点",
+  "reason": "相邻双括号。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "Style #13",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-071",
+  "file": "foreword-by-translator.md",
+  "lines": [
+   31
+  ],
+  "line": 31,
+  "old": "《暹罗王国巴利三藏》（Siam Raṭṭha Pāli Tipiṭaka；并以名为《皇家版三藏》〔Royal Tipiṭaka〕的泰文译本补充）",
+  "new": "《暹罗王国巴利三藏》（Siam Raṭṭha Pāli Tipiṭaka），并以名为《皇家版三藏》（Royal Tipiṭaka）的泰文译本补充",
+  "cat": "标点",
+  "reason": "括号内长中文与分号过载，拆出。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "R12-6；专家0/3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-072",
+  "file": "foreword-by-translator.md",
+  "lines": [
+   13
+  ],
+  "line": 13,
+  "old": "那时我的泰文水平还很初级。",
+  "new": "那时我的泰语水平还很初级。",
+  "cat": "体例",
+  "reason": "口语能力称泰语。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "T40-13；专家0",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-073",
+  "file": "anumodana.md",
+  "lines": [
+   21
+  ],
+  "line": 21,
+  "old": "一本是《善、恶与超越：佛陀教导中的业》（Good, Evil and Beyond: Kamma in the Buddha’s Teaching；布鲁斯·埃文斯〔Bruce Evans〕译，1993 年 1 月出版），是《佛法》第五章“业”的译文；另一本是《缘起：佛教的条件性法则》（Dependent Origination: The Buddhist Law of Conditionality；布鲁斯·埃文斯〔Bruce Evans〕译，1994 年出版），是《佛法》第四章“缘起”（Paṭiccasamuppāda）的译文。",
+  "new": "一本是《善、恶与超越：佛陀教导中的业》（Good, Evil and Beyond: Kamma in the Buddha’s Teaching，布鲁斯·埃文斯〔Bruce Evans〕译，1993 年 1 月出版），即《佛法》第五章「业」的译文；另一本是《缘起：佛教的条件性法则》（Dependent Origination: The Buddhist Law of Conditionality，布鲁斯·埃文斯〔Bruce Evans〕译，1994 年出版），即《佛法》第四章「缘起」（Paṭiccasamuppāda）的译文。",
+  "cat": "标点",
+  "reason": "括注内分号改逗号；「是……译文」收紧。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家2/3 部分",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-074",
+  "file": "copyright.md",
+  "lines": [
+   11
+  ],
+  "line": 11,
+  "old": "作者：巴育陀比丘（P. A. Payutto）（颂德·帕·菩陀构萨迦利雅，Somdet Phra Buddhaghosacariya）",
+  "new": "作者：巴育陀比丘（P. A. Payutto；颂德·帕·菩陀构萨迦利雅，Somdet Phra Buddhaghosacariya）",
+  "cat": "标点",
+  "reason": "相邻双括号合并。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-075",
+  "file": "foreword-by-khun-yongyuth.md",
+  "lines": [
+   19
+  ],
+  "line": 19,
+  "old": "凭如理作意，人们培育出更高的觉知，生活方式也随之转变，从而获得圆满和成功。",
+  "new": "凭如理作意，人们培育出更高的觉知，生活方式也随之转变，从而获得圆满与成功。",
+  "cat": "措辞",
+  "reason": "「和」略英。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家2 低优部分",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-076",
+  "file": "titlepage.md",
+  "lines": [
+   19
+  ],
+  "line": 19,
+  "old": "版权所有 © 佛法基金会 2021",
+  "new": "© 2021 佛法基金会 版权所有",
+  "cat": "体例",
+  "reason": "中文版权语序。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家3",
+  "cn_reader": ""
+ },
+ {
+  "id": "D01-077",
+  "file": "copyright.md",
+  "lines": [
+   13
+  ],
+  "line": 13,
+  "old": "版权所有 © 佛法基金会 2021",
+  "new": "© 2021 佛法基金会 版权所有",
+  "cat": "体例",
+  "reason": "与 titlepage 一致。",
+  "th_pali": "无需对照",
+  "en": "",
+  "norms": "专家3",
+  "cn_reader": ""
+ }
+]

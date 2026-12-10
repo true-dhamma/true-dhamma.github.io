@@ -1,0 +1,52 @@
+{
+ "base": "5df9e44",
+ "files": 43,
+ "changed": [
+  "three-characteristics.md"
+ ],
+ "totals": {
+  "fn_ref": 2120,
+  "fn_def": 2120,
+  "aipali": 3300,
+  "internal_links": 4325,
+  "hard_breaks": 1540,
+  "list_items": 2485
+ },
+ "violations": [],
+ "latin_allowed": [
+  [
+   "three-characteristics.md",
+   19
+  ],
+  [
+   "three-characteristics.md",
+   444
+  ],
+  [
+   "three-characteristics.md",
+   446
+  ],
+  [
+   "three-characteristics.md",
+   674
+  ],
+  [
+   "three-characteristics.md",
+   683
+  ],
+  [
+   "three-characteristics.md",
+   886
+  ],
+  [
+   "three-characteristics.md",
+   911
+  ],
+  [
+   "three-characteristics.md",
+   2138
+  ]
+ ],
+ "speaker_labels_added": {},
+ "r027_r039_report_only": {}
+}

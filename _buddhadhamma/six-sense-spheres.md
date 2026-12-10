@@ -12,35 +12,35 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 
 人虽然由五蕴构成，五蕴又可以再细分为许多附属因素，但一般来说，人在日常生活中并不直接与这些蕴打交道。构成生命的许多因素在人不知不觉中存在、运作，即使意识到了，人也常常不去深思。例如在身体方面，许多器官在人不知不觉中运作，人也往往不关心去了解，可能只在出现异常或障碍时，才对这些功能产生兴趣。心理因素的情况也差不多。
 
-人们通常把对身体的研究分析交给医学家和生物学家，把对心的研究留给阿毗达摩学者和心理学家。对大多数人来说，生命的意义和重要性，主要在于与世界的日常接触和互动，也就是与世界的关系。
+人们通常把对身体的研究分析交给医学家和生物学家，把对心的研究留给阿毗达摩学者和心理学家。对大多数人来说，生命的意义和重要性，主要在于与世间的日常接触和互动，也就是与世间的关系。
 
-这种接触或关系可以分为两部分，或者说两个系统，两者都依靠特定的“根门”（dvāra）或“通道”与世界建立联系：
+这种接触或关系可以分为两部分，或者说两个系统，两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：
 
-1.  六根门（phassa-dvāra）：即触之门。通过眼、耳、鼻、舌、身、意这些根门，觉知、体验世界。通过这些根门认识的对象，称为六所缘（ārammaṇa），即色、声、香、味、触、法。
+1.  六根门（phassa-dvāra）：即触之门。通过眼、耳、鼻、舌、身、意这六扇门，觉知并体验世间。通过这些门认识的对象，称为六所缘（ārammaṇa），即色、声、香、味、触、法。
     
-2.  三业门（kamma-dvāra）：身（kāya-dvāra）、语（vacī-dvāra）和意（mano-dvāra）。通过这些门对世界做出行为和回应，从而产生身业（kāya-kamma）、语业（vacī-kamma）和意业（mano-kamma）。
+2.  三业门（kamma-dvāra）：即造作之门，包括身门（kāya-dvāra）、语门（vacī-dvāra）和意门（mano-dvāra）。通过这些门对世间做出行为和回应，从而产生身业（kāya-kamma）、语业（vacī-kamma）和意业（mano-kamma）。
     
 
-请注意，就日常生活中的主动参与而言，第一个系统中的“根门”（dvāra）在经典中通常称为 āyatana，意为“认知领域”或“认知路径”。所以这里的分析用 āyatana，而不用 dvāra。
+请注意，就生命实际运作的过程而言，第一个系统在经典中通常称为“处”（āyatana），意为认知的领域或路径，而不用“门”（dvāra）。所以这里的分析用“处”，而不用“门”。
 
-至于第二个系统，这里所说的一切都与第四蕴行蕴（saṅkhāra）有关，上一章已经讨论过。行有无数种，可分为善、不善和中性。居于主导地位的思（cetanā）选择并驱动它们，促使它们经身、语、意运作时，它们就显现出来，产生身、语、意的行为，也就是身业、语业和意业，其中意业指“思想”。
+至于第二个系统，这里所说的一切都与第四蕴行蕴（saṅkhāra）有关，上一章已经讨论过。行有无数种，可分为善、不善和无记。居于主导地位的思（cetanā）选择并驱动它们，促使它们经身、语、意运作时，它们就显现出来，产生身、语、意的行为，也就是身业、语业和意业，其中意业指“思想”。
 
 这里的行因而重新归为三类，每一类分别对应思的表达方式、表达途径以及由此产生的行为形式，如图“思与业”所示。
 
 图 2.1：思与业
 {: style="text-align:center"}
 
-![思与业示意图：身行、语行、意行即身思、语思、意思，分别经由身门、语门、意门表达，成为身业、语业、意业](./images/diagrams/intention-and-action.svg){: width="800" height="324" loading="lazy" style="max-width:100%;height:auto"}
+![思与业示意图：身行、语行、意行即身思、语思、意之思，分别经由身门、语门、意门表达，成为身业、语业、意业](./images/diagrams/intention-and-action.svg){: width="800" height="324" loading="lazy" style="max-width:100%;height:auto"}
 
-上一章“五蕴”已经讨论过行蕴是决定心的品质和属性的因素（saṅkhāra）。《佛法》第四章“缘起”和第五章“业的法则”讲人的生命过程和人的活动，会详细解释行蕴在塑造行为、回应外部世界方面的作用。所以本章只着重于上述第一个系统，即六根门的性质和正常运作。
+上一章“五蕴”已经讨论过，行蕴（saṅkhāra）决定着心的品质与属性。《佛法》第四章“缘起”和第五章“业的法则”讲人的生命过程和人的活动，会详细解释行蕴在塑造行为、回应外境方面的作用。所以本章只着重于上述第一个系统，即六处的性质和正常运作。
 
 ## 六处的性质
 
-āyatana 一词的字面意思是“连接”或“领域”，这里指“认知连接”“认知领域”“觉知之源”或“感知之门”。这样的门有六个：眼、耳、鼻、舌、身、意。[\[1\]](#fn-fn1){:id="fr-fn1"}
+“处”（āyatana）的字面意思是“连接”或“领域”，这里指认知的连接、领域、觉知之源，或感知的门径。这样的处有六个：眼、耳、鼻、舌、身、意。[\[1\]](#fn-fn1){:id="fr-fn1"}
 
-人们也许会问：“这些感官与什么相连？”答案是：与世界相连，与外部环境相连。然而，世界只向人揭示它有限的一部分，取决于人的认知官能或工具，也就是上面说的六根。所以，六根中的每一根都与外部世界中特定的“所缘”配对。
+人们也许会问：“这些感官与什么相连？”答案是：与世间相连，与外境相连。然而，世间只向人展现有限的一部分，这取决于人所具备的认知器官或工具，也就是上面说的六根（亦称“六内处”）。所以，六根中的每一根，都与外部世间中特定的“所缘”一一对应。
 
-这些所缘也称为 āyatana，因为它们也是觉知的连接或觉知之源。不过，与刚才说的六内处不同，这些所缘存在于外部世界，所以称为外处。
+这些所缘也称为“处”（āyatana），因为它们同样是觉知的连接处或来源。不过，与刚才说的六内处不同，这些所缘存在于外境之中，所以称为外处。
 
 一般来说，色、声、香、味、触、法这六种外所缘称为 ārammaṇa，字面意思是“束缚心之物”或“抓住注意力之物”，简单说就是“所缘”。
 
@@ -64,26 +64,26 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 这可以扩展为：
 
 > *   六内处：眼、耳、鼻、舌、身、意。
-> *   六外处：色（可见物）、声（可闻物）、香（可嗅物）、味（可尝物）、触（可触物）、法（可知物）[\[4\]](#fn-fn4){:id="fr-fn4"}。
+> *   六外处：色〔可见物〕、声〔可闻物〕、香〔可嗅物〕、味〔可尝物〕、触〔可触物〕、法〔可知物〕[\[4\]](#fn-fn4){:id="fr-fn4"}。
 > *   六识：眼识、耳识、鼻识、舌识、身识和意识。
 >
 > [DN 33 / D iii 243-244](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}, Saṅgīti Sutta
 
 识的生起虽然依赖根与相应所缘的接触，[\[5\]](#fn-fn5){:id="fr-fn5"}但所缘出现在根门前，并不一定会生起识，还必须有其他伴随的因素，例如注意、用心和兴趣。[\[6\]](#fn-fn6){:id="fr-fn6"}例如，人在睡着、烦躁、心不在焉、忙于做事或高度专注时，觉知范围内的种种形色和声音都看不见、听不见。同样，专心写信或写书时，可能意识不到身体与椅子、手指与笔的接触。在这种情况下，根与所缘虽然接触了，却没有识生起，“觉知”也就没有发生。
 
-根（āyatana）、所缘（ārammaṇa）、识（viññāṇa）三个因素都具备时，觉知便会生起。巴利语中，这三者结合的专门术语是“触”（phassa），也作 samphassa。这个词字面意思是“接触”，但在佛法中特指根、境、识三者的和合。这里的 phassa 可译为“认知”。触按所涉及的感官领域分为六种：眼触（cakkhu-samphassa）、耳触（sota-samphassa）、鼻触（ghāna-samphassa）、舌触（jivhā-samphassa）、身触（kāya-samphassa）和意触（mano-samphassa）。
+处（āyatana）、所缘（ārammaṇa）、识（viññāṇa）三个因素都具备时，觉知便会生起。巴利语中，这三者结合的专门术语是“触”（phassa），也作 samphassa。这个词字面意思是“接触”，但在佛法中特指根、境、识三者的和合。简单地说，触就是认知。触按所涉及的感官领域分为六种：眼触（cakkhu-samphassa）、耳触（sota-samphassa）、鼻触（ghāna-samphassa）、舌触（jivhā-samphassa）、身触（kāya-samphassa）和意触（mano-samphassa）。
 
 触是整个觉知过程中极为重要的一个阶段。一旦与所缘接触，其他身心活动便随之而来：先是对所缘的受（vedanā），接着是辨识、相关的思维，以及身、语、意的种种行为。
 
 分析人与世间的互动时，与所缘接触后立即生起的受（vedanā）特别值得注意。vedanā 指感官经验，即体验感官印象的滋味。受或是乐受，或是苦受，或是不苦不乐受。
 
-按觉知的根门分，受有六种，与六根相对应：眼触所生的受、耳触所生的受，等等。[\[7\]](#fn-fn7){:id="fr-fn7"}按受的性质分，则有三种：
+按觉知的根门分，受有六种，与六根相对应：眼触生受、耳触生受等等。[\[7\]](#fn-fn7){:id="fr-fn7"}按受的性质分，则有三种：
 
-1.  乐（sukha）：愉悦的，安适的，舒适的，称意的。
+1.  乐（sukha）：愉悦的、安适的、舒适的、称意的。
     
-2.  苦（dukkha）：痛苦的，不适的。
+2.  苦（dukkha）：痛苦的、不适的。
     
-3.  不苦不乐（adukkhamasukha）：也称 upekkha，[\[8\]](#fn-fn8){:id="fr-fn8"}中性的，不乐也不苦的。
+3.  不苦不乐（adukkhamasukha）：也称 upekkhā，[\[8\]](#fn-fn8){:id="fr-fn8"}中性的、不乐也不苦的。
     
 
 后一种划分有时会扩展为五种受：
@@ -106,7 +106,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 
 ![觉知过程简式流程图：根、所缘、识三者和合为触，由触生受](./images/diagrams/cognitive-process-simple.svg){: width="800" height="81" loading="lazy" style="max-width:100%;height:auto"}
 
-所缘（ārammaṇa）就是经由根（āyatana）向人显现的世间面貌。觉知这些所缘，是人与世间互动、得以生存所必需的。
+所缘（ārammaṇa）就是经由处（āyatana）向人显现的世间面貌。觉知这些所缘，是人与世间互动、得以生存所必需的。
 
 受（vedanā）是这个过程中不可或缺的因素，它告诉人什么是危险、应当避开，什么是助益、应当寻求，从而促进对事物的全面理解。
 
@@ -114,9 +114,9 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 
 如果人们这样执取感受，认知便偏离了原本的方向，让另一套由爱与取推动的过程接续发展。在这个过程中，受成了引发后续反应的主导条件。自然的觉知过程虽然仍在运行，却受这套过程牵制，变得扭曲而偏离实际。
 
-这一后续过程很容易展开。基本上，如果与所缘接触带来乐受（sukha-vedanā），就会对这个所缘生起渴爱（taṇhā）。渴爱使心恋着所缘，进而发展为执取（upādāna）。尽管所缘已经过去、消失，事实上不可能占有，人却放不下它。到了这个阶段，人心有所系，生起种种想法和观念，琢磨怎样拥有这个可意的所缘，计划怎样得到它。最后，人采取种种身行和语行，以达到渴望的目标，获得乐受。
+这一后续过程很容易展开。基本上，如果与所缘接触带来乐受（sukha-vedanā），就会对这个所缘生起渴爱（taṇhā）。渴爱使心恋着所缘，进而发展为执取（upādāna）。尽管所缘已经过去、消失，事实上不可能占有，人却放不下它。到了这个阶段，人心有所系，生起种种想法和观念，琢磨怎样拥有这个可意的所缘，计划怎样得到它。最后，人采取种种身体和言语上的行动，以达到渴望的目标，获得乐受。
 
-相反，如果与所缘接触带来苦受或不适受（dukkha-vedanā），人就会不满、恼怒，渴望摆脱或去除这个所缘（= taṇhā）。人从负面意义上被这个所缘困住、执取它（= upādāna），倾向于厌恶、恐惧和回避；进而以渴望、沉迷乐受来回应，追求那些自认为能带来欲乐的事物。
+相反，如果与所缘接触带来苦受（dukkha-vedanā），人就会不满、恼怒，渴望摆脱或去除这个所缘（taṇhā）。人从负面意义上被这个所缘困住、执取它（upādāna），倾向于厌恶、恐惧和回避；进而以渴望、沉迷乐受来回应，追求那些自认为能带来欲乐的事物。
 
 这种新的运作模式，会产生一个由人自己造作出来的、复杂而令人绝望的悲喜循环，从受（vedanā）这一环开始，不断反复轮转。这是对“轮回流转”（saṁsāra-vaṭṭa）的一种解释。人陷入这个漩涡，就无法达到本可达到的更高修证境界。
 
@@ -138,7 +138,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 
 1.  根门是体验世间的途径，是世间种种样貌呈现给人的地方。根门是沟通的工具，为人提供理解所需的原始资料，所以对人与世间顺利互动、过好生活、维持生存极为重要。
     
-2.  根门是“受用世间”的渠道，是人为了体验世间的甜美与快乐、寻求欲乐而打开的门户：看色、听声、嗅香、尝味、触触，幻想愉悦的念头。
+2.  根门是“受用世间”的渠道，是人为了体验世间的甜美与快乐、寻求欲乐而打开的门户：看色、听声、嗅香、尝味、接触触尘，以及回味或幻想愉悦的念头。
     
 
 这两种功能相互关联。第一种是主要的、基本的功能，是必要的；第二种是次要的，可以说是“额外的”或“过度的”。
@@ -155,7 +155,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 
 《巴利三藏》（Tipiṭaka）中的下面这段经文，作了简洁而完整的描述，也有助于把前一章五蕴的解释与这里六根的主题结合起来：
 
-> 依眼和色，眼识生起。三者会合是触。以触为缘有受。所感受的，便去想；所想的，便去思量；所思量的，便去戏论（papañca）。以所戏论的为源头，各种戏论想（papañca-saññā-saṅkhā）困扰着人，关乎经眼可知的过去、未来和现在的色。
+> 依眼和色，眼识生起。三者会合是触。以触为缘有受。所感受的，便去想；所想的，便去寻思；所寻思的，便去戏论（papañca）。以所戏论的为源头，各种戏论想（papañca-saññā-saṅkhā）困扰着人，关乎经眼可知的过去、未来和现在的色。
 >
 > 〔其余五对根/所缘亦然。〕  
 > [MN 18 / M i 111-112](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-018-madhupindika/){: target="_blank" rel="noopener"}, Madhupiṇḍika Sutta
@@ -165,7 +165,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 图 2.3：觉知过程
 {: style="text-align:center"}
 
-![觉知过程流程图：根、所缘、识和合为触，依次生起受、想、思量（vitakka）、戏论与戏论想，行（saṅkhāra）贯穿其中；前段为纯粹的觉知过程，后段为“受用”世间、产生“受用者”与“思考者”的过程](./images/diagrams/cognitive-process.svg){: width="800" height="433" loading="lazy" style="max-width:100%;height:auto"}
+![觉知过程流程图：根、所缘、识和合为触，依次生起受、想、寻（vitakka）、戏论与戏论想，行（saṅkhāra）贯穿其中；前段为纯粹的觉知过程，后段为“受用”世间、产生“受用者”与“思考者”的过程](./images/diagrams/cognitive-process.svg){: width="800" height="433" loading="lazy" style="max-width:100%;height:auto"}
 
 随着各种戏论想（papañca-saññā）的生起，戏论性的思维不断增殖，从而产生贪、嗔、占有欲和嫉妒等烦恼。[\[11\]](#fn-fn11){:id="fr-fn11"}
 
@@ -225,7 +225,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
     
     1.  戏论想（papañca-saññā）：即源于不善心戏论的想，由渴爱（taṇhā）、我慢（māna）、见解（diṭṭhi）精心修饰而产生的混乱、纠结的想。义注把它称为“烦恼想”（kilesa-saññā），意思是被烦恼染污的想。[\[15\]](#fn-fn15){:id="fr-fn15"}这类想受烦恼影响，使认识偏离实际；非但无助于理解，反而滋生贪、嗔、痴，遮蔽并扭曲认识。例如：将某些特征认作可憎之处；将某些特征理解为能满足自己的贪欲；认定自己有高人一等的特质；认定别人具有低劣的特质；以及认定自己能占有、支配某物。
     
-    2.  善法想（kusala-saññā）：即源于善法思维、源于正确理解的想，又称有助于如实了知的想（vijjābhāgiya-saññā），或其他类似的名称。这种想能促进智慧和善法的培育与增长。例如：辨认出令人亲近友善的特征，认识到事物依因缘而生、无常、无我等特征。
+    2.  善法想（kusala-saññā）：即源于善法思维、源于正确理解的想，又称有助于明的想（vijjābhāgiya-saññā），或其他类似的名称。这种想能促进智慧和善法的培育与增长。例如：辨认出令人亲近友善的特征，认识到事物依因缘而生、无常、无我等特征。
     
 
 阿罗汉[\[16\]](#fn-fn16){:id="fr-fn16"}拥有想，但那是没有漏（āsava）、没有烦恼（kilesa）的想。[\[17\]](#fn-fn17){:id="fr-fn17"}阿罗汉能够辨识凡夫所体验到的、或他们自己在完全觉悟前曾体验过的戏论想（papañca-saññā），但他们这样辨识，只是为了了解情况、用于利益他人，例如在帮助他人解决问题时。阿罗汉不会因这些想而感到个人困扰或受其影响。一般修学佛法的人也可以效仿阿罗汉的这种做法。
@@ -247,7 +247,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
     人也许学了大量专门知识，即所谓“科学和艺术”，并把这些知识应用于各种事业，但如果这些知识无助于如实理解事物，不能引人真正辨别有为世间，就仍然停留在听闻（suta）的层面，也就是“所传授的”“所听闻的”，还不是真正的智慧。它无法消除无知或痴，也无法解决生命的根本困境；它可能解决一些问题，有时却又滋生新的问题。打个比方，有人想要光明，便去找来大量引火物和燃料，但无论怎样摆弄这些东西，比如摆成各种装饰图案，只要还没有点火，就不会有光亮。
     
 
-智慧须经培养才能生起，并逐步增长。智慧有许多阶段或层次，巴利语中也有许多重要术语指称智慧，有的指特定阶段的智慧，有的指具有特定属性的智慧，有的指来自特定来源的智慧。下面列出其中一些：pariññā（“彻底知”）、ñāṇa（“清晰知”“直接知”）、vijjā（“真知”）、aññā（“究竟智”）、abhiññā（“证智”）、buddhi（“智力”）、bodhi（“觉悟”）和 sambodhi（“完全觉悟”）。
+智慧须经培养才能生起，并逐步增长。智慧有许多阶段或层次，巴利语中也有许多重要术语指称智慧，有的指特定阶段的智慧，有的指具有特定属性的智慧，有的指来自特定来源的智慧。下面列出其中一些：遍知（pariññā）、智（ñāṇa）、明（vijjā）、究竟智（aññā）、证智（abhiññā）、觉慧（buddhi）、菩提（bodhi）和正等觉（sambodhi）。
 
 第一章“五蕴”已经解释过想（saññā）、识（viññāṇa）和智慧（paññā）的区别，这里只重申一点：
 
@@ -278,14 +278,14 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
     
     3.  行蕴（saṅkhāra-khandha）。
     
-    4.  无见无对色（anidassana-appaṭigha-rūpa）：即不可见、无对碍的色，属于法处所摄的色，也称为细色（sukhuma-rūpa），共十六种，包括凝聚界（āpo-dhātu）；女性特质（itthī-bhāva）；男性特质（purisa-bhāva）；心的物质基础（hadaya-rūpa）；命根（jīvitindriya）；营养物质（āhāra-rūpa，又称营养精髓／ojā）；空间（ākāsa）；身表（kāya-viññatti）；语表（vacī-viññatti）；三种可变性质素（vikāra-rūpa），即轻快（lahutā）、柔软或柔韧（mudutā）、适用（kammaññatā）；四种显著特征的物质特质（lakkhaṇa-rūpa），即生长或扩大（upacaya）、持续（santati）、衰变（jaratā）、坏灭（aniccatā）。
+    4.  无见无对色（anidassana-appaṭigha-rūpa）：即不可见、无对碍的色，属于法处所摄的色，也称为细色（sukhuma-rūpa），共十六种，包括水界（āpo-dhātu，亦称凝聚界）；女根色（itthī-bhāva）；男根色（purisa-bhāva）；心所依色（hadaya-rūpa）；命根（jīvitindriya）；营养素（āhāra-rūpa，又称营养精髓 ojā）；虚空界（ākāsa）；身表（kāya-viññatti）；语表（vacī-viññatti）；三种可变性色（vikāra-rūpa），即轻快性（lahutā）、柔软性（mudutā）、适业性（kammaññatā）；四种相色（lakkhaṇa-rūpa），即积集（upacaya）、相续（santati）、老性（jaratā）、无常性（aniccatā）。
     
     5.  无为界（asaṅkhata-dhātu），也就是涅槃。
     
 
 后期的《阿毗达摩》（Abhidhamma）典籍对法所缘（dhammārammaṇa）作了更详细的分析，将其分为六种：[\[30\]](#fn-fn30){:id="fr-fn30"}
 
-1.  五根（pasāda）：在眼、耳、鼻、舌、身方面作为觉知媒介的净色或敏感性。
+1.  五净色（pasāda）：在眼、耳、鼻、舌、身方面作为觉知媒介的净色或敏感性。
     
 2.  十六种细色（sukhuma-rūpa）：见前面列表第 4 项。
     
@@ -323,7 +323,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
     
 2.  “所闻”（suta）：即声音以及凭听和聆听获得的认识。
     
-3.  “所经验”（muta）：即气味、味道和触觉，也就是经鼻、舌、身觉知的事物。
+3.  “所感”（muta）：即气味、味道和触觉，也就是经鼻、舌、身觉知的事物。
     
 4.  “所知”（viññāta）：指意门所觉知的一切法所缘（dhammārammaṇa）。
     
@@ -355,7 +355,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 
 《巴利三藏》中的下面这段话，描述了见如何因想而生起：
 
-> 那位阿罗汉没有任何由想生起、由想塑成，关乎所见、所闻、所经验的见解，哪怕是极细微的也没有。也就是说，想引生、构成并造作种种见；见以想为先导，由想起主导作用，人们也依各自的想而执持不同的见解。漏尽阿罗汉没有这类关乎所见等的见解。[\[34\]](#fn-fn34){:id="fr-fn34"}  
+> 那位阿罗汉没有任何由想生起、由想塑成，关乎所见、所闻、所感的见解，哪怕是极细微的也没有。也就是说，想引生、构成并造作种种见；见以想为先导，由想起主导作用，人们也依各自的想而执持不同的见解。漏尽阿罗汉没有这类关乎所见等的见解。[\[34\]](#fn-fn34){:id="fr-fn34"}  
 > Nd. I. 110-111（解释：[Snp 43 / Sn 156-158](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#43-snp-43-胜八颂经-paramaṭṭhakasutta){: target="_blank" rel="noopener"}, Paramaṭṭhaka Sutta）
 >
 > 世间并不存在许多彼此不同的真理；所谓差异，是由想所生〔由此形成不同的见〕。  
@@ -383,7 +383,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
     
 2.  闻所成慧（sutamaya-paññā）：由学习或从他人那里传承知识而生起的智慧。
     
-3.  修所成慧（bhāvanāmaya-paññā）：由修行而生起的智慧。（参见附注 2.2“产生智慧的因素”）
+3.  修所成慧（bhāvanāmaya-paññā）：由修行而生起的智慧。详见附注 2.2“产生智慧的因素”。
     
 
 > **附注 2.2　产生智慧的因素**
@@ -409,11 +409,11 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
     
     1.  人与人之间听闻、教导或传承的知识，巴利语称为 suta。佛法十分重视这种听闻与学习。就培育智慧而言，它称为“他人教导”（paratoghosa），字面意思是“他人的言说”。教义高度重视善的教导，把它作为正见（sammā-diṭṭhi）的基础和条件。[\[40\]](#fn-fn40){:id="fr-fn40"}这种知识（suta）包括正规教育、媒体新闻、书本知识，以及记载下来的历史，甚至《巴利三藏》中的经文也属于这种知识，大多数经文都以“如是我闻”（evaṁ me sutaṁ）开头。
     
-    2.  一些宗教宣称由至高天神启示的知识。例如，婆罗门教徒相信《吠陀》（Veda）是梵天直接传授的。巴利语通常称这种知识为 suti，对应梵语的 ṡruti。佛法不因它号称神授，就认为它在认识上有什么特殊之处，仍把它归入 suta。从智慧的角度看，它并无特殊价值，区别只在内容。
+    2.  一些宗教宣称由至高天神启示的知识。例如，婆罗门教徒相信《吠陀》（Veda）是梵天直接传授的。巴利语通常称这种知识为 suti，对应梵语的 śruti。佛法不因它号称神授，就认为它在认识上有什么特殊之处，仍把它归入 suta。从智慧的角度看，它并无特殊价值，区别只在内容。
     
 2.  见（diṭṭhi）：见解、理论、教义、信仰，指对事物得出的特定结论。这种理解与个人执着和偏好相连，可能造成与他人隔阂的感觉。这个因素前面虽已讨论过，这里关注的是它在社会背景中的作用。个人信仰向外延伸，人们宣扬自己的见解时，别人可能接受这些信仰，从而产生派系，形成思想团体或学派。
     
-    diṭṭhi（梵语：dṛishṭi）一词有许多巴利语同义词。最重要的包括：khanti（“兼容的观念”“可接受的原则”）；ruci（“珍视的观念”“令人愉悦的原则”）；以及 laddhi（“习得的观念”“教条”“修行信条”“被认为有益的修行方式”“宗教信仰”）。[\[41\]](#fn-fn41){:id="fr-fn41"}
+    见（diṭṭhi；梵语：dṛṣṭi）一词有许多巴利语同义词。最重要的包括：忍（khanti，兼容或可接受的原则）、意乐（ruci，令人珍视或愉悦的原则），以及所执见解（laddhi，习得的观念、教条或修行信条）。[\[41\]](#fn-fn41){:id="fr-fn41"}
     
 3.  智（ñāṇa）：直接的了知、洞见、纯净的认识、符合实际的理解、能产生明确成果的智慧，或对某一领域的透彻掌握。智是人最高形式的了知与洞见，极为重要。无论是世间智还是出世间智，都是推动人类文明不断进步的重要力量。泰语的“文明”（อารยธรรม）一词，字源就是 ariya-dhamma。至上的 ñāṇa 称为“觉悟”“觉醒”（bodhi 或 bodhiñāṇa）。佛陀证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa），佛教由此兴起，成为世间的慧眼。
     
@@ -424,7 +424,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
     
 2.  标准圣典知识（piṭaka-sampadā）。
     
-3.  凭推理形成的认识（takka naya ākāraparivitaka）：包括应用逻辑（takka）、演绎思维（anumāna）和理性的思惟。
+3.  凭推理形成的认识（takka naya ākāraparivitakka）：包括应用逻辑（takka）、演绎思维（anumāna）和理性的思惟。
     
 4.  经思量后认为与自己的见解相合、因而接受的认识（diṭṭhi-nijjhānakkhanti）。
     
@@ -445,16 +445,16 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
     
 2.  胜义谛（paramattha-sacca）：在能用言语表达的范围内，对这一真理的描述，旨在让人彻底如实地了知事物。目标是透彻了知究竟真理（sacca-dhamma），获得最高的利益；这种理解能驱散一切执着、妄想和烦恼，使人与事物建立正确的关系，从苦中解脱，导向真正的纯净、平静和安乐。
     
-    胜义谛的例子包括：名法（nāma-dhamma）、色法（rūpa-dhamma）、受（vedanā）、想（saññā）、行（saṅkhāra）、识（viññāṇa）、心（citta）、心所（cetasika）、物质形色（rūpa）、涅槃、触（phassa）、思（cetanā）、心一境性（ekaggatā）、命根（jīvitindriya）等等。与现代科学作比较，可以拿水或盐的分析为例。对科学家来说，“水”和“盐”这些名称可能不够充分、含糊或会引起误解，所以为了更准确，他们把水定义为氧化氢（H2O），把食盐定义为氯化钠（NaCl）。（请注意，这个比较并不完全符合这里对胜义谛的描述，但它说明，即使在其他知识领域，真理的某些方面也有别于人们日常的理解和定义。）
+    胜义谛的例子包括：名法（nāma-dhamma）、色法（rūpa-dhamma）、受（vedanā）、想（saññā）、行（saṅkhāra）、识（viññāṇa）、心（citta）、心所（cetasika）、物质形色（rūpa）、涅槃、触（phassa）、思（cetanā）、心一境性（ekaggatā）、命根（jīvitindriya）等等。与现代科学作比较，可以拿水或盐的分析为例。对科学家来说，“水”和“盐”这些名称可能不够充分、含糊或会引起误解，所以为了更准确，他们把水定义为氧化氢（H₂O），把食盐定义为氯化钠（NaCl）。请注意，这个比较并不完全符合这里对胜义谛的描述，但它说明，即使在其他知识领域，真理的某些方面也有别于人们日常的理解和定义。
 
 > **附注 2.3　两层真理**
 > {: id="note-2-3"}
 >
 > 两层真理的概念在《论事》（Kathāvatthu）中已开始清晰成形，尽管该书尚未明确区分术语。世俗谛（sammati-sacca）一词见于 Kvu. 311，实相胜义（sacchikattha-paramattha）和胜义（paramattha）见于 Kvu. 1-69。
 >
-> 这些术语的清晰描述和区分见于 PañcA. 12, 84。许多其他文献也提到它们，例如：MA. I. 217 = SA. II. 13；DhA. III. 403；\[Saṅganī Mūlaṭīkā: 165, 280\]；\[Saṅgaṇī Anuṭīkā: 328\]；VismṬ.: Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā；UdA. 396；ItA. I. 162；CompṬ.: Paccayaparicchedavaṇṇanā, Paññattibhedavaṇṇanā。
+> 这些术语的清晰描述和区分见于 PañcA. 12, 84。许多其他文献也提到它们，例如：MA. I. 217 = SA. II. 13；DhA. III. 403；\[Saṅgaṇī Mūlaṭīkā: 165, 280\]；\[Saṅgaṇī Anuṭīkā: 328\]；VismṬ.: Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā；UdA. 396；ItA. I. 162；CompṬ.: Paccayaparicchedavaṇṇanā, Paññattibhedavaṇṇanā。
 >
-> 〔译者注：本注出自英文译者。在《佛教词典》的巴利语词汇表中，尊者作者承认 sammati 和 sammuti 两种拼写均有效。然而，在词典正文中，他仅使用 sammati，例如：sammati-sacca、sammati-desanā 等。在他的《佛教术语词典》（Dictionary of Buddhist Terminology；仅泰文版）中，他只列出 sammati 的拼写。此外，在 Sir Monier Monier-Williams 的《梵英词典》（A Sanskrit-English Dictionary）中，也只列出 sammati。尽管巴利文本协会的《巴利英词典》（Pali-English Dictionary）明显偏向 sammuti，把 sammata 列为它的过去分词，也没有提到 sammati，我还是决定本书只用 sammati。更复杂的是，在泰语中，两个读音相近的词 sammuti（“世俗谛”）和 vimutti（“解脱”，此处指胜义谛）常被成对使用、相互对照。〕
+> 〔译者注：本注出自英文译者。在《佛教词典》的巴利语词汇表中，尊者作者承认 sammati 和 sammuti 两种拼写均有效。然而，在词典正文中，他仅使用 sammati，例如：sammati-sacca、sammati-desanā 等。在他的《佛教术语词典》（Dictionary of Buddhist Terminology；仅泰文版）中，他只列出 sammati 的拼写。此外，在 Sir Monier Monier-Williams 的《梵英词典》（A Sanskrit-English Dictionary）中，也只列出 sammati。尽管巴利圣典协会的《巴利英词典》（Pali-English Dictionary）明显偏向 sammuti，把 sammata 列为它的过去分词，也没有提到 sammati，英文译者仍决定本书只用 sammati。更复杂的是，在泰语中，两个读音相近的词 sammuti（“世俗谛”）和 vimutti（“解脱”，此处指胜义谛）常被成对使用、相互对照。〕
     
 
 不过，《阿毗达摩》为世俗谛和胜义谛这两个概念规定了专门术语，并引用经文来证实自己的主张，这说明这些概念从一开始就存在。很可能在佛陀时代，人们对这些概念已有基本的理解，所以没有必要为它们另立专门的术语。这里引用的关键经文是金刚比丘尼（Vajirā）的教导：
@@ -485,7 +485,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 
 想颠倒的例子有：把绳子看成蛇而受到惊吓；动物把稻草人看成看守田地的真人；完全迷失方向的人把北看成南、把南看成北；把闪烁的招牌灯光看成火灾而逃跑。
 
-心颠倒的例子有：精神失常的人把草当作食物；精神错乱的人偏执地怀疑别人要害他；有人在黑暗中看到移动的影子，以为是鬼；还有小鸡快跑的故事：它被一颗橡子砸到头，就以为天要塌下来了。[\[44\]](#fn-fn44){:id="fr-fn44"}
+心颠倒的例子有：精神失常的人把草当作食物；精神错乱的人偏执地怀疑别人要害他；有人在黑暗中看到移动的影子，以为是鬼；还有兔子听到椰子落地声就惊慌失措、以为世界末日来临的故事。[\[44\]](#fn-fn44){:id="fr-fn44"}
 
 见颠倒通常是想颠倒和心颠倒的结果。对某物取相错误，看待它也就错误；同样，思路一旦偏差错谬，观点和信念也会跟着出错。把绳子错看成蛇，可能会得出这个地方蛇很多的结论；觉得大地平坦地笔直向前延伸，便会相信地球是平的；如果认为需要一种外在的、有意识的力量来管理、控制事物，就会相信雷鸣、闪电、地震、雨水和洪水都由神明主宰。
 
@@ -504,7 +504,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 
 ## 佛陀关于六处的开示
 
-（这里“佛陀之语”指“佛陀等贤者之语”〔buddhādivacana〕，即《巴利三藏》中佛陀、诸上首弟子以及后来的学者和贤哲的教法。为求简洁，用了这个简短的标题。出处标注会说明哪些段落出自佛陀弟子。）
+说明：本节标题“佛陀关于六处的开示”对应广义的“佛陀等贤者之语”（buddhādivacana），即《巴利三藏》中佛陀、诸上首弟子以及后来的学者和贤哲的教法；为求简洁而用此标题。出处标注会说明哪些段落出自佛陀弟子。
 
 > 比丘们，我将教导你们一切。[\[47\]](#fn-fn47){:id="fr-fn47"}仔细听。什么是一切呢？眼与色、耳与声、鼻与香、舌与味、身与触、意与法。这称为一切。  
 > [SN 35.23 / S iv 15](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-23-32-sabba/#1-sn-3523-所谓一切-sabbasutta){: target="_blank" rel="noopener"}, Sabba Sutta
@@ -594,7 +594,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 > 何谓“防护根门”？在这里，有人以眼见色后，不执着于可意的色，也不排斥不可意的色。他住于念已确立、心量广大的状态，并且如实了知那能使内在恶不善法无余止息的心解脱、慧解脱。他闻声……嗅香……尝味……触觉……知法后，不执着于可意的所缘，也不排斥不可意的所缘。[\[52\]](#fn-fn52){:id="fr-fn52"}  
 > [SN 35.132 / S iv 119-120](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-124-133-gahapati/#9-sn-35132-鲁酰遮经-lohiccasutta){: target="_blank" rel="noopener"}, Lohicca Sutta
 >
-> 比丘们，如何才能精进安住呢？如果有人对眼根保持律仪，那么心就不会被眼所识别的色所分心。如果心不分心，就会生起悦。当人心悦时，就会生起喜。当心被喜提升时，身体就会变得轻安。身轻安的人会体验到乐。有乐的人心会变得专注。当心专注时，诸法就会显现。因为诸法显现，所以此人即称为“精进安住者”。〔其余五根亦然。〕  
+> 比丘们，如何才能不放逸而住呢？如果有人对眼根保持律仪，那么心就不会被眼所识别的色所分心。如果心不分心，就会生起悦。当人心悦时，就会生起喜。当心被喜提升时，身体就会变得轻安。身轻安的人会体验到乐。有乐的人心得定。当心得定时，诸法就会显现。因为诸法显现，所以此人即称为“不放逸住者”。〔其余五根亦然。〕  
 > [SN 35.97 / S iv 78-79](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#4-sn-3597-放逸住者经-pamādavihārīsutta){: target="_blank" rel="noopener"}, Pamādavihārī Sutta
 >
 > 阿难，在圣者之律中，如何达到诸根的至上培育？在这里，当一个比丘以眼见色……以耳闻声……以鼻嗅香……以舌尝味……以身触觉……以意知法时，在他心中生起可意的，生起不可意的，生起既可意又不可意的。
@@ -664,7 +664,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 
 这三种智慧在《巴利三藏》中很少提到，在后来的典籍中却常被引用。由于这些术语的含义有些混淆，有必要审视一些经文的解释。
 
-在大多数关于这三种智慧的阐述中，闻所成慧（sutamaya-paññā）排在首位，但在原始文本中，无论是经藏（suttas）[\[56\]](#fn-fn56){:id="fr-fn56"}还是阿毗达摩（Abhidhamma），[\[57\]](#fn-fn57){:id="fr-fn57"}思所成慧（cintāmaya-paññā）都排在第一位。例外是《导论》（Nettipakaraṇa），缅甸的南传佛教传统把它纳入《巴利三藏》，作为经藏小部的一部分；《导论》中，闻所成慧（sutamaya-paññā）排在第一。[\[58\]](#fn-fn58){:id="fr-fn58"}在义注和复注中，这三个因素越来越多地称为闻所成智（sutamaya-ñāṇa）、思所成智（cintāmaya-ñāṇa）和修所成智（bhāvanāmaya-ñāṇa），即分别经学习、思惟和修行所生起的“智”。
+在大多数关于这三种智慧的阐述中，闻所成慧（sutamaya-paññā）排在首位，但在原始文本中，无论是经藏（Sutta Piṭaka）[\[56\]](#fn-fn56){:id="fr-fn56"}还是阿毗达摩（Abhidhamma），[\[57\]](#fn-fn57){:id="fr-fn57"}思所成慧（cintāmaya-paññā）都排在第一位。例外是《导论》（Nettipakaraṇa），缅甸的南传佛教传统把它纳入《巴利三藏》，作为经藏小部的一部分；《导论》中，闻所成慧（sutamaya-paññā）排在第一。[\[58\]](#fn-fn58){:id="fr-fn58"}在义注和复注中，这三个因素越来越多地称为闻所成智（sutamaya-ñāṇa）、思所成智（cintāmaya-ñāṇa）和修所成智（bhāvanāmaya-ñāṇa），即分别经学习、思惟和修行所生起的“智”。
 
 下面是它们在原始《巴利三藏》中的顺序：
 
@@ -685,11 +685,11 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 
 在《阿毗达摩·分别论》（Vibhaṅga）中，修所成慧（bhāvanāmaya-paññā）定义为“得定者的智慧”（samāpannassa-paññā），字面意思是“精进者的智慧”或“已达圆满者的智慧”。（samāpanna 这个词可以译为“伴随的”“精进的”“完成的”或“圆满的”，既可以用于积极的语境，也可以用于消极的语境，例如：“成就于训练规则”；“与出家〔pabbajjā〕相关”；“充满嫉妒和贪婪”；“沉溺于享受和玩乐”；“伴随着悲伤和哀悼”；“充满急流直下的洪流”。）
 
-然而，在佛法中，这个词单独使用时，通常指进入禅那等至（jhāna-samāpatti）。《分别论》（Vibhaṅga）的义注解释说：“具有等至者、并存在于这些等至之中的智慧，称为‘由修行实践所构成’。”[\[59\]](#fn-fn59){:id="fr-fn59"}这似乎是非常狭窄的定义。不过，包括《胜义宝函》（Paramatthamañjusā）在内的其他典籍解释说，上述定义只是一个例子；修所成慧（bhāvanāmaya-paññā）这个词的根本含义着重于对真相的清晰辨别，指在观（vipassanā）中运作的“道智”（magga-paññā）。
+然而，在佛法中，这个词单独使用时，通常指进入禅那等至（jhāna-samāpatti）。《分别论》（Vibhaṅga）的义注解释说：“具有等至者、并存在于这些等至之中的智慧，称为‘由修行实践所构成’。”[\[59\]](#fn-fn59){:id="fr-fn59"}这似乎是非常狭窄的定义。不过，包括《胜义宝函》（Paramatthamañjūsā）在内的其他典籍解释说，上述定义只是一个例子；修所成慧（bhāvanāmaya-paññā）这个词的根本含义着重于对真相的清晰辨别，指在观（vipassanā）中运作的“道智”（magga-paññā）。
 
 经典中有一种对修所成慧（bhāvanāmaya-paññā）的解释，既涵盖等至，又有更广的含义。这种解释考虑到“安止”（appanā）这个词，即禅定核心的定力。例如，《清净道论》（Visuddhimagga）说：“凭修行力量达到安止所成就的智慧，称为‘具修所成’。”[\[60\]](#fn-fn60){:id="fr-fn60"}这个解释与上面那段相关，指对一切现象的精勤观照，等同于观（vipassanā）。观慧（vipassanā-paññā）达到足够的清晰度时，心就达到定力的安止，即禅那。这种清晰的辨别与稳定、专注的注意力，能够净化、消除那些称为烦恼（kilesa）的腐朽和束缚性质，使心从部分或全部烦恼中解脱出来。带来这种转变的证悟，就是修所成慧（bhāvanāmaya-paññā），等同于“道智”（magga-ñāṇa）。
 
-在《导论》中，这三种智慧与四种人的分类联系在一起。这里考察的是前三类人，即“可教化者”（veneyya），在进入修所成慧（bhāvanāmaya-paññā）阶段之前所具备的修行资粮。同时具备闻所成慧（sutamaya-paññā）和思所成慧（cintāmaya-paññā）的人称为“速悟者”（ugghaṭitaññū），能即时领悟，即使只听到教义的纲要，也能获得洞察。只具备闻所成慧（sutamaya-paññā）的人称为“需解释才能理解者”（vipacitaññū），需要得到解释后才能理解。两种智慧都不具备的人是“可引导者”（neyya），需要凭教导和训练才能获得理解。尚未达到“可引导者”阶段的“唯语至上者”（padaparama）则不包括在内。
+在《导论》中，这三种智慧与四种人的分类联系在一起。这里考察的是前三类人，即“可教化者”（veneyya），在进入修所成慧（bhāvanāmaya-paññā）阶段之前所具备的修行资粮。同时具备闻所成慧（sutamaya-paññā）和思所成慧（cintāmaya-paññā）的人称为“速悟者”（ugghaṭitaññū），能即时领悟，即使只听到教法的纲要，也能获得洞察。只具备闻所成慧（sutamaya-paññā）的人称为“需解释才能理解者”（vipacitaññū），需要得到解释后才能理解。两种智慧都不具备的人是“可引导者”（neyya），需要凭教导和训练才能获得理解。尚未达到“可引导者”阶段、今生止于文句的“止于文句者”（padaparama）则不包括在内。
 
 综合前引各处论述，可以将三种智慧概括如下：
 
@@ -741,7 +741,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 
 第六内处意（mano）属于识蕴（viññāṇa-khandha）。
 
-第六外处法处（dhammāyatana）的内容，包括受蕴、想蕴、行蕴这三种名蕴，以及色蕴的一部分，特别是那些微细的物质形式（sukhuma-rūpa），例如：虚空界（ākāsa-dhātu）、女性、男性、轻盈、柔韧、持续、衰变、膨胀、身体转变等。例外的是涅槃（nibbāna），它超越五蕴（khandha-vinimutta）。[\[62\]](#fn-fn62){:id="fr-fn62"}
+第六外处法处（dhammāyatana）的内容，包括受蕴、想蕴、行蕴这三种名蕴，以及色蕴的一部分，特别是那些细色（sukhuma-rūpa），例如：虚空界（ākāsa-dhātu）、女根色、男根色、轻快性、柔软性、相续、老性、积集、身表与语表等。例外的是涅槃（nibbāna），它超越五蕴（khandha-vinimutta）。[\[62\]](#fn-fn62){:id="fr-fn62"}
 
 ![image](./images/illustrations/buddha-bodhi-tree-trade.jpg)
 
@@ -754,7 +754,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 \[3\] 为避免混淆，这些心的所缘通常称为“法所缘”（dhammārammaṇa），而不只称为“法”（dhamma），因为“法”这个词用于许多不同的语境，含义很多。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
-\[4\] 译者注：最后一项，尊者作者附用的英语 cognizable objects 意为“可被了知的对象”；为避免混淆，我依作者《佛教词典》中的列表翻译了这一项。[&nbsp;↩&nbsp;](#fr-fn4)
+\[4\] 译者注：最后一项，作者附用的英语 cognizable objects 意为“可被了知的对象”。中文版依作者《佛教词典》中的列表译作“可知物”，以免与英译本 mind-objects 等表述混淆。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
 \[5\] [MN 38 / M i 258-259](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}, Mahātaṇhāsaṅkhaya Sutta。[&nbsp;↩&nbsp;](#fr-fn5)
@@ -814,7 +814,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 \[23\] 参见：Ps. I. 23。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
-\[24\] 参见：[AN 6.110 / A iii 447](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-107-116-tika/#4-an-6110-想经-saññāsutta){: target="_blank" rel="noopener"}；对照：[AN 9.1 / A iv 352-353](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#1-an-91-正觉-sambodhisutta){: target="_blank" rel="noopener"}；[AN 9.3 / A iv 358](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#3-an-93-弥醯经-meghiyasutta){: target="_blank" rel="noopener"}；[Ud 4.1 / Ud 37](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}；Ps. I. 57-58, 78 等。属于“应修习法”（bhāvetabba-dhamma）的想，有时称为“有助于明的想”（vijjābhāgiya-saññā，参见：[AN 6.35 / A iii 334](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-031-042-devata/#5-an-635-明分六法-vijjābhāgiyasutta){: target="_blank" rel="noopener"}）、“有助于断除烦恼的想”（nibbedhabhāgiya-saññā，参见：SA. II. 392）、善想（kusala-saññā），或无颠倒想（aviparīta-saññā）；后两个词语参见：Nett. 126。[&nbsp;↩&nbsp;](#fr-fn24)
+\[24\] 参见：[AN 6.110 / A iii 447](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-107-116-tika/#4-an-6110-想经-saññāsutta){: target="_blank" rel="noopener"}；对照：[AN 9.1 / A iv 352-353](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#1-an-91-正觉-sambodhisutta){: target="_blank" rel="noopener"}；[AN 9.3 / A iv 358](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#3-an-93-弥醯经-meghiyasutta){: target="_blank" rel="noopener"}；[Ud 4.1 / Ud 37](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}；Ps. I. 57-58, 78 等。属于“应修习法”（bhāvetabba-dhamma）的想，有时称为“有助于明的想”（vijjābhāgiya-saññā，参见：[AN 6.35 / A iii 334](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-031-042-devata/#5-an-635-明分六法-vijjābhāgiyasutta){: target="_blank" rel="noopener"}）、“有助于断除烦恼的想”（nibbedhabhāgiya-saññā，参见：SA. II. 392）、善法想（kusala-saññā），或无颠倒想（aviparīta-saññā）；后两个词语参见：Nett. 126。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
 \[25\] 参见上一脚注。[&nbsp;↩&nbsp;](#fr-fn25)
@@ -835,7 +835,7 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 \[30\] Comp.: Pakiṇṇakaparicchedo, Ālambaṇasaṅgaho；CompṬ.: Pakiṇṇakaparicchedavaṇṇanā, Ālambaṇasaṅgahavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn30)
 {: id="fn-fn30"}
 
-\[31\] 此分类常见；重要段落包括：[SN 35.95 / S iv 73](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#2-sn-3595-摩罗迦子经-mālukyaputtasutta){: target="_blank" rel="noopener"}；Vbh. 429；Nd. I. 55。另参见：[DN 29 / D iii 135](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"} = [AN 4.23 / A ii 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#3-an-423-如来觉世间-lokasutta){: target="_blank" rel="noopener"}；[AN 4.24 / A ii 25](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#4-an-424-迦罗迦园-kāḷakārāmasutta){: target="_blank" rel="noopener"} = [Iti 4.13 / It 121-122](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-04-catukka/#113-iti-413-世间经){: target="_blank" rel="noopener"}；[MN 22 / M i 135-136](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 143 / M iii 261](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-143-anathapindikovada/){: target="_blank" rel="noopener"}；[SN 24.1 / S iii 202-203](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-24-ditthi/sn-24-ditthi/#11-sn-241-风不吹经-vātasutta){: target="_blank" rel="noopener"}；[AN 11.7 / A v 318](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#7-an-117-想经-saññāsutta){: target="_blank" rel="noopener"}, [AN 11.18–21 / A v 353-358](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#8-an-1118-三摩地之一-paṭhamasamādhisutta){: target="_blank" rel="noopener"}；[AN 11.8 / A v 321-322](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#8-an-118-作意经-manasikārasutta){: target="_blank" rel="noopener"}。以复合词形式出现于：[MN 102 / M ii 231-232](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-102-pancattaya/){: target="_blank" rel="noopener"}；[Snp 63 / Sn 209-210](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#63-snp-63-海摩迦问经-hemakamāṇavapucchā){: target="_blank" rel="noopener"}；Nd. I. 9, 50-51, 53-54, 133-134, 189-190, 203-204, 227, 245, 247, 333-334；Nd. II. 16。作为所见、所闻、所经验（diṭṭha、suta、muta）的三重分类，例如：[SN 9.10 / S i 202-203](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-09-vana/sn-09-vana/#110-sn-910-课诵经-sajjhāyasutta){: target="_blank" rel="noopener"}；[Snp 42 / Sn 155](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#42-snp-42-净八颂经-suddhaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 51 / Sn 175-176](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#51-snp-51-大集积经-mahābyūhasutta){: target="_blank" rel="noopener"}；Nd. I. 95-96, 106, 110-111, 315；Nd. II. 28。[&nbsp;↩&nbsp;](#fr-fn31)
+\[31\] 此分类常见；重要段落包括：[SN 35.95 / S iv 73](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#2-sn-3595-摩罗迦子经-mālukyaputtasutta){: target="_blank" rel="noopener"}；Vbh. 429；Nd. I. 55。另参见：[DN 29 / D iii 135](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"} = [AN 4.23 / A ii 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#3-an-423-如来觉世间-lokasutta){: target="_blank" rel="noopener"}；[AN 4.24 / A ii 25](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#4-an-424-迦罗迦园-kāḷakārāmasutta){: target="_blank" rel="noopener"} = [Iti 4.13 / It 121-122](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-04-catukka/#113-iti-413-世间经){: target="_blank" rel="noopener"}；[MN 22 / M i 135-136](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 143 / M iii 261](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-143-anathapindikovada/){: target="_blank" rel="noopener"}；[SN 24.1 / S iii 202-203](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-24-ditthi/sn-24-ditthi/#11-sn-241-风不吹经-vātasutta){: target="_blank" rel="noopener"}；[AN 11.7 / A v 318](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#7-an-117-想经-saññāsutta){: target="_blank" rel="noopener"}, [AN 11.18–21 / A v 353-358](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#8-an-1118-三摩地之一-paṭhamasamādhisutta){: target="_blank" rel="noopener"}；[AN 11.8 / A v 321-322](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#8-an-118-作意经-manasikārasutta){: target="_blank" rel="noopener"}。以复合词形式出现于：[MN 102 / M ii 231-232](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-102-pancattaya/){: target="_blank" rel="noopener"}；[Snp 63 / Sn 209-210](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#63-snp-63-海摩迦问经-hemakamāṇavapucchā){: target="_blank" rel="noopener"}；Nd. I. 9, 50-51, 53-54, 133-134, 189-190, 203-204, 227, 245, 247, 333-334；Nd. II. 16。作为所见、所闻、所感（diṭṭha、suta、muta）的三重分类，例如：[SN 9.10 / S i 202-203](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-09-vana/sn-09-vana/#110-sn-910-课诵经-sajjhāyasutta){: target="_blank" rel="noopener"}；[Snp 42 / Sn 155](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#42-snp-42-净八颂经-suddhaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 51 / Sn 175-176](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#51-snp-51-大集积经-mahābyūhasutta){: target="_blank" rel="noopener"}；Nd. I. 95-96, 106, 110-111, 315；Nd. II. 28。[&nbsp;↩&nbsp;](#fr-fn31)
 {: id="fn-fn31"}
 
 \[32\] 眼（cakkhu）和耳（sota）能辨识“未到达根处”的所缘：appattavisayaggāhika/appattagāhika。鼻（ghāna）、舌（jivhā）和身（kāya）能辨识“到达根处”的所缘：sampattavisayaggāhika/sampattagāhika。参见：Comp.: Rūpaparicchedo, Rūpavibhāgo；CompṬ.: Rūpaparicchedavaṇṇanā, Rūpavibhāgavaṇṇanā；VismṬ.: Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn32)
@@ -865,16 +865,16 @@ indriya 一词通常用来指根的积极运作，即根在日常生活中以及
 \[40\] 参阅第十三章“善友”，关于修行的初步阶段（第一项因素：善友）。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
-\[41\] 例如：Nd. I. 64-65, 105, 162, 169-170, 310-311。这些术语最常以见（diṭṭhi）、忍（khanti）和意乐（ruci）的形式组合出现，例如：[MV 1 / Vin i 69-70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, Mahākhandhaka, Aññatitthiyapubbakathā；它出现在《大义释》（Mahāniddesa）的许多段落中。这三个术语有时伴随着志趣（ajjhāsaya）和意向（adhippāya）这两个词，例如：Nd. I. 64-65；Nd. II. 43, 50。这些同义词的最大集合包括：见（diṭṭhi）、忍（khanti）、意乐（ruci）、所接受的信念（ādāya）、教义和戒律（dhamma-vinaya）、根本教义（pāvacana）、至高修行（brahmacariya）和导师的教导（satthu-sāsana），例如：Nd. I. 40, 156；Nd. II. 9, 20；Vbh. 245-246；在这些情况下，指的就是佛教。[&nbsp;↩&nbsp;](#fr-fn41)
+\[41\] 例如：Nd. I. 64-65, 105, 162, 169-170, 310-311。这些术语最常以见（diṭṭhi）、忍（khanti）和意乐（ruci）的形式组合出现，例如：[MV 1 / Vin i 69-70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, Mahākhandhaka, Aññatitthiyapubbakathā；它出现在《大义释》（Mahāniddesa）的许多段落中。这三个术语有时伴随着志趣（ajjhāsaya）和意向（adhippāya）这两个词，例如：Nd. I. 64-65；Nd. II. 43, 50。这些同义词的最大集合包括：见（diṭṭhi）、忍（khanti）、意乐（ruci）、所接受的信念（ādāya）、法与律（dhamma-vinaya）、圣教（pāvacana）、梵行（brahmacariya）和导师的教诫（satthu-sāsana），例如：Nd. I. 40, 156；Nd. II. 9, 20；Vbh. 245-246；在这些情况下，指的就是佛教。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
 \[42\] 另参见附注 2.3“两层真理”。[&nbsp;↩&nbsp;](#fr-fn42)
 {: id="fn-fn42"}
 
-\[43\] VinA. I. 21；DA. I. 19；DhsA. 21, 56；MA. I. 217 = SA. 13。[&nbsp;↩&nbsp;](#fr-fn43)
+\[43\] VinA. I. 21；DA. I. 19；DhsA. 21, 56；MA. I. 217 = SA. II. 13。[&nbsp;↩&nbsp;](#fr-fn43)
 {: id="fn-fn43"}
 
-\[44\] 译者注：作者在此处使用了这个故事的泰语版本，讲述一只兔子听到椰子掉在地上的声音后惊慌失措，以为世界末日来临。[&nbsp;↩&nbsp;](#fr-fn44)
+\[44\] 译者注：泰文原作用兔子听到椰子落地的故事；英译本改用西方童话“小鸡快跑”（橡子砸头）。[&nbsp;↩&nbsp;](#fr-fn44)
 {: id="fn-fn44"}
 
 \[45\] 在《阿毗达摩》中，“颠倒”（vipallāsa）称为“vipariyesa”（Vbh. 376；这个替代词来源于经藏，在 [SN 8.4 / S i 188-189](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-08-vangisa/sn-08-vangisa/#14-sn-84-阿难经-ānandasutta){: target="_blank" rel="noopener"} 中；对照：SA. I. 271；NdA. I. 163；DhsA. 253）。在 VinṬ.: Dutiyapārājikaṁ, Verañjakaṇḍavaṇṇanā 中，指出这三种颠倒依其力量大小排列，从弱到强。[&nbsp;↩&nbsp;](#fr-fn45)

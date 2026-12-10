@@ -1,0 +1,9 @@
+D04 校验摘要（Asia/Shanghai）
+
+kramdown：0 warnings；全书脚注 2120/2120。
+frozen_check：相对开批基线 5df9e44，仅 three-characteristics.md 变更。latin_per_line 8 处实改行已登记 latin-allow。无标题解冻。无 images／fn／URL 违规。
+标点：check_punctuation 通过（无「」；分号仅记录）。
+列表：three-characteristics.md L728 MIX 为 MN2 列表既有句式混排，非本批引入。
+内部链接／脚注编号：未改总数。
+nav/h1/yml：未改。
+D01／D02／D03 书稿与审阅 HTML：未改。

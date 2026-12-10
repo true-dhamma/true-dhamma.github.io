@@ -1,0 +1,946 @@
+[
+  {
+    "id": "D03-001",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      86
+    ],
+    "line": 86,
+    "old": "也称 upekkha，",
+    "new": "也称 upekkhā，",
+    "cat": "拼写",
+    "reason": "专家1/2/3/5：upekkha 漏长音符，应为 upekkhā。",
+    "th_pali": "upekkhā",
+    "en": "",
+    "norms": "latin 拼写纠错；T40-14 同类登记",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-002",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      412
+    ],
+    "line": 412,
+    "old": "对应梵语的 ṡruti",
+    "new": "对应梵语的 śruti",
+    "cat": "拼写",
+    "reason": "专家1/2/3：ṡruti 误用圆点 ṡ，IAST 应为 śruti。",
+    "th_pali": "śruti",
+    "en": "",
+    "norms": "latin 拼写纠错",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-003",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      416
+    ],
+    "line": 416,
+    "old": "diṭṭhi（梵语：dṛishṭi）",
+    "new": "见（diṭṭhi；梵语：dṛṣṭi）",
+    "cat": "拼写",
+    "reason": "专家1/2/3：dṛishṭi 非标准；IAST 为 dṛṣṭi。顺带按 R12-6 中文在前（本句讲 diṭṭhi 一词）。",
+    "th_pali": "diṭṭhi / dṛṣṭi",
+    "en": "",
+    "norms": "latin 拼写；R12-6；T40-13",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-004",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      427
+    ],
+    "line": 427,
+    "old": "（takka naya ākāraparivitaka）",
+    "new": "（takka naya ākāraparivitakka）",
+    "cat": "拼写",
+    "reason": "专家1/2/3：ākāraparivitaka 漏 k，标准为 ākāraparivitakka。",
+    "th_pali": "ākāraparivitakka",
+    "en": "",
+    "norms": "latin 拼写纠错",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-005",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      688
+    ],
+    "line": 688,
+    "old": "《胜义宝函》（Paramatthamañjusā）",
+    "new": "《胜义宝函》（Paramatthamañjūsā）",
+    "cat": "拼写",
+    "reason": "专家3：Paramatthamañjusā 缺长音符 ū。",
+    "th_pali": "Paramatthamañjūsā",
+    "en": "",
+    "norms": "latin 拼写纠错",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-006",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      874
+    ],
+    "line": 874,
+    "old": "MA. I. 217 = SA. 13",
+    "new": "MA. I. 217 = SA. II. 13",
+    "cat": "拼写",
+    "reason": "专家1：脚注[43]漏册号 II.；附注2.3已写对 SA. II. 13。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "出处体例",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-007",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      457
+    ],
+    "line": 457,
+    "old": "巴利文本协会的《巴利英词典》",
+    "new": "巴利圣典协会的《巴利英词典》",
+    "cat": "词表",
+    "reason": "专家1/2/3/5：词表定专名“巴利圣典协会”（Pali Text Society），不作“巴利文本协会”。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "glossary core PTS",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-008",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      26
+    ],
+    "line": 26,
+    "old": "行有无数种，可分为善、不善和中性。",
+    "new": "行有无数种，可分为善、不善和无记。",
+    "cat": "词表",
+    "reason": "专家1/2/3/5：abyākata 词表定“无记”，勿作“中性”。",
+    "th_pali": "abyākata",
+    "en": "",
+    "norms": "reader-d-s1 abyākata",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-009",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      74
+    ],
+    "line": 74,
+    "old": "这个词字面意思是“接触”，但在佛法中特指根、境、识三者的和合。这里的 phassa 可译为“认知”。",
+    "new": "这个词字面意思是“接触”，但在佛法中特指根、境、识三者的和合；因此这里的“触”并非单纯的物理碰撞，而是启动感知与觉知的关键作用。",
+    "cat": "可读",
+    "reason": "专家0/1/2/3：删英译腔“这里的 phassa 可译为‘认知’”；中文佛学不把 phassa 译作认知。",
+    "th_pali": "phassa",
+    "en": "cognizable / cognition（英译面向英语读者）",
+    "norms": "RT32-1；专家共识",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-010",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      119
+    ],
+    "line": 119,
+    "old": "渴望摆脱或去除这个所缘（= taṇhā）。人从负面意义上被这个所缘困住、执取它（= upādāna）",
+    "new": "渴望摆脱或去除这个所缘（taṇhā）。人从负面意义上被这个所缘困住、执取它（upādāna）",
+    "cat": "体例",
+    "reason": "专家0/1/2：去掉西方笔记式等号括注。",
+    "th_pali": "taṇhā；upādāna",
+    "en": "",
+    "norms": "T40-1；禁止括注内 =",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-011",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      141
+    ],
+    "line": 141,
+    "old": "看色、听声、嗅香、尝味、触触，幻想愉悦的念头。",
+    "new": "看色、听声、嗅香、尝味、接触触尘，以及回味或幻想愉悦的念头。",
+    "cat": "可读",
+    "reason": "专家1/2/3：“触触”连读磕绊；改为接触触尘，并补“以及回味”。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "专家共识",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-012",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      448
+    ],
+    "line": 448,
+    "old": "所以为了更准确，他们把水定义为氧化氢（H2O），把食盐定义为氯化钠（NaCl）。（请注意，这个比较并不完全符合这里对胜义谛的描述，但它说明，即使在其他知识领域，真理的某些方面也有别于人们日常的理解和定义。）",
+    "new": "所以为了更准确，他们把水定义为一氧化二氢（H₂O），把食盐定义为氯化钠（NaCl）。请注意，这个比较并不完全符合这里对胜义谛的描述，但它说明，即使在其他知识领域，真理的某些方面也有别于人们日常的理解和定义。",
+    "cat": "法义",
+    "reason": "专家1/2/3：氧化氢→一氧化二氢，H2O→H₂O；专家0 Q-D-022：句外大括号按语移入正文。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "Q-D-022；RT19-9；科学常识",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-013",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      488
+    ],
+    "line": 488,
+    "old": "还有小鸡快跑的故事：它被一颗橡子砸到头，就以为天要塌下来了。",
+    "new": "还有兔子听到椰子落地声就惊慌失措、以为世界末日来临的故事。",
+    "cat": "法义",
+    "reason": "专家0/1/2/5 Q-D-022：正文依英译改成小鸡快跑，与注[44]泰语兔子故事脱节；按 RT32-1 恢复泰文原意。",
+    "th_pali": "无需对照",
+    "en": "Chicken Little（英译本改写）",
+    "norms": "Q-D-022；RT32-1",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-014",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      877
+    ],
+    "line": 877,
+    "old": "译者注：作者在此处使用了这个故事的泰语版本，讲述一只兔子听到椰子掉在地上的声音后惊慌失措，以为世界末日来临。",
+    "new": "译者注：正文已按泰文原意写兔子与椰子落地；英译本曾改用西方童话“小鸡快跑”（橡子砸头）。",
+    "cat": "体例",
+    "reason": "专家0/1/2：注[44]随正文对齐，说明英译改写。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "Q-D-022；T40-12 脚注随正文",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-015",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      667
+    ],
+    "line": 667,
+    "old": "无论是经藏（suttas）",
+    "new": "无论是经藏（Sutta Piṭaka）",
+    "cat": "体例",
+    "reason": "专家0/1/2 Q-D-022：去掉英文复数 suttas；经藏用 Sutta Piṭaka 或径作经藏。",
+    "th_pali": "sutta / Sutta Piṭaka",
+    "en": "",
+    "norms": "Q-D-022；v7 不加英文复数括注",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-016",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      386
+    ],
+    "line": 386,
+    "old": "由修行而生起的智慧。（参见附注 2.2“产生智慧的因素”）",
+    "new": "由修行而生起的智慧。详见附注 2.2“产生智慧的因素”。",
+    "cat": "体例",
+    "reason": "专家0/1 Q-D-022：句外括号参见移入正文。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "Q-D-022；RT19-9",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-017",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      507
+    ],
+    "line": 507,
+    "old": "（这里“佛陀之语”指“佛陀等贤者之语”〔buddhādivacana〕，即《巴利三藏》中佛陀、诸上首弟子以及后来的学者和贤哲的教法。为求简洁，用了这个简短的标题。出处标注会说明哪些段落出自佛陀弟子。）",
+    "new": "说明：本节标题“佛陀关于六处的开示”对应广义的“佛陀等贤者之语”（buddhādivacana），即《巴利三藏》中佛陀、诸上首弟子以及后来的学者和贤哲的教法；为求简洁而用此标题。出处标注会说明哪些段落出自佛陀弟子。",
+    "cat": "可读",
+    "reason": "专家0/1/2/3：题下整段句外括号且首句“佛陀之语”与标题“六处的开示”脱节；移入正文并理顺指代。",
+    "th_pali": "buddhādivacana",
+    "en": "",
+    "norms": "Q-D-022；RT19-9；专家3 P0-11",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-018",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      17
+    ],
+    "line": 17,
+    "old": "两者都依靠特定的“根门”（dvāra）或“通道”与世界建立联系：",
+    "new": "两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：",
+    "cat": "术语",
+    "reason": "专家0/2/5 Q-D-022：dvāra 是门，不宜通称根门；经验对象用“世间”。",
+    "th_pali": "dvāra",
+    "en": "",
+    "norms": "Q-D-022；glossary āyatana/dvāra",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-019",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      19
+    ],
+    "line": 19,
+    "old": "1.  六根门（phassa-dvāra）：即触之门。通过眼、耳、鼻、舌、身、意这些根门，觉知、体验世界。通过这些根门认识的对象，称为六所缘（ārammaṇa），即色、声、香、味、触、法。",
+    "new": "1.  六根门（phassa-dvāra）：即触之门。通过眼、耳、鼻、舌、身、意这六扇门，觉知并体验世间。通过这些门认识的对象，称为六所缘（ārammaṇa），即色、声、香、味、触、法。",
+    "cat": "术语",
+    "reason": "专家2/5：六根门项内“根门/世界”理顺；触之门保留。",
+    "th_pali": "phassa-dvāra",
+    "en": "",
+    "norms": "Q-D-022",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-020",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      24
+    ],
+    "line": 24,
+    "old": "请注意，就日常生活中的主动参与而言，第一个系统中的“根门”（dvāra）在经典中通常称为 āyatana，意为“认知领域”或“认知路径”。所以这里的分析用 āyatana，而不用 dvāra。",
+    "new": "请注意，就生命实际运作的过程而言，第一个系统在经典中通常称为“处”（āyatana），意为认知的领域或路径，而不用“门”（dvāra）。所以这里的分析用“处”，而不用“门”。",
+    "cat": "术语",
+    "reason": "专家0/2/5 Q-D-022：点明 āyatana＝处、dvāra＝门，去掉裸巴利充当宾语；顺带理顺“主动参与”英译腔。",
+    "th_pali": "āyatana；dvāra",
+    "en": "",
+    "norms": "Q-D-022；R12-6；T40-11",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-021",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      35
+    ],
+    "line": 35,
+    "old": "所以本章只着重于上述第一个系统，即六根门的性质和正常运作。",
+    "new": "所以本章只着重于上述第一个系统，即六处的性质和正常运作。",
+    "cat": "术语",
+    "reason": "专家2：本章标题是六处；导论收束不应再混称六根门。",
+    "th_pali": "āyatana",
+    "en": "",
+    "norms": "Q-D-022",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-022",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      39
+    ],
+    "line": 39,
+    "old": "āyatana 一词的字面意思是“连接”或“领域”，这里指“认知连接”“认知领域”“觉知之源”或“感知之门”。这样的门有六个：眼、耳、鼻、舌、身、意。",
+    "new": "“处”（āyatana）的字面意思是“连接”或“领域”，这里指认知的连接、领域、觉知之源，或感知的门径。这样的处有六个：眼、耳、鼻、舌、身、意。",
+    "cat": "术语",
+    "reason": "专家2/5：节首裸 āyatana 补中文主称“处”；“门”改为门径以免与 dvāra 混。",
+    "th_pali": "āyatana",
+    "en": "",
+    "norms": "Q-D-022；R12-6",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-023",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      15
+    ],
+    "line": 15,
+    "old": "主要在于与世界的日常接触和互动，也就是与世界的关系。",
+    "new": "主要在于与世间的日常接触和互动，也就是与世间的关系。",
+    "cat": "术语",
+    "reason": "专家2/5：经验语境 loka 用“世间”。",
+    "th_pali": "loka",
+    "en": "",
+    "norms": "专家共识 loka",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-024",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      41
+    ],
+    "line": 41,
+    "old": "与世界相连，与外部环境相连。然而，世界只向人揭示它有限的一部分，取决于人的认知官能或工具，也就是上面说的六根。所以，六根中的每一根都与外部世界中特定的“所缘”配对。",
+    "new": "与世间相连，与外境相连。然而，世间只向人展现有限的一部分，这取决于人所具备的认知器官或工具，也就是上面说的六根（亦称“六内处”）。所以，六根中的每一根，都与外部世间中特定的“所缘”一一对应。",
+    "cat": "术语",
+    "reason": "专家2/5：世界→世间；六根补“六内处”。",
+    "th_pali": "loka；āyatana",
+    "en": "",
+    "norms": "专家共识",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-025",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      43
+    ],
+    "line": 43,
+    "old": "这些所缘也称为 āyatana，因为它们也是觉知的连接或觉知之源。不过，与刚才说的六内处不同，这些所缘存在于外部世界，所以称为外处。",
+    "new": "这些所缘也称为“处”（āyatana），因为它们同样是觉知的连接处或来源。不过，与刚才说的六内处不同，这些所缘存在于外境之中，所以称为外处。",
+    "cat": "术语",
+    "reason": "专家2：外处句补中文“处”；外部世界→外境。",
+    "th_pali": "āyatana",
+    "en": "",
+    "norms": "Q-D-022；R12-6",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-026",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      288
+    ],
+    "line": 288,
+    "old": "1.  五根（pasāda）：在眼、耳、鼻、舌、身方面作为觉知媒介的净色或敏感性。",
+    "new": "1.  五净色（pasāda）：在眼、耳、鼻、舌、身方面作为觉知媒介的净色或敏感性。",
+    "cat": "词表",
+    "reason": "专家0/2/5：pasāda 在阿毗达摩色法中为五净色，勿作“五根”。",
+    "th_pali": "pasāda-rūpa",
+    "en": "",
+    "norms": "reader-d-s1 pasāda",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-027",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      281
+    ],
+    "line": 281,
+    "old": "共十六种，包括凝聚界（āpo-dhātu）；女性特质（itthī-bhāva）；男性特质（purisa-bhāva）；心的物质基础（hadaya-rūpa）；命根（jīvitindriya）；营养物质（āhāra-rūpa，又称营养精髓／ojā）；空间（ākāsa）；身表（kāya-viññatti）；语表（vacī-viññatti）；三种可变性质素（vikāra-rūpa），即轻快（lahutā）、柔软或柔韧（mudutā）、适用（kammaññatā）；四种显著特征的物质特质（lakkhaṇa-rūpa），即生长或扩大（upacaya）、持续（santati）、衰变（jaratā）、坏灭（aniccatā）。",
+    "new": "共十六种，包括水界（āpo-dhātu，亦称凝聚界）；女根色（itthindriya）；男根色（purisindriya）；心所依色（hadaya-rūpa）；命根（jīvitindriya）；营养素（āhāra-rūpa，又称营养精髓 ojā）；虚空界（ākāsa-dhātu）；身表（kāya-viññatti）；语表（vacī-viññatti）；三种可变性色（vikāra-rūpa），即轻快性（lahutā）、柔软性（mudutā）、适业性（kammaññatā）；四种相色（lakkhaṇa-rūpa），即积集（upacaya）、相续（santati）、老性（jaratā）、无常性（aniccatā）。",
+    "cat": "法义",
+    "reason": "专家1/2/3/5：十六细色与附录三及阿毗达摩定译对齐；营养精髓／ojā 去斜线；upacaya 不作膨胀。",
+    "th_pali": "āpo-dhātu；upacaya；ojā",
+    "en": "",
+    "norms": "reader-d-s1 upacaya；专家共识",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-028",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      744
+    ],
+    "line": 744,
+    "old": "特别是那些微细的物质形式（sukhuma-rūpa），例如：虚空界（ākāsa-dhātu）、女性、男性、轻盈、柔韧、持续、衰变、膨胀、身体转变等。",
+    "new": "特别是那些细色（sukhuma-rūpa），例如：虚空界（ākāsa-dhātu）、女根色、男根色、轻快性、柔软性、相续、老性、积集、身表与语表等。",
+    "cat": "法义",
+    "reason": "专家1/2/5：附录三与正文十六细色对齐；膨胀→积集。",
+    "th_pali": "upacaya；sukhuma-rūpa",
+    "en": "",
+    "norms": "reader-d-s1 upacaya",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-029",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      326
+    ],
+    "line": 326,
+    "old": "3.  “所经验”（muta）：即气味、味道和触觉，也就是经鼻、舌、身觉知的事物。",
+    "new": "3.  “所感”（muta）：即气味、味道和触觉，也就是经鼻、舌、身觉知的事物。",
+    "cat": "词表",
+    "reason": "专家1/2/5：muta 与 SN 35.95／注48统一为“所感”（南传常见亦作所觉）。",
+    "th_pali": "muta",
+    "en": "",
+    "norms": "专家共识 muta",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-030",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      597
+    ],
+    "line": 597,
+    "old": "比丘们，如何才能精进安住呢？",
+    "new": "比丘们，如何才能不放逸而住呢？",
+    "cat": "词表",
+    "reason": "专家2/3：appamādavihārī＝不放逸住者，非精进安住者。",
+    "th_pali": "appamāda",
+    "en": "",
+    "norms": "glossary appamāda",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-031",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      597
+    ],
+    "line": 597,
+    "old": "所以此人即称为“精进安住者”。",
+    "new": "所以此人即称为“不放逸住者”。",
+    "cat": "词表",
+    "reason": "专家2/3：appamādavihārī 定译不放逸住者。",
+    "th_pali": "appamādavihārī",
+    "en": "",
+    "norms": "glossary appamāda",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-032",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      597
+    ],
+    "line": 597,
+    "old": "有乐的人心会变得专注。当心专注时，诸法就会显现。因为诸法显现，所以此人即称为“不放逸住者”。",
+    "new": "有乐的人心得定。当心得定时，诸法就会显现。因为诸法显现，所以此人即称为“不放逸住者”。",
+    "cat": "法义",
+    "reason": "专家2：悦→喜→轻安→乐→定；“变得专注”丢掉定（samādhi）。",
+    "th_pali": "samādhiyati",
+    "en": "",
+    "norms": "R4-09 次第；glossary samādhi",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-033",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      787
+    ],
+    "line": 787,
+    "old": "“当他安住于最上想（ākiñcaññāyatana），即最微细精妙的想时，他会想到：",
+    "new": "“当他安住于最上想（saññagga），即最微细精妙的想时，他会想到：",
+    "cat": "法义",
+    "reason": "专家2/3/5：DN 9 原文是 saññagga（想的顶点），误标为 ākiñcaññāyatana（无所有处）。",
+    "th_pali": "saññagga（DN 9）；非 ākiñcaññāyatana",
+    "en": "",
+    "norms": "核对 DN 9；latin 替换登记",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-034",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      868
+    ],
+    "line": 868,
+    "old": "教义和戒律（dhamma-vinaya）、根本教义（pāvacana）、至高修行（brahmacariya）和导师的教导（satthu-sāsana）",
+    "new": "法与律（dhamma-vinaya）、圣教（pāvacana）、梵行（brahmacariya）和导师的教诫（satthu-sāsana）",
+    "cat": "词表",
+    "reason": "专家2/3/5：dhamma-vinaya＝法与律；禁“教义”；brahmacariya＝梵行。",
+    "th_pali": "dhamma-vinaya；brahmacariya",
+    "en": "",
+    "norms": "RT19-3；glossary brahmacariya；core dhammavinaya",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-035",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      250
+    ],
+    "line": 250,
+    "old": "pariññā（“彻底知”）、ñāṇa（“清晰知”“直接知”）、vijjā（“真知”）、aññā（“究竟智”）、abhiññā（“证智”）、buddhi（“智力”）、bodhi（“觉悟”）和 sambodhi（“完全觉悟”）。",
+    "new": "遍知（pariññā）、智（ñāṇa）、明（vijjā）、究竟智（aññā）、证智（abhiññā）、觉慧（buddhi）、菩提（bodhi）和正等觉（sambodhi）。",
+    "cat": "词表",
+    "reason": "专家2/5：中文在前；vijjā＝明（不作真知）；buddhi 不作智力。",
+    "th_pali": "vijjā；buddhi",
+    "en": "",
+    "norms": "glossary vijjā；R12-6",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-036",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      692
+    ],
+    "line": 692,
+    "old": "尚未达到“可引导者”阶段的“唯语至上者”（padaparama）则不包括在内。",
+    "new": "尚未达到“可引导者”阶段、今生止于文句的“止于文句者”（padaparama）则不包括在内。",
+    "cat": "词表",
+    "reason": "专家2/5：padaparama 词表定“止于文句者”，不作唯语至上者。",
+    "th_pali": "padaparama",
+    "en": "",
+    "norms": "reader-d-s1 padaparama",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-037",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      33
+    ],
+    "line": 33,
+    "old": "身行、语行、意行即身思、语思、意思，分别经由身门、语门、意门表达，成为身业、语业、意业",
+    "new": "身行、语行、意行即身思、语思、意之思，分别经由身门、语门、意门表达，成为身业、语业、意业",
+    "cat": "可读",
+    "reason": "专家2：alt 中“意思”易读成 meaning；改为意之思（mano-sañcetanā）。SVG 本体入配图勘误队列。",
+    "th_pali": "mano-sañcetanā",
+    "en": "",
+    "norms": "专家2 sp2-ch02-001",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-038",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      168
+    ],
+    "line": 168,
+    "old": "依次生起受、想、思量（vitakka）、戏论与戏论想",
+    "new": "依次生起受、想、寻（vitakka）、戏论与戏论想",
+    "cat": "词表",
+    "reason": "专家2：vitakka＝寻，不作思量（思量属 saṅkappa）。SVG 本体入配图勘误队列。",
+    "th_pali": "vitakka",
+    "en": "",
+    "norms": "glossary vitakka；专家2 sp2-ch02-002",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-039",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      228
+    ],
+    "line": 228,
+    "old": "又称有助于如实了知的想（vijjābhāgiya-saññā），或其他类似的名称。",
+    "new": "又称有助于明的想（vijjābhāgiya-saññā），或其他类似的名称。",
+    "cat": "词表",
+    "reason": "专家2/5：与脚注[24]“有助于明的想”对齐。",
+    "th_pali": "vijjābhāgiya-saññā",
+    "en": "",
+    "norms": "专家共识 vijjābhāgiya-saññā",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-040",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      817
+    ],
+    "line": 817,
+    "old": "善想（kusala-saññā），或无颠倒想（aviparīta-saññā）",
+    "new": "善法想（kusala-saññā），或无颠倒想（aviparīta-saññā）",
+    "cat": "词表",
+    "reason": "专家2/5：脚注[24]“善想”与正文“善法想”对齐。",
+    "th_pali": "kusala-saññā",
+    "en": "",
+    "norms": "T40-12",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-041",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      67
+    ],
+    "line": 67,
+    "old": "六外处：色（可见物）、声（可闻物）、香（可嗅物）、味（可尝物）、触（可触物）、法（可知物）",
+    "new": "六外处：色〔可见物〕、声〔可闻物〕、香〔可嗅物〕、味〔可尝物〕、触〔可触物〕、法〔可知物〕",
+    "cat": "体例",
+    "reason": "专家1/2：经文引文中非原文增补用六角括号〔〕（T40-10）。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "T40-10",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-042",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      35
+    ],
+    "line": 35,
+    "old": "已经讨论过行蕴是决定心的品质和属性的因素（saṅkhāra）。",
+    "new": "已经讨论过，行蕴（saṅkhāra）决定着心的品质与属性。",
+    "cat": "体例",
+    "reason": "专家1/2：括注挂在“因素”后悬空；移至行蕴。",
+    "th_pali": "saṅkhāra",
+    "en": "",
+    "norms": "R12-6",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-043",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      21
+    ],
+    "line": 21,
+    "old": "2.  三业门（kamma-dvāra）：身（kāya-dvāra）、语（vacī-dvāra）和意（mano-dvāra）。通过这些门对世界做出行为和回应，从而产生身业（kāya-kamma）、语业（vacī-kamma）和意业（mano-kamma）。",
+    "new": "2.  三业门（kamma-dvāra）：即造作之门，包括身门（kāya-dvāra）、语门（vacī-dvāra）和意门（mano-dvāra）。通过这些门对世间做出行为和回应，从而产生身业（kāya-kamma）、语业（vacī-kamma）和意业（mano-kamma）。",
+    "cat": "可读",
+    "reason": "专家1/2：补“即造作之门”与“门”字；世界→世间。",
+    "th_pali": "kamma-dvāra",
+    "en": "",
+    "norms": "专家共识",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-044",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      119
+    ],
+    "line": 119,
+    "old": "如果与所缘接触带来苦受或不适受（dukkha-vedanā）",
+    "new": "如果与所缘接触带来苦受（dukkha-vedanā）",
+    "cat": "术语",
+    "reason": "专家2：前文已定 dukkha-vedanā＝苦受，删自造“不适受”。",
+    "th_pali": "dukkha-vedanā",
+    "en": "",
+    "norms": "专家2",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-045",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      117
+    ],
+    "line": 117,
+    "old": "最后，人采取种种身行和语行，以达到渴望的目标，获得乐受。",
+    "new": "最后，人采取种种身体和言语上的行动，以达到渴望的目标，获得乐受。",
+    "cat": "术语",
+    "reason": "专家2/5：此处非缘起“身行／语行”术语，指普通行动。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "专家共识",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-046",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      692
+    ],
+    "line": 692,
+    "old": "即使只听到教义的纲要，也能获得洞察。",
+    "new": "即使只听到教法的纲要，也能获得洞察。",
+    "cat": "词表",
+    "reason": "专家2：禁“教义”（RT19-3）。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "RT19-3",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-047",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      667
+    ],
+    "line": 667,
+    "old": "还是阿毗达摩（Abhidhamma）",
+    "new": "还是论藏（Abhidhamma）",
+    "cat": "体例",
+    "reason": "专家1/2：与经藏对举时用论藏；Abhidhamma 保留括注。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "G6；专家共识",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-048",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      74
+    ],
+    "line": 74,
+    "old": "根（āyatana）、所缘（ārammaṇa）、识（viññāṇa）三个因素都具备时，觉知便会生起。",
+    "new": "根处（āyatana）、所缘（ārammaṇa）、识（viññāṇa）三个因素都具备时，觉知便会生起。",
+    "cat": "术语",
+    "reason": "专家2/5：此处 āyatana 是内处，作“根处”以免与 indriya 根混。",
+    "th_pali": "āyatana",
+    "en": "",
+    "norms": "Q-D-022",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-049",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      455
+    ],
+    "line": 455,
+    "old": "\\[Saṅganī Mūlaṭīkā: 165, 280\\]",
+    "new": "\\[Saṅgaṇī Mūlaṭīkā: 165, 280\\]",
+    "cat": "拼写",
+    "reason": "专家1：Saṅganī 统一为 Saṅgaṇī。",
+    "th_pali": "Saṅgaṇī",
+    "en": "",
+    "norms": "latin 拼写",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-050",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      158
+    ],
+    "line": 158,
+    "old": "所想的，便去思量；所思量的，便去戏论（papañca）。",
+    "new": "所想的，便去寻思；所寻思的，便去戏论（papañca）。",
+    "cat": "词表",
+    "reason": "专家2：MN 18 vitakketi／vitakka＝寻思，不作思量。",
+    "th_pali": "vitakka",
+    "en": "",
+    "norms": "glossary vitakka",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-051",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      358
+    ],
+    "line": 358,
+    "old": "关乎所见、所闻、所经验的见解",
+    "new": "关乎所见、所闻、所感的见解",
+    "cat": "词表",
+    "reason": "专家1/2：Nd 引文 muta 统一为所感。",
+    "th_pali": "muta",
+    "en": "",
+    "norms": "muta",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-052",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      838
+    ],
+    "line": 838,
+    "old": "作为所见、所闻、所经验（diṭṭha、suta、muta）的三重分类",
+    "new": "作为所见、所闻、所感（diṭṭha、suta、muta）的三重分类",
+    "cat": "词表",
+    "reason": "专家1/2：脚注[31] muta 统一为所感。",
+    "th_pali": "muta",
+    "en": "",
+    "norms": "muta",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-053",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      757
+    ],
+    "line": 757,
+    "old": "译者注：最后一项，尊者作者附用的英语 cognizable objects 意为“可被了知的对象”；为避免混淆，我依作者《佛教词典》中的列表翻译了这一项。",
+    "new": "译者注：最后一项，作者附用的英语 cognizable objects 意为“可被了知的对象”。中文版依作者《佛教词典》中的列表译作“可知物”，以免与英译本 mind-objects 等表述混淆。",
+    "cat": "体例",
+    "reason": "专家0/2/3：英译者第一人称“我”按 RT32-1 改写为中文版说明。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "RT32-1；Q-D-016 保号改写",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-054",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      457
+    ],
+    "line": 457,
+    "old": "尽管巴利圣典协会的《巴利英词典》（Pali-English Dictionary）明显偏向 sammuti，把 sammata 列为它的过去分词，也没有提到 sammati，我还是决定本书只用 sammati。",
+    "new": "尽管巴利圣典协会的《巴利英词典》（Pali-English Dictionary）明显偏向 sammuti，把 sammata 列为它的过去分词，也没有提到 sammati，英文译者仍决定本书只用 sammati。",
+    "cat": "体例",
+    "reason": "专家0：英译者注中的“我”标明为英文译者，避免冒充中文译者。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "RT32-1；format-language-02",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-055",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      109
+    ],
+    "line": 109,
+    "old": "所缘（ārammaṇa）就是经由根（āyatana）向人显现的世间面貌。",
+    "new": "所缘（ārammaṇa）就是经由根处（āyatana）向人显现的世间面貌。",
+    "cat": "术语",
+    "reason": "专家2/5：āyatana 作根处。",
+    "th_pali": "āyatana",
+    "en": "",
+    "norms": "Q-D-022",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-056",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      416
+    ],
+    "line": 416,
+    "old": "最重要的包括：khanti（“兼容的观念”“可接受的原则”）；ruci（“珍视的观念”“令人愉悦的原则”）；以及 laddhi（“习得的观念”“教条”“修行信条”“被认为有益的修行方式”“宗教信仰”）。",
+    "new": "最重要的包括：忍（khanti，兼容或可接受的原则）、意乐（ruci，令人珍视或愉悦的原则），以及所执见解（laddhi，习得的观念、教条或修行信条）。",
+    "cat": "体例",
+    "reason": "专家0/1/2：巴利在前改中文在前；脚注41已用忍/意乐；削减引号墙。",
+    "th_pali": "khanti；ruci；laddhi",
+    "en": "",
+    "norms": "R12-6；glossary；T40-4/T40-9",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-057",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      82
+    ],
+    "line": 82,
+    "old": "1.  乐（sukha）：愉悦的，安适的，舒适的，称意的。",
+    "new": "1.  乐（sukha）：愉悦的、安适的、舒适的、称意的。",
+    "cat": "标点",
+    "reason": "专家1：三种受并列形容词用顿号。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "GB/T 15834；专家1",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-058",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      84
+    ],
+    "line": 84,
+    "old": "2.  苦（dukkha）：痛苦的，不适的。",
+    "new": "2.  苦（dukkha）：痛苦的、不适的。",
+    "cat": "标点",
+    "reason": "专家1：并列形容词用顿号。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "GB/T 15834",
+    "cn_reader": ""
+  },
+  {
+    "id": "D03-059",
+    "file": "six-sense-spheres.md",
+    "lines": [
+      86
+    ],
+    "line": 86,
+    "old": "也称 upekkhā，[\\[8\\]](#fn-fn8){:id=\"fr-fn8\"}中性的，不乐也不苦的。",
+    "new": "也称 upekkhā，[\\[8\\]](#fn-fn8){:id=\"fr-fn8\"}中性的、不乐也不苦的。",
+    "cat": "标点",
+    "reason": "专家1：并列形容词用顿号。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "GB/T 15834",
+    "cn_reader": ""
+  }
+]

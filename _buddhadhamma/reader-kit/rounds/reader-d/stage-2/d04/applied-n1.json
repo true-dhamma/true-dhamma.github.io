@@ -1,0 +1,98 @@
+[
+  {
+    "id": "D04-N1-001",
+    "file": "three-characteristics.md",
+    "lines": [
+      1388
+    ],
+    "line": 1388,
+    "old": "因舍弃忧愁……绝望，他便无躁动。",
+    "new": "因舍弃愁、悲、苦、忧、恼，他便无躁动。",
+    "cat": "词表",
+    "reason": "N1：B10 改写后省略号残留“忧愁……绝望”，改为完整五支。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "B10；N校",
+    "cn_reader": ""
+  },
+  {
+    "id": "D04-N1-002",
+    "file": "three-characteristics.md",
+    "lines": [
+      627
+    ],
+    "line": 627,
+    "old": "这是我的，我是这个，这是我的自我",
+    "new": "这是我的，我就是这个，这是我的自我",
+    "cat": "词表",
+    "reason": "N1：公式统一为“我就是这个”。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "同经复引",
+    "cn_reader": ""
+  },
+  {
+    "id": "D04-N1-003",
+    "file": "three-characteristics.md",
+    "lines": [
+      482
+    ],
+    "line": 482,
+    "old": "直接义之苦（nippariyāya-dukkha）：即苦受，也称苦苦（dukkha-dukkha）。",
+    "new": "直接义之苦（nippariyāya-dukkha）：苦受，也称苦苦（dukkha-dukkha）。",
+    "cat": "体例",
+    "reason": "N1：T40-5 冒号后去即。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "T40-5",
+    "cn_reader": ""
+  },
+  {
+    "id": "D04-N1-004",
+    "file": "three-characteristics.md",
+    "lines": [
+      756
+    ],
+    "line": 756,
+    "old": "断灭论（uccheda-vāda）：即相信“我”或灵魂是无常的",
+    "new": "断灭论（uccheda-vāda）：相信“我”或灵魂是无常的",
+    "cat": "体例",
+    "reason": "N1：T40-5。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "T40-5",
+    "cn_reader": ""
+  },
+  {
+    "id": "D04-N1-005",
+    "file": "three-characteristics.md",
+    "lines": [
+      2180
+    ],
+    "line": 2180,
+    "old": "仍在修行的比丘：即有学（sekha）或贤善凡夫（puthujjana-kalyāṇaka）。",
+    "new": "仍在修行的比丘：有学（sekha）或贤善凡夫（puthujjana-kalyāṇaka）。",
+    "cat": "体例",
+    "reason": "N1：T40-5。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "T40-5",
+    "cn_reader": ""
+  },
+  {
+    "id": "D04-N1-006",
+    "file": "three-characteristics.md",
+    "lines": [
+      659
+    ],
+    "line": 659,
+    "old": "例如“人”“马”“猫”“蚂蚁”“汽车”“商店”“房子”“钟”“笔”“王先生”和“李女士”。",
+    "new": "例如人、马、猫、蚂蚁、汽车、商店、房子、钟、笔，以及“王先生”和“李女士”。",
+    "cat": "体例",
+    "reason": "专家0 Q-D-023：引号墙；普通名词去引号改顿号，专名保留引号。",
+    "th_pali": "无需对照",
+    "en": "",
+    "norms": "Q-D-023；并列引号三刀切",
+    "cn_reader": ""
+  }
+]

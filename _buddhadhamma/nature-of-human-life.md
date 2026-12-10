@@ -13,7 +13,7 @@ title: 第一篇：生命是什么？ | 佛法 | Buddhadhamma
 
 <!-- quotation-boundary -->
 
-> 比丘们，有色存在时，由于执取色、执着于色，便生起这样的见：“那就是我，那就是世间；死后我将常住、持久、永恒，不会变易。”有受存在时……有想存在时……有行存在时……有识存在时……由于执取识……便生起这样的见：“那就是我，那就是世间；死后我将常住、持久、永恒，不会变易。”
+> 比丘们，有色存在时，由于执取色、执着于色，便生起这样的见解：“那就是我，那就是世间；死后我将常住、持久、永恒，不会变易。”有受存在时……有想存在时……有行存在时……有识存在时……由于执取识……便生起这样的见解：“那就是我，那就是世间；死后我将常住、持久、永恒，不会变易。”
 >
 > Rūpe kho bhikkhave sati ... vedanāya sati ... saññāya sati ... saṅkhāresu sati ... viññāṇe sati, rūpaṁ ... vedanaṁ ... saññaṁ ... saṅkhāre ... viññāṇaṁ upādāya ... abhinivissa evaṁ diṭṭhi upajjati so attā so loko so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo.  
 > [SN 22.152 / S iii 182-183](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-150-159-ditthi/#3-sn-22152-那个我经-soattāsutta){: target="_blank" rel="noopener"}

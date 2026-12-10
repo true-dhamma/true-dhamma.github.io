@@ -8,19 +8,19 @@ title: 版权 | 佛法 | Buddhadhamma
 
 自然法则及其对生命的利益
 
-作者：巴育陀比丘（P. A. Payutto）（颂德·帕·菩陀构萨迦利雅，Somdet Phra Buddhaghosacariya）
+作者：巴育陀比丘（P. A. Payutto；颂德·帕·菩陀构萨迦利雅，Somdet Phra Buddhaghosacariya）
 
 佛法基金会出版
 
-版权所有 © 佛法基金会 2021
+© 2021 佛法基金会 版权所有
 
-第四版
+英文版第四版（2021）
 
 英文译者：罗宾·菲利普·摩尔（Robin Philip Moore）
 
 中文译者：智宁居士
 
-编辑：科维洛比丘（Bhikkhu Kovilo），排版：甘比罗比丘（Bhikkhu Gambhīro）
+编辑：科维洛比丘（Bhikkhu Kovilo）；排版：甘比罗比丘（Bhikkhu Gambhīro）
 
 本书的 PDF、EPUB 和 MOBI 格式可在以下网址下载：
 

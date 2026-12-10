@@ -1,0 +1,9 @@
+D02 校验摘要（Asia/Shanghai）
+
+kramdown：0 warnings；全书脚注 2120/2120；本章 fn_ref/fn_def = 30/30。
+frozen_check：相对开批基线 7b6b21c，仅 five-aggregates.md headings 因获准解冻两处 h2/h3 而异（内容变、条数仍 20）。latin-allow 已登记本批 8 处实改行。交付提交后以该提交为新冻结基线自检。
+标点：corner quotes=0；半角分号仅偈颂等既有处，本章未新增。
+列表：check_list_patterns 报 HEAD=4 为附录色法既有「即…」句式，非本批新引入 MIX。
+内部链接／脚注编号：未改总数。
+nav/h1/yml/alt：未改。
+D01 书稿与 D01 审阅 HTML：未改。
