@@ -2463,5 +2463,3271 @@
     "round": "m-review-reader-d-d04",
     "approved_by": "workflow-d 拉丁四类（t139u）",
     "why": "③/④ D04 实改行自动对齐冻结基线"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 1471,
+    "before": [
+      "bāhusacca",
+      "hiri",
+      "ottappa",
+      "saddhamma",
+      "sati",
+      "viriya"
+    ],
+    "after": [
+      "bāhusacca",
+      "hiri",
+      "ottappa",
+      "paññā",
+      "saddhamma",
+      "saddhā",
+      "sati",
+      "viriya"
+    ],
+    "round": "m-review-reader-d05",
+    "why": "D05：四类③／体例或词表改动伴随的拉丁词形或裸巴利引导调整；逐处登记。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 2182,
+    "before": [
+      "nbsp",
+      "nbsp",
+      "sīlabbatupādāna"
+    ],
+    "after": [
+      "nbsp",
+      "nbsp",
+      "sīlabbata-upādāna"
+    ],
+    "round": "m-review-reader-d05",
+    "why": "D05：四类③／体例或词表改动伴随的拉丁词形或裸巴利引导调整；逐处登记。〔D05 重做未采用，书稿该行与 f38670f 相同；按 P-038 B 保留并标注，User 2026-12-11〕"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 2191,
+    "before": [
+      "III",
+      "SA",
+      "Saññutta",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "III",
+      "SA",
+      "nbsp",
+      "nbsp",
+      "saññutta"
+    ],
+    "round": "m-review-reader-d05",
+    "why": "D05：四类③／体例或词表改动伴随的拉丁词形或裸巴利引导调整；逐处登记。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 2305,
+    "before": [
+      "II",
+      "SA",
+      "Vism",
+      "deseti",
+      "dhammaṁ",
+      "majjhena",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "II",
+      "Middle",
+      "SA",
+      "Teaching",
+      "Vism",
+      "deseti",
+      "dhammaṁ",
+      "majjhena",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "m-review-reader-d05",
+    "why": "D05：四类③／体例或词表改动伴随的拉丁词形或裸巴利引导调整；逐处登记。〔D05 重做未采用，书稿该行与 f38670f 相同；按 P-038 B 保留并标注，User 2026-12-11〕"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 2317,
+    "before": [
+      "Adhicca-samuppanna",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "adhicca-samuppanna",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "m-review-reader-d05",
+    "why": "D05：四类③／体例或词表改动伴随的拉丁词形或裸巴利引导调整；逐处登记。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 2473,
+    "before": [
+      "Ap",
+      "Ap",
+      "Paccayākāra-kusalā",
+      "nbsp",
+      "nbsp",
+      "paccayākāra-govidā"
+    ],
+    "after": [
+      "Ap",
+      "Ap",
+      "nbsp",
+      "nbsp",
+      "paccayākāra-govidā",
+      "paccayākāra-kusalā"
+    ],
+    "round": "m-review-reader-d05",
+    "why": "D05：四类③／体例或词表改动伴随的拉丁词形或裸巴利引导调整；逐处登记。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 28,
+    "before": [
+      "idaṁ",
+      "imasmiṁ",
+      "nirodhā",
+      "nirujjhati"
+    ],
+    "after": [
+      "idaṁ",
+      "imassa",
+      "nirodhā",
+      "nirujjhati"
+    ],
+    "round": "m-review-reader-d05-t57u",
+    "why": "D05 t57u：四类④ 已核实拼写——泰文原书与 SN 12.21/37 作 imassa nirodhā；英译本 imasmiṁ nirodhā 承前句笔误（sp2-ch04-007 核对后改）。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 24,
+    "before": [
+      "kamma",
+      "kamma",
+      "kilesa",
+      "vaṭṭa",
+      "vipāka",
+      "vipāka"
+    ],
+    "after": [
+      "kamma",
+      "kamma",
+      "kilesa",
+      "ti-vaṭṭa",
+      "vipāka",
+      "vipāka"
+    ],
+    "round": "D06",
+    "approved_by": "四类免请示·正字／术语括注",
+    "why": "D06 拉丁词变化 L24：正字或术语括注（ti-vaṭṭa／ānantariya／diṭṭhe va 等）。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1898,
+    "before": [
+      "anantariya-kamma",
+      "samāpatti"
+    ],
+    "after": [
+      "samāpatti",
+      "ānantariya-kamma"
+    ],
+    "round": "D06",
+    "approved_by": "四类免请示·正字／术语括注",
+    "why": "D06 拉丁词变化 L1898：正字或术语括注（ti-vaṭṭa／ānantariya／diṭṭhe va 等）。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1960,
+    "before": [
+      "apare",
+      "dhamme",
+      "diṭṭhave",
+      "pariyāye",
+      "uppajje",
+      "vā",
+      "vā"
+    ],
+    "after": [
+      "apare",
+      "dhamme",
+      "diṭṭhe",
+      "pariyāye",
+      "uppajje",
+      "va",
+      "vā",
+      "vā"
+    ],
+    "round": "D06",
+    "approved_by": "四类免请示·正字／术语括注",
+    "why": "D06 拉丁词变化 L1960：正字或术语括注（ti-vaṭṭa／ānantariya／diṭṭhe va 等）。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1975,
+    "before": [
+      "apare",
+      "dhamme",
+      "diṭṭhave",
+      "pariyāye",
+      "uppajje",
+      "vā",
+      "vā"
+    ],
+    "after": [
+      "apare",
+      "dhamme",
+      "diṭṭhe",
+      "pariyāye",
+      "uppajje",
+      "va",
+      "vā",
+      "vā"
+    ],
+    "round": "D06",
+    "approved_by": "四类免请示·正字／术语括注",
+    "why": "D06 拉丁词变化 L1975：正字或术语括注（ti-vaṭṭa／ānantariya／diṭṭhe va 等）。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1116,
+    "before": [
+      "paṭikamma"
+    ],
+    "after": [
+      "paṭikamma"
+    ],
+    "round": "D06",
+    "approved_by": "四类免请示·消除裸巴利（T40-17 第3类）",
+    "why": "T40-17 第3类：段首裸巴利 paṭikamma 改为中文先行「“补救”（paṭikamma）」；拉丁拼写不变。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1118,
+    "before": [
+      "paṭikamma"
+    ],
+    "after": [
+      "paṭikamma"
+    ],
+    "round": "D06",
+    "approved_by": "四类免请示·消除裸巴利（T40-17 第3类）",
+    "why": "T40-17 第3类：段首裸巴利 paṭikamma 改为中文先行「“补救”（paṭikamma）」；拉丁拼写不变。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1122,
+    "before": [
+      "paṭikamma"
+    ],
+    "after": [
+      "paṭikamma"
+    ],
+    "round": "D06",
+    "approved_by": "四类免请示·消除裸巴利（T40-17 第3类）",
+    "why": "T40-17 第3类：句中裸巴利「运用 paṭikamma 的原则」改为「运用补救（paṭikamma）的原则」；拉丁拼写不变。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 95,
+    "before": [
+      "saṅgama-niyāma",
+      "saṅgama-niyamana",
+      "sammati-niyāma",
+      "paññatti-niyāma"
+    ],
+    "after": [
+      "saṅgama-niyāma",
+      "saṅgama-niyamana",
+      "sammati-niyāma",
+      "paññatti-niyāma"
+    ],
+    "round": "D06",
+    "approved_by": "四类免请示·消除裸巴利（T40-17 第3类）",
+    "why": "T40-17 第3类／notation-02：四术语由「巴利（“中文”）」改为「中文（巴利）」；拉丁拼写不变，去掉括注内多余引号。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 1715,
+    "before": [
+      "Chaṭṭhasaṅgīti",
+      "Paccayakāra",
+      "Paṭiccasamuppāda",
+      "Vibhaṅgo",
+      "Vibhaṅgo",
+      "idappaccayatā-paṭiccasamuppanna",
+      "paccayākāra",
+      "paṭiccasamuppanna",
+      "paṭiccasamuppāda"
+    ],
+    "after": [
+      "Chaṭṭhasaṅgīti",
+      "Paccayākāra",
+      "Paṭiccasamuppāda",
+      "Vibhaṅgo",
+      "Vibhaṅgo",
+      "idappaccayatā-paṭiccasamuppanna",
+      "paccayākāra",
+      "paṭiccasamuppanna",
+      "paṭiccasamuppāda"
+    ],
+    "round": "reader-d-d05-辅Agent",
+    "why": "D05 辅Agent（sp2-ch04-061，D05-A-167）：四类④ 已核拼写——TH 原书 ฉบับสยามรัฐ … ปจฺจยาการวิภงฺโค（ยา 长音），即 Paccayākāra；EN 原书漏长音符。"
+  },
+  {
+    "file": "dependent-origination.md",
+    "line": 2206,
+    "before": [
+      "apuññābhisaṅkhāra",
+      "arūpā-vacara",
+      "kāmāvacara",
+      "nbsp",
+      "nbsp",
+      "puññābhisaṅkhāra",
+      "rūpāvacara",
+      "āneñjābhisaṅkhāra"
+    ],
+    "after": [
+      "apuññābhisaṅkhāra",
+      "arūpāvacara",
+      "kāmāvacara",
+      "nbsp",
+      "nbsp",
+      "puññābhisaṅkhāra",
+      "rūpāvacara",
+      "āneñjābhisaṅkhāra"
+    ],
+    "round": "reader-d-d05-辅Agent",
+    "why": "D05 辅Agent（sp2-ch04-075#3，D05-A-206）：四类④ 已核拼写——EN 原注 arūpā-vacara 为误植，同书附录作 arūpāvacara。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 276,
+    "before": [
+      "anajjhārūḷha",
+      "anivaraṇa",
+      "anupakkiliṭṭha",
+      "anāvaraṇa",
+      "apabhaṅgu",
+      "avighāta",
+      "kammanīya",
+      "mudu",
+      "pabhassara",
+      "samāhita"
+    ],
+    "after": [
+      "anajjhārūḷha",
+      "anupakkiliṭṭha",
+      "anāvaraṇa",
+      "anīvaraṇa",
+      "apabhaṅgu",
+      "avighāta",
+      "kammanīya",
+      "mudu",
+      "pabhassara",
+      "samāhita"
+    ],
+    "round": "reader-d-d06-辅Agent",
+    "why": "D06 辅Agent（sp4-ch05-021#2）：四类④ 已核拼写——VRI SN 46.33/46.38（S v 93、95）作 anāvaraṇā anīvaraṇā，书中 anivaraṇa 缺长音。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 391,
+    "before": [
+      "bhikkhu",
+      "kusala-kamma",
+      "puñña",
+      "puññakhaya-maraṇa"
+    ],
+    "after": [
+      "kusala-kamma",
+      "puñña",
+      "puññakhaya-maraṇa"
+    ],
+    "round": "reader-d-d06-辅Agent",
+    "why": "D06 辅Agent（sp2-ch05-029#5、sp4-ch05-027#4）：删除本章后段多余的「比丘（bhikkhu）」括注（RT15-8：已多余的去掉）。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 1095,
+    "before": [
+      "vedanā"
+    ],
+    "after": [
+      "vedanīya"
+    ],
+    "round": "reader-d-d06-辅Agent",
+    "why": "SN 42.8 巴利为 vedanīya（应受报的），英译误作 vedanā；按 VRI 改正（sp2-ch05-047）。"
+  },
+  {
+    "file": "law-of-kamma.md",
+    "line": 2273,
+    "before": [
+      "A",
+      "AA",
+      "AN",
+      "II",
+      "bahudeva",
+      "i",
+      "khāyati",
+      "nbsp",
+      "nbsp",
+      "nānupi"
+    ],
+    "after": [
+      "A",
+      "AA",
+      "AN",
+      "II",
+      "bahudeva",
+      "bahudeva",
+      "i",
+      "khāyati",
+      "khāyati",
+      "kiṁ",
+      "nbsp",
+      "nbsp",
+      "nānupi",
+      "nāṇupi"
+    ],
+    "round": "reader-d-d06-辅Agent",
+    "why": "P-039 B（User 2026-12-11）：脚注 84 末加译者注，引缅甸版读法 nāṇupi khāyati, kiṁ bahudeva"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 83,
+    "before": [
+      "S",
+      "SN",
+      "ahāra",
+      "avijjā",
+      "ii",
+      "nāmarūpa",
+      "phassa",
+      "saḷāyatana",
+      "saṅkhāra",
+      "taṇhā",
+      "vedanā",
+      "viññāṇa"
+    ],
+    "after": [
+      "S",
+      "SN",
+      "avijjā",
+      "ii",
+      "nāmarūpa",
+      "phassa",
+      "saḷāyatana",
+      "saṅkhāra",
+      "taṇhā",
+      "vedanā",
+      "viññāṇa",
+      "āhāra"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "附注 6.2 第 3 项 ahāra→āhāra（漏长音；VRI SN 12.11 Āhārasuttaṁ；sp2-ch06-041、sp4-ch06-062）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 166,
+    "before": [
+      "saṁsāravaṭṭa",
+      "saṁsāravaṭṭa",
+      "vivaṭṭa",
+      "vivaṭṭa"
+    ],
+    "after": [
+      "saṁsāravaṭṭa",
+      "vivaṭṭa"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "删正文裸巴利 saṁsāravaṭṭa/vivaṭṭa（前句已括注；sp2-ch06-006#3）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 345,
+    "before": [
+      "Akkhara"
+    ],
+    "after": [
+      "akkhara"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "Akkhara→akkhara 普通词头小写（sp2-ch06-020#2、sp4-ch06-028#2）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 375,
+    "before": [
+      "Para"
+    ],
+    "after": [
+      "para"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "Para→para 普通词头小写（sp2-ch06-020#2、sp4-ch06-028#3）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 424,
+    "before": [
+      "Brahmas",
+      "Brahmas",
+      "Brahmas",
+      "Pajāpati",
+      "Subhakiṇha",
+      "Vehapphala",
+      "ananta",
+      "anidassana",
+      "sabbato-pabhā",
+      "viññāṇa",
+      "Ābhassara"
+    ],
+    "after": [
+      "Pajāpati",
+      "Subhakiṇha",
+      "Vehapphala",
+      "ananta",
+      "anidassana",
+      "sabbato-pabhā",
+      "viññāṇa",
+      "Ābhassara"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "删英文复数 Brahmas（MN 49 天名只留巴利；sp2-ch06-021#1）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 450,
+    "before": [
+      "viññāṇa",
+      "viññāṇa",
+      "viññāṇa",
+      "viññāṇa"
+    ],
+    "after": [
+      "viññāṇa",
+      "viññāṇa"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "删重复裸巴利 viññāṇa（sp2-ch06-021#6）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 523,
+    "before": [
+      "abhinandita",
+      "abhinandita",
+      "an-",
+      "anabhinandita",
+      "vedayita"
+    ],
+    "after": [
+      "abhinandita",
+      "an-",
+      "anabhinandita",
+      "vedayita"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "删重复裸巴利 abhinandita（改作中文「贪恋」；sp2-ch06-024#4）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 619,
+    "before": [
+      "anupādisesa-nibbāna",
+      "anupādisesa-nibbāna",
+      "bhava",
+      "sa-upādisesa-nibbāna",
+      "sa-upādisesa-nibbāna"
+    ],
+    "after": [
+      "anupādisesa-nibbāna",
+      "bhava",
+      "sa-upādisesa-nibbāna"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "裸巴利改中文先行，后两处复现只留中文（sp2-ch06-006#4）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 724,
+    "before": [
+      "Bhikkhunī",
+      "Māra",
+      "Somā"
+    ],
+    "after": [
+      "Māra",
+      "Somā"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "删括注英文中心词 Bhikkhunī（sp2-ch06-032#4）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 1215,
+    "before": [
+      "carima",
+      "carima",
+      "carima-citta",
+      "carima-citta",
+      "carima-citta",
+      "carima-viññāṇa",
+      "carima-viññāṇa",
+      "purima",
+      "purima-citta",
+      "purima-viññāṇa"
+    ],
+    "after": [
+      "carima",
+      "carima",
+      "carima-citta",
+      "carima-citta",
+      "carima-viññāṇa",
+      "carima-viññāṇa",
+      "purima",
+      "purima-citta",
+      "purima-viññāṇa"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "同句第二次出现的 carima-citta 改作中文「最后心」（sp2-ch06-046#6）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 154,
+    "before": [
+      "AA",
+      "Abhidhammatthavibhāvinīṭīkā",
+      "Bhāgo",
+      "Bhāgo",
+      "CompṬ",
+      "DA",
+      "DhsA",
+      "I",
+      "I",
+      "I",
+      "II",
+      "II",
+      "ItA",
+      "KhA",
+      "Nd",
+      "NdA",
+      "Paramatthadhammavaṇṇanā",
+      "Paṭhamapārājikaṁ",
+      "Paṭhamo",
+      "Paṭhamo",
+      "Pārājikaṇḍaṁ",
+      "Samādhi-ānisaṅsakathāvaṇṇanā",
+      "Samādhiniddesavaṇṇanā",
+      "SnA",
+      "Sudinnabhāṇavāravaṇṇana",
+      "Verañjakaṇḍavaṇṇanā",
+      "VinA",
+      "Vinayapaññattiyācanakathā",
+      "VinṬ",
+      "Vism",
+      "VismṬ",
+      "nibbāna"
+    ],
+    "after": [
+      "AA",
+      "Abhidhammatthavibhāvinīṭīkā",
+      "Bhāgo",
+      "Bhāgo",
+      "CompṬ",
+      "DA",
+      "DhsA",
+      "I",
+      "I",
+      "I",
+      "II",
+      "II",
+      "ItA",
+      "KhA",
+      "Nd",
+      "NdA",
+      "Paramatthadhammavaṇṇanā",
+      "Paṭhamapārājikaṁ",
+      "Paṭhamo",
+      "Paṭhamo",
+      "Pārājikakaṇḍaṁ",
+      "Samādhi-ānisaṁsakathāvaṇṇanā",
+      "Samādhiniddesavaṇṇanā",
+      "SnA",
+      "Sudinnabhāṇavāravaṇṇanā",
+      "Verañjakaṇḍavaṇṇanā",
+      "VinA",
+      "Vinayapaññattiyācanakathā",
+      "VinṬ",
+      "Vism",
+      "VismṬ",
+      "nibbāna"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "附注 6.3 拼写：Pārājikaṇḍaṁ→Pārājikakaṇḍaṁ、Sudinnabhāṇavāravaṇṇana→…vaṇṇanā、ānisaṅsa→ānisaṁsa（VRI 核实；sp2-ch06-042）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 161,
+    "before": [
+      "Bhāgo",
+      "Paṭhamo",
+      "Samādhi-anisaṅsakathāvaṇṇanā",
+      "Samādhiniddesavaṇṇanā",
+      "VismṬ",
+      "dukkha-dukkha",
+      "saṅkhāra-dukkha",
+      "vipariṇāma-dukkha"
+    ],
+    "after": [
+      "Bhāgo",
+      "Paṭhamo",
+      "Samādhi-ānisaṁsakathāvaṇṇanā",
+      "Samādhiniddesavaṇṇanā",
+      "VismṬ",
+      "dukkha-dukkha",
+      "saṅkhāra-dukkha",
+      "vipariṇāma-dukkha"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "附注 6.3 拼写：Samādhi-anisaṅsa…→Samādhi-ānisaṁsa…（VRI ānisaṃsa；sp2-ch06-042）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 1258,
+    "before": [
+      "Vism",
+      "lokuttara-dhamma",
+      "nbsp",
+      "nbsp",
+      "paccattaṁ",
+      "pariyatti-dhamma",
+      "sanditthiko",
+      "svākkhāto",
+      "veditabbo",
+      "viññūhi"
+    ],
+    "after": [
+      "Vism",
+      "lokuttara-dhamma",
+      "nbsp",
+      "nbsp",
+      "paccattaṁ",
+      "pariyatti-dhamma",
+      "sandiṭṭhiko",
+      "svākkhāto",
+      "veditabbo",
+      "viññūhi"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "sanditthiko→sandiṭṭhiko（VRI 核实；sp2-ch06-050#1、sp4-ch06-072）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 1372,
+    "before": [
+      "Comp",
+      "CompṬ",
+      "PañcA",
+      "Sabbasaṅgahavaṇṇanā",
+      "Sabbasaṅgaho",
+      "Samuccayaparicchedavaṇṇanā",
+      "Samuccayaparicchedo",
+      "VbhA",
+      "dhamma",
+      "dhammarammaṇa",
+      "dhammāyatana",
+      "khandha-vimutti",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "Comp",
+      "CompṬ",
+      "PañcA",
+      "Sabbasaṅgahavaṇṇanā",
+      "Sabbasaṅgaho",
+      "Samuccayaparicchedavaṇṇanā",
+      "Samuccayaparicchedo",
+      "VbhA",
+      "dhamma",
+      "dhammārammaṇa",
+      "dhammāyatana",
+      "khandha-vimutti",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "dhammarammaṇa→dhammārammaṇa（VRI 核实；sp2-ch06-051#1、sp4-ch06-075）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 1381,
+    "before": [
+      "Bhāgo",
+      "Dutiyo",
+      "M",
+      "M",
+      "M",
+      "MN",
+      "MN",
+      "MN",
+      "Nirodhasamāpattikathāvaṇṇanā",
+      "Paramatthamañjusā",
+      "Paññābhāvanānisaṁsaniddesavaṇṇanā",
+      "VismṬ",
+      "anupādisesa-nibbāna",
+      "i",
+      "i",
+      "i",
+      "nbsp",
+      "nbsp",
+      "nirodha-samāpatti",
+      "saññāvedayita-nirodha"
+    ],
+    "after": [
+      "Bhāgo",
+      "Dutiyo",
+      "M",
+      "M",
+      "M",
+      "MN",
+      "MN",
+      "MN",
+      "Nirodhasamāpattikathāvaṇṇanā",
+      "Paramatthamañjūsā",
+      "Paññābhāvanānisaṁsaniddesavaṇṇanā",
+      "VismṬ",
+      "anupādisesa-nibbāna",
+      "i",
+      "i",
+      "i",
+      "nbsp",
+      "nbsp",
+      "nirodha-samāpatti",
+      "saññāvedayita-nirodha"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "Paramatthamañjusā→Paramatthamañjūsā（T40-17 第一级白名单；sp2-ch06-050#4）"
+  },
+  {
+    "file": "nibbana-supreme-peace.md",
+    "line": 1576,
+    "before": [
+      "AA",
+      "AA",
+      "AA",
+      "AA",
+      "Anattalakkhaṇasuttavaṇṇana",
+      "Bhāgo",
+      "Bhāgo",
+      "Cammakkhandakaṁ",
+      "DA",
+      "DA",
+      "DA",
+      "DhA",
+      "I",
+      "I",
+      "I",
+      "I",
+      "I",
+      "I",
+      "I",
+      "II",
+      "II",
+      "II",
+      "II",
+      "II",
+      "II",
+      "II",
+      "II",
+      "III",
+      "III",
+      "IV",
+      "ItA",
+      "KhA",
+      "MA",
+      "MA",
+      "Mahāvaggaṭīkā",
+      "NdA",
+      "NdA",
+      "PañcA",
+      "PsA",
+      "SA",
+      "SA",
+      "SnA",
+      "SnA",
+      "SnA",
+      "Soṇakuṭikaṇṇavathukathāvaṇṇana",
+      "Tatiyo",
+      "Tatiyo",
+      "UdA",
+      "UdA",
+      "UdA",
+      "VinA",
+      "VinṬ",
+      "VinṬ",
+      "Vism",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "AA",
+      "AA",
+      "AA",
+      "AA",
+      "Anattalakkhaṇasuttavaṇṇanā",
+      "Bhāgo",
+      "Bhāgo",
+      "Cammakkhandhakaṁ",
+      "DA",
+      "DA",
+      "DA",
+      "DhA",
+      "I",
+      "I",
+      "I",
+      "I",
+      "I",
+      "I",
+      "I",
+      "II",
+      "II",
+      "II",
+      "II",
+      "II",
+      "II",
+      "II",
+      "II",
+      "III",
+      "III",
+      "IV",
+      "ItA",
+      "KhA",
+      "MA",
+      "MA",
+      "Mahāvaggaṭīkā",
+      "NdA",
+      "NdA",
+      "PañcA",
+      "PsA",
+      "SA",
+      "SA",
+      "SnA",
+      "SnA",
+      "SnA",
+      "Soṇakuṭikaṇṇavatthukathāvaṇṇanā",
+      "Tatiyo",
+      "Tatiyo",
+      "UdA",
+      "UdA",
+      "UdA",
+      "VinA",
+      "VinṬ",
+      "VinṬ",
+      "Vism",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d07-辅Agent",
+    "why": "Cammakkhandakaṁ→Cammakkhandhakaṁ、Soṇakuṭikaṇṇavathu…vaṇṇana→…vatthu…vaṇṇanā、Anattalakkhaṇasuttavaṇṇana→…vaṇṇanā（VRI 核实；sp2-ch06-050#6、sp2-ch06-051#3）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 32,
+    "before": [
+      "Tipiṭaka",
+      "ariya",
+      "ariya-puggala",
+      "ariya-puggala",
+      "ariya-puggala",
+      "brahmā",
+      "brāhmaṇa",
+      "dakkhiṇeyya",
+      "dakkhiṇeyya-puggala",
+      "dakkhiṇeyya-puggala",
+      "nahātaka",
+      "vedagū"
+    ],
+    "after": [
+      "Tipiṭaka",
+      "ariya",
+      "ariya-puggala",
+      "brahmā",
+      "brāhmaṇa",
+      "dakkhiṇeyya",
+      "dakkhiṇeyya-puggala",
+      "nahātaka",
+      "vedagū"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "裸巴利补中文词头，ariya-puggala 等改中文（D08 r01）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 36,
+    "before": [
+      "Veda",
+      "anariya",
+      "ariya",
+      "ariya",
+      "ariya-dhamma",
+      "dakkhiṇeyya-puggala"
+    ],
+    "after": [
+      "Veda",
+      "anariya",
+      "ariya",
+      "ariya-dhamma",
+      "dakkhiṇeyya-puggala"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "anariya 括注；ariya 改中文（D08 r01）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 38,
+    "before": [
+      "ariya",
+      "ariya",
+      "ariya-dhamma",
+      "ariya-sacca",
+      "kusala-kammapatha",
+      "lokuttara",
+      "paccekabuddha",
+      "sīlabbata-parāmāsa"
+    ],
+    "after": [
+      "ariya",
+      "ariya-sacca",
+      "kusala-kammapatha",
+      "lokuttara",
+      "paccekabuddha",
+      "sīlabbata-parāmāsa"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "ariya-dhamma／ariya 改中文（D08 r01）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 40,
+    "before": [
+      "ariya",
+      "ariya",
+      "ariya",
+      "ariya-saṅgha",
+      "dakkhiṇeyya",
+      "dakkhiṇeyya-puggala"
+    ],
+    "after": [
+      "ariya-saṅgha",
+      "dakkhiṇeyya-puggala"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "ariya／dakkhiṇeyya 改中文（D08 r01）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 64,
+    "before": [
+      "dakkhiṇā",
+      "dakkhiṇā",
+      "yañña",
+      "yañña"
+    ],
+    "after": [
+      "dakkhiṇā",
+      "yañña"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "yañña／dakkhiṇā 裸巴利补中文，重复处删（D08 r01）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 78,
+    "before": [
+      "dakkhiṇeyya-puggala",
+      "dakkhiṇeyya-puggala",
+      "dāyajja-paribhoga",
+      "sekha"
+    ],
+    "after": [
+      "dakkhiṇeyya-puggala",
+      "dāyajja-paribhoga",
+      "sekha"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "dakkhiṇeyya-puggala 第二处改中文（D08 r01）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 83,
+    "before": [
+      "dakkhiṇeyya"
+    ],
+    "after": [],
+    "round": "reader-d-d08-辅Agent",
+    "why": "dakkhiṇeyya 改中文（D08 r01）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 140,
+    "before": [
+      "anupādisesa-nibbāna",
+      "anupādisesa-puggala",
+      "dakkhiṇeyya-puggala",
+      "iddhi-pāda",
+      "indriya",
+      "kilesa",
+      "sa-upādisesa-nibbāna",
+      "sa-upādisesa-puggala",
+      "sati-paṭṭhāna",
+      "upādi",
+      "upādi",
+      "upādi",
+      "upādi",
+      "upādi",
+      "upādāna",
+      "upādāna",
+      "upādāna",
+      "upādāna"
+    ],
+    "after": [
+      "anupādisesa-nibbāna",
+      "anupādisesa-puggala",
+      "dakkhiṇeyya-puggala",
+      "iddhi-pāda",
+      "indriya",
+      "kilesa",
+      "sa-upādisesa-nibbāna",
+      "sa-upādisesa-puggala",
+      "sati-paṭṭhāna",
+      "upādi",
+      "upādi",
+      "upādi",
+      "upādi",
+      "upādāna",
+      "upādāna",
+      "upādāna",
+      "upādāna"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "upādi 等裸巴利改中文（D08 r02）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 168,
+    "before": [
+      "Aṅguttara-Nikāya",
+      "Visuddhimagga",
+      "ariya-saṅgha",
+      "ariya-saṅgha",
+      "ariya-saṅgha",
+      "sammati-saṅgha",
+      "sammati-saṅgha",
+      "sāvaka-saṅgha",
+      "sāvaka-saṅgha"
+    ],
+    "after": [
+      "Aṅguttara-Nikāya",
+      "Visuddhimagga",
+      "ariya-saṅgha",
+      "sammati-saṅgha",
+      "sammati-saṅgha"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "ariya-saṅgha／sāvaka-saṅgha 重复处改中文（D08 r02）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 272,
+    "before": [
+      "bhāvitatta",
+      "bhāvitatta"
+    ],
+    "after": [],
+    "round": "reader-d-d08-辅Agent",
+    "why": "bhāvitatta 重复处改中文（D08 r03）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 274,
+    "before": [
+      "Cūḷaniddesa",
+      "Suttanipāta",
+      "Sāriputta",
+      "bhāvitatta",
+      "bhāvitatta"
+    ],
+    "after": [
+      "Cūḷaniddesa",
+      "Suttanipāta",
+      "Sāriputta"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "bhāvitatta 重复处改中文（D08 r03）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 280,
+    "before": [
+      "Kathaṁ",
+      "bhagavā",
+      "bhagavā",
+      "bhāvitabalo",
+      "bhāvitabojjaṅgo",
+      "bhāvitacitto",
+      "bhāvitaiddhipādo",
+      "bhāvitakāyo",
+      "bhāvitamaggo",
+      "bhāvitapañño",
+      "bhāvitasammappadhāno",
+      "bhāvitasatipaṭṭhāno",
+      "bhāvitasīlo",
+      "bhāvitatto",
+      "bhāvitindriyo",
+      "pahīnakileso",
+      "paṭividdhākuppo",
+      "sacchikatanirodho"
+    ],
+    "after": [
+      "Kathaṁ",
+      "bhagavā",
+      "bhagavā",
+      "bhāvitabalo",
+      "bhāvitabojjhaṅgo",
+      "bhāvitacitto",
+      "bhāvitaiddhipādo",
+      "bhāvitakāyo",
+      "bhāvitamaggo",
+      "bhāvitapañño",
+      "bhāvitasammappadhāno",
+      "bhāvitasatipaṭṭhāno",
+      "bhāvitasīlo",
+      "bhāvitatto",
+      "bhāvitindriyo",
+      "pahīnakileso",
+      "paṭividdhākuppo",
+      "sacchikatanirodho"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "bhāvitabojjaṅgo→bhāvitabojjhaṅgo 错拼，据 VRI Nd2（D08 r03）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 545,
+    "before": [
+      "bhāvanārāmā",
+      "pahānārāma",
+      "pavivekārāma",
+      "paṭisallānārāma",
+      "ārāma"
+    ],
+    "after": [
+      "bhāvanārāmā",
+      "pahānārāma",
+      "pavivekārāma",
+      "paṭisallānārāma"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "ārāma 重复处改中文「园林」（D08 r05）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 549,
+    "before": [
+      "ramaṇīya",
+      "ārāma",
+      "ārāma"
+    ],
+    "after": [
+      "ramaṇīya"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "ārāma 重复处改中文「园林」（D08 r05）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 713,
+    "before": [
+      "indriya-bhāvanā",
+      "saññā"
+    ],
+    "after": [
+      "bhāvitindriya",
+      "indriya-bhāvanā",
+      "saññā"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "补括注 bhāvitindriya，与前文 MN 152 统一（D08 r06）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 796,
+    "before": [
+      "nirāmisa-sukha",
+      "nirāmisa-sukha"
+    ],
+    "after": [
+      "nirāmisa-sukha",
+      "nirāmisatara-sukha"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "裸巴利 nirāmisa-sukha 重复处改中文（D08 r07）；补 nirāmisatara-sukha（词表 200），nirāmisa-sukha 重复处调整（D08 r19）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 1095,
+    "before": [
+      "dakkhiṇeyya-puggala",
+      "dakkhiṇeyya-puggala"
+    ],
+    "after": [
+      "dakkhiṇeyya-puggala"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "dakkhiṇeyya-puggala 重复括注删除（D08 r08）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 1115,
+    "before": [
+      "abhiññā",
+      "chaḷabhiñña",
+      "nāma-kāya",
+      "paṭisambhidappatta",
+      "paṭisambhidā",
+      "rūpa-kāya",
+      "samuccheda",
+      "tevijja",
+      "ubhatobhāga-vimutta",
+      "ubhatobhāga-vimutta",
+      "vijjā",
+      "vikkhambhana"
+    ],
+    "after": [
+      "abhiññā",
+      "chaḷabhiñña",
+      "nāma-kāya",
+      "paṭisambhidappatta",
+      "paṭisambhidā",
+      "rūpa-kāya",
+      "samuccheda",
+      "tevijja",
+      "ubhatobhāga-vimutta",
+      "vijjā",
+      "vikkhambhana"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "裸巴利改中文，ubhatobhāga-vimutta 重复处（D08 r08）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 1138,
+    "before": [
+      "cetovimutta",
+      "cetovimutta",
+      "cetovimutta",
+      "ubhatobhāga-vimutta"
+    ],
+    "after": [
+      "cetovimutta",
+      "cetovimutta"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "裸巴利 cetovimutta／ubhatobhāga-vimutta 重复处改中文（D08 r08）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 1140,
+    "before": [
+      "Mahā",
+      "Moggallāna",
+      "cetovimutta",
+      "cetovimutta",
+      "diṭṭhippatta",
+      "kāya-sakkhī",
+      "paññā-vimutta",
+      "paññā-vimutta",
+      "saddhā-vimutta"
+    ],
+    "after": [
+      "Mahā",
+      "Moggallāna",
+      "cetovimutta",
+      "diṭṭhippatta",
+      "kāya-sakkhī",
+      "paññā-vimutta",
+      "paññā-vimutta",
+      "saddhā-vimutta"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "裸巴利 cetovimutta 改中文（D08 r08）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 1142,
+    "before": [
+      "sammā-sati",
+      "sammā-sati",
+      "sampajañña",
+      "satipaṭṭhāna",
+      "ātapa"
+    ],
+    "after": [
+      "sammā-sati",
+      "sampajañña",
+      "satipaṭṭhāna",
+      "ātappa"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "ātapa→ātappa 错拼；sammā-sati 重复处改中文（D08 r08）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2682,
+    "before": [
+      "II",
+      "Paṭivedhakāle",
+      "Ps",
+      "S",
+      "SN",
+      "hoti",
+      "nbsp",
+      "nbsp",
+      "paññandriyaṁ",
+      "v",
+      "ādhipateyyaṁ"
+    ],
+    "after": [
+      "II",
+      "Paṭivedhakāle",
+      "Ps",
+      "S",
+      "SN",
+      "hoti",
+      "nbsp",
+      "nbsp",
+      "paññindriyaṁ",
+      "v",
+      "ādhipateyyaṁ"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "fn145 paññandriyaṁ→paññindriyaṁ 错拼，据 VRI Ps（D08 r08）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 1265,
+    "before": [],
+    "after": [
+      "saṅkhāta-dhamma"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "补括注 saṅkhāta-dhamma（SN 12.31 saṅkhātadhammo）（D08 r09）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2047,
+    "before": [
+      "ariya",
+      "ariya",
+      "ariya-puggala",
+      "sappurisa",
+      "sappurisa",
+      "sappurisa-jana"
+    ],
+    "after": [
+      "ariya",
+      "ariya",
+      "ariya-puggala",
+      "sappurisa",
+      "sappurisa-jana"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "裸巴利 ariya／sappurisa 重复处改中文（D08 r14）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2250,
+    "before": [
+      "DhsA",
+      "I",
+      "MA",
+      "Pariññādippabhedakathāvanṇṇanā",
+      "Vism",
+      "VismṬ",
+      "nbsp",
+      "nbsp",
+      "Ñāṇadassanavisuddhiniddesavaṇṇanā"
+    ],
+    "after": [
+      "DhsA",
+      "I",
+      "MA",
+      "Pariññādippabhedakathāvaṇṇanā",
+      "Vism",
+      "VismṬ",
+      "nbsp",
+      "nbsp",
+      "Ñāṇadassanavisuddhiniddesavaṇṇanā"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "fn1 vanṇṇanā→vaṇṇanā 错拼（D08 r15）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2544,
+    "before": [
+      "Mārabandhaparivatta",
+      "Pariccheda",
+      "Paṭhamasambhodikathā",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "Mārabandhaparivatta",
+      "Pariccheda",
+      "Paṭhamasambodhikathā",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "fn99 Paṭhamasambhodikathā→Paṭhamasambodhikathā 错拼（D08 r16）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2583,
+    "before": [
+      "I",
+      "II",
+      "Ps",
+      "Ps",
+      "Vbh",
+      "VbhA",
+      "VbhA",
+      "anulomikā",
+      "anulomikā",
+      "khanti",
+      "khanti",
+      "khanti",
+      "khanti",
+      "khanti",
+      "khanti-ñāṇa",
+      "nbsp",
+      "nbsp",
+      "paññā",
+      "vipassanā-ñāṇa"
+    ],
+    "after": [
+      "I",
+      "II",
+      "Ps",
+      "Ps",
+      "Vbh",
+      "VbhA",
+      "VbhA",
+      "anulomikā",
+      "anulomikā",
+      "khanti",
+      "khanti",
+      "khanti",
+      "khanti",
+      "khanti-ñāṇa",
+      "nbsp",
+      "nbsp",
+      "paññā",
+      "vipassanā-ñāṇa"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "fn112 括注格式调整，拉丁词不增减（D08 r16）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 2679,
+    "before": [
+      "A",
+      "A",
+      "AN",
+      "AN",
+      "II",
+      "Paramatthamañjusā",
+      "Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā",
+      "Paṭisambhidāmagga",
+      "Ps",
+      "Pug",
+      "Pug",
+      "Saṅkhārupekkhāñāṇakathāvaṇṇanā",
+      "Vism",
+      "VismṬ",
+      "Visuddhimagga",
+      "i",
+      "i",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "A",
+      "A",
+      "AN",
+      "AN",
+      "II",
+      "Paramatthamañjūsā",
+      "Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā",
+      "Paṭisambhidāmagga",
+      "Ps",
+      "Pug",
+      "Pug",
+      "Saṅkhārupekkhāñāṇakathāvaṇṇanā",
+      "Vism",
+      "VismṬ",
+      "Visuddhimagga",
+      "i",
+      "i",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "fn144 Paramatthamañjusā→Paramatthamañjūsā 错拼（D08 r16）"
+  },
+  {
+    "file": "awakened-beings.md",
+    "line": 798,
+    "before": [
+      "ārogya",
+      "ārogya"
+    ],
+    "after": [
+      "ārogya"
+    ],
+    "round": "reader-d-d08-辅Agent",
+    "why": "裸巴利 ārogya 重复处改中文（D08 r07/r19）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 47,
+    "before": [
+      "vimutti",
+      "vimutti",
+      "vimutti"
+    ],
+    "after": [
+      "vimutti"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利 vimutti 改中文（D09 r02）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 49,
+    "before": [
+      "magga",
+      "vimutti"
+    ],
+    "after": [
+      "magga"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利改中文（D09 r02）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 51,
+    "before": [
+      "phala",
+      "vimutti"
+    ],
+    "after": [
+      "phala"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利改中文（D09 r02）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 53,
+    "before": [
+      "vimutti"
+    ],
+    "after": [],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利改中文（D09 r02）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 56,
+    "before": [
+      "saṁyojana",
+      "vijjā",
+      "vijjā",
+      "vimutti",
+      "vimutti",
+      "vimutti",
+      "vimutti",
+      "virāga",
+      "virāga",
+      "āsava"
+    ],
+    "after": [
+      "saṁyojana",
+      "vijjā",
+      "vijjā",
+      "vimutti",
+      "vimutti",
+      "vimutti",
+      "virāga",
+      "virāga",
+      "āsava"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利补中文词头，并举对齐（P-043）（D09 r02）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 120,
+    "before": [
+      "adhimutti",
+      "adhimutti",
+      "adhimutti",
+      "jhāna",
+      "nīvaraṇa",
+      "samaya-vimutti",
+      "sāmāyika-cetovimutti",
+      "sāmāyika-vimutti"
+    ],
+    "after": [
+      "adhimutti",
+      "jhāna",
+      "nīvaraṇa",
+      "samaya-vimutti",
+      "sāmāyika-cetovimutti",
+      "sāmāyika-vimutti"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利 adhimutti 同句已注，改中文（D09 r03）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 178,
+    "before": [
+      "nirodha",
+      "vimutti"
+    ],
+    "after": [
+      "nirodha"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利 vimutti 改中文（D09 r03）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 188,
+    "before": [
+      "magga",
+      "samuccheda-vimutti",
+      "vimutti"
+    ],
+    "after": [
+      "magga",
+      "samuccheda-vimutti"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利改中文（D09 r03）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 190,
+    "before": [
+      "paṭipassaddhi-vimutti",
+      "phala",
+      "vimutti"
+    ],
+    "after": [
+      "paṭipassaddhi-vimutti",
+      "phala"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利改中文（D09 r03）"
+  },
+  {
+    "file": "calm-and-insight.md",
+    "line": 192,
+    "before": [
+      "nibbāna",
+      "nissaraṇa-vimutti",
+      "vimutti"
+    ],
+    "after": [
+      "nibbāna",
+      "nissaraṇa-vimutti"
+    ],
+    "round": "reader-d-d09-辅Agent",
+    "why": "裸巴利改中文（D09 r03）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 18,
+    "before": [
+      "supermundane",
+      "supernatural"
+    ],
+    "after": [
+      "abhiññā",
+      "iddhi",
+      "lokiya",
+      "lokuttara",
+      "pāṭihāriya",
+      "supermundane",
+      "supernatural"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "Q-D-011 重写附注 9.1，补 iddhi／abhiññā／pāṭihāriya／lokiya／lokuttara 辨析（译者注）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 124,
+    "before": [
+      "gandhārī",
+      "maṇīkā"
+    ],
+    "after": [
+      "gandhārī",
+      "maṇikā"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "maṇīkā→maṇikā，依 VRI DN 11 P1.0214（sp2-ch09-019#1）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 128,
+    "before": [
+      "Brahmā"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "梵天（Brahmā）首现在 L88，复注删（sp4-ch09-003#1，T40-11）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 190,
+    "before": [
+      "Brahmā"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "同上，删复注 Brahmā（sp4-ch09-003#2）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 209,
+    "before": [
+      "Devatā",
+      "devatā"
+    ],
+    "after": [
+      "devatā",
+      "devatā"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "Devatā→devatā 小写（sp2-ch09-028）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 211,
+    "before": [
+      "Devatā"
+    ],
+    "after": [
+      "devatā"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "附注标题 Devatā→devatā（sp4-ch09-040#1）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 217,
+    "before": [
+      "Brahmas",
+      "rūpa"
+    ],
+    "after": [
+      "rūpa-brahmā"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "rūpa Brahmas→rūpa-brahmā（删英文复数，sp4-ch09-040#3）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 218,
+    "before": [
+      "Brahmas",
+      "arūpa"
+    ],
+    "after": [
+      "arūpa-brahmā"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "arūpa Brahmas→arūpa-brahmā（同上）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 251,
+    "before": [
+      "Baka",
+      "Brahmā"
+    ],
+    "after": [
+      "Baka"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "婆迦梵天（Baka），删复注 Brahmā（sp2-ch09-032）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 253,
+    "before": [
+      "Brahmā",
+      "Indra",
+      "Indra",
+      "saṁsāra-vaṭṭa"
+    ],
+    "after": [
+      "Indra",
+      "saṁsāra-vaṭṭa"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "同段删复注 Brahmā、第二个 Indra（sp4-ch09-003#3）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 270,
+    "before": [
+      "Indra",
+      "Indra"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Indra（sp2-ch09-001#2）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 275,
+    "before": [
+      "Indra",
+      "Indra"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Indra（sp2-ch09-001#3）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 287,
+    "before": [
+      "Brahmā",
+      "Brahmā",
+      "Indra"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Indra、Brahmā（sp4-ch09-003#6）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 461,
+    "before": [
+      "Brahmā"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Brahmā（sp4-ch09-003#7）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 500,
+    "before": [
+      "Indra"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Indra（sp4-ch09-003#8）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 524,
+    "before": [
+      "Brahmā",
+      "Brahmā"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "并列两项一并删复注 Brahmā（sp2-ch09-001#4，P-043）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 528,
+    "before": [
+      "Indra",
+      "Kassapa",
+      "Mahā"
+    ],
+    "after": [
+      "Kassapa",
+      "Mahā"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Indra（sp4-ch09-003#9）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 546,
+    "before": [
+      "Indra",
+      "Indra",
+      "Indra"
+    ],
+    "after": [
+      "Indra"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "附录二首注保留，同段删两处复注 Indra（sp2-ch09-001#5）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 548,
+    "before": [
+      "Indra",
+      "Indra"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Indra（sp2-ch09-001#6）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 552,
+    "before": [
+      "Indra"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Indra（sp4-ch09-003#10）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 665,
+    "before": [
+      "Brahmā",
+      "adhideva-ñāṇadassana",
+      "adhideva-ñāṇadassana",
+      "tathāgata-balañāṇa"
+    ],
+    "after": [
+      "adhideva-ñāṇadassana",
+      "adhideva-ñāṇadassana",
+      "tathāgata-balañāṇa"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Brahmā（sp4-ch09-003#11）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 959,
+    "before": [
+      "Ciñcā-māṇavikā",
+      "DhA",
+      "I",
+      "III",
+      "IV",
+      "Indra",
+      "ItA",
+      "JA",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "Ciñcā-māṇavikā",
+      "DhA",
+      "I",
+      "III",
+      "IV",
+      "ItA",
+      "JA",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "删复注 Indra（sp4-ch09-003#12）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 222,
+    "before": [
+      "Brahmā",
+      "puthujjana",
+      "saṁsāra-vaṭṭa",
+      "sugati"
+    ],
+    "after": [
+      "puthujjana",
+      "saṁsāra-vaṭṭa",
+      "sugati"
+    ],
+    "round": "reader-d-d10-辅Agent",
+    "why": "梵天已于 L88 首注，删复注 Brahmā（sp4-ch09-003#R）"
+  },
+  {
+    "file": "the-supernatural-and-the-divine.md",
+    "line": 198,
+    "before": [
+      "Buddha-Dhamma"
+    ],
+    "after": [],
+    "round": "reader-d-d10-辅Agent",
+    "why": "User 审后去 Buddha-Dhamma 括注（พุทธธรรม 即佛法）"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 184,
+    "before": [
+      "Dhammacakkappavattana",
+      "Gandhabhaga",
+      "Sutta",
+      "Sutta",
+      "chanda",
+      "chanda",
+      "chanda’",
+      "dhamma-chanda",
+      "gandha-chanda",
+      "phoṭṭhabba-chanda",
+      "rasa-chanda",
+      "rūpa-chanda",
+      "sadda-chanda",
+      "taṇhā"
+    ],
+    "after": [
+      "Bhadraka",
+      "Dhammacakkappavattana",
+      "Gandhabhaka",
+      "Sutta",
+      "Sutta",
+      "Sutta",
+      "chanda",
+      "chanda",
+      "chanda",
+      "dhamma-chanda",
+      "gandha-chanda",
+      "phoṭṭhabba-chanda",
+      "rasa-chanda",
+      "rūpa-chanda",
+      "sadda-chanda",
+      "taṇhā"
+    ],
+    "round": "reader-d-d11-辅Agent",
+    "why": "Gandhabhaga→Gandhabhaka（TH คันธภกสูตร）；加注缅甸本 Bhadraka（sp4-ch10-005）"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 194,
+    "before": [
+      "AA",
+      "DA",
+      "II",
+      "III",
+      "IV",
+      "Pathavīkasiṇa-niddesavaṇṇanā",
+      "Paṭhamajjhānakathā",
+      "Paṭhamajjhānakathāvanṇṇanā",
+      "SA",
+      "Verañjakaṇḍavaṇṇanā",
+      "VinṬ",
+      "VismṬ"
+    ],
+    "after": [
+      "AA",
+      "DA",
+      "II",
+      "III",
+      "IV",
+      "Pathavīkasiṇa-niddesavaṇṇanā",
+      "Paṭhamajjhānakathā",
+      "Paṭhamajjhānakathāvaṇṇanā",
+      "SA",
+      "Verañjakaṇḍavaṇṇanā",
+      "VinṬ",
+      "VismṬ"
+    ],
+    "round": "reader-d-d11-辅Agent",
+    "why": "vanṇṇanā→vaṇṇanā 误拼（sp4-ch10-031）"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 227,
+    "before": [
+      "Chandaṁ",
+      "Yo",
+      "ayaṁ",
+      "chandikatā",
+      "chando",
+      "chando",
+      "chando",
+      "dhammachando",
+      "janetīti",
+      "katamo",
+      "kattukamyatā",
+      "kusalo",
+      "tatha",
+      "vuccati"
+    ],
+    "after": [
+      "Chandaṁ",
+      "Yo",
+      "ayaṁ",
+      "chandikatā",
+      "chando",
+      "chando",
+      "chando",
+      "dhammacchando",
+      "janetīti",
+      "katamo",
+      "kattukamyatā",
+      "kusalo",
+      "tattha",
+      "vuccati"
+    ],
+    "round": "reader-d-d11-辅Agent",
+    "why": "tatha→tattha、dhammachando→dhammacchando（VRI Vbh §392；sp4-ch10-013）"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 231,
+    "before": [
+      "Tattha",
+      "ayaṁ",
+      "bhikkhu",
+      "bhāveti",
+      "chandiddhipādo",
+      "chandiddhipādo",
+      "chandikatā",
+      "chando",
+      "dhammachando",
+      "idha",
+      "jhānaṁ",
+      "katamo",
+      "kattukamyatā",
+      "kusalo",
+      "lokuttaraṁ",
+      "samaye",
+      "samaye",
+      "tasmiṁ",
+      "vuccati",
+      "yasmiṁ",
+      "yo"
+    ],
+    "after": [
+      "Tattha",
+      "ayaṁ",
+      "bhikkhu",
+      "bhāveti",
+      "chandiddhipādo",
+      "chandiddhipādo",
+      "chandikatā",
+      "chando",
+      "dhammacchando",
+      "idha",
+      "jhānaṁ",
+      "katamo",
+      "kattukamyatā",
+      "kusalo",
+      "lokuttaraṁ",
+      "samaye",
+      "samaye",
+      "tasmiṁ",
+      "vuccati",
+      "yasmiṁ",
+      "yo"
+    ],
+    "round": "reader-d-d11-辅Agent",
+    "why": "dhammachando→dhammacchando（VRI；sp4-ch10-037）"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 418,
+    "before": [
+      "dhamma",
+      "kusala-chanda",
+      "kusala-chanda",
+      "kusaladhamma-chanda",
+      "kusaladhamma-chanda"
+    ],
+    "after": [
+      "dhamma",
+      "kusala-chanda",
+      "kusaladhamma-chanda",
+      "kusaladhamma-chanda"
+    ],
+    "round": "reader-d-d11-辅Agent",
+    "why": "同句去重复主语 kusala-chanda（sp2-ch10-034）"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 1185,
+    "before": [
+      "A",
+      "DhsA",
+      "I",
+      "I",
+      "Nd",
+      "Pathavīkasiṇaniddesavaṇṇanā",
+      "Paññābhūminiddesavaṇṇanā",
+      "Paṭhamajjhānakathāvanṇṇanā",
+      "PsA",
+      "Taṇhāpaccayā-upādānapadavitthārakathāvaṇṇanā",
+      "VismṬ",
+      "VismṬ",
+      "chanda",
+      "kattukamyatā-chanda",
+      "kusaladhamma-chanda",
+      "nbsp",
+      "nbsp",
+      "taṇhā-chanda"
+    ],
+    "after": [
+      "A",
+      "DhsA",
+      "I",
+      "I",
+      "Nd",
+      "Pathavīkasiṇaniddesavaṇṇanā",
+      "Paññābhūminiddesavaṇṇanā",
+      "Paṭhamajjhānakathāvaṇṇanā",
+      "PsA",
+      "Taṇhāpaccayā-upādānapadavitthārakathāvaṇṇanā",
+      "VismṬ",
+      "VismṬ",
+      "chanda",
+      "kattukamyatā-chanda",
+      "kusaladhamma-chanda",
+      "nbsp",
+      "nbsp",
+      "taṇhā-chanda"
+    ],
+    "round": "reader-d-d11-辅Agent",
+    "why": "vanṇṇanā→vaṇṇanā 误拼（sp4-ch10-035）"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 1278,
+    "before": [
+      "AA",
+      "Aṅguttara",
+      "Brahmavihāraniddesavaṇṇanā",
+      "Dīgha",
+      "Ekakanipātaṭīkā",
+      "Ekapuggalavaggavaṇṇanā",
+      "IV",
+      "Majjhimā",
+      "Mūlapariyāyavaggo",
+      "Mūlapaṇṇāsaṭīkā",
+      "Nidānakathāvaṇṇanā",
+      "Nikāya",
+      "Nikāya",
+      "Nikāya",
+      "Pakiṇṇakakathāvaṇṇanā",
+      "Paṭhamamahāsaṅgītikathāvaṇṇanā",
+      "Sīlakkhandhavaggaṭīkā",
+      "Tathāgatavārasattamanayavaṇṇanā",
+      "VismṬ",
+      "nbsp",
+      "nbsp",
+      "Ṭīkā",
+      "Ṭīkā"
+    ],
+    "after": [
+      "AA",
+      "Aṅguttara",
+      "Brahmavihāraniddesavaṇṇanā",
+      "Dīgha",
+      "Ekakanipātaṭīkā",
+      "Ekapuggalavaggavaṇṇanā",
+      "IV",
+      "Majjhima",
+      "Mūlapariyāyavaggo",
+      "Mūlapaṇṇāsaṭīkā",
+      "Nidānakathāvaṇṇanā",
+      "Nikāya",
+      "Nikāya",
+      "Nikāya",
+      "Pakiṇṇakakathāvaṇṇanā",
+      "Paṭhamamahāsaṅgītikathāvaṇṇanā",
+      "Sīlakkhandhavaggaṭīkā",
+      "Tathāgatavārasattamanayavaṇṇanā",
+      "VismṬ",
+      "nbsp",
+      "nbsp",
+      "Ṭīkā",
+      "Ṭīkā"
+    ],
+    "round": "reader-d-d11-辅Agent",
+    "why": "Majjhimā→Majjhima 误拼（sp4-ch10-038）"
+  },
+  {
+    "file": "the-buddhist-teachings-on-desire.md",
+    "line": 1266,
+    "before": [
+      "Kattukamyatā",
+      "Vbh",
+      "dhammacchando",
+      "kusala-dhammacchando",
+      "kusalo",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "Kattukamyatā",
+      "Vbh",
+      "chando",
+      "dhammacchando",
+      "dhammacchando",
+      "dhamme",
+      "kusala-dhammacchando",
+      "kusale",
+      "kusalo",
+      "kusalo",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d11-辅Agent",
+    "why": "注 28 依 TH 原注补全拼写说明（sp4-ch10-037）"
+  },
+  {
+    "file": "happiness.md",
+    "line": 1132,
+    "before": [
+      "arūpa-bhūmi",
+      "arūpa-brahma",
+      "kāma-bhūmi",
+      "lokuttara-bhūmi",
+      "rūpa-bhūmi",
+      "rūpa-brahma",
+      "tebhūmaka"
+    ],
+    "after": [
+      "arūpa-bhūmi",
+      "kāma-bhūmi",
+      "lokuttara-bhūmi",
+      "rūpa-bhūmi",
+      "tebhūmaka"
+    ],
+    "round": "reader-d-d12-辅Agent",
+    "why": "删括号内重复巴利 rūpa-brahma／arūpa-brahma（sp4-ch11-005#8，类 1 冗余精简）"
+  },
+  {
+    "file": "happiness.md",
+    "line": 2066,
+    "before": [
+      "anantariya-kamma",
+      "saṅgaha-vatthu",
+      "saṅgha-bheda",
+      "sāmaggī"
+    ],
+    "after": [
+      "saṅgaha-vatthu",
+      "saṅgha-bheda",
+      "sāmaggī",
+      "ānantariya-kamma"
+    ],
+    "round": "reader-d-d12-辅Agent",
+    "why": "anantariya-kamma→ānantariya-kamma 正字（词表 D06 长音；VRI ānantariyakamma；sp2-ch11-064）"
+  },
+  {
+    "file": "introduction-to-the-middle-way.md",
+    "line": 503,
+    "before": [
+      "sīla",
+      "sīla",
+      "sīla",
+      "vinaya",
+      "vinaya",
+      "vinaya"
+    ],
+    "after": [
+      "sīla",
+      "sīla",
+      "vinaya",
+      "vinaya"
+    ],
+    "round": "reader-d-d13-辅Agent",
+    "why": "后半句 vinaya／sīla 重复巴利改作中文「律制」「戒行」（sp4-ch12-042，类 1 冗余精简）"
+  },
+  {
+    "file": "introduction-to-the-middle-way.md",
+    "line": 783,
+    "before": [
+      "amūlikā-saddhā",
+      "saddhā-ñāṇa-sampayutta",
+      "saddhā-ñāṇa-vipayutta",
+      "ākāravatī-saddhā"
+    ],
+    "after": [
+      "amūlikā-saddhā",
+      "saddhā-ñāṇa-sampayutta",
+      "saddhā-ñāṇa-vippayutta",
+      "ākāravatī-saddhā"
+    ],
+    "round": "reader-d-d13-辅Agent",
+    "why": "saddhā-ñāṇa-vipayutta→vippayutta 正字（VRI ñāṇavippayutta；sp2-ch12-057）"
+  },
+  {
+    "file": "virtuous-friendship.md",
+    "line": 63,
+    "before": [
+      "ariya",
+      "attha",
+      "paṇḍita",
+      "paṇḍita",
+      "paṇḍita",
+      "sappurisa",
+      "sappurisa"
+    ],
+    "after": [
+      "ariya",
+      "attha",
+      "paṇḍita",
+      "paṇḍita",
+      "sappurisa",
+      "sappurisa"
+    ],
+    "round": "reader-d-d14-辅Agent",
+    "why": "附注 13.1 括号整句并入正文，删去其中重复的 paṇḍita（sp2-ch13-052#1）"
+  },
+  {
+    "file": "virtuous-friendship.md",
+    "line": 370,
+    "before": [
+      "attha"
+    ],
+    "after": [
+      "attha",
+      "dhamma"
+    ],
+    "round": "reader-d-d14-辅Agent",
+    "why": "AN 8.62 第 4 项同组对称补 dhamma（T40-11；sp4-ch13-005#6）"
+  },
+  {
+    "file": "virtuous-friendship.md",
+    "line": 692,
+    "before": [
+      "jhāna-sammādiṭṭhi",
+      "kammassakatā-sammādiṭṭhi",
+      "kammassakatā-sammādiṭṭhi",
+      "magga-sammādiṭṭhi",
+      "magga-sammādiṭṭhi",
+      "phala-sammādiṭṭhi",
+      "phala-sammādiṭṭhi",
+      "vipassanā-sammādiṭṭhi",
+      "vipassanā-sammādiṭṭhi",
+      "vipassanā-sammādiṭṭhi"
+    ],
+    "after": [
+      "jhāna-sammādiṭṭhi",
+      "kammassakatā-sammādiṭṭhi",
+      "magga-sammādiṭṭhi",
+      "phala-sammādiṭṭhi",
+      "vipassanā-sammādiṭṭhi"
+    ],
+    "round": "reader-d-d14-辅Agent",
+    "why": "附录二五正见补中文名，同段复现只用中文，删重复巴利（T40-17(3)；sp2-ch13-004#5/#6）"
+  },
+  {
+    "file": "virtuous-friendship.md",
+    "line": 694,
+    "before": [
+      "Majjhima",
+      "Nikāya",
+      "Piṭaka",
+      "Vinaya",
+      "dhamma-cariyā",
+      "kammassakatā-sammādiṭṭhi",
+      "kammassakatā-ñāṇa",
+      "kammassakatā-ñāṇa",
+      "kusala-kammapatha",
+      "saccānulomika-ñāṇa",
+      "saccānulomika-ñāṇa",
+      "vipassanā-ñāṇa"
+    ],
+    "after": [
+      "Majjhima",
+      "Nikāya",
+      "Piṭaka",
+      "Vinaya",
+      "dhamma-cariyā",
+      "kammassakatā-sammādiṭṭhi",
+      "kammassakatā-ñāṇa",
+      "kusala-kammapatha",
+      "saccānulomika-ñāṇa",
+      "vipassanā-ñāṇa"
+    ],
+    "round": "reader-d-d14-辅Agent",
+    "why": "附录二同段复现的 kammassakatā-ñāṇa、saccānulomika-ñāṇa 改用中文（sp2-ch13-004#7）"
+  },
+  {
+    "file": "virtuous-friendship.md",
+    "line": 696,
+    "before": [
+      "jhāna-sammādiṭṭhi",
+      "jhāna-sammādiṭṭhi",
+      "kammassakatā-sammādiṭṭhi",
+      "magga-sammādiṭṭhi",
+      "paccavekkhaṇa-sammādiṭṭhi",
+      "paccavekkhaṇa-sammādiṭṭhi",
+      "paccavekkhaṇa-sammādiṭṭhi",
+      "phala-sammādiṭṭhi",
+      "sammā-ñāṇa",
+      "sammādiṭṭhi",
+      "vipassanā-sammādiṭṭhi"
+    ],
+    "after": [
+      "paccavekkhaṇa-sammādiṭṭhi",
+      "sammā-ñāṇa",
+      "sammādiṭṭhi"
+    ],
+    "round": "reader-d-d14-辅Agent",
+    "why": "附录二五正见另一划分改用中文名，删重复巴利（sp2-ch13-004#8）"
+  },
+  {
+    "file": "virtuous-friendship.md",
+    "line": 703,
+    "before": [
+      "Ajjhattikaṅga",
+      "S",
+      "SN",
+      "Sutta",
+      "nbsp",
+      "nbsp",
+      "v"
+    ],
+    "after": [
+      "Ajjhattikaṅga",
+      "Dutiyasekha",
+      "S",
+      "SN",
+      "Sutta",
+      "Sutta",
+      "nbsp",
+      "nbsp",
+      "v"
+    ],
+    "round": "reader-d-d14-辅Agent",
+    "why": "注 2 加译者注，说明导论所引两句分属 Iti 1.17／1.16，补经名 Dutiyasekha Sutta（sp4-ch13-107）"
+  },
+  {
+    "file": "introduction-to-the-middle-way.md",
+    "line": 192,
+    "before": [
+      "cara",
+      "cariya",
+      "cariya",
+      "cariya-dhamma",
+      "cariya-sikkhā",
+      "cariyā",
+      "dhātu",
+      "i",
+      "paccaya",
+      "rūpa-siddhi",
+      "āgama",
+      "ṇya"
+    ],
+    "after": [
+      "Rūpasiddhi",
+      "cara",
+      "cariya",
+      "cariya",
+      "cariya-dhamma",
+      "cariya-sikkhā",
+      "cariyā",
+      "dhātu",
+      "i",
+      "paccaya",
+      "āgama",
+      "ṇya"
+    ],
+    "round": "reader-d-d13-辅Agent",
+    "why": "User D13 审：注 12.2 书名 rūpa-siddhi 改 Rūpasiddhi（泰文 รูปสิทธิ）"
+  },
+  {
+    "file": "faith-and-confidence.md",
+    "line": 29,
+    "before": [
+      "vuḍḍhi-dhamma"
+    ],
+    "after": [
+      "ariyā",
+      "vaḍḍhi",
+      "vuḍḍhi-dhamma",
+      "vuḍḍhi-dhamma"
+    ],
+    "round": "reader-d-d15-辅Agent",
+    "why": "附注 14.1 加译者注，区分 ariyā vaḍḍhi 与 vuḍḍhi-dhamma（sp2-ch14-043／sp4-ch14-005）"
+  },
+  {
+    "file": "faith-and-confidence.md",
+    "line": 633,
+    "before": [
+      "cardiac",
+      "dhā",
+      "heart",
+      "hṛid",
+      "nbsp",
+      "nbsp",
+      "saddahati",
+      "saddhā",
+      "ṡrad",
+      "ṡrad"
+    ],
+    "after": [
+      "cardiac",
+      "dhā",
+      "heart",
+      "hṛid",
+      "nbsp",
+      "nbsp",
+      "saddahati",
+      "saddhā",
+      "śrad",
+      "śrad"
+    ],
+    "round": "reader-d-d15-辅Agent",
+    "why": "注 1 梵语词根 ṡrad 改 śrad（T40-17 一级白名单 ṡ→ś；sp2-ch14-055）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 223,
+    "before": [
+      "saññā",
+      "saṅkhāra",
+      "saṅkhāra"
+    ],
+    "after": [
+      "saññā",
+      "saṅkhāra"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "去掉重复括注 saṅkhāra（括号内破折号；sp4-ch15-026#2）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 254,
+    "before": [
+      "taṇhā",
+      "vedanā"
+    ],
+    "after": [
+      "papañca",
+      "taṇhā",
+      "vedanā"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "EN mental proliferation＝戏论，补 papañca 以免误读为「奇思妙想」（sp4-ch15-027#4）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 383,
+    "before": [
+      "S",
+      "S",
+      "SN",
+      "SN",
+      "iii",
+      "iii",
+      "upparikkhā"
+    ],
+    "after": [
+      "S",
+      "S",
+      "SN",
+      "SN",
+      "iii",
+      "iii",
+      "upaparikkhā"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "upparikkhā→upaparikkhā，对勘泰文原注 อุปปริกขา（T40-17 二级；sp2-ch15-068／sp4-ch15-057）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 415,
+    "before": [
+      "manasikāra",
+      "manasikāra",
+      "paññā"
+    ],
+    "after": [
+      "paññā"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "行文中裸巴利 manasikāra 改「作意」（sp2-ch15-033#2）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 418,
+    "before": [
+      "manasikāra",
+      "yoniso-manasikāra"
+    ],
+    "after": [
+      "manasikāra"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "句首 yoniso-manasikāra 改「如理作意」（sp2-ch15-033#1）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 496,
+    "before": [
+      "yoniso-manasikāra"
+    ],
+    "after": [],
+    "round": "reader-d-d16-辅Agent",
+    "why": "同句裸巴利 yoniso-manasikāra 改「如理作意」（sp4-ch15-034）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 784,
+    "before": [
+      "atthupaparikkhā",
+      "dhammānudhamma-paṭipatti",
+      "yoniso-manasikāra"
+    ],
+    "after": [
+      "dhammānudhamma-paṭipatti"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "句首裸巴利 atthupaparikkhā、yoniso-manasikāra 改中文，括注移到所指的法随法行后（sp4-ch15-040#3）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 1248,
+    "before": [
+      "vibhajja-vāda"
+    ],
+    "after": [],
+    "round": "reader-d-d16-辅Agent",
+    "why": "行文裸巴利 vibhajja-vāda 改「分别说」（已在上文定名）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 1254,
+    "before": [
+      "ekaṁsa-vāda",
+      "vibhajja-vāda"
+    ],
+    "after": [
+      "ekaṁsa-vāda"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "行文裸巴利 vibhajja-vāda 改「分别说」，ekaṁsa-vāda 改作括注「一向说（ekaṁsa-vāda）」"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 1273,
+    "before": [
+      "vibhajja-vāda",
+      "vibhajja-vāda"
+    ],
+    "after": [
+      "vibhajja-vāda"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "同段重复的裸巴利 vibhajja-vāda 改「分别说」"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 1765,
+    "before": [
+      "pavicāra",
+      "vimaṁsā"
+    ],
+    "after": [
+      "pavicāra",
+      "vīmaṁsā"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "拼写更正 vimaṁsā→vīmaṁsā（同节下文已作 vīmaṁsā）"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 1807,
+    "before": [
+      "Dhamma",
+      "Dhamma",
+      "anudhamma",
+      "anudhamma",
+      "anudhamma-paṭipadā",
+      "ariya-dhamma",
+      "ariya-dhamma",
+      "dhammānudhamma",
+      "dhammānudhamma",
+      "dhammānudhamma-paṭipatti",
+      "lokuttara-dhamma",
+      "lokuttara-dhamma",
+      "nibbāna",
+      "sīla",
+      "sīla",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā",
+      "vipassanā-bhāvanā",
+      "vipassanā-dhamma",
+      "vipassanā-magga"
+    ],
+    "after": [
+      "Dhamma",
+      "anudhamma",
+      "anudhamma",
+      "anudhamma-paṭipadā",
+      "ariya-dhamma",
+      "dhammānudhamma",
+      "dhammānudhamma-paṭipatti",
+      "lokuttara-dhamma",
+      "nibbāna",
+      "sīla",
+      "vipassanā",
+      "vipassanā-bhāvanā",
+      "vipassanā-dhamma",
+      "vipassanā-magga"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "附录二去叠括注与重复巴利（vipassanā、lokuttara-dhamma、sīla、Dhamma 各留一处或并入复合词），dhammānudhamma 改作「法随法（dhammānudhamma）」"
+  },
+  {
+    "file": "wise-reflection.md",
+    "line": 2037,
+    "before": [
+      "A",
+      "AN",
+      "Sevitabbāsevitabba",
+      "Sutta",
+      "iv",
+      "kalyāṇamitta",
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "A",
+      "AN",
+      "Sevitabbāsevitabba",
+      "Sutta",
+      "iv",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d16-辅Agent",
+    "why": "脚注〔77〕括注 kalyāṇamitta 改作章名交叉引用 第十三章“善友”"
+  },
+  {
+    "file": "path-factors-of-wisdom.md",
+    "line": 323,
+    "before": [
+      "ariya",
+      "āsava"
+    ],
+    "after": [
+      "ariya"
+    ],
+    "round": "reader-d-d17-辅Agent",
+    "why": "MN 117 正思惟段与本章正见段统一作「有漏的」，去括注 āsava（sp2-ch16-008）"
+  },
+  {
+    "file": "path-factors-of-wisdom.md",
+    "line": 433,
+    "before": [
+      "sampatti",
+      "sampatti",
+      "vipatti",
+      "vipatti"
+    ],
+    "after": [
+      "sampatti",
+      "vipatti"
+    ],
+    "round": "reader-d-d17-辅Agent",
+    "why": "去重复裸巴利 sampatti/vipatti（前已括注）"
+  },
+  {
+    "file": "path-factors-of-wisdom.md",
+    "line": 475,
+    "before": [
+      "brahmavihāra",
+      "sammā-saṅkappa",
+      "saṅgaha-vatthu"
+    ],
+    "after": [
+      "brahmavihāra",
+      "saṅgaha-vatthu"
+    ],
+    "round": "reader-d-d17-辅Agent",
+    "why": "节名回指去括注 sammā-saṅkappa"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 193,
+    "before": [
+      "akusala",
+      "kusala",
+      "puñña",
+      "pāpa"
+    ],
+    "after": [
+      "akusala",
+      "kusala",
+      "puñña",
+      "pāpa"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "puñña/kusala/pāpa 改为中文在前，去重复释义"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 322,
+    "before": [
+      "AA",
+      "III",
+      "mantā-bhāsā"
+    ],
+    "after": [
+      "AA",
+      "III",
+      "mantā-bhāsā"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "有理语（mantā-bhāsā）中文在前"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 408,
+    "before": [
+      "kāma-saṁvara",
+      "sadāra-santosa"
+    ],
+    "after": [
+      "kāma-saṁvara",
+      "sadāra-santosa"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "sadāra-santosa 中文在前"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 415,
+    "before": [
+      "sadāra-santosa"
+    ],
+    "after": [
+      "sadāra-santosa"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "句首裸巴利改中文在前"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 876,
+    "before": [
+      "alaṁ",
+      "saṁvidhātuṁ",
+      "vidhānavanta"
+    ],
+    "after": [
+      "alaṁ",
+      "saṁvidhātuṁ",
+      "vidhānavanta"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "alaṁ saṁvidhātuṁ 移出括号"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 912,
+    "before": [
+      "Anāthapiṇḍaka"
+    ],
+    "after": [
+      "Anāthapiṇḍika"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "T40-17 第一级白名单 Anāthapiṇḍaka→Anāthapiṇḍika"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 908,
+    "before": [
+      "samparāyikattha",
+      "samparāyikatthasaṁvattanika-dhamma"
+    ],
+    "after": [
+      "samparāyikattha",
+      "samparāyikatthasaṁvattanika-dhamma"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "括号内分号改「其中……即」"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1116,
+    "before": [
+      "ariya-vaṁsa"
+    ],
+    "after": [],
+    "round": "reader-d-d18-辅Agent",
+    "why": "去重复括注 ariya-vaṁsa（前句已注）"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1210,
+    "before": [
+      "Vinaya"
+    ],
+    "after": [
+      "vinaya"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "Vinaya 普通巴利小写 vinaya"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1252,
+    "before": [
+      "kusala-kammapatha",
+      "pañca-sīla"
+    ],
+    "after": [
+      "kusala-kammapatha",
+      "pañca-sīla"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "括号内分号移出"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1504,
+    "before": [
+      "byatta",
+      "kamma-vācā",
+      "kamma-vācācariya",
+      "paṭibala",
+      "ñatti"
+    ],
+    "after": [
+      "byatta",
+      "kamma-vācā",
+      "kamma-vācācariya",
+      "paṭibala",
+      "ñatti"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "kamma-vācācariya 中文在前"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1777,
+    "before": [
+      "gahaṭṭa-vatta",
+      "gihi-vatta",
+      "pañca-dhamma",
+      "sikkhāpada",
+      "sukka-dhamma"
+    ],
+    "after": [
+      "gahaṭṭha-vatta",
+      "gihi-vatta",
+      "pañca-dhamma",
+      "sikkhāpada",
+      "sukka-dhamma"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "巴利拼写 gahaṭṭa→gahaṭṭha"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1924,
+    "before": [
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "karmically",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "译者注说明英文用词 karmically"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 2086,
+    "before": [
+      "nbsp",
+      "nbsp"
+    ],
+    "after": [
+      "Jambudīpa",
+      "nbsp",
+      "nbsp"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "译者注补 Jambudīpa"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 1640,
+    "before": [
+      "jhāna",
+      "kuti"
+    ],
+    "after": [
+      "jhāna",
+      "kuṭī"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "巴利拼写 kuti→kuṭī"
+  },
+  {
+    "file": "path-factors-of-virtuous-conduct.md",
+    "line": 2110,
+    "before": [
+      "Vism",
+      "kāya-sucarita",
+      "nbsp",
+      "nbsp",
+      "sammā-kammanta",
+      "sammā-vācā",
+      "sammā-ājīva",
+      "vacī-sucarita",
+      "ājīvaṭṭhamaka-sīla"
+    ],
+    "after": [
+      "Vism",
+      "kāya-sucarita",
+      "nbsp",
+      "nbsp",
+      "sammā-kammanta",
+      "sammā-vācā",
+      "sammā-ājīva",
+      "vacī-sucarita",
+      "ājīvaṭṭhamaka-sīla"
+    ],
+    "round": "reader-d-d18-辅Agent",
+    "why": "ājīvaṭṭhamaka-sīla 中文在前"
   }
 ]

@@ -48,3 +48,14 @@ python3 -m unittest -v test_md_fuzzy_locator.py
 ```
 
 2026-11-18（Asia/Shanghai）实测 **14/14 通过**，详见 `test-results.txt`。包含本书《吠陀》段落、梵行段落、ch15 定稿标题、真实 AIPali 显示文本的 PDF 断行/注码噪声、模拟 OCR 错字、Unicode 映射与全书 CLI 排序；测试前后对所有书稿文件做 SHA-256 核对，确保未改动。实际书稿集成测试依赖当前本地书稿；未来行号改变时应人工核实并更新测试锚点，不自动改书。
+
+## Reader-D 阶段二工具（2026-12-11，辅Agent）
+
+- `reader_d_apply.py`：人工逐条落笔助手（只执行人写好的替换，old 必须唯一），记录写入 `rounds/reader-d/stage-2/dNN/applied.jsonl`。
+- `reader_d_guard.py`：对账守卫（书稿改动块 ↔ 记录；残句、错位信号）。
+- `reader_d_fold.py`：把 dispositions.tsv 与 applied.jsonl 回写 ledger-d.csv（只统计）。
+- `reader_d_stats.py`：去重采纳率（§14.3）、按专家与类型统计、全局卡估算与实际 → stats.json。
+- `reader_d_review.py`：生成批次 review HTML（§17.9）。
+- `frozen_check.py` 增补 `refs` 经号／页码检查；User 批准的标题解冻与经号改动登记在 `frozen-allow.json`。
+- `test_frozen_check.py`：冻结兜底反向测试（临时 worktree 注入破坏），每批收批跑一次，须全通过。
+- `vri_pali.py`：按 PTS 卷页（`pts "M i 149-150"`）或巴利词（`grep`）查 VRI 原文；数据在 `BDCN/workspace/source/vri-tipitaka-xml/romn`（不进仓库）。

@@ -55,19 +55,19 @@ title: 作者后记 | 佛法 | Buddhadhamma
 > 再引用一次经文，过去的长老们将事实证据的重要性顺序排列如下：
 >
 > 1.  《巴利三藏》（Tipiṭaka）中引用的经文或段落（āhacca-pada）；
-> 1.  与经文相符的文本或材料（rasa）；
-> 1.  老师的话（ācariya-vaṁsa = ācariya-vāda）；
-> 1.  个人诠释（adhippāya）；
-> 1.  由前四个信息来源组成的理性解释（kāranuttariya）。
+> 2.  与经文相符的文本或材料（rasa）；
+> 3.  老师的话（ācariya-vaṁsa = ācariya-vāda）；
+> 4.  个人诠释（adhippāya）；
+> 5.  由前四个信息来源组成的理性解释（kāranuttariya）。
 >
 > 参见：Miln. 148。
 >
 > 在义注中，这一重要性顺序是：
 >
 > 1.  《巴利三藏》（sutta = Tipiṭaka）；
-> 1.  与经文相符的段落或材料（suttānuloma）；
-> 1.  义注（ācariya-vāda = aṭṭhakathā）；
-> 1.  个人诠释（attanomati）。
+> 2.  与经文相符的段落或材料（suttānuloma）；
+> 3.  义注（ācariya-vāda = aṭṭhakathā）；
+> 4.  个人诠释（attanomati）。
 >
 > 参见：DA. II. 567。
 >

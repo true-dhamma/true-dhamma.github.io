@@ -1,0 +1,22 @@
+{"ids": ["sp2-ch17-005"], "file": "reader-kit/glossary-final.csv", "line": 900, "old": "", "new": "reader-d-d18,noble mind,ariyacitta,圣心／具圣心（MN 117 出世间道支定义 ariyacittassa＝具圣心；不作「心高尚」）〔reader-d-d18〕,", "reason": "词表新增（reader-d-d18）"}
+{"ids": ["sp2-ch17-005"], "file": "reader-kit/glossary-final.csv", "line": 901, "old": "", "new": "reader-d-d18,one who accepts invitations to meals,nemantanika,受请赴斋（与常行乞食 piṇḍapātika 相对；不作「接受应供」，应供专留 dakkhiṇeyya／arahant）〔reader-d-d18〕,", "reason": "词表新增（reader-d-d18）"}
+{"ids": ["sp2-ch17-006"], "file": "reader-kit/glossary-final.csv", "line": 902, "old": "", "new": "reader-d-d18,ascetic practice,dhutaṅga,头陀支／头陀行（十三头陀行；不单作「苦行」，免混 attakilamatha）〔reader-d-d18〕,", "reason": "词表新增（reader-d-d18）"}
+{"ids": ["sp2-ch17-006"], "file": "reader-kit/glossary-final.csv", "line": 903, "old": "", "new": "reader-d-d18,one who eats only almsfood,piṇḍapātika,常行乞食（头陀支之一；不作「只食乞食」）〔reader-d-d18〕,", "reason": "词表新增（reader-d-d18）"}
+{"ids": ["sp2-ch17-007"], "file": "reader-kit/revision-guide.md", "line": 28, "old": "附注引用在句末标点前。参见类不加冒号。", "new": "附注引用在句末标点前，作“……（参见附注 17.4“布萨日”）。”，不作“……。（参见附注……）”。参见类不加冒号。", "reason": "指南补示例（reader-d-d18）"}
+{"ids": ["sp2-ch17-007"], "file": "reader-kit/reader-style-guide.md", "line": 35, "old": "附注引用在句末标点前。参见类不加冒号。", "new": "附注引用在句末标点前，作“……（参见附注 17.4“布萨日”）。”，不作“……。（参见附注……）”。参见类不加冒号。", "reason": "指南补示例（reader-d-d18）"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L193 puñña/kusala/pāpa 改为中文在前，去重复释义", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L322 有理语（mantā-bhāsā）中文在前", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L408 sadāra-santosa 中文在前", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L415 句首裸巴利改中文在前", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L876 alaṁ saṁvidhātuṁ 移出括号", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L912 T40-17 第一级白名单 Anāthapiṇḍaka→Anāthapiṇḍika", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L908 括号内分号改「其中……即」", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L1116 去重复括注 ariya-vaṁsa（前句已注）", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L1210 Vinaya 普通巴利小写 vinaya", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L1252 括号内分号移出", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L1504 kamma-vācācariya 中文在前", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L1777 巴利拼写 gahaṭṭa→gahaṭṭha", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L1924 译者注说明英文用词 karmically", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L2086 译者注补 Jambudīpa", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L1640 巴利拼写 kuti→kuṭī", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "path-factors-of-virtuous-conduct.md L2110 ājīvaṭṭhamaka-sīla 中文在前", "reason": "拉丁改动登记"}

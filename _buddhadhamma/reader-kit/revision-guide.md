@@ -17,7 +17,7 @@
 |---|---|---|---|
 | 规范维护 | 阶段一增量修补，保留旧编号与骨架。作废处显式标注。文首置本表。顺手修跳号、悬空指针、4.1 五表合并、第六节清单。阶段四重构现在不做。 | 不另立新编号。过时流程句标废。 | 1.1 |
 | 括注 | 纯巴利禁区仅限冒号前词头括号。正文等处中文≤15 字且非独立句可留短括注。五项禁区：不提倡倒装「短释，pali」；禁括号内 ——；禁超 15 字或独立句入括号；禁句号外尾巴；废除「巴利用六角括号」。 | ~~R12-6：括号里只放巴利~~（收窄为词头冒号前）；~~T40-1：仅≤10 字、仅句中~~；~~T40-2：句外括号虽合规~~ | 2.1 |
-| blockquote | 符号与说话人标记暂缓。已淘汰称呼、已决错译、颠倒经义的增补仍改。 | ~~本轮强制 T40-10 全书改〔〕~~（暂缓，RC-3） | 2.2 |
+| blockquote | 符号与说话人标记暂缓（说话人标签已于 2026-12-12 由 User 批准解冻：可改称呼，不得删去；括号体例新设想见 queue Q-D-080）。已淘汰称呼、已决错译、颠倒经义的增补仍改。 | ~~本轮强制 T40-10 全书改〔〕~~（暂缓，RC-3） | 2.2 |
 | 等号 | 半角且左右空格。禁全角、粘连、；=。辞书互训短注豁免 15 字。去留以语境为准。 | 新条 | 2.3 |
 | 「：即」 | 「即」可选。 | ~~T40-5 强制「：即」~~ | 2.4 |
 | 破折号 | 同一句最多 1 处。成对夹注每段最多 1 且不与单破折号同句。标题不用双破折号。夹注后不挂「的」。 | ~~T40-2 按自然段合计最多 1 处~~ | 2.4 |
@@ -25,7 +25,7 @@
 | 列表 | 短并列顿号。竖排纯名词无行尾标点。带释义项句式统一，允许无释义项并存。禁 To… 残句。 | 纠正 T40-3 写反 | 2.4 |
 | 斜杠 | 正文中文对举不用斜杠。经号斜杠冻结。括号外成对词形可用半角 /。括号内按 T40-14。指南词表用全角 ／。 | ~~1.5／concepts-03／#17 互搏~~ | 2.4 |
 | 引号 | 三刀切。R12-2 更正为不写「不放逸」（appamāda）。动词范围标示例外保留。 | ~~R12-2 正反例写反~~ | 2.4 |
-| 数字与引用 | 保留数字两侧空格。部篇章号汉字。附注引用在句末标点前。参见类不加冒号。T40-12 双向互核。 | 补 R4-16、T40-8 | 2.5 |
+| 数字与引用 | 保留数字两侧空格。部篇章号汉字。附注引用在句末标点前，作“……（参见附注 17.4“布萨日”）。”，不作“……。（参见附注……）”。参见类不加冒号。T40-12 双向互核。 | 补 R4-16、T40-8 | 2.5 |
 | 拉丁冻结 | 不废除。绝对冻结区不变。四类免请示但逐处登记 latin-allow.json。取消同章不复注硬限。T40-11 仅同一套法数。第一级白名单不含 sambuddhaṁ（D-A）。 | ~~彻底废除拉丁冻结~~不采；~~同章不复注硬限~~ | 3.1 |
 | 标题 | h1／nav／yml 冻结。第九章章名不改。nav 短名「佛法」为例外（D-C）。h2–h4 仅 ≥2 专家＋把握＋不影响目录时可解冻。 | 收窄 B8-r2 执行 | 3.2 |
 | 配图 | 文件与 alt 暂冻，错词入勘误队列。正文错引图表立即改。 | 澄清 RC-4 | 3.2 |
@@ -78,6 +78,7 @@
 - 经名、论名加书名号：`《清净道论》`、`《法句经》`、`《卡拉玛经》`（不用“迦摩罗经”）、`《弥兰王问经》`。
 - 部名之间用间隔号：`《增支部·三集》`、`《相应部·因缘品》`。
 - 英文缩写的出处（如 `S. II. 28`）原样保留，不翻译。
+- **同经异名（D11 补，sp2-ch10-005）**：同一经号因传本不同在同章先后以两个经名出现（如 SN 42.11 正文作 Gandhabhaka Sutta，冻结链接作 Bhadraka Sutta），出处与链接不动，只在正文首次出现处加简短译者注点明「缅甸本作……」，不在译者注里新增经号。
 - **（v6旧条，已由后期quotation/numbering及notation04规则取代）**：独立出处沿用当前已审定的VRI/PTS编号、卷页、巴利经名及AIPali链接，不补回普通出处的中文经名，也不按EN旧号重写现有源标；注释书/复注的内部章节原名按来源保留。正文书名规则不强加给出处。已批准的实质说明例外保留；任何数字、URL、ID及链接语法均冻结。
 - 注释书、复注的章节名（如 `CompṬ.: Pakiṇṇakaparicchedavaṇṇanā`、`VismṬ.: …`、`Miln.: …`）按英文保留巴利原名，不译成中文。
 - “Pali Canon”统一译作**巴利三藏**（专名“巴利圣典协会”Pali Text Society/PTS 保留不改）（现有“巴利圣典”210 处、“巴利经典”35 处，全部改掉）；Abhidhamma Piṭaka 译作“论藏”，Vinaya Piṭaka 译作“律藏”，Sutta Piṭaka 译作“经藏”。
@@ -166,6 +167,7 @@
 
 #### T40-8 出处引导词（合并 m-review-quotation-01 与 m-review-format-language-01）
 - **【Reader-D 阶段一现行口径（t139u 批准）】** 仅「例如：」加冒号；「参见」「另参见」「参阅」「对照」后不加冒号。「另请参阅」归并「另参见」。附注交叉引用置于句末标点前。T40-12 升格为双向互核。
+- **【复合引导词（D11 补，sp2-ch10-004）】** 以「参见／见／对照」收尾的复合引导词，后面一律不加冒号：「例如参见」「并参见」「另参见」「更多解释参见」「复注见」。冒号只跟在「例如」后面，所以 See, e.g. 作「参见，例如：」（冒号属于「例如」）。「参见例如：」「例如见：」统一作「参见，例如：」，「（对：」作「（对 」。冻结缩写后的冒号（VismṬ.: 等）不动。
 出处里的引导词按下表统一；正文里的普通用法（如「以过去为参照」「对照两种说法」「参考框架」）不受本表约束，不据字形替换。
 
 | 英文（出处） | 中文 | 说明 |
@@ -199,7 +201,7 @@
 - 原则：这是英文句式造成的，改成中文自然句式即可；不为「对齐英文标点」把中文改拗。S3 按 B00 以来修改记录回看。
 
 #### T40-10 经文引用中的编辑增补〔〕（任务 3；与 notation-03／notation-06 对齐）
-- **【Reader-D 阶段一现行口径（t139u 批准）】** **blockquote 符号与说话人标记暂缓**（RC-3／t135u）。已淘汰称呼、已决错译、颠倒经义的增补仍改。
+- **【Reader-D 阶段一现行口径（t139u 批准）】** **blockquote 符号与说话人标记暂缓**（RC-3／t135u）。说话人标签 User 2026-12-12 解冻（frozen-allow speaker_unfreeze）。已淘汰称呼、已决错译、颠倒经义的增补仍改。
 - blockquote 经文引用和正文中的经文引文里，**明显不是经文原文、为方便理解加入的内容**，加六角括号〔〕。这类内容即使用圆括号或破折号写着，只要明显不是经文原文，也改用〔〕。例：婆罗门（阿罗汉）中的「阿罗汉」；「也就是佛陀的教法」这类插入说明。巴利原名括注（如 梵行（brahmacariya））不是这种增补，不因此改成〔〕。
 - 说话人提示（单独标出的「佛陀：」「善星：」「佛陀回答说：」「尊者那罗陀（Nārada）：」等）按这个提示本身是否出现在巴利原文里判断。巴利叙事里的 etadavoca（“他说”）不等于中文里单独标出的「佛陀：」。notation-06 已写明：巴利常有 etadavoca 叙事，但不等于每轮对话都有“xx：”。核对后，巴利没有这个说话人提示的，作〔佛陀：〕〔善星：〕；冒号属于增补，放在六角括号内。
 - 以巴利原文为准，可查 VRI 巴利原文（上网例外的范围见 `reader-workflow.md` 第一节）。
@@ -209,6 +211,7 @@
 
 #### T40-11 并列名相的巴利加注对称（任务 5）
 - **【Reader-D 阶段一现行口径（t139u 批准）】** **收窄**：仅限同一套法数内部成员对称加注。不同法数并举不强求对齐。
+- **【Reader-D 放宽（P-043，User 2026-12-11 定案 A）】** 同一句、同一列表或同一组对举（含「X 即 Y」「X 是 Y 的另一名称」「称为 X 或 Y」）中的名相，只要有一项带巴利括注，其余各项也带；原稿各项都带的，改稿不得删其中一项。此时 1.2「同章已注不复注」不适用。原稿全无巴利的并举不主动加注。首要做法是不删原稿已有的并举巴利；确需补注的，逐处登记 `latin-allow.json`。上一条「仅同一套法数」的收窄据此放宽。
 - 成组并列的佛学名相（三法印、五蕴、三受、五禅支、七觉支、五根五力、八正道、十二缘起等），巴利括注要对称：**要么全组加注**（多见于全书或本章首现、正式定义），**要么全组不加**。不要只给英文翻译里看来较弱的某一项保留巴利括号。
 - 例外：正在重点辨析的核心词，或中文里较生僻的单字术语，可局部保留括注；同一句里不同分组各自内部一致即可。
 - 例：「五禅支为寻、伺、喜、乐、一境性。其中“伺”（vicāra）指……」——列举时全组不注，下一句重点辨析时再注。
@@ -469,13 +472,13 @@
 | h3 | Expanded Explanation of the Relationship between Factors | 各缘起支之间关系的详细解释 | 各缘起支之间关系的详细解释 | 保留 |
 | h3 | Examples from Everyday Life | 日常生活中的例子 | 日常生活中的例子 | 保留 |
 | h3 | Deeper Explanations | 更深入的解释 | 更深入的解释 | 保留 |
-| h2 | Dependent Origination and the Middle Teaching | 缘起与中道教法 | 缘起与中道教法 | 保留 |
+| h2 | Dependent Origination and the Middle Teaching | 缘起与中道教法 | 缘起与中道法义 | **修改**（Reader-D P-037 A，User 2026-12-11 特批解冻：majjhena-dhammadesanā 全书统一「中道法义」，与第一部 h1 一致；frozen-allow 已登记） |
 | h3 | Duality #1 | 二元论 #1 | 二元论之一 | **修改** |
 | h3 | Duality #2 | 二元论 #2 | 二元论之二 | **修改** |
 | h3 | Duality #3 | 二元论 #3 | 二元论之三 | **修改** |
 | h3 | Duality #4 | 二元论 #4 | 二元论之四 | **修改** |
 | h2 | Dependent Origination in a Social Context | 社会背景下的缘起 | 社会背景下的缘起 | 保留 |
-| h2 | The Link Between the Middle Teaching and the Middle Way | 中道教法与中道的联系 | 中道教法与中道的关系 | **本阶段修改**（m-review-reader-01） |
+| h2 | The Link Between the Middle Teaching and the Middle Way | 中道教法与中道的联系 | 中道法义与中道的关系 | **本阶段修改**（m-review-reader-01）；**再改**（Reader-D P-037 A，User 2026-12-11 特批解冻；frozen-allow 已登记） |
 | h2 | Breaking the Cycle | 打破循环 | 打破循环 | 保留 |
 | h3 | Nutriment of Ignorance | 无明的滋养 | 无明的滋养 | 保留 |
 | h3 | Nutriment of Knowledge and Liberation | 明与解脱的滋养 | 明与解脱的滋养 | 保留 |
@@ -490,14 +493,14 @@
 | h3 | Terms Pertaining to the Three Characteristics (tilakkhaṇa) | 关于三法印的术语 | 关于三法印的术语 | 保留 |
 | h3 | Terms Pertaining to Specific Conditionality (idappaccayatā) | 关于此缘性（idappaccayatā）的术语 | 关于此缘性的术语 | **修改** |
 | h3 | All-encompassing Principles of Truth | 包罗万象的真理原则 | 包罗万象的真理原则 | 保留 |
-| h2 | Appendix 3: ’Me and Mine’ | 附录三：“我”与“我的” | 附录三：“我”与“我的” | 保留 |
+| h2 | Appendix 3: ’Me and Mine’ | 附录三：“我”与“我的” | 附录三：“我”与“我所” | **修改**（Reader-D D05 sp4-ch04-006#1：书稿 f38670f 已作「我所」，attaniya 定译；本表补记） |
 | h2 | Appendix 4: Birth and Death in the Present Moment | 附录四：当下的生与死 | 附录四：当下的生与死 | 保留 |
 | h2 | Appendix 5: Abhidhamma Interpretation of Dependent Origination | 附录五：阿毗达摩对缘起的解释 | 附录五：阿毗达摩对缘起的解释 | 保留 |
 | h3 | Twelve Unwholesome States of Mind (akusala-citta) | 不善心 | 十二不善心（B3 改定） | **修改** |
 | h3 | Wholesome States of Mind | 善心 | 善心 | 保留 |
 | h3 | Kamma-Resultant States of Mind and Functional States of Mind | 异熟心与唯作心 | 异熟心与唯作心 | 保留 |
 | h3 | Transcendent States of Mind | 出世间心 | 出世间心 | 保留 |
-| h2 | Appendix 6: Nirodha (’Cessation’) | 附录六：止息 (Nirodha) | 附录六：寂灭 | **修改** |
+| h2 | Appendix 6: Nirodha (’Cessation’) | 附录六：止息 (Nirodha) | 附录六：止息 | **修改** |
 | h2 | Appendix 7: Concise Definitions for the Factors of Dependent Origination | 附录七：缘起支的简明定义 | 附录七：缘起支的简明定义 | 保留 |
 | h2 | Appendix 8: Bhava-taṇhā and Vibhava-taṇhā | 附录八：有爱与无有爱 | 附录八：有爱与无有爱 | 保留 |
 | h2 | Appendix 9: Detailed Description of Consciousness | 附录九：心识的详细描述 | 附录九：心识的详细描述 | 保留 |
@@ -543,7 +546,7 @@
 | h3 | Does the Law of Kamma Conflict with the Teaching on Nonself? | 业的法则与无我教义是否冲突？ | 业的法则与无我教义是否冲突？ | 保留 |
 | h2 | Practical Value | 实修利益 | 实践价值 | **本阶段修改**（m-review-reader-01） |
 | h3 | General Aspects of Kamma | 业的普适性 | 业的普适性 | 保留 |
-| h3 | Kamma Grounded in Rational Belief | 基于理性信仰的业 | 基于理性信仰的业 | 保留 |
+| h3 | Kamma Grounded in Rational Belief | 基于理性信仰的业 | 基于理性信念的业 | **本阶段修改**（Reader-D D06，P-040 B） |
 | h3 | Kamma as Active Engagement | 作为精进者的业 | 作为积极投入的业（B4 改定） | **修改** |
 | h3 | Behaviour as the Benchmark for Gauging a Person’s Value | 行为是衡量个人价值的基准 | 行为是衡量个人价值的基准 | 保留 |
 | h3 | Self-Reliance | 自依止 | 自依止 | 保留 |
@@ -572,12 +575,12 @@
 | h3 | Short Format | 总说 | 简略式 | **本阶段修改**（m-review-reader-01） |
 | h2 | State of Nibbāna | 涅槃的境界 | 涅槃的境界 | 保留 |
 | h2 | Elements of Nibbāna | 涅槃的元素 | 涅槃界 | **修改** |
-| h2 | Jhāna, Nirodha and Nibbāna | 禅那、寂灭和涅槃 | 禅那、寂灭与涅槃 | **修改** |
+| h2 | Jhāna, Nirodha and Nibbāna | 禅那、寂灭和涅槃 | 禅那、灭与涅槃 | **修改**（P-041 B，D07） |
 | h2 | Anattā and Nibbāna | 无我和涅槃 | 无我和涅槃 | 保留 |
 | h2 | Value and Unique Attributes of Nibbāna | 涅槃的利益与特质 | 涅槃的利益与特质 | 保留 |
 | h3 | Nibbāna is Attainable in this Lifetime | 涅槃此生可证 | 涅槃此生可证 | 保留 |
 | h3 | Nibbāna Is Attainable By All | 涅槃一切皆可证得 | 涅槃一切皆可证得 | 保留 |
-| h3 | Nibbāna Is the Highest Spiritual Attainment | 涅槃是最高的精神成就 | 涅槃是最高的精神成就 | 保留 |
+| h3 | Nibbāna Is the Highest Spiritual Attainment | 涅槃是最高的精神成就 | 涅槃是最高的修证成就 | **修改**（P-042 B，D07） |
 | h2 | Common Misunderstandings about Nibbāna | 关于涅槃的常见误解 | 关于涅槃的常见误解 | 保留 |
 | h3 | Attaching To Non-attachment | 执着于不执着 | 执着于不执着 | 保留 |
 | h3 | Overestimation | 高估 | 增上慢 | **修改** |
@@ -703,7 +706,7 @@
 | h2 | Appendix 2: Assistance and Provocation by Indra | 附录二：帝释天的协助与扰乱 | 附录二：帝释天的协助与扰乱 | 保留 |
 | h2 | Appendix 3: Asseverations of Truth: a Viable Solution for People Dependent on Supernatural Powers | 附录三：谛语——为依赖神通者提供的一种可行方案 | 附录三：谛语——为依赖神通者提供的一种可行方案 | 保留 |
 | h2 | Appendix 4: Was the Buddha Human or Divine? | 附录四：佛陀是人还是天人？ | 附录四：佛陀是人还是天人？ | 保留 |
-| h2 | Appendix 5: Divine Higher Knowledge and Vision | 附录五：关于天人的殊胜知见 | 附录五：天人的证智与知见 | **修改** |
+| h2 | Appendix 5: Divine Higher Knowledge and Vision | 附录五：关于天人的殊胜知见 | 附录五：关于天人的殊胜知见 | 保留原译（P-049 B，D10 撤回「天人的证智与知见」） |
 | h2 | Appendix 6: Offerings to Devas | 附录六：对天人的供养 | 附录六：对天人的供养 | 保留 |
 
 ### the-buddhist-teachings-on-desire
@@ -1192,7 +1195,7 @@
 | 福祉与乐 | welfare and happiness, wellbeing and happiness | **福祉和安乐**；diṭṭhadhamma/samparāya 的 hita-sukha（今生、来世）＝**利益安乐**〔R4-08〕 |
 | 修行次第链 | joy(pāmojja) → delight/rapture(pīti) → tranquillity → happiness(sukha) → concentration | **悦 → 喜 → 轻安 → 乐 → 定**，经文与论述一律如此（含 Vin/AN 无悔链）；“有乐者心定”〔R4-09〕 |
 | 居士四乐（AN 4.62） | gihi-sukha: atthi/bhoga/anaṇa/anavajja | **居士之乐**：拥有之乐、受用之乐、无债之乐、无过之乐；“四种乐”〔R4-10〕 |
-| 章名交叉引用 | Chapter 11 on Happiness | **第十一章“安乐”**（与章标题一致）〔R4-11〕 |
+| 章名交叉引用 | Chapter 11 on Happiness | **第十一章“乐”**（与章标题「第十一章：乐」一致；原作「安乐」随 h1 改名作废）〔R4-11；D07 sp2-ch06-010〕 |
 | 精致/内在/完整之乐 | refined / inner / complete happiness | 同段与“X之乐”系列一致时作**乐**（更精致之乐、内在之乐） |
 
 **R4-r3 单字/双字标准（2026-11-04，用户 [pt47u] 第8点；取代 R4/R4-r2 中与之冲突的表述）**
@@ -1243,9 +1246,12 @@
 | saṅkhāra-dukkha | **行苦** | — |
 | 括注 saṅkhāra 却译作“法”的 20 处 | 逐条复核：指一切法时，英文多为“dhamma”，应改成“有为法” | 不要把 saṅkhāra 和 dhamma 都译作“法” |
 | visaṅkhāra | **离行**（即涅槃） | 现在误作“法” |
+| saṅkhata-dhamma / asaṅkhata-dhamma | **有为法** / **无为法** | 英译 constructed／Unconstructed 多为避重；无「与 saṅkhāra 同句避重」必要时直接还原 |
+
+**【Reader-D 增量（t57u／D05）】saṅkhāra ↔ visaṅkhāra 对举**：凡同一句中 saṅkhāra 与 visaṅkhāra 并举，且 visaṅkhāra 译作「离行」时，该处 saṅkhāra **不得**单独译作「有为法」，应同步译作「诸行」或「行」（必要时「有为诸行」），以保词形与语义对称。同句若另出 saṅkhata-dhamma／asaṅkhata-dhamma，则以「有为法／无为法」承担有为／无为的法义对举（例：诸行与离行，亦即有为法与无为法）。此款细化 G3-4「与无为法／涅槃对举须用有为法」：该条仍适用于不以 visaṅkhāra＝离行作词形对举的语境；词形对举句优先本款。
 
 ### 4.3 nirodha
-- 一般叙述、指“熄灭/止灭”的状态：**寂灭**（例：“禅那、寂灭与涅槃”）。
+- 一般叙述用**灭**或**止息**（例：h2“禅那、灭与涅槃”）；**寂灭**只留给 nibbuta、vūpasama〔Reader-D 5.2(4)；P-041，D07 改写，原「一般叙述作寂灭」作废〕。
 - 固定术语一律用**灭**：灭谛、苦灭、苦灭圣谛、灭尽定、想受灭尽定、缘起的“灭”的方向（“此灭故彼灭”）。
 - 四圣谛小标题：`灭：苦的止息`。
 - 不用音译“尼罗陀”（现有 3 处）。
@@ -1374,7 +1380,7 @@
 1. **taṇhā：渴爱／爱／贪爱／贪欲**。佛法、出世间（lokuttara）语境优先用“渴爱”或“爱”（缘起支、三爱名、紧凑列举照 B1-r2 用“爱”）；世间语境（日常欲望、教育与育儿、消费与经济、娱乐、性欲等社会讨论）可用“贪爱”或“贪欲”，以原译为准。做法：依据 v1–B2 全部改动记录，先把每一处改成或改离“渴爱/爱/贪爱”的地方恢复原译，再逐处重新决定。例：“仿佛它被贪欲所掩盖或隐藏”用原译“贪欲”。原译“贪爱”对应 rāga、chanda-rāga 等的地方保留。
 2. **标准偈**（G4 已改，见下）：vayadhammā saṅkhārā, appamādena sampādetha 原定作“一切有为法皆是坏灭法；当勤精进以证目标。”（经文中的呼格“诸比丘/比丘们”保留，分行偈保留分行）。相关偈 aniccā vata saṅkhārā 同用“有为法”：“确实，一切有为法无常，是生灭法。既已生起，便会止息；其止息是究竟之乐。”
 3. **嗔**：dosa 等一律用“嗔”（嗔恚、嗔恨、嗔心、无嗔、嗔行……），取代旧规则“统一用瞋”；已出版作品的书名内照原样（本书目前没有这种情况）。注：用户写的“睹”指“瞋”；“目睹”的“睹”不受影响。
-4. **saṅkhāra**：在世间或解释性语境中，可用“有为法”或“行法”（可括注“行”或 saṅkhāra）帮助现代读者理解，但不能歪曲法义。与无为法（asaṅkhata）、涅槃、“一切法”对举时，必须用“有为法”，例如“一切有为法（saṅkhāra）都是无常的……一切法（dhamma）都是无我”“所有有为法……所有法，无论是有为法还是无为法”。以下情况保留“行”：五蕴的行蕴（五蕴并列时作“行”）、缘起支“行”、身行/语行/意行、福行/非福行/不动行；经文固定句（如“诸行寂灭，究竟安乐”“我是针对诸行无常而说的”、Vajirā 偈“诸行的聚合”）也保留。脚注和括注的用词必须与正文一致（如三法印章脚注8“saṅkhāra（有为法）”）。
+4. **saṅkhāra**：在世间或解释性语境中，可用“有为法”或“行法”（可括注“行”或 saṅkhāra）帮助现代读者理解，但不能歪曲法义。与无为法（asaṅkhata）、涅槃、“一切法”对举时，必须用“有为法”，例如“一切有为法（saṅkhāra）都是无常的……一切法（dhamma）都是无我”“所有有为法……所有法，无论是有为法还是无为法”。以下情况保留“行”：五蕴的行蕴（五蕴并列时作“行”）、缘起支“行”、身行/语行/意行、福行/非福行/不动行；经文固定句（如“诸行寂灭，究竟安乐”“我是针对诸行无常而说的”、Vajirā 偈“诸行的聚合”）也保留。脚注和括注的用词必须与正文一致（如三法印章脚注8“saṅkhāra（有为法）”）。 **【Reader-D t57u】** 若同句以 visaṅkhāra＝「离行」作词形对举，该处 saṅkhāra 优先「诸行／行」，见 4.2 对举款；有为／无为法义对举改由 saṅkhata／asaṅkhata（有为法／无为法）承担。
 5. **中文与拉丁字母之间的空格**：见“一、总体原则”。数字的处理〔pt96u 更新，取代 G3 旧款〕：可见中文与数字 0–9 相邻时插入一个 ASCII 空格；已有间隔不重复添加。连续数值如 3.5、1,000、102–103 不拆，年份/序数/计量/金额同样处理。链接显示文字可处理，但目标、紧邻 IAL 属性、锚点/ID、脚注引用/定义标签、front matter、代码、数学和图片语法均保护；出处的实际标识字符不动，只在标识与外部中文的交界加空格。须以实际 Kramdown 文本/结构/属性对等、冻结引用和可逆清单检验，不能只靠原始 Markdown 正则。
 6. **paññatti**：更正为“概念”或“概念法”（原译的意思），取消 B1-r2 的“施设”规则；首次出现时可加“（又译“施设”）”（在引号内时写作‘施设’）。B1-r2 和 B2 改成“施设”的地方全部改回，包括标题“附录二：义注对概念的解释”。书名《人施设论》（Puggalapaññatti）与经文“世间施设”（loka-paññatti，原译）不在此规则内。
 7. **papañca-saññā**：统一作“戏论想”。描述性译法（“源于不善心戏论的想”）后面补“即戏论想”；“戏论之想”“心想”等改为“戏论想”。
@@ -1813,7 +1819,7 @@
 
 ## 附：术语补充〔IMG4 用户确认〕
 
-- **色界四禅**：标准写法是“初禅、二禅、三禅、四禅”，不加“那”，“第一禅”统一改为“初禅”。语境需要突出序数时（例如与阿毗达摩五禅体系对照）可以保留“第X禅”。无色禅仍写“第X无色禅”。网址、锚点、经名链接里的“第X禅”一律不改。
+- **色界四禅**：标准写法是“初禅、二禅、三禅、四禅”，不加“那”，“第一禅”统一改为“初禅”。语境需要突出序数时（例如与阿毗达摩五禅体系对照）可以保留“第X禅”。无色禅仍写“第X无色禅”。网址、锚点、经名链接里的“第X禅”一律不改。复数统称四种色界禅那（four jhānas）时作“四种禅那”或“四色界禅”，不单写易与第四禅混同的“四禅”〔D09 sp2-ch08-007〕。
 - **X向**（指修道者，如 maggaṭṭha；sotāpatti-magga 指道本身时为须陀洹道）：一般直接写“须陀洹向、斯陀含向、阿那含向、阿罗汉向”。首次出现或需要说明的地方，可以加括注“（为证得X果而修行的人）”。
 
 ## 附：SVG 输出规范〔IMG4〕
@@ -2328,7 +2334,7 @@ concepts05 的措辞反馈，独立于引用专项
 **【Reader-D 阶段一现行口径（t139u 批准）】** 严禁把「通过」机械替换为「靠」。南传实修语言负面清单见 style-guide RC-1 现行口径。
 
 ### 词表与冲突定名（5）
-**【Reader-D 阶段一现行口径（t139u 批准）】** 详见 glossary-final.csv（source=reader-d-s1）及 glossary-pali-auto-historical.csv。要点：kāma-guṇa；Sīvaka＝尸婆迦；asmimāna 主目「“我是”之慢」、行文可用「我是之慢」；十福业事；第九章超自然现象；samādhi 四分；vinaya＝律／律制（冻结附注 17.5 在家戒律）；abhiññā；无取般涅槃；5.2(13) 十六行；5.3 六十条补库。
+**【Reader-D 阶段一现行口径（t139u 批准）】** 详见 glossary-final.csv（source=reader-d-s1）及 glossary-pali-auto-historical.csv。要点：kāma-guṇa；Sīvaka＝尸婆迦；asmimāna 主目「“我是”之慢」、行文可用「我是之慢」；十福业事；第九章超自然现象；samādhi 四分；vinaya＝律／律制（冻结附注 17.5 在家戒律）；abhiññā；无取般涅槃；5.2(13) 十六行；5.3 六十条补库。 **〔t57u／D05〕** 增补 visaṅkhāra＝离行、saṅkhata-dhamma／asaṅkhata-dhamma＝有为法／无为法，及同句 saṅkhāra↔visaṅkhāra 对举原则（见 4.2）。
 
 ### 不重开底线（6.2）
 **【Reader-D 阶段一现行口径（t139u 批准）】** 维持「比丘们」；「心识刹那」；「无取般涅槃」；第九章章名；脚注数量；不全面推翻 RB01-1；敬称统一 3.3。

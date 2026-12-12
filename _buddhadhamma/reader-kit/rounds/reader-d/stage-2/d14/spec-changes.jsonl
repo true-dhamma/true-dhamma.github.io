@@ -1,0 +1,9 @@
+{"ids": ["sp2-ch13-006"], "file": "reader-kit/glossary-final.csv", "line": 53, "old": "", "new": "sekha 行补英译 still in training→有学比丘", "reason": "补说明"}
+{"ids": ["sp2-ch13-007"], "file": "reader-kit/glossary-final.csv", "line": 702, "old": "", "new": "五正见家族列出全部定名（含省察正见）", "reason": "补说明"}
+{"ids": ["sp4-ch13-006#1"], "file": "reader-kit/glossary-final.csv", "line": 737, "old": "", "new": "ariyā vaḍḍhi 行补全称并列写法，不以学问代多闻", "reason": "补说明"}
+{"ids": ["sp2-ch13-009", "sp4-ch13-008"], "file": "reader-kit/glossary-final.csv", "line": 759, "old": "", "new": "dhamma-cariyā 行补「不作正法行」", "reason": "补说明"}
+{"ids": ["sp2-ch13-052#1"], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "virtuous-friendship.md L63 附注 13.1 括号并入正文，删重复 paṇḍita", "reason": "拉丁改动登记"}
+{"ids": ["sp4-ch13-005#6"], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "virtuous-friendship.md L370 补 dhamma（同组对称）", "reason": "拉丁改动登记"}
+{"ids": ["sp2-ch13-004#5", "sp2-ch13-004#6", "sp2-ch13-004#7", "sp2-ch13-004#8"], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "virtuous-friendship.md L692、L694、L696 附录二五正见补中文、删同段重复巴利", "reason": "拉丁改动登记"}
+{"ids": ["sp4-ch13-107"], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "virtuous-friendship.md L703 注 2 译者注补 Dutiyasekha Sutta", "reason": "拉丁改动登记"}
+{"ids": [], "file": "reader-kit/tools/reader_d_stats.py", "line": null, "old": "", "new": "EST_PAT 新增 D14 键：最高／最终目标、精神、训练；殊胜之人等", "reason": "统计"}

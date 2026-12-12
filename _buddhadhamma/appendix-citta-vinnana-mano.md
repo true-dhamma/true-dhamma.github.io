@@ -63,23 +63,23 @@ citta 一词在经典中经常使用。它是一个常见的日常用语，既�
 > 阿难，有此十八种界：
 >
 > 1.  眼界（cakkhu-dhātu）、
-> 1.  色界（rūpa-dhātu）、
-> 1.  眼识界（cakkhuviññāṇa-dhātu）、
-> 1.  耳界（sota-dhātu）、
-> 1.  声界（sadda-dhātu）、
-> 1.  耳识界（sotaviññāṇa-dhātu）、
-> 1.  鼻界（ghāna-dhātu）、
-> 1.  香界（gandha-dhātu）、
-> 1.  鼻识界（ghānaviññāṇa-dhātu）、
-> 1.  舌界（jivhā-dhātu）、
-> 1.  味界（rasa-dhātu）、
-> 1.  舌识界（jivhāviññāṇadhātu）、
-> 1.  身界（kāya-dhātu）、
-> 1.  触界（phoṭṭhabba-dhātu）、
-> 1.  身识界（kāyaviññāṇa-dhātu）、
-> 1.  意界（mano-dhātu）、
-> 1.  法界（dhamma-dhātu）、
-> 1.  意识界（manoviññāṇa-dhātu）。
+> 2.  色界（rūpa-dhātu）、
+> 3.  眼识界（cakkhuviññāṇa-dhātu）、
+> 4.  耳界（sota-dhātu）、
+> 5.  声界（sadda-dhātu）、
+> 6.  耳识界（sotaviññāṇa-dhātu）、
+> 7.  鼻界（ghāna-dhātu）、
+> 8.  香界（gandha-dhātu）、
+> 9.  鼻识界（ghānaviññāṇa-dhātu）、
+> 10. 舌界（jivhā-dhātu）、
+> 11. 味界（rasa-dhātu）、
+> 12. 舌识界（jivhāviññāṇadhātu）、
+> 13. 身界（kāya-dhātu）、
+> 14. 触界（phoṭṭhabba-dhātu）、
+> 15. 身识界（kāyaviññāṇa-dhātu）、
+> 16. 意界（mano-dhātu）、
+> 17. 法界（dhamma-dhātu）、
+> 18. 意识界（manoviññāṇa-dhātu）。
 >
 > 由于了知和看见这十八种界，比丘便可称为善巧于界。
 >
