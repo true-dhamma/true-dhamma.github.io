@@ -12,7 +12,7 @@ from pathlib import Path
 KIT = Path(__file__).resolve().parent.parent
 BOOK = KIT.parent
 REPO = BOOK.parent
-EXP = KIT / "sources" / "reader-d-experts"
+EXP = KIT / __import__("os").environ.get("READER_EXPERTS", "sources/reader-d-experts")  # Reader-E：READER_EXPERTS=sources/reader-e-experts
 SENT_END = "。！？；\n"
 CLS = {"认同并改": "采纳", "认同不改": "采纳", "部分认同并改": "部分", "否决": "否决"}
 BLOCK = {"采纳": "已改／认同", "部分": "部分改", "否决": "否决"}
@@ -109,10 +109,11 @@ def main():
     spec = [json.loads(l) for l in (d / "spec-changes.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()] \
         if (d / "spec-changes.jsonl").exists() else []
     stats = json.loads((d / "stats.json").read_text(encoding="utf-8"))
-    rel = f"_buddhadhamma/{a.file}"
-    base = git_show(a.base, rel).split("\n")
-    cur = (BOOK / a.file).read_text(encoding="utf-8").split("\n")
-    base_all = "\n".join(base)
+    files = a.file.split(",")  # 多文件批次（D21 起）：逗号分隔
+    BASE = {f: git_show(a.base, f"_buddhadhamma/{f}").split("\n") for f in files}
+    CUR = {f: (BOOK / f).read_text(encoding="utf-8").split("\n") for f in files}
+    BASE_ALL = {f: "\n".join(BASE[f]) for f in files}
+    FI = {f: k for k, f in enumerate(files)}
     by_id = collections.defaultdict(list)
     by_rec = {r["rec"]: r for r in recs}
     for r in recs:
@@ -133,22 +134,24 @@ def main():
     def locate(u):
         rs = by_id.get(u["意见编号"])
         if rs:
-            return min(r["line"] for r in rs)
+            return min((FI.get(r.get("file", files[0]), 0), r["line"]) for r in rs)
         o = (u.get("原文") or "").strip("` ")
         o = re.sub(r"\[\\?\[?(\d+)\\?\]?\]", "", o)[:24]
         if len(o) >= 6:
-            k = base_all.find(o)
-            if k >= 0:
-                return base_all.count("\n", 0, k) + 1
+            for f in files:
+                k = BASE_ALL[f].find(o)
+                if k >= 0:
+                    return (FI[f], BASE_ALL[f].count("\n", 0, k) + 1)
         if u["父卡"]:
-            sib = [min(r["line"] for r in by_id[s["意见编号"]]) for s in subs
+            sib = [min((FI.get(r.get("file", files[0]), 0), r["line"]) for r in by_id[s["意见编号"]]) for s in subs
                    if s["父卡"] == u["父卡"] and by_id.get(s["意见编号"])]
             if sib:
                 return min(sib)
-        return 10 ** 6
+        return (len(files), 10 ** 6)
 
     def rec_html(r):
         ln = r["line"]
+        base, cur = BASE[r.get("file", files[0])], CUR[r.get("file", files[0])]
         b, c = base[ln - 1] if ln - 1 < len(base) else "", cur[ln - 1] if ln - 1 < len(cur) else ""
         old_first = r["old"].split("\n")[0]
         new_first = r["new"].split("\n")[0]
@@ -250,7 +253,8 @@ def main():
     def item_html(x):
         dup = f'<span class="dup">重复于 {linkify(E(x["dup"]))}</span>' if x["dup"] else ""
         sub = f'<span class="sub">{E(x["sub"])}</span>' if x["parent"] else ""
-        loc = "" if x["line"] >= 10 ** 6 else f'L{x["line"]}'
+        fi, ln = x["line"]
+        loc = "" if ln >= 10 ** 6 else (f'{files[fi]} ' if len(files) > 1 else "") + f'L{ln}'
         return (f'<article class="item c-{x["cl"]}" id="u-{E(x["id"])}" data-rel="{E(x["rel"])}" data-cl="{x["cl"]}" data-typ="{E(x["typ"])}" data-exp="{x["exp"]}" '
                 f'data-px="{E(x["px"])}"><header><a class="id idl" data-id="{E(x["id"])}">{E(x["id"])}</a>'
                 f'<span class="px px-{E(x["px"][:2])}">{E(x["px"])}</span><span class="typ">{E(x["typ"])}</span>{sub}'
@@ -355,7 +359,7 @@ a.idl{{cursor:pointer;text-decoration:none;border-bottom:1px dotted var(--acc)}}
 <button id="rawall">展开全部专家原文</button> <span class="count" id="cnt"></span></div>
 <div id="nav"><b id="navid"></b> <span id="navpos"></span> <button id="prev">◀ 上一条</button> <button id="next">下一条 ▶</button> <button id="back">↩ 返回</button> <button id="close">✕</button><span class="hint">浏览器后退键＝返回上一个位置；Esc 关闭</span></div>
 <main><h1>Reader-D {a.batch} 审阅：{E(a.file)}</h1>
-<p>底稿 {E(a.base)}。专家2 {stats["by_expert"]["专家2"]["cards"]} 张卡、专家4 {stats["by_expert"]["专家4"]["cards"]} 张卡，共 {stats["cards"]} 张，原子化后 {stats["units"]} 个点；
+<p>底稿 {E(a.base)}。{"、".join(f"{k} {v['cards']} 张卡" for k, v in stats["by_expert"].items())}，共 {stats["cards"]} 张，原子化后 {stats["units"]} 个点；
 同改法跨专家重复 {t14["同改法重复(出分母)"]} 个（标「重复于」，不进分母），同位置不同改法 {t14["异改法同位置(留分母)"]} 个（分别计），去重后 {t14["n"]} 个。
 <b>有采纳率 {t14["有采纳率"]}%</b>，全认同率 {t14["全认同率"]}%（§14 触发线 80%：{"已触发，须回头核查" if t14["有采纳率"] < 80 else "未触发"}）。书稿改动记录 {len(recs)} 条。点击任一意见编号，会跳到它所在的卡，右上角出现「上一条／下一条／返回」浮动条，可在所有提到它的卡之间来回翻；浏览器后退键或「返回」回到跳转前的位置。</p>
 {extra}

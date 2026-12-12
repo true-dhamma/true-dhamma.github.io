@@ -29,8 +29,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from parse_expert_cards import parse_file  # noqa: E402
 
 KIT = Path(__file__).resolve().parents[1]
-SRC = KIT / "sources" / "reader-d-experts"
-EXPERTS = ("专家2", "专家4")
+import os  # noqa: E402
+# Reader-E 复用：READER_EXPERTS=sources/reader-e-experts READER_EXPERT_DIRS=专家1,专家2（逗号分隔）
+SRC = KIT / os.environ.get("READER_EXPERTS", "sources/reader-d-experts")
+EXPERTS = tuple(os.environ["READER_EXPERT_DIRS"].split(",")) if os.environ.get("READER_EXPERT_DIRS") else ("专家2", "专家4")
 
 # PROJECT-PLAN-D 第五节；misc 归 D01（前置）或 D21（后附）须看卡内位置，这里先标 D01/D21。
 BATCH = OrderedDict([

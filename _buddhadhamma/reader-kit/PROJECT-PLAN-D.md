@@ -1,5 +1,7 @@
 # Reader-D 项目计划（t137u 草案；t138u 确认后执行）
 
+> **2026-12-12 Reader-D 结束。** 阶段二 D01–D22、阶段三 S3A–S3D 完成并推 BDCN；待决 P-036～P-062 全部已决，无开放条目。User 2026-12-12 18:39 定：图与 alt 定稿扫、阶段四规范重构都不做；仍开放的 Q-D-060、072、082、083、085 结转 Reader-E（`queue-e.md`）。下一轮见 `PROJECT-PLAN-E.md`、`workflow-e.md`。本文件以下内容为历史记录。
+
 > **2026-12-11 现行状态（新辅Agent 接手）**：书稿回退到 git `f38670f`；阶段二从 D05（第四章）重做，顺序 D05→D21，再 D01–D04，最后 D22；D05 做完停一次磨合。**2026-12-11 起每个子批次收批都停下**（User：「做完一个子批就停下来，让我看看，以及及时处理待决挺好。项目计划就改成这样吧」）：交 review HTML 与完整文件包（格式同 workflow-d 第十一节），请 User 处理待决；User 说没有别的问题再开下一批。专家资料现只有专家2、专家4 的结构化意见（专家0 只留 user-request，专家1／3／5／6 不再使用），下文第二、三节关于各专家资料的描述为历史。执行细则以 `workflow-d.md` 第十七节为准。接手前文件存于 `rounds/reader-d/_archive-2026-12-11/`。
 
 状态：**t139u 已批准阶段一审阅稿（commit 3db0650，「全部按推荐」）。** 三项商量按推荐定案：D-A sambuddhaṁ 归第二级；D-B asmimāna 主目「“我是”之慢」、行文可用「我是之慢」；D-C 维持 nav 短名「佛法」。阶段一规范与词表**已经写成生效版**（revision-guide.md、reader-style-guide.md、glossary-final.csv；pali-auto 历史候选见 glossary-pali-auto-historical.csv）。拉丁四类免请示、仍逐处登记的规则现已生效；latin-allow.json 不预填无对应书稿改动的条目。**阶段二尚未开始**；43 个书稿、nav、yml 本阶段不改。

@@ -1185,7 +1185,7 @@ sineha 是渴爱的同义词。因此，作为慈心反面的不善的爱，是�
 \[1\] 参见 Nd1A. I. 17, 62；PsA. I. 117-119；DhsA. 370；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Paṭhamajjhānakathāvaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Taṇhāpaccayā-upādānapadavitthārakathāvaṇṇanā。义注最常用 taṇhā-chanda、kattukamyatā-chanda 和 kusaladhamma-chanda 这三个术语，区分不同场合下特定的欲。在《巴利三藏》中，单一的 chanda 一词用于不同语境，读者须自行分辨所指的是哪种欲。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
-\[2\] 例如：MA. IV. 94；SA. I. 62；SA II. 280, 307；SA. III. 258。[&nbsp;↩&nbsp;](#fr-fn2)
+\[2\] 例如：MA. IV. 94；SA. I. 62；SA. II. 280, 307；SA. III. 258。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
 \[3\] 除了这些术语，taṇhā 还有许多其他同义词，例如：anunaya、nandi、icchā、māyā、paṇidhi、sineha、āsā 和 abhijjhā；参见 Dhs. 189-190, 201；Vbh. 145。[&nbsp;↩&nbsp;](#fr-fn3)

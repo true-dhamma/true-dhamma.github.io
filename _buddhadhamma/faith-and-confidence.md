@@ -687,7 +687,7 @@ kamma-saddhā 和 vipāka-saddhā 源自关于业的教导，这些教导通常�
 \[19\] [Dhp 97](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-076-128-pandita-arahanta-sahassa-papa/#78-dhp-97-舍利弗非盲信-sāriputtattheravatthu){: target="_blank" rel="noopener"}, Arahantavagga。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
-\[20\] 译者注：“通往觉悟的阶梯”（padāni bodhāya saṁvattanti）＝dhamma-padāni，即“法阶”或“法的章节”。[&nbsp;↩&nbsp;](#fr-fn20)
+\[20\] 译者注：“通往觉悟的阶梯”（padāni bodhāya saṁvattanti） = dhamma-padāni，即“法阶”或“法的章节”。[&nbsp;↩&nbsp;](#fr-fn20)
 {: id="fn-fn20"}
 
 \[21\] 请注意两者的区别：一是经如理辨别而生起的信心与信念，二是先确立信心与信念，再为其作理性论证。[&nbsp;↩&nbsp;](#fr-fn21)

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Reader 批次冻结项校验：比较 base(git rev) 与工作区 43MD。只读。
-用法: frozen_check.py <repo> <base-rev> [--allow latin-allow.json]
+用法: frozen_check.py <repo> <base-rev> [--allow latin-allow.json] [--frozen-allow frozen-allow.json]
+（Reader-E：基线换成 D 结束提交，用 --allow tools/latin-allow-e.json --frozen-allow tools/frozen-allow-e.json；不给 --frozen-allow 时读同目录 frozen-allow.json）
 R027（佛法/佛教计数）自 m-review-reader-13、R039/K4（哲学计数）自 m-review-reader-14 起均不再强制，只报告。
 拉丁词冻结仍强制；经用户批准的拉丁词改动登记在 latin-allow.json：
   [{"file":"x.md","line":N,"before":[...sorted tokens],"after":[...],"round":"...","why":"..."}]
@@ -9,13 +10,14 @@ R027（佛法/佛教计数）自 m-review-reader-13、R039/K4（哲学计数）�
     补上纯数字改动（MN 24→MN 25）拉丁检查抓不到的缺口；链接目标另由 urls 检查。
   - 经 User 批准的标题解冻、经号改动、有序列表重新编号（kind=list_renumber）与整行删除（kind=line_delete，按基线行号与原文核对）登记在同目录 frozen-allow.json（总是自动读取）：
     {"kind":"headings","file":"x.md","before":"## 旧","after":"## 新","round":"...","approved_by":"...","why":"..."}
-    {"kind":"refs","file":"x.md","line":N,"before":[...sorted],"after":[...],"round":"...","approved_by":"...","why":"..."}"""
+    {"kind":"refs","file":"x.md","line":N,"before":[...sorted],"after":[...],"round":"...","approved_by":"...","why":"..."}
+    {"kind":"line_insert","file":"x.md","line":N(现稿行号),"text":"整行原文","round":"...","approved_by":"...","why":"..."}"""
 import re,subprocess,sys,collections,json,os
 repo,base=sys.argv[1],sys.argv[2]
 ALLOW=[]
 if '--allow' in sys.argv: ALLOW=json.load(open(sys.argv[sys.argv.index('--allow')+1]))
 NONENF={'r027_r039'}
-_fa=os.path.join(os.path.dirname(os.path.abspath(__file__)),'frozen-allow.json')
+_fa=sys.argv[sys.argv.index('--frozen-allow')+1] if '--frozen-allow' in sys.argv else os.path.join(os.path.dirname(os.path.abspath(__file__)),'frozen-allow.json')  # Reader-E：--frozen-allow tools/frozen-allow-e.json
 FALLOW=json.load(open(_fa,encoding='utf-8')) if os.path.exists(_fa) else []
 REF=re.compile(r"(?<![A-Za-zÀ-ɏḀ-ỿ])[A-Za-zÀ-ɏḀ-ỿ][A-Za-zÀ-ɏḀ-ỿ.]*\.?\s?(?:[ivxlIVXL]{1,5}\.?\s?)?\d+(?:\s?[.:\-–,]\s?\d+)*")
 STRIP=re.compile(r'\]\([^)]*\)|\{:[^}]*\}')
@@ -54,6 +56,13 @@ for f in files:
         if 0<a['line']<=len(BL) and BL[a['line']-1]==a['text']:
             del BL[a['line']-1]; b='\n'.join(BL); f_allowed.append((f,'line_delete',a['line']))
         else: bad.append((f,'line_delete',f"base line {a['line']} mismatch"))
+    # User 特批新增整行（frozen-allow kind=line_insert，line 为现稿行号）：现稿该行与登记文字逐字相同时，先从现稿去掉再比较（按行号从大到小）
+    for a in sorted((a for a in FALLOW if a.get('kind')=='line_insert' and a['file']==f),key=lambda a:-a['line']):
+        WL=w.split('\n')
+        if 0<a['line']<=len(WL) and WL[a['line']-1]==a['text']:
+            del WL[a['line']-1]; w='\n'.join(WL); f_allowed.append((f,'line_insert',a['line']))
+        elif len(WL)==len(b.split('\n')): continue  # 尚未插入，不放行也不报
+        else: bad.append((f,'line_insert',f"now line {a['line']} mismatch"))
     mb,mw=metrics(b),metrics(w)
     for k in ['fn_ref','fn_def','aipali','internal_links']: tot[k]+=mw[k]
     tot['hard_breaks']+=len(mw['hard_breaks']); tot['list_items']+=len(mw['list_items'])

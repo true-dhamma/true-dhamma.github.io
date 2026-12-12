@@ -45,6 +45,7 @@ CASES = [  # (name, expected metric or None for pass, mutate(text)->text)
     ("有序列表编号改动且宽度变了", "list_markers", lambda t: sub1(t, "\n2.  从人的生死", "\n2. 从人的生死")),
     ("说话人标签改称呼（已登记 speaker_unfreeze，应通过）", None, lambda t: sub1(t, "〔阿难：〕", "〔尊者阿难：〕")),
     ("删去说话人标签", "speaker", lambda t: sub1(t, "〔阿难：〕", "")),
+    ("未登记的新增整行（出处行）", "lines", lambda t: sub1(t, "\n\n中道教法描述了这两个过程", "\n\n> [MN 1 / M i 1](https://aipali.true-dhamma.com/x)\n\n中道教法描述了这两个过程")),
 ]
 
 

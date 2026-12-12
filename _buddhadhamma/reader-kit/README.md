@@ -1,5 +1,7 @@
 # Reader 交接套件
 
+> **当前轮次：Reader-E（2026-12-12 搭好框架，等专家意见）。** 先读 `PROJECT-PLAN-E.md`、`workflow-e.md`。Reader-D 已结束，D 的文件（`*-d*`、`chatlog-D.md`、`pending-items.md`）为档案。
+
 本目录是《佛法》（Buddhadhamma）中文**读者润色**的规范、词表、工具与轮次档案。执行者按中文母语读者的视角审校正文：把它当作一部本土的中文上座部佛法书，而不是英－中对照翻译。
 
 全书批次**严格串行**。不要按早期「并行 Reader Agent」的说法同时改不同章。

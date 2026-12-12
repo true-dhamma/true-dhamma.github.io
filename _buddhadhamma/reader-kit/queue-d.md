@@ -1,5 +1,7 @@
 # Reader-D 跨章队列（queue-d）
 
+**2026-12-12 D 轮结束，本队列封存。** 仍开放的 Q-D-060、072、082、083、085 已结转 `queue-e.md`（Q-E-001～005）。
+
 **2026-12-11 重置（User 决定）**：书稿回退到 `f38670f` 后，阶段二从 D05 重做。本队列只保留 A 节（阶段一已批准、规范已改、书稿尚需全书落实的项）与 C 节（不重开清单）；B／D 节（专家0 分章线索）及 E–I 节（旧各批处理状态）、Q-D-045–055 一律不再沿用，原文见 `rounds/reader-d/_archive-2026-12-11/queue-d.md`。A 节各项状态重置为「待各章落实」，每批做到相关章节时在本文件末尾「处理记录」登记。
 
 编号：Q-D-xxx，与待决 P-xxx、专家意见号分开。旧号 Q-D-019–055 已存档，**不复用**；新增从 **Q-D-056** 起。
@@ -17,6 +19,8 @@
 - 阶段二 D01 已完成应用遍与 N 校；其余子批次待续。
 
 ## A. 阶段一规范更新后须全书落实的项（规范已拟改，书稿未改）
+
+**D 轮结束（2026-12-12）**：本节各项已随各章批次与 D22 回扫处理，收尾时未再逐条复核；Reader-E 遇到残留，按现行规范直接改。
 
 | ID | 书稿范围 | 问题摘要 | 计划 | 来源 |
 |---|---|---|---|---|
@@ -54,31 +58,37 @@
 
 | ID | 文件／范围 | 问题 | 计划 | 来源 | 状态 |
 |---|---|---|---|---|---|
-| Q-D-056 | awakened-beings 2、calm-and-insight 4、law-of-kamma 2、six-sense-spheres 7、path-factors-of-concentration 4、the-buddhist-teachings-on-desire 2（共 21） | 「《阿毗达摩》」指学说或论藏体系时不加书名号（notation-04 #3）；确指论藏时可作「论藏」 | 各章批次逐处判（书名义保留） | sp2-ch04-001（D05 本章已清零；D11 the-buddhist-teachings-on-desire 2 处已清零） | 待办 |
-| Q-D-057 | 全书十二缘起结语（calm-and-insight 1 处「整个苦蕴的集起」，其他章 SN 12.x 引文回扫） | samudayo hoti 统一作「如此，这是整个苦蕴的生起」；「集」留给集谛、苦集等专称 | 各章批次落实；D22 扫残 | sp2-ch04-005 跨章待决、sp4-ch04-023 | 待办 |
-| Q-D-058 | 全书 virāga（dependent-origination 4、four-noble-truths 4、happiness 2、awakened-beings 2、faith-and-confidence 1 等「离欲（virāga）」） | 词表 virāga＝离贪（第 773 行，t25u B09 定），但厌离→离欲→解脱系列多作「离欲」，与 nekkhamma「出离」也要分清。本章只改了 L192（离染→离贪），系列中的「离欲」未动 | **需 User 拍板**：系列是否统一「离贪」；定后全书改 | D05 自查（D05-A-144） | 已决 P-036 A：第四章已改；他章待各批 |
-| Q-D-059 | dependent-origination、path-factors-of-wisdom、wise-reflection | majjhena-dhammadesanā 词表主译「中道法义」，但第四章两个 h2（revision-guide 定稿）及三章正文用「中道教法」 | **需 User 拍板**：全书统一哪一个；第四章标题属冻结项，改须解冻 | sp4-ch04-006#2 | 已决 P-037 A：第四章（含两个 h2）已改；path-factors-of-wisdom 1、wise-reflection 2 待各批 |
-| Q-D-060 | 第四章两幅图 destruction-of-defilements.svg、ignorance-to-liberation.svg（及同名 jpg） | 图中文字「离欲」应随 P-036 改「离贪」；书稿 L1359、L1412 的 alt 现与图一致，暂未改 | 图片由 User 处理；图改后 alt 同步改并登记（alt 属冻结项，须 User 批准） | P-036 落实 | 待 User |
-| Q-D-061 | path-factors-of-wisdom L450、L452 共 3 处「乔达摩尊者」 | 敬称「尊者」应前置（Q-D-008）；第六章 D07 已统一为「尊者乔达摩」 | 随两章批次改为「尊者乔达摩」 | D07 全局扫描 | 待落实 |
-| Q-D-062 | 全书法随念六德套语（sandiṭṭhiko, akāliko, ehipassiko, opanayiko, paccattaṁ veditabbo viññūhi） | 各章译法不一（「现见的」「无时的」「来见的」等），专家建议定统一短式与逐词释义式 | 先在词表定 dhammānussati-6 统一译法（须 User 批准），再随各章批次落实 | sp2-ch06-009、sp2-ch06-008#1 | 待定译法 |
-| Q-D-063 | wise-reflection L1430、1432、1434、1436 共 4 处「究竟离缚安稳」 | anuttara yogakkhema 依词表 616 作「无上的离轭安稳」；第三、七章已一致（D08 sp2-ch07-007） | 随第五章批次核巴利后改为「无上的离轭安稳」 | sp2-ch07-007 | 待落实 |
-| Q-D-064 | calm-and-insight L1354「尊者摩诃那伽长老」；faith-and-confidence L642、path-factors-of-concentration L1994「长老向智」；the-supernatural-and-the-divine L791「长老山窟住帝须」 | 敬称唯一（Q-D-008）；词表 219、220、223 已于 D08 改为「摩诃那伽长老」「向智长老」「山窟住帝须长老」 | 随各章批次改（calm-and-insight 已于 D09 改；其余 3 处待各章批次） | sp2-ch07-005 | 部分落实 |
-| Q-D-065 | reader-style-guide「术语安放」第 3 条（suta） | 专家4 建议：五法单字并列「信、戒、闻、施、慧」可保留单字「闻」，其余语境用「多闻」；本章已按此保留 | 指南条款增补待 User 统筹时定 | sp4-ch07-005 | 待落实 |
-| Q-D-066 | D 批全部改过的段落：并列、并举、列表中巴利括注一有一无的（首例 awakened-beings D08-A-196 L1138、D08-A-197 L1140） | P-043 定案后按定案口径统一核查、对齐；D 批改过的处暂不回改 | 专家意见全部处理完后，末轮统一做；口径按 T40-11「Reader-D 放宽（P-043）」 | User 2026-12-11 | 待落实 |
-| Q-D-067 | 「知识」译法调研（首例 awakened-beings L1843「圣弟子的知识总是有益的……与圣法的知识保持一致」，及本章脚注中的「知识」） | 指世间学问时用「知识」没问题；指 suta（所闻）或对圣法的了解时，读来别扭。拟查 TH 原词，按语境分「学识／所学／所闻／对……的认识」 | 调研后出建议，再定是否立条 | User 2026-12-11 | 待调研 |
-| Q-D-068 | 翻译腔句：awakened-beings L336「最重要的是，真正的修学本身是一个自然培育生命的过程」（EN E152 a true study or training entails a natural process of developing one's life） | 专家未提；拟改「最重要的是，真正的修学本是生命自然成长的过程」一类，对照 TH 定稿 | 专家意见全部处理完后，与同类句一并处理 | User 2026-12-11 | 待落实 |
-| Q-D-069 | 全书 bodhipakkhiya-dhamma（现作「三十七道品」，13 处）与 kalāpa-sammasana（本章作「集思惟」） | 专家2 建议首见括注「又译三十七菩提分法」或全书改译；集思惟待跨章检索后定。本章暂保留 | 全书统筹时定；如需改词表主译，按待决格式报 User | sp2-ch08-008 | 待落实 |
-| Q-D-070 | 无色禅类名：calm-and-insight 21 处、awakened-beings 8、happiness 8、path-factors-of-concentration 6、nibbana-supreme-peace 2 混用「无色界禅那／无色禅那／无色界禅／无色禅」 | 专家4 建议：与色界禅那对举或首次释义作「无色界禅那」，其余统一「无色禅」。牵涉五章，本批未动 | 随相关章批次或末轮统一扫；需先补 IMG4 类名条款 | sp4-ch08-010 | 待落实 |
-| Q-D-071 | ānāpānasati 名称：安般念（全书 52 处）为主，词表第 79 行作「安般念（入出息念）」；另有「入出息念」2 处（calm-and-insight L291 等）、「出入息念」1 处（path-factors-of-concentration L1655 列表） | 统一为「安般念」，首现附「入出息念」；「出入息念」改「安般念」；ānāpānasati-samādhi 按语境作「安般念之定」或「由安般念而得的定」，禁「安般念定」（P-048）。path-factors-of-concentration 约 10 处「安般念定」随该章批次逐句改 | 末轮统一扫；calm-and-insight L597 漏「定」及「安般念定」写法另见 P-048 | User 审 D09（User 2026-12-11：ok） | 待落实 |
-| Q-D-072 | cetasika／manosaṅkhāra／citta-saṅkhāra 混译「心行」：第九章 DN 11 cetasika 已改「心所」、DN 28 manosaṅkhārā 已改「意行」 | 他章引 DN 11、DN 28、AN 3.60 记心神变段落时同查：cetasika 作心所，manosaṅkhāra 作意行，citta-saṅkhāra（安般念语境）作心行 | 随相关章批次 | D10 sp2-ch09-007 |
-| Q-D-073 | Numerical Discourses of the Buddha 中文书名：现统一作《佛陀的数字论述》（bibliography.md、happiness.md、第九章注 108） | 专家4（sp4-ch09-007）认为「数字论述」仍是直译，建议全书另定（如《佛陀的增一开示》）。牵涉参考书目，本批只做统一 | 末轮或参考书目批次统一定名 | D10 sp4-ch09-007 |
-| Q-D-074 | mental illness／mental problems 译法：four-noble-truths 有「精神问题」5 处 | 按词表 reader-d-d11 新行处理：佛法心境作「心的疾病」，与压力焦虑并列作「心理疾病」，mental problems 作「心理困扰」，「精神问题」全部改掉；law-of-kamma「精神疾病」1 处属临床语境，保留 | 随 four-noble-truths 批次 | D11 sp2-ch10-003 |
-| Q-D-075 | 出处缩写漏点：SA II.（本章注 2）、MA I.（awakened-beings）、AA IV.（nibbana-supreme-peace）各 1 处，EN 原版同样漏点 | 属冻结出处；需 User 同意后以 refs 白名单统一补作「SA. II.」等 | 末轮出处统一 | D11 sp2-ch10-068 |
+| Q-D-056 | awakened-beings 2、calm-and-insight 4、law-of-kamma 2、six-sense-spheres 7、path-factors-of-concentration 4、the-buddhist-teachings-on-desire 2（共 21） | 「《阿毗达摩》」指学说或论藏体系时不加书名号（notation-04 #3）；确指论藏时可作「论藏」 | 各章批次逐处判（书名义保留） | sp2-ch04-001（D05 本章已清零；D11 the-buddhist-teachings-on-desire 2 处已清零；D19 path-factors-of-concentration 已清零：确指论藏作「论藏」，指学说去书名号） | 已落实（D22：全书清零） |
+| Q-D-057 | 全书十二缘起结语（calm-and-insight 1 处「整个苦蕴的集起」，其他章 SN 12.x 引文回扫） | samudayo hoti 统一作「如此，这是整个苦蕴的生起」；「集」留给集谛、苦集等专称 | 各章批次落实；D22 扫残 | sp2-ch04-005 跨章待决、sp4-ch04-023 | 已落实（D22：全书清零） |
+| Q-D-058 | 全书 virāga（dependent-origination 4、four-noble-truths 4、happiness 2、awakened-beings 2、faith-and-confidence 1 等「离欲（virāga）」） | 词表 virāga＝离贪（第 773 行，t25u B09 定），但厌离→离欲→解脱系列多作「离欲」，与 nekkhamma「出离」也要分清。本章只改了 L192（离染→离贪），系列中的「离欲」未动 | **需 User 拍板**：系列是否统一「离贪」；定后全书改 | D05 自查（D05-A-144） | 已决 P-036 A，已落实（D22 扫残，全书清零） |
+| Q-D-059 | dependent-origination、path-factors-of-wisdom、wise-reflection | majjhena-dhammadesanā 词表主译「中道法义」，但第四章两个 h2（revision-guide 定稿）及三章正文用「中道教法」 | **需 User 拍板**：全书统一哪一个；第四章标题属冻结项，改须解冻 | sp4-ch04-006#2 | 已落实（2026-12-12 D 轮收尾核：全书「中道教法」0 处） |
+| Q-D-060（User 2026-12-12：图先不改、不再记 note，定稿后统一扫一遍） | 第四章两幅图 destruction-of-defilements.svg、ignorance-to-liberation.svg（及同名 jpg） | 图中文字「离欲」应随 P-036 改「离贪」；书稿 L1359、L1412 的 alt 现与图一致，暂未改 | 图片由 User 处理；图改后 alt 同步改并登记（alt 属冻结项，须 User 批准） | P-036 落实 | User 2026-12-12 定：D 轮不做，**结转 Reader-E**（queue-e Q-E-001），定稿时扫 |
+| Q-D-061 | path-factors-of-wisdom L450、L452 共 3 处「乔达摩尊者」 | 敬称「尊者」应前置（Q-D-008）；第六章 D07 已统一为「尊者乔达摩」 | 随两章批次改为「尊者乔达摩」 | D07 全局扫描 | 已落实（收尾核：「乔达摩尊者」0 处） |
+| Q-D-062（User 2026-12-12 定 C：以短式「现见的、无时的、来见的、引导向内的、智者应各自证知的」为准，作者逐词解说段随 EN 展开；短式入词表，阶段三落实） | 全书法随念六德套语（sandiṭṭhiko, akāliko, ehipassiko, opanayiko, paccattaṁ veditabbo viññūhi） | 各章译法不一（「现见的」「无时的」「来见的」等），专家建议定统一短式与逐词释义式 | 先在词表定 dhammānussati-6 统一译法（须 User 批准），再随各章批次落实 | sp2-ch06-009、sp2-ch06-008#1 | **已落实（S3D）：经文套语 4 处改短式，作者行文 2 处德名对齐；词表新增一行** |
+| Q-D-063 | wise-reflection L1430、1432、1434、1436 共 4 处「究竟离缚安稳」 | anuttara yogakkhema 依词表 616 作「无上的离轭安稳」；第三、七章已一致（D08 sp2-ch07-007） | 随第五章批次核巴利后改为「无上的离轭安稳」 | sp2-ch07-007 | 已落实（收尾核：「究竟离缚安稳」0 处） |
+| Q-D-064 | calm-and-insight L1354「尊者摩诃那伽长老」；faith-and-confidence L642、path-factors-of-concentration L1994「长老向智」；the-supernatural-and-the-divine L791「长老山窟住帝须」 | 敬称唯一（Q-D-008）；词表 219、220、223 已于 D08 改为「摩诃那伽长老」「向智长老」「山窟住帝须长老」 | 随各章批次改（calm-and-insight 已于 D09 改；path-factors-of-concentration 已于 D19 改；其余 2 处待各章批次） | sp2-ch07-005 | 已落实（收尾核：三种后置敬称 0 处） |
+| Q-D-065（User 2026-12-12 定 A：五法并列行文用二字「信心、戒行、多闻、布施、智慧」，经文与紧凑列举用单字「信、戒、闻、施、慧」，同一列举不混用（如 path-factors-of-virtuous-conduct「信、戒、多闻、施、慧」）；写入指南，阶段三落实） | reader-style-guide「术语安放」第 3 条（suta） | 专家4 建议：五法单字并列「信、戒、闻、施、慧」可保留单字「闻」，其余语境用「多闻」；本章已按此保留 | 指南条款增补待 User 统筹时定 | sp4-ch07-005 | **已落实（S3D）：style-guide 条款改写；书稿混用 4 处统一（awakened-beings 3、path-factors-of-virtuous-conduct 1）；经文与行文的二字式不改** |
+| Q-D-066 | D 批全部改过的段落：并列、并举、列表中巴利括注一有一无的（首例 awakened-beings D08-A-196 L1138、D08-A-197 L1140） | P-043 定案后按定案口径统一核查、对齐；D 批改过的处暂不回改 | 专家意见全部处理完后，末轮统一做；口径按 T40-11「Reader-D 放宽（P-043）」 | User 2026-12-11 | 已落实（D22：16 个候选核过，four-noble-truths L73 恢复） |
+| Q-D-067 | 「知识」译法调研（首例 awakened-beings L1843「圣弟子的知识总是有益的……与圣法的知识保持一致」，及本章脚注中的「知识」） | 指世间学问时用「知识」没问题；指 suta（所闻）或对圣法的了解时，读来别扭。拟查 TH 原词，按语境分「学识／所学／所闻／对……的认识」 | 调研后出建议，再定是否立条 | User 2026-12-11 | 已调研（D22，见 d22/q067-zhishi.md）；阶段三开 **P-061**，User 2026-12-12 定 A：AN 5.63/64 偈尾改「有德行而明智的」（S3D-A-011、012），L1843 等作者论述不改 |
+| Q-D-068 | 翻译腔句：awakened-beings L336「最重要的是，真正的修学本身是一个自然培育生命的过程」（EN E152 a true study or training entails a natural process of developing one's life） | 专家未提；拟改「最重要的是，真正的修学本是生命自然成长的过程」一类，对照 TH 定稿 | 专家意见全部处理完后，与同类句一并处理 | User 2026-12-11 | 已落实（D22） |
+| Q-D-069（User 2026-12-12 定 A：维持「三十七道品」；集思惟另查） | 全书 bodhipakkhiya-dhamma（现作「三十七道品」，13 处）与 kalāpa-sammasana（本章作「集思惟」） | 专家2 建议首见括注「又译三十七菩提分法」或全书改译；集思惟待跨章检索后定。本章暂保留 | 全书统筹时定；如需改词表主译，按待决格式报 User | sp2-ch08-008 | 已结（维持「三十七道品」；「集思惟」只 1 处，与词表一致） |
+| Q-D-070（User 2026-12-12 看例子后定 A 微调：与色界禅那对举或首次释义作「无色界禅那」，其余按语境用「无色禅」或「无色界禅那」；「无色禅那」「无色界禅」归入二者；无色界定、四无色定〔samāpatti〕不动。D22 扫尾落实） | 无色禅类名：calm-and-insight 21 处、awakened-beings 8、happiness 8、path-factors-of-concentration 6、nibbana-supreme-peace 2 混用「无色界禅那／无色禅那／无色界禅／无色禅」 | 专家4 建议：与色界禅那对举或首次释义作「无色界禅那」，其余统一「无色禅」。牵涉五章，本批未动 | 随相关章批次或末轮统一扫；需先补 IMG4 类名条款 | sp4-ch08-010 | 已落实（收尾核：「无色禅那」「无色界禅」0 处） |
+| Q-D-071 | ānāpānasati 名称：安般念（全书 52 处）为主，词表第 79 行作「安般念（入出息念）」；另有「入出息念」2 处（calm-and-insight L291 等）、「出入息念」1 处（path-factors-of-concentration L1655 列表） | 统一为「安般念」，首现附「入出息念」；「出入息念」改「安般念」；ānāpānasati-samādhi 按语境作「安般念之定」或「由安般念而得的定」，禁「安般念定」（P-048）。path-factors-of-concentration 约 10 处「安般念定」随该章批次逐句改（D19 已改：7 处「安般念定」作「安般念之定」，L1655「出入息念」作「安般念」；首现附「入出息念」留待末轮） | 末轮统一扫；calm-and-insight L597 漏「定」及「安般念定」写法另见 P-048 | User 审 D09（User 2026-12-11：ok） | 已落实（收尾核：「出入息念」「安般念定」0 处；「入出息念」只剩首现括注与经名） |
+| Q-D-072 | cetasika／manosaṅkhāra／citta-saṅkhāra 混译「心行」：第九章 DN 11 cetasika 已改「心所」、DN 28 manosaṅkhārā 已改「意行」 | 他章引 DN 11、DN 28、AN 3.60 记心神变段落时同查：cetasika 作心所，manosaṅkhāra 作意行，citta-saṅkhāra（安般念语境）作心行 | 随相关章批次 | D10 sp2-ch09-007；未逐处核完，**结转 Reader-E**（queue-e Q-E-005） |
+| Q-D-073（User 2026-12-12 定 A：维持书名；各处已带英文书名，副题只随所引版本（1999 选集不加〈增支部〉英译）） | Numerical Discourses of the Buddha 中文书名：现统一作《佛陀的数字论述》（bibliography.md、happiness.md、第九章注 108） | 专家4（sp4-ch09-007）认为「数字论述」仍是直译，建议全书另定（如《佛陀的增一开示》）。牵涉参考书目，本批只做统一 | 末轮或参考书目批次统一定名 | D10 sp4-ch09-007 |
+| Q-D-074 | mental illness／mental problems 译法：four-noble-truths 有「精神问题」5 处 | 按词表 reader-d-d11 新行处理：佛法心境作「心的疾病」，与压力焦虑并列作「心理疾病」，mental problems 作「心理困扰」，「精神问题」全部改掉；law-of-kamma「精神疾病」1 处属临床语境，保留 | 随 four-noble-truths 批次（**D20 已落实**，见 F 节） | D11 sp2-ch10-003 |
+| Q-D-075（User 2026-12-12 定 A：refs 白名单补点，阶段三落实） | 出处缩写漏点：SA II.（本章注 2）、MA I.（awakened-beings）、AA IV.（nibbana-supreme-peace）各 1 处，EN 原版同样漏点 | 属冻结出处；需 User 同意后以 refs 白名单统一补作「SA. II.」等 | 末轮出处统一 | D11 sp2-ch10-068；**已落实（S3C）：3 处补点，frozen-allow refs 登记** |
 | Q-D-076 | happiness Dhp 98 引文（L2310）巴利偈下还留着一行重复的古译「（若在村或林，平地或丘陵，阿罗汉住处，彼地甚可乐。）」 | 专家2（sp2-ch11-068#1）建议删去，只留主译与巴利。删整行会改变行数与引用块结构，frozen_check 不允许，本批未删 | User 2026-12-11 特批：已删（D12-A-675），frozen-allow 新增 kind=line_delete 登记 | D12 sp2-ch11-068#1 | 已落实 |
-| Q-D-077 | 跨章术语残余：awakened-beings「五逆重罪（anantariya-kamma）」拼写应作 ānantariya-kamma（词表 D06、VRI）；path-factors-of-concentration L1180 喜觉支释义含「狂喜」（词表 pīti 行 D12 新补：释义不用「狂喜」「妙乐」）；Nandana 本章作「欢乐园」、three-characteristics 作「欢喜园」2 处 | 拼写改动需登记 latin-allow；「狂喜」按词表新备注删去或改「欢喜」；Nandana 全书统一（建议「欢喜园」，入词表） | 随相关章批次 | D12 sp2-ch11-023、sp2-ch11-030#2 | 待落实 |
-| Q-D-078 | 书名 Rūpasiddhi（Padarūpasiddhi，佛陀比耶长老著巴利文法书）：bibliography L228 作《成就色论》（Rūpasiddhipakaraṇa），把 rūpa（词形）误作「色」；第十二章注 12.2 已作《词形成就》（Rūpasiddhi） | 书目改作《词形成就论》（Rūpasiddhipakaraṇa），与第十二章对齐；不改巴利 | D22（书目） | User D13 审 | 待落实 |
-| Q-D-079 | wise-reflection h3「思惟实相的视角」（EN Reflecting on Perspectives of Truth）：「实相」在负面清单内，本章其余「实相」已清 | 专家2（sp2-ch15-007）建议解冻改「思惟真相的视角」；标题冻结，本批不改 | 阶段三会审（与其他冻结标题一并） | D16 sp2-ch15-007 |
-| Q-D-080 | 经文引文括号体例：译者补入的说话人标签与补充语用〔〕（标点在括号内），解释经文已有内容用（）（User 2026-12-12 设想，未实勘） | 先观察积攒实例，记在 `rounds/reader-d/bracket-notes.md`；有把握后出规范草案交 User；批准后全书统一改。与 T40-10／RC-3 的关系、标点归属的差异见该文件 | 观察中；草案另报 | User 2026-12-12 |
+| Q-D-077（User 2026-12-12 定 A：Nandana 作「欢喜园」，happiness L506 已改（D02-Q-001），词表已加） | 跨章术语残余：awakened-beings「五逆重罪（anantariya-kamma）」拼写应作 ānantariya-kamma（词表 D06、VRI）；path-factors-of-concentration L1180 喜觉支释义含「狂喜」（词表 pīti 行 D12 新补：释义不用「狂喜」「妙乐」）；Nandana 本章作「欢乐园」、three-characteristics 作「欢喜园」2 处 | 拼写改动需登记 latin-allow；「狂喜」按词表新备注删去或改「欢喜」；Nandana 全书统一（建议「欢喜园」，入词表） | 随相关章批次（D19：path-factors-of-concentration「狂喜」已清零） | D12 sp2-ch11-023、sp2-ch11-030#2 | 已落实（D22：拼写、「狂喜」、欢喜园全书清零） |
+| Q-D-078 | 书名 Rūpasiddhi（Padarūpasiddhi，佛陀比耶长老著巴利文法书）：bibliography L228 作《成就色论》（Rūpasiddhipakaraṇa），把 rūpa（词形）误作「色」；第十二章注 12.2 已作《词形成就》（Rūpasiddhi） | 书目改作《词形成就论》（Rūpasiddhipakaraṇa），与第十二章对齐；不改巴利 | D22（书目） | User D13 审 | 已落实（D21-A-218） |
+| Q-D-079（User 2026-12-12 定 A：改「思惟真相的视角」并核锚点，阶段三落实） | wise-reflection h3「思惟实相的视角」（EN Reflecting on Perspectives of Truth）：「实相」在负面清单内，本章其余「实相」已清 | 专家2（sp2-ch15-007）建议解冻改「思惟真相的视角」；标题冻结，本批不改 | 阶段三会审（与其他冻结标题一并） | D16 sp2-ch15-007；**已落实（S3C）：h3 已改，frozen-allow headings 登记，全书无锚点链接指向此标题** |
+| Q-D-080（User 2026-12-12 预批：标点 A、带动词标签 A、嵌套拉丁〔〕A（届时仍同意即视为已批）） | 经文引文括号体例：译者补入的说话人标签与补充语用〔〕（标点在括号内），解释经文已有内容用（）（User 2026-12-12 设想，未实勘） | 先观察积攒实例，记在 `rounds/reader-d/bracket-notes.md`；有把握后出规范草案交 User；批准后全书统一改。与 T40-10／RC-3 的关系、标点归属的差异见该文件 | **已落实**：User 2026-12-12 17:42 同意草案，写入 revision-guide T40-10（2026-12-12 版）；阶段三 S3B 改书稿 12 处（`rounds/reader-d/stage-3/s3b/`）；说话人标签巴利人名开 P-060，User 定 A 不动 | User 2026-12-12 |
+| Q-D-081（User 2026-12-12 定 B：补带 AIPali 链接的出处行（AN 4.245 / A ii 243-244，链接已核），阶段三落实并登记 frozen-allow） | path-factors-of-concentration「诸道支的和谐齐备」末段长引文（AN 4.245 / A ii 243-244，Sikkhānisaṁsa Sutta） | 中译与 EN 均缺出处行（专家 sp2-ch18-098、sp4-ch18-040 核实）；出处与链接计数冻结，阶段二不补 | 阶段三定是否补出处（纯文字或链接） | D19 | **已落实（S3C）：引用块末补出处行，frozen-allow line_insert 登记（frozen_check 新增此类放行）** |
+| Q-D-082（User 2026-12-12：同 Q-D-060，定稿后统一扫） | four-noble-truths 图 19.1（training-and-development）alt 文本 | alt 作「来世利益」，词表与全书正文作「后世利益」（现法利益、后世利益、究竟利益）；alt 冻结，本批不改 | 入勘误队列，阶段三随配图一并改 alt | D20 sp4-ch19-007 | 同上，**结转 Reader-E**（Q-E-002） |
+| Q-D-083 | buddhadhamma.md 封面图 alt「巴育陀尊者」 | 敬称后置，违反「尊者永远前置」（专家 sp2-f9k2-002#K1、sp2-f9k2-006、sp4-m7k2-001#K3、sp4-m7k2-103）；alt 冻结，本批不改 | 入勘误队列，阶段三随配图一并改作「尊者巴育陀」 | D01 | 同上，**结转 Reader-E**（Q-E-003） |
+| Q-D-084 | 全角等号残留：faith-and-confidence 注 20、path-factors-of-virtuous-conduct 注 48 各有一行用「＝」 | 全书体例为半角等号两侧加空格（「 = 」）；两处所在批次已收，D01 缩写表已改 | 阶段三随标点复审一并改 | D01 发现 | **已落实（S3C）：2 个脚注 6 处「＝」改「 = 」** |
+| Q-D-085（User 2026-12-12 定：正文先改，题注与 alt 定稿时改；正文 17 处已改，见 stage-3/s3a） | 第二章「觉知过程」：正文 viññāṇa 了别义已改「识知／了别」、cognition 作「认知」，但图 2.2、2.3 题注与 alt（冻结）及正文约 20 处仍作「觉知过程」（cognitive process） | 改作「认知过程」更准，但图题、alt 与正文要一起改，alt 冻结 | 全书扫尾时与配图一起定：改则正文、题注、alt 同改并登记 frozen-allow | D03（sp2-ch02-004#1） | 正文已改；题注、alt 与 wise-reflection L202 **结转 Reader-E**（Q-E-004），定稿时扫 |
+| Q-D-086 | 正文引用图时补图号（「如图 2.1“…”」） | 第一、二章已补；其余各章仍有「如下图」「见图“…”」不带号 | 阶段三全书扫一次，体例照第二章 | D03（sp4-ch02-007） | **已落实（S3C）：第四、七、十二、十五、十六章 14 处补图号；wise-reflection L202 对图 2.2 的引称随 Q-D-085 定稿时改** |
 
 ## F. 处理记录
 
@@ -119,3 +129,32 @@
 | D16 审中 | User 2026-12-12 批准说话人标签解冻 | frozen-allow 新增 speaker_unfreeze（标签可改称呼、不得删），test_frozen_check 增两例 19/19；全书「X 尊者：」标签 3 处改「尊者 X：」（D15-A-240～242、D16-A-647）；新增 Q-D-080（括号体例，观察中） |
 | D17 | 新增 | 无新入队项；Q-D-080（括号体例）补第十六章实例（bracket-notes.md） |
 | D18 | 新增 | 无新入队项；Q-D-080 补第十七章实例；开 P-052（僧伽／僧团）、P-053（律名「罪」）、P-054（MN 82 诗节错位） |
+| D19 | Q-D-056、064、071、077 | 本章《阿毗达摩》清零；「长老向智」作「向智长老」；「安般念定」7 处改「安般念之定」、「出入息念」改「安般念」；「狂喜」清零；新增 Q-D-081（AN 4.245 出处缺，阶段三）；Q-D-070 无色禅类名本章未动（6 处，待类名条款） |
+| D20 | Q-D-058、074 | 本章「厌离、离欲」4 处改「离贪」（D20-A-268～271）；「精神问题／精神事务」清零：spiritual problems 作「内心问题」，mental problems 作「心理困扰」（D20-A-267）；新增 Q-D-082（图 19.1 alt「来世利益」，阶段三） |
+| D21 | Q-D-008 敬称 | 五篇通查：尊者前置，长老、阿阇梨后置不双叠；坦·昭坤前不加尊者；书目「觉音阿阇梨尊者」统一为「觉音阿阇梨」（revision-guide G6 遗留项注明了结） |
+| D21 | Q-D-015 英译者「我」 | 心识意附录、作者后记、书目脚注的英译者第一人称按规则 45 保留，并写明「英文译者」 |
+| D21 | Q-D-078 Rūpasiddhi | 书目作《词形成就论》（Rūpasiddhipakaraṇa），与第十二章对齐（D21-A-218） |
+| D21 | Q-D-007 参见类冒号 | 作者后记、书目「参见：」「对照：」清零 |
+| D01 | Q-D-007 参见类冒号 | 导论脚注「参见：」「例如参见：」8 处清零，「另见」「另请参见」统一作「另参见」 |
+| D01 | Q-D-008 敬称 | 前言、版权页、缩写表敬称前置；「本书作者」照 EN 作「尊者作者」 |
+| D01 | 新增 | Q-D-083（封面 alt「巴育陀尊者」，阶段三）、Q-D-084（全角等号残留两处，阶段三） |
+| D02 | Q-D-007 参见类冒号 | 脚注 19、27「参见：」清零 |
+| D02 | Q-D-017 负面清单 | 「实相」1→0、「训练」2→0 |
+| D02 | Q-D-077 欢喜园 | 第十一章 L506 落实（D02-Q-001，User 2026-12-12 定 A） |
+| D02 | 新开待决 | P-058（附录一行蕴、识蕴 h3）、P-059（「补充说明」→「附注」，含第二章），未改书 |
+| D03 | Q-D-007 参见类冒号 | 正文与脚注「参见：」「另参见：」「对照：」18 处清零，cf. 义「比较」2 处改「对照」 |
+| D03 | Q-D-017 负面清单 | 「实相」4→0、「训练」6→0、「实修」4→0、「请注意」7→0 |
+| D03 | Q-D-056 阿毗达摩书名号 | 本章《阿毗达摩》9→0；《阿毗达摩·分别论》作「阿毗达摩的《分别论》」 |
+| D03 | 新增 | Q-D-085（觉知过程与图题，阶段三）、Q-D-086（图号补全，阶段三）；P-059 推荐改 C（专家2 指出与「附注 2.x」撞名） |
+| D04 | Q-D-017 负面清单 | 「实相」11→0、「训练」3→0、「声称」6→0、「请注意／须注意」4→0；机械「靠」12→8（余为依靠、可靠实义） |
+| D04 | Q-D-007 参见类冒号 | 「参见：」「另请参见：」5→0；「参见，例如：」作「例如参见」 |
+| D04 | 引文统一 | SN 22.59「苦还是乐」、SN 12.22「自身和他人双方」、观照公式、Ud 4.1、Dhp 21「通往」、MN 2「我有自我」章内各处一致 |
+| D04 | 新增 | 无新开待决、无新 queue 项；词表加 5 行（spirit、appaṭicchanna-dukkha、dhamma-dhātu、教法、b10 边界），style-guide RT19-3 补一条 |
+| D22 | Q-D-070 无色禅类名 | 对举、首次释义作「无色界禅那」（calm-and-insight L925 等 6 处、path-factors-of-concentration L857、L1673），其余「无色禅那」归「无色禅」；IMG4 加条款，词表加行 |
+| D22 | Q-D-058、057、056、077 | 离贪 9 处、苦蕴「生起」1、阿毗达摩书名号 2、五无间业拼写与「欢喜」3；全书清零 |
+| D22 | Q-D-017 负面清单 | law-of-kamma「实相」2→0；咒语→咒术 2（含补正 D04 的 sp4-ch03-058）；「按期持守布萨戒」 |
+| D22 | Q-D-066、068 | P-043 并列括注 16 候选核过，只恢复 four-noble-truths L73「如来（Tathāgata）」；awakened-beings L336 翻译腔句改写 |
+| D22 | Q-D-001、006 | 括号内破折号 4 处改逗号；破折号后挂「的」5 处改写入句 |
+| D22 | Q-D-079 核对 | 扫尾复查只剩 wise-reflection L1258 冻结 h3「思惟实相的视角」，即 Q-D-079（User 已定 A），阶段三连同锚点一起改 |
+| D22 | P-058、P-059 | P-058 A 两个 h3 已改（D22-A-054、055）；P-059 C 维持「补充说明」，revision-guide 定稿栏改回 |
+| D22 | Q-D-067 调研 | 「知识」172 处分三类，只经文引文两三处待核，留阶段三（d22/q067-zhishi.md） |

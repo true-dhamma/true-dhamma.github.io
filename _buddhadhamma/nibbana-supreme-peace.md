@@ -167,7 +167,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 无明、渴爱和执取扰乱凡夫（puthujjana）的心，并遮蔽智慧；它们用烦恼（kilesa）纠缠心，扭曲见解。当无明、渴爱和执取止息时，光明智慧（vijjā）生起。有了这样的智慧，便能准确地看待一切事物，而不是透过欲望的透镜。人的感知、态度和个性都会改变。一种新的智见生起；那些从未被认识、看到或构想的事物显现出来，因为它们先前隐没在暗处，或者心先前被其他事物占据。心无限地展开，清澈、自由、光明、平静而深邃。亲证涅槃的境界时，自己便会亲知这一点：
 
-> 涅槃是自证的[\[7\]](#fn-fn7){:id="fr-fn7"}，无时性的，邀请你来亲见，应于内而现起、体证，智者各自体验。[\[8\]](#fn-fn8){:id="fr-fn8"}  
+> 涅槃是现见的[\[7\]](#fn-fn7){:id="fr-fn7"}、无时的、来见的、引导向内的、智者应各自证知的。[\[8\]](#fn-fn8){:id="fr-fn8"}  
 > [AN 3.56 / A i 158-159](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#5-an-356-涅槃经-nibbutasutta){: target="_blank" rel="noopener"}, Nibbuta Sutta
 
 凡夫无法理解或想象涅槃的境界。当遇到新概念时，人们通常以先前的知识作为比较的基础，在试图理解涅槃时，他们会创造出一个由既有感知复合而成的形象。
@@ -516,7 +516,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 > [Iti 2.17 / It 38-39](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-02-duka/#27-iti-217-涅槃界经){: target="_blank" rel="noopener"}, Nibbānadhātu Sutta
 
-这段介绍两种界的经文描述了与涅槃相关的品质，也就是说，它结合觉悟者来描述涅槃。它以觉悟者为理解涅槃的途径；它并未试图从绝对意义上解释涅槃。这是因为涅槃是须亲身证见的（sandiṭṭhika），并且是智者各自亲证的（paccattaṁ veditabbaṁ viññūhi），如前所述。因此，这种涅槃的划分并没有在先前对涅槃本质的考察中引入任何不同或神秘之处。正如义注师所说，涅槃本质上是不可分的；这种划分是一种教学工具。[\[41\]](#fn-fn41){:id="fr-fn41"}在更详细地探讨这两种涅槃之前，让我们先熟悉三个重要术语：
+这段介绍两种界的经文描述了与涅槃相关的品质，也就是说，它结合觉悟者来描述涅槃。它以觉悟者为理解涅槃的途径；它并未试图从绝对意义上解释涅槃。这是因为涅槃是现见的（sandiṭṭhika），并且是智者应各自证知的（paccattaṁ veditabbaṁ viññūhi），如前所述。因此，这种涅槃的划分并没有在先前对涅槃本质的考察中引入任何不同或神秘之处。正如义注师所说，涅槃本质上是不可分的；这种划分是一种教学工具。[\[41\]](#fn-fn41){:id="fr-fn41"}在更详细地探讨这两种涅槃之前，让我们先熟悉三个重要术语：
 
 1.  所受（vedayita）：这个词源于与受（vedanā）相同的词根，在某些情况下用作受的替代词。它指“感官经验”或“感官印象”。这里是复数形式 vedayitāni，指的是所有已被感知或认知的对象。它等同于今人所指的整个“经验”范围。
     
@@ -637,7 +637,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 > 〔一位观行者〕了解色、受、想、行、识是无常的、苦的、变易的。他舍弃忧愁、悲伤〔等等〕，摆脱烦躁和担忧，安乐地住着。他被称为在那方面得到寂灭（tadaṅga-nibbāna）。[\[71\]](#fn-fn71){:id="fr-fn71"}  
 > [SN 22.43 / S iii 43](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target="_blank" rel="noopener"}, Attadīpa Sutta
 >
-> 当一个人被贪……嗔……痴所压倒时，他就会为自己、为他人、为双方的伤害而谋划；他的心会体验到苦与忧。但是当贪、嗔和痴被舍弃时，他既不为自己、也不为他人、也不为双方的伤害而谋划；他的心也不会体验到苦与忧。这样，涅槃是自证的、无时性的、邀请你来亲见的、应于内而现起的、智者各自体验的。  
+> 当一个人被贪……嗔……痴所压倒时，他就会为自己、为他人、为双方的伤害而谋划；他的心会体验到苦与忧。但是当贪、嗔和痴被舍弃时，他既不为自己、也不为他人、也不为双方的伤害而谋划；他的心也不会体验到苦与忧。这样，涅槃是现见的、无时的、来见的、引导向内的、智者应各自证知的。  
 > [AN 3.56 / A i 158-159](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#5-an-356-涅槃经-nibbutasutta){: target="_blank" rel="noopener"}, Nibbuta Sutta
 
 《无碍解道》将涅槃的重要同义词“灭”（nirodha）分为五类：[\[72\]](#fn-fn72){:id="fr-fn72"}
@@ -686,7 +686,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 无私或利他行为的原则也与无我不同。有一个相似之处，即对无我的清晰洞察会带来自私的终结。事实上，只有洞察无我的本性，自私才能真正被根除。洞见无我与谦卑地臣服于神祇，都会使人不顾念自己、不自私。相似之处仅此而已。前者是对真理的智慧探究，导向解脱。后者是信仰的应用，导向对信仰对象的强烈奉献，不受个人顾虑的干扰。那么我们可以问：这两种修行中，哪一种只是暂时舍弃自我，哪一种才是彻底消除对自我的执迷？
 
-无我一词可以在实践情境中应用于无私行为。在这里，这个词指的是具备正念和正知，从而对自身有彻底的了解。心完全觉知自己所从事的活动，固定的自我认同观念便没有机会乘虚而入、左右觉知过程。在这种情境下，无我是指“了知一切法都没有实体”。
+无我一词可以在实践情境中应用于无私行为。在这里，这个词指的是具备正念和正知，从而对自身有彻底的了解。心完全觉知自己所从事的活动，固定的自我认同观念便没有机会乘虚而入、左右认知过程。在这种情境下，无我是指“了知一切法都没有实体”。
 
 最后，当代佛教徒普遍在伦理意义上使用与自我（attā）和无我相关的表达。例如“这个人自我很强（自我意识强）”“降伏（或破除）你的自我”“他做事是为了抬高自我”。这些口语表达仅仅指的是对自我的固定信念或对自我形象的执着，是出于方便而使用。它们并非暗示真实存在的自我。然而，这些表达的普遍和广泛使用，导致一些人混淆或歪曲无我的意义，以至于它完全偏离了其在佛法中的原义。
 
@@ -694,7 +694,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 ### 涅槃此生可证
 
-涅槃作为佛法的终极目标，只要精进努力并具备必要的品质，便可在此生证得。无需等到来世，正如涅槃的双重特质所揭示的：亲证（sandiṭṭhiko），即当下可见、此生可证，以及不受时间限制（akāliko）、即刻可证。[\[78\]](#fn-fn78){:id="fr-fn78"}佛陀提供了在此生中证得涅槃的修行方法，[\[79\]](#fn-fn79){:id="fr-fn79"}如下段经文所证实：
+涅槃作为佛法的终极目标，只要精进努力并具备必要的品质，便可在此生证得。无需等到来世，正如涅槃的双重特质所揭示的：现见（sandiṭṭhiko），即当下可见、此生可证，以及无时（akāliko），即不受时间限制、即刻可证。[\[78\]](#fn-fn78){:id="fr-fn78"}佛陀提供了在此生中证得涅槃的修行方法，[\[79\]](#fn-fn79){:id="fr-fn79"}如下段经文所证实：
 
 > 我告诉你：让一个真诚、正直、坦率的智者来到我这里，我将教导他，我将教授他法。如果他依教奉行，那么在七年之内，他就能在今生亲自以证智证悟、进入并安住于梵行的最高目标；善男子们正是为了这一目标，正当地离家出家。更不用说七年——在六年、五年……在半个月、在七天之内，他就能达到那个目标。[\[80\]](#fn-fn80){:id="fr-fn80"}  
 > [DN 25 / D iii 55-56](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-25-udumbarika/){: target="_blank" rel="noopener"}, Udumbarika Sutta
@@ -1594,7 +1594,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[120\] [MN 24 / M i 148](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-024-rathavinita/){: target="_blank" rel="noopener"}；[SN 45.48 / S v 29](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#13-sn-4548-无取经-anupādāparinibbānasutta){: target="_blank" rel="noopener"}。另参见 [PV 14 / Vin v 164](https://aipali.true-dhamma.com/vinaya/pv/pv-14-culasangama/){: target="_blank" rel="noopener"}；[AN 1.584–599 / A i 44](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#28-an-1584-599-能得十六种慧){: target="_blank" rel="noopener"}；[AN 7.55 / A iv 74](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-054-064-abyakata/#2-an-755-七种人趣经-purisagatisutta){: target="_blank" rel="noopener"}；[AN 10.29 / A v 65](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn120)
 {: id="fn-fn120"}
 
-\[121\] SA. II. 335；SA. III. 133；AA. II. 80；AA IV. 38；AA. V. 27；ItA. II. 106。[&nbsp;↩&nbsp;](#fr-fn121)
+\[121\] SA. II. 335；SA. III. 133；AA. II. 80；AA. IV. 38；AA. V. 27；ItA. II. 106。[&nbsp;↩&nbsp;](#fr-fn121)
 {: id="fn-fn121"}
 
 \[122\] 讨论见 MA. II. 156。[&nbsp;↩&nbsp;](#fr-fn122)

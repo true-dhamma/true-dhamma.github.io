@@ -1,0 +1,7 @@
+{"ids": ["Q-D-070"], "file": "reader-kit/revision-guide.md", "line": 1823, "old": "", "new": "- **无色禅类名**（arūpa-jhāna）：与色界禅那对举或首次解释时作“无色界禅那”，对举的另一边也作“色界禅那”（如“四色界禅那和四无色界禅那”）；其余按语境作“无色禅”或“无色界禅那”。“无色禅那”“无色界禅”分别归入二者。“无色界定”“四无色定”（samāpatti）不动〔User 2026-12-12，Q-D-070，D22 落实〕。", "reason": "D22：IMG4 术语补充加无色禅类名条款"}
+{"ids": ["Q-D-070"], "file": "reader-kit/glossary-final.csv", "line": 924, "old": "", "new": "reader-d-d22,formless jhāna (class name),arūpa-jhāna,与色界禅那对举或首次解释时作「无色界禅那」（对举另一边作「色界禅那」）；其余按语境作「无色禅」或「无色界禅那」；「无色禅那」「无色界禅」不再用。无色界定、四无色定（samāpatti）不动。补第 862 行〔User 2026-12-12，Q-D-070〕,", "reason": "D22：arūpa-jhāna 类名词表行"}
+{"ids": ["Q-D-077"], "file": "reader-kit/tools/latin-allow.json", "line": 6746, "old": "", "new": "awakened-beings.md L1682：anantariya-kamma → ānantariya-kamma（括注随「五逆重罪」改「造五无间业」）", "reason": "D22：拉丁词变动登记"}
+{"ids": ["Q-D-066"], "file": "reader-kit/tools/latin-allow.json", "line": 6143, "old": "", "new": "four-noble-truths.md L73 条目 why 补注：D22 按 P-043 恢复「如来（Tathāgata）」，本条不再适用", "reason": "D22：P-043 并列括注对齐后，旧放行条目加注"}
+{"ids": ["P-058"], "file": "reader-kit/tools/frozen-allow.json", "line": 0, "old": "", "new": "headings five-aggregates.md：行蕴、识蕴两个 h3（User 2026-12-12 P-058 A）", "reason": "D22：冻结标题解冻登记"}
+{"ids": ["P-058"], "file": "reader-kit/revision-guide.md", "line": 374, "old": "保留，**待定**（P-058 …）", "new": "行蕴：思、造作／识蕴：识、识知，修改（P-058 A）", "reason": "D22：第一章目录对照表同步"}
+{"ids": ["P-059"], "file": "reader-kit/revision-guide.md", "line": 367, "old": "附注 **待定**（P-059）", "new": "补充说明，保留（P-059 C）", "reason": "D22：第一、二章定稿栏改回「补充说明」"}

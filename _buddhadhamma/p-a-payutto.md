@@ -24,11 +24,11 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 1952 年：居住在素攀武里府首府县的 Wat Prasat Thong。从事教理（pariyatti-dhamma）的学习并修习观禅（vipassanā）。他的禅修老师敦促他住在观禅中心，但他父亲未予同意。
 
-1953 年：前往曼谷的 Wat Phra Phiren 居住。
+1953 年：前往曼谷的帕披仁寺（Wat Phra Phiren）居住。
 
-1951-1953 年：通过法学（nak tham）第一、二、三级考试。
+1951-1953 年：通过佛学考试（nak tham）第一、二、三级。
 
-1955-1961 年：仍为沙弥时即通过巴利语（parian tham）三级至九级考试。
+1955-1961 年：仍为沙弥时即通过巴利语考试（parian tham）三级至九级。
 
 1962 年：获得摩诃朱拉隆功大学（Mahachulalongkornrajavidyalaya University）佛学学士学位（一等荣誉）。
 
@@ -38,31 +38,31 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 ### 僧衔
 
-1969 年：普通级僧衔：帕·斯里维苏提摩利（Phra Srivisuddhimoli）
+1969 年：普通级僧衔，帕·斯里维苏提摩利（Phra Srivisuddhimoli）
 
-1973 年：“Rāja”级僧衔：帕·拉差瓦拉牟尼（Phra Rajavaramuni）
+1973 年：“Rāja”级僧衔，帕·拉差瓦拉牟尼（Phra Rajavaramuni）
 
-1987 年：“Deva”级僧衔：帕·贴威提（Phra Debvedi）
+1987 年：“Deva”级僧衔，帕·贴威提（Phra Debvedi）
 
-1993 年：“Dhamma”级僧衔：帕·达摩毗达迦（Phra Dhammapitaka）
+1993 年：“Dhamma”级僧衔，帕·达摩毗达迦（Phra Dhammapitaka）
 
-2004 年：“副颂德”（Vice Somdet）级僧衔：帕·婆罗摩衮纳蓬（Phra Brahmagunabhorn）
+2004 年：“副颂德”（Vice Somdet）级僧衔，帕·梵古纳蓬（Phra Brahmagunabhorn）
 
-2016 年：“颂德”（Somdet）级僧衔：颂德·帕·菩陀构萨迦利雅（Somdet Phra Buddhaghosacariya）[\[1\]](#fn-fn1){:id="fr-fn1"}
+2016 年：“颂德”（Somdet）级僧衔，颂德·帕·菩陀构萨迦利雅（Somdet Phra Buddhaghosacariya）[\[1\]](#fn-fn1){:id="fr-fn1"}
 
 ### 弘法活动
 
 1962-1964 年：在摩诃朱拉隆功大学巴利语预科系授课。
 
-1964-1974 年：在摩诃朱拉隆功大学教授佛学本科课程（在此期间，他偶尔会在艺术大学考古学院和玛希隆大学比较宗教学项目讲课）。
+1964-1974 年：在摩诃朱拉隆功大学教授佛学本科课程，其间也偶尔在艺术大学考古学院和玛希隆大学比较宗教学项目讲课。
 
 1964-1974 年：担任摩诃朱拉隆功大学助理秘书长，后任副秘书长。
 
-1972-1976 年：被任命为 Wat Phra Phiren 的住持。
+1972-1976 年：被任命为帕披仁寺（Wat Phra Phiren）住持。
 
 1972 年：在宾夕法尼亚大学博物馆讲授“佛教与泰国文化”。
 
-1976 年：在宾夕法尼亚斯沃斯莫尔学院讲授佛教。
+1976 年：在宾夕法尼亚州斯沃斯莫尔学院讲授佛教。
 
 1981 年：受邀担任世界宗教研究中心访问学者，并在哈佛大学神学院和文学院讲授佛教。
 
@@ -90,7 +90,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 1982 年：拉达那哥欣建城二百周年纪念“佛教恩人”荣誉勋章
 
-1982 年：以《佛法》获曼谷银行基金会散文类文学作品一等奖
+1982 年：以《佛法》获曼谷银行基金会散文类作品一等奖
 
 1989 年：皇家玛希隆纪念奖
 
@@ -104,7 +104,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 1994 年，他在巴黎获得联合国教科文组织和平教育奖。
 
-1998 年：法政大学和丰田泰国基金会为杰出文学作品《可持续发展》（การพัฒนาที่ยั่งยืน）颁发 TTF 社会学和人类学领域奖项
+1998 年：法政大学和丰田泰国基金会为杰出著作《可持续发展》（การพัฒนาที่ยั่งยืน）颁发 TTF 社会学和人类学领域奖项
 
 2001 年：诗纳卡林威洛大学 Sarot Buasri 贤德学者奖
 
@@ -114,7 +114,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 2012 年：Mom Luang Pin Malakul 教授基金会 Sastra Methee 奖（杰出学者奖）
 
-2012 年：在第十九世僧伽王（Somdet Phra Nyanasamvara）99 岁寿辰庆典上获颁佛教推广奖
+2012 年：在第十九世僧王（Somdet Phra Nyanasamvara）99 岁寿辰庆典上获颁佛教推广奖
 
 ### 荣誉博士学位
 
@@ -156,13 +156,13 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 2011 年：合艾大学教育学荣誉博士学位
 
-他的巨著《佛法》（Buddhadhamma）于 1971 年首次出版；第一版称为 Wan Waithayakon（或“原始”）版，共 206 页。1982 年，作者增加了更多内容；此版称为修订增补版，共 1042 页。2012 年，又增加了更多内容；也就是现行的扩充版，共 1330 页。
+他的巨著《佛法》（Buddhadhamma）于 1971 年首次出版；第一版称为 Wan Waithayakon（或“原始”）版，共 206 页。1982 年，作者增加了更多内容，此版称为修订增补版，共 1042 页。2012 年又增补了内容，也就是现行的扩充版，共 1330 页。
 
 2009 年，一群发心之士开始以真诚而坚定的努力，录制《佛法》全部 23 章的有声版，于 2016 年完成。这套录音现以 20 张 MP3 光盘的形式免费流通，也经网站、应用程序等其他媒介分享。
 
 尊者作者的许多开示也已制成 MP3 格式的佛法音频光盘，并编排成套，例如：
 
-按主题分类（虽称“套”，但有些是单张光盘，自成一个主题）：
+按主题分类，虽称为“套”，但有些只是一张光盘，自成一个主题：
 
 *   陪伴新受戒比丘学习佛法（20 集）
     
@@ -196,7 +196,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
     
 *   居士故事 1-2
     
-*   佛教智慧训练（1-8）
+*   佛教智慧修学（1-8）
     
 *   佛法与修行
     
@@ -254,7 +254,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 此外，自 1987 年起，尊者巴育陀（P. A. Payutto）受玛希隆大学邀请，担任国际多文字版《巴利三藏》（Tipiṭaka）电脑版（BUDSIR for Windows）的顾问；该项目现已完成，是世界上首个此类计算机程序。
 
-附注：尽管许多大学和机构曾邀请尊者作者接受荣誉博士学位、勋章和奖项，但由于健康不佳和居住在偏远省份，自 2004 年起（也就是从获得世界佛教大学授予的“最杰出学者”荣誉开始），尊者巴育陀已请求免于亲自出席相关荣誉典礼。他转而向各方致谢，感谢他们的好意，以及对求知事业的赞赏与支持。
+附注：尽管许多大学和机构曾邀请尊者作者接受荣誉博士学位、勋章和奖项，但由于健康欠佳，又住在外府，自 2004 年获世界佛教大学授予“最杰出学者”荣誉起，尊者巴育陀便已请求不再亲自出席相关授予典礼。他转而向各方致谢，感谢他们的好意以及对求知事业的赞赏与支持。
 
-\[1\] 全称：Somdet Phra Buddhaghosacariya Ñāṇa-adulyasundaranāyaka Pāvacanatilaka Varānusāsana Arayangkoon Vilāsanāmānukkama Gambhīrañāṇa-uttamavisiṭṭha Tipiṭaka-paṇḍita Mahāgaṇissara Bowonsaṅghārāma Gāmavāsī Araññavāsī。（译者注：本注出自英文译者。这是我自己的音译；泰语的读音与此大不相同，因为泰语常采用词的梵语形式，且常将巴利语和梵语词缩略。请注意，将泰语法号พุทธโฆษาจารย์音译成罗马字母有多种方式，包括：Buddhaghosacariya, Buddhaghosacharya, 和 Phutthakosajarn。引述 Somseen 博士在其近期译作《头陀行》〔Dhutanga...〕中的话：“表面上，这个特定的僧侣头衔的名称是模仿觉音长老……这位公元五世纪的印度佛教僧侣是上座部佛教最伟大的义注师和学者。”）[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 全称：Somdet Phra Buddhaghosacariya Ñāṇa-adulyasundaranāyaka Pāvacanatilaka Varānusāsana Arayangkoon Vilāsanāmānukkama Gambhīrañāṇa-uttamavisiṭṭha Tipiṭaka-paṇḍita Mahāgaṇissara Bowonsaṅghārāma Gāmavāsī Araññavāsī。〔译者注：本注出自英文译者。这是我自己的音译；泰语的读音与此大不相同，因为泰语常采用词的梵语形式，且常将巴利语和梵语词缩略。请注意，泰语僧衔พุทธโฆษาจารย์音译成罗马字母有多种写法，包括 Buddhaghosacariya、Buddhaghosacharya 和 Phutthakosajarn。引述 Somseen 博士在其近期译作《头陀行》（Dhutanga...）中的话：“表面上，这一僧衔的名称是仿照觉音长老……这位公元五世纪的印度佛教比丘是上座部佛教最伟大的义注师和学者。”〕[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
