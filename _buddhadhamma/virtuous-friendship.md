@@ -49,18 +49,18 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 能促成正见的他人教导（paratoghosa），是指良善、正确、合理、有益并阐明真理的教导，特别是那些源于慈爱与善愿的教导。
 
-善法教导源于善的根源：源于一位善良、有德、有智慧的人，他被称为“善士”（sappurisa）或“智者”（paṇḍita）（参见附注 13.1“善士与智者”）。如果这样一位善士或智者履行教导他人、令人生起正见的职责，他就被称为“善友”（kalyāṇamitta）。
+善法教导源于善的根源：源于一位善良、有德、有智慧的人，他被称为善士（sappurisa）或智者（paṇḍita）（参见附注 13.1“善士与智者”）。如果这样一位善士或智者履行教导他人、令人生起正见的职责，他就被称为善友（kalyāṇamitta）。
 
 > **附注 13.1　善士与智者**
 > {: id="note-13-1"}
 >
-> 当 sappurisa 与 ariya（圣者）搭配使用时，义注提出了各种定义：ariya 指佛陀，而 sappurisa 指独觉佛和如来的弟子，或指所有弟子；也有解释认为两者含义相同（例如：MA. I. 21, 24；SA. II. 252, 254；NdA. 76, 79；DhsA. 349, 353）。
+> 当善士（sappurisa）与圣者（ariya）搭配使用时，义注提出了各种定义：ariya 指佛陀，而 sappurisa 指独觉佛和如来的弟子，或指所有弟子；也有解释认为两者含义相同（例如：MA. I. 21, 24；SA. II. 252, 254；NdA. 76, 79；DhsA. 349, 353）。
 >
-> 当 sappurisa 单独出现时，它指佛陀和所有上述的人（例如：DA. III. 1020, 1058；AA. III. 63）。
+> 当善士（sappurisa）单独出现时，它指佛陀和所有上述的人（例如：DA. III. 1020, 1058；AA. III. 63）。
 >
-> paṇḍita 一词可用于指佛陀和所有上述的人（例如：KhA. 128；SnA. I. 300）。
+> “智者”（paṇḍita）一词可用于指佛陀和所有上述的人（例如：KhA. 128；SnA. I. 300）。
 >
-> 一般来说，ariya、sappurisa 和 paṇḍita 这些词的含义是重叠的，有时可以互换使用。但若严格依佛陀的用法，paṇḍita 指的是达到前几章所述两种“利益”（attha）的人，此外还有一些专门定义；而 sappurisa 指的是具备以下特定品质的人。
+> 一般来说，圣者（ariya）、善士（sappurisa）和智者（paṇḍita）这些词的含义是重叠的，有时可以互换使用。但若严格依佛陀的用法，paṇḍita 指的是达到前几章所述两种“利益”（attha）的人，此外还有一些专门定义；而 sappurisa 指的是具备以下特定品质的人。
 
 如果想寻求正见，不必等待善士或有德行的智者主动寻找自己。相反地，应主动寻访这样的人，向智者请教、聆听、请求教导，亲近智者并向其学习。这称为与善士或有德行的智者交往。[\[3\]](#fn-fn3){:id="fr-fn3"}
 
@@ -209,7 +209,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 ## 善友的特质
 
-使善友成为“善士”（sappurisa）或“智者”（paṇḍita）的特质如下：
+使善友成为善士（sappurisa）或智者（paṇḍita）的特质如下：
 
 善士有七种显著的品德（sappurisa-dhamma）：[\[15\]](#fn-fn15){:id="fr-fn15"}
 
@@ -324,7 +324,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 > 比丘们，当一位善士诞生于一个家庭时，他的存在是为了许多人的利益、福祉和安乐，为了他的父母、妻子和儿女、受扶养人、雇员和仆人、朋友和同事、祖先、国王、天人、沙门和婆罗门的利益、福祉和安乐。这就像一大片雨云使所有庄稼生长，其存在是为了许多人的利益、福祉和安乐一样。[\[20\]](#fn-fn20){:id="fr-fn20"}  
 > [AN 8.38 / A iv 244-245](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-031-040-dana/#8-an-838-善士利益-sappurisasutta){: target="_blank" rel="noopener"}, Sappurisa Sutta
 
-若有人与这样有智慧或有德行的人交往，或者这个人主动与他人分享知识和善行，他就被称为“善友”（kalyāṇamitta）。善友通过教导、劝告和传授知识，令他人心中生起正见和善信。他以慈爱和悲悯行事，帮助他人在心中培育正见和正确的修行。
+若有人与这样有智慧或有德行的人交往，或者这个人主动与他人分享知识和善行，他就被称为善友（kalyāṇamitta）。善友通过教导、劝告和传授知识，令他人心中生起正见和善信。他以慈爱和悲悯行事，帮助他人在心中培育正见和正确的修行。
 
 除了上述引文中概述的智者的独特品质之外，还可以通过考察善友之谊（kalyāṇamittatā）定义中提及的品质来描述善友，即应当寻求并与之交往的人。
 
@@ -332,7 +332,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 有些经文只提到其中四种品质，略去了多闻，因为多闻不如其余四项重要。另一些经文则建议，住在某一地方时，应与具备信心、戒行、布施和智慧的人密切交往、交谈和请教，以这些人为榜样，效法他们的修行品质。[\[22\]](#fn-fn22){:id="fr-fn22"}
 
-善友还应具备七种基本德行，称为“善友之德”（kalyāṇamitta-dhamma）：[\[23\]](#fn-fn23){:id="fr-fn23"}
+善友还应具备七种基本德行，称为善友之德（kalyāṇamitta-dhamma）：[\[23\]](#fn-fn23){:id="fr-fn23"}
 
 1.  可亲可爱（piyo）：能够“打动他人之心”，营造亲密和信任感，让受教者易于提问。
     
@@ -419,7 +419,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 > 4.  以恒久的友谊，即在顺境和逆境中始终如一（samānattatā）。
 > 5.  以诚实和真诚的言语（avisaṁvādanatā）。
 
-请注意，前四种因素构成了称为“四摄事”（saṅgaha-vatthu）的教导，阐明互相帮助、使人们和谐团结的原则，是人与人之间表达善意的一种方式。关于六方与四摄事的这两种教导实际上是相同的，它们展示了佛法如何鼓励人们彼此结交或以朋友待人。
+请注意，前四种因素构成了称为四摄事（saṅgaha-vatthu）的教导，阐明互相帮助、使人们和谐团结的原则，是人与人之间表达善意的一种方式。关于六方与四摄事的这两种教导实际上是相同的，它们展示了佛法如何鼓励人们彼此结交或以朋友待人。
 
 在这四种因素中，给予恒久的友谊，即能够适应他人、不自负、在顺境和逆境中都是朋友，是极为重要的，也是友谊的核心。如前所述，佛陀将患难与共的朋友区分为四种“真”朋友之一。[\[26\]](#fn-fn26){:id="fr-fn26"}
 
@@ -459,7 +459,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 在直接教导他人时，善友应遵循强调纯净、仁慈和真诚的教导：
 
-首先，有五种因素称为“说法者的品质”（dhammadesaka-dhamma）：[\[32\]](#fn-fn32){:id="fr-fn32"}
+首先，有五种因素称为说法者的品质（dhammadesaka-dhamma）：[\[32\]](#fn-fn32){:id="fr-fn32"}
 
 1.  循序渐进地教导（anupubbikathā）：分阶段教授主题，从简单的方面开始，到更深奥的方面结束；循序渐进、融会贯通、合情合理地教导。
     
@@ -563,13 +563,13 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 在修行中，善友在各种活动中的参与和支持属于外缘。这里的一个重要因素是人们在思想、观点、态度、价值观和理解方面的相互影响，这些统称为“见”（diṭṭhi）。
 
-如果这些想法、态度、价值观和理解是错误且有害的，它们称为“邪见”（micchā-diṭṭhi），而如果它们是正确、善巧且有益的，它们则称为“正见”（sammā-diṭṭhi）。
+如果这些想法、态度、价值观和理解是错误且有害的，它们称为邪见（micchā-diṭṭhi），而如果它们是正确、善巧且有益的，它们则称为正见（sammā-diṭṭhi）。
 
 鼓励他人持有邪见的人是恶友（pāpa-mitta），而鼓励他人持有正见的人则是真正良善的善友（kalyāṇamitta）。
 
 通常，家庭或学校里的长辈和师长，例如父母和老师，对一个人的影响不如平时一起玩耍、交往的朋友。但也常有这种情形：住在附近的朋友，影响力反而小于那些在空间或时间上相距很远、却能触及人心的人。后者是通过大众媒体与人“同行”的“同伴”，例如娱乐渠道和书籍，也包括那些品质为人效仿的伟人传记。
 
-能让人影响他人的因素，也就是外在同伴与他人内心之间的桥梁，是信服、信任、敬佩和受到启发，这些统称为“信心”（saddhā）。
+能让人影响他人的因素，也就是外在同伴与他人内心之间的桥梁，是信服、信任、敬佩和受到启发，这些统称为信心（saddhā）。
 
 当信心产生时，即使对方远在他方，并非亲近的伙伴，也能对人产生影响。有些人可能住在附近，但若对其缺乏信心，影响甚微。因此，那些肩负教导他人、传授正见责任的人，应首先在他人心中建立信心。
 
@@ -592,7 +592,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 第一种正见称为知业为己有正见（kammassakatā-sammādiṭṭhi）或知业为己有之智（kammassakatā-ñāṇa），即了知人是自己故思行为（kamma）的主人之智。这是识别和区分自己故思行为的能力。这种认识会产生对其行为的责任感。这是在法行（dhamma-cariyā）层面，或与善业道（kusala-kammapatha）相关的正见。它既是现法利益（diṭṭhadhammikattha）也是后世利益（samparāyikattha），并且是究竟利益（paramattha）的基础。
 
-第二种正见被归类为“观正见”（vipassanā-sammādiṭṭhi）。在《巴利三藏》中，它称为“随顺真理之智”（saccānulomika-ñāṇa）。它导向觉悟，直接趣向究竟之善。
+第二种正见被归类为观正见（vipassanā-sammādiṭṭhi）。在《巴利三藏》中，它称为随顺真理之智（saccānulomika-ñāṇa）。它导向觉悟，直接趣向究竟之善。
 
 由此可见，能导向佛法终极目标的真正正见，是第二种，即随顺真理之智。
 
@@ -604,7 +604,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 > 听闻佛法 →  
 > 信心。[\[45\]](#fn-fn45){:id="fr-fn45"}
 
-至此，我们来到修行的一个关键点：外在助缘与个人内在修习之间的联系。这项外缘是“听闻他人教导”（paratoghosa），具体指拥有善友（kalyāṇamitta）。它本身产生信心，并只导向“世间正见”（lokiya-sammādiṭṭhi）。[\[46\]](#fn-fn46){:id="fr-fn46"}
+至此，我们来到修行的一个关键点：外在助缘与个人内在修习之间的联系。这项外缘是“听闻他人教导”（paratoghosa），具体指拥有善友（kalyāṇamitta）。它本身产生信心，并只导向世间正见（lokiya-sammādiṭṭhi）。[\[46\]](#fn-fn46){:id="fr-fn46"}
 
 如果只达到这个阶段，修行就不完整，无法达到佛法的终极目标。只停留在信心层面时，仍要依赖施教者，即自己的“善友”，行为也只是追随榜样或模仿。这样的人尚未获得深入的理解和清晰的洞见，也还没有达到完全的解脱。
 
@@ -683,7 +683,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 最后一个因素同事（samānattatā）在解释上可能造成一些问题，因为这个词的来源不清楚，并且有不同的翻译。samāna 一词意为“平等的”“同等的”或“共同的”，因此 samānattatā 一词常被释为“与自己平等”或“与自己共同”，即以希望别人对待自己的方式对待别人。义注通常将后一个词解释为“无论顺境逆境”（即始终如一），或者平等和公正，例如表现为一同饮食或同坐；[\[55\]](#fn-fn55){:id="fr-fn55"}它与 samāna-kicca 一词相关，后者意为“共同工作”或“互相帮助完成一项任务”。[\[56\]](#fn-fn56){:id="fr-fn56"}
 
-《无碍解道》（Paṭisambhidāmagga）的义注给出了 samānattatā 的另一种定义，指出它是指“正确的辨别”或“将自己置于正确的相互关系中”，即根据他人的身份（低于自己、与自己平等或高于自己）采取适当的行动。[\[57\]](#fn-fn57){:id="fr-fn57"}《本生经》义注则将其解释为“保持一致”，例如不在私下里一套行为，在公共场合又一套行为，即无论在家还是在公共集会中，都尊重父母。[\[58\]](#fn-fn58){:id="fr-fn58"}
+《无碍解道》（Paṭisambhidāmagga）的义注给出了同事（samānattatā）的另一种定义，指出它是指“正确的辨别”或“将自己置于正确的相互关系中”，即根据他人的身份（低于自己、与自己平等或高于自己）采取适当的行动。[\[57\]](#fn-fn57){:id="fr-fn57"}《本生经》义注则将其解释为“保持一致”，例如不在私下里一套行为，在公共场合又一套行为，即无论在家还是在公共集会中，都尊重父母。[\[58\]](#fn-fn58){:id="fr-fn58"}
 
 在最高层次上，佛陀承认那些具有相似证悟境界者之间的平等。[\[59\]](#fn-fn59){:id="fr-fn59"}
 
@@ -721,7 +721,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[8\] [DN 31 / D iii 185-186](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}。这是一项重要而全面的教导。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
-\[9\] 导人走向繁荣的德行，犹如引车至目的地的车轮；这四种品质也称为“大助益之德”（bahukāra-dhamma），见 [DN 34 / D iii 276](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 4.31 / A ii 32](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#1-an-431-四轮-cakkasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn9)
+\[9\] 导人走向繁荣的德行，犹如引车至目的地的车轮；这四种品质也称为大助益之德（bahukāra-dhamma），见 [DN 34 / D iii 276](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 4.31 / A ii 32](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#1-an-431-四轮-cakkasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
 \[10\] 即培育智慧的因素或原则，见 [AN 4.248 / A ii 245-246](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-243-253-apattibhaya/#6-an-4248-增慧经-paññāvuddhisutta){: target="_blank" rel="noopener"}。这些美德对所有人都有极大益处，见 [AN 4.249 / A ii 246](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-243-253-apattibhaya/#7-an-4249-大益经-bahukārasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn10)
@@ -733,7 +733,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[12\] 此教导是对比丘宣说的，例如：[DN 33 / D iii 266-267](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 10.17 / A v 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#7-an-1017-救护之一-paṭhamanāthasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] 其中最著名的包括：两只红胸鹦鹉兄弟（Sattigumba Jātaka: J. IV. 432；JA. IV. 430）；味道异常的芒果（Dadhivāhana Jātaka: J. II. 106；JA. II. 101）；马和它的驯马师（Giridatta Jātaka \[亦称 Somadatta Jātaka\]: J. II. 98；JA. II. 164）；性情改变的大象（Mahilāmukha Jātaka: J. I. 188；JA. I. 185）；鸽子和乌鸦（Kapota Jātaka: J. I. 244；JA. I. 241；J. III. 225；JA. III. 224；Lola Jātaka: J. II. 363；JA. II. 361）；豺和狮子幼崽（Manoja Jātaka: J. III. 323；JA. III. 321）；鸡和鹰（Kukkuṭa Jātaka: J. IV. 56；JA. IV. 55）。另参见 Mittāmitta Jātaka (J. II. 131；JA. II. 130；J. IV. 197；JA. IV. 196)；Vyaggha Jātaka (J. II. 357；JA. II. 355)；Kuntinī Jātaka (J. III. 135；JA. III. 134)；Mahāsuvarāja Jātaka (J. III. 491；JA. III. 490)；Kusanāḷi Jātaka (J. I. 443；JA. I. 440)；Kuruṅgamiga Jātaka (J. II. 153；JA. II. 152)；Mahā-ukkusa Jātaka (J. IV. 291；JA. IV. 288)。《本生经》故事中还有许多关于人际交往的说法，与此主题不直接相关。[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] 其中最著名的包括：两只红胸鹦鹉兄弟（Sattigumba Jātaka: J. IV. 432；JA. IV. 430）；味道异常的芒果（Dadhivāhana Jātaka: J. II. 106；JA. II. 101）；马和它的驯马师（Giridatta Jātaka〔亦称 Somadatta Jātaka〕: J. II. 98；JA. II. 164）；性情改变的大象（Mahilāmukha Jātaka: J. I. 188；JA. I. 185）；鸽子和乌鸦（Kapota Jātaka: J. I. 244；JA. I. 241；J. III. 225；JA. III. 224；Lola Jātaka: J. II. 363；JA. II. 361）；豺和狮子幼崽（Manoja Jātaka: J. III. 323；JA. III. 321）；鸡和鹰（Kukkuṭa Jātaka: J. IV. 56；JA. IV. 55）。另参见 Mittāmitta Jātaka (J. II. 131；JA. II. 130；J. IV. 197；JA. IV. 196)；Vyaggha Jātaka (J. II. 357；JA. II. 355)；Kuntinī Jātaka (J. III. 135；JA. III. 134)；Mahāsuvarāja Jātaka (J. III. 491；JA. III. 490)；Kusanāḷi Jātaka (J. I. 443；JA. I. 440)；Kuruṅgamiga Jātaka (J. II. 153；JA. II. 152)；Mahā-ukkusa Jātaka (J. IV. 291；JA. IV. 288)。《本生经》故事中还有许多关于人际交往的说法，与此主题不直接相关。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
 \[14\] 针对大众的此类教导包括：通过思惟无常、变动不居的真理，帮助人们接受死亡；以及劝导人们不要沉溺于物质利益、声望、快乐和赞美。[&nbsp;↩&nbsp;](#fr-fn14)
@@ -742,7 +742,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[15\] [DN 33 / D iii 252](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 283](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 7.68 / A iv 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-065-074-maha/#4-an-768-善知法经-dhammaññūsutta){: target="_blank" rel="noopener"}；另一组包含八个因素的善士品德见于 [MN 110 / M iii 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-110-culapunnama/){: target="_blank" rel="noopener"}。法行（dhamma-cariyā）或十善业道（kusala-kammapatha）有时称为善士法（sappurisa-dhamma）（[AN 10.192 / A v 279](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-189-198-ariyamagga/#4-an-10192-善士法经-sappurisadhammasutta){: target="_blank" rel="noopener"}）；偶尔，十无学法（asekha-dhamma）或十正性（sammatta）称为善士法（[AN 10.148 / A v 245](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-145-154-ariyamagga/#4-an-10148-善士法经-sappurisadhammasutta){: target="_blank" rel="noopener"}）；有时，善士（sappurisa）被定义为具足八正道之人（[SN 45.25 / S v 19-20](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-21-30-micchatta/#5-sn-4525-第一不善士经-paṭhamaasappurisasutta){: target="_blank" rel="noopener"}）。关于善士与非善士（asappurisa）的佛法教导众多；此处仅选取部分，以阐明这些教导的精髓。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] Apadāne sobhati paññā；我根据 AA. II. 169 翻译了这句话。[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] 巴利原文为 Apadāne sobhati paññā；我根据 AA. II. 169 翻译了这句话。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] 义注将“对一切状况都不执着”一语解释为“放弃对一切事物的欢喜和执着（chanda-rāga）”（DhA. II. 156）。[&nbsp;↩&nbsp;](#fr-fn17)
@@ -763,10 +763,10 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[22\] 参见，例如 [AN 8.54 / A iv 281-282](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn22)
 {: id="fn-fn22"}
 
-\[23\] [AN 7.37 / A iv 32](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-032-043-devata/#6-an-737-七友之二-dutiyamittasutta){: target="_blank" rel="noopener"}。义注描述了另外八种“善友的特质”（kalyāṇamitta-lakkhaṇa），即信心、戒行、多闻、布施、精进、正念、禅定和智慧（UdA. 221；ItA. I. 65）。[&nbsp;↩&nbsp;](#fr-fn23)
+\[23\] [AN 7.37 / A iv 32](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-032-043-devata/#6-an-737-七友之二-dutiyamittasutta){: target="_blank" rel="noopener"}。义注描述了另外八种善友的特质（kalyāṇamitta-lakkhaṇa），即信心、戒行、多闻、布施、精进、正念、禅定和智慧（UdA. 221；ItA. I. 65）。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
-\[24\] dhammānudhamma-paṭipanno：他按照主要原则修习次要佛法原则，也就是说，他根据其形式原则及其真实目标，正确地修习佛法的各个方面。[&nbsp;↩&nbsp;](#fr-fn24)
+\[24\] 法随法行（dhammānudhamma-paṭipanno）：他按照主要原则修习次要佛法原则，也就是说，他根据其形式原则及其真实目标，正确地修习佛法的各个方面。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
 \[25\] [DN 31 / D iii 190](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}。在这段经文中，piya-vācā 一词有时写作 piya-vajja 或 peyya-vajja，含义相同。[&nbsp;↩&nbsp;](#fr-fn25)
@@ -829,7 +829,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[44\] 关于佛陀所说的世间和出世间正见，请参见八正道各道支的后续章节。关于正见的义注分析，请参见附录二。[&nbsp;↩&nbsp;](#fr-fn44)
 {: id="fn-fn44"}
 
-\[45\] 这是 [AN 10.61 / A v 114](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"} 中一系列内容的一部分。巴利语原文为：sappurisa-saṁseva → saddhamma-savana → saddhā。在 [AN 10.76 / A v 145-149](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-071-080-akankha/#6-an-1076-三法经-tayodhammasutta){: target="_blank" rel="noopener"} 中有一段描述断除过程的经文，其中教导：“当一个人有善友时，便能断除无信、悭吝和懈怠。”后来的文献如《清净道论》将此教导应用于解释信的本质，指出：“信的近因可能是入流支，例如亲近善士”（Vism. 464；DhsA. 119；NdA. I. 55）。[&nbsp;↩&nbsp;](#fr-fn45)
+\[45\] 这是 [AN 10.61 / A v 114](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"} 中一系列内容的一部分。原文依次为：亲近善士（sappurisa-saṁseva）→ 听闻正法（saddhamma-savana）→ 信心（saddhā）。在 [AN 10.76 / A v 145-149](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-071-080-akankha/#6-an-1076-三法经-tayodhammasutta){: target="_blank" rel="noopener"} 中有一段描述断除过程的经文，其中教导：“当一个人有善友时，便能断除无信、悭吝和懈怠。”后来的文献如《清净道论》将此教导应用于解释信的本质，指出：“信的近因可能是入流支，例如亲近善士”（Vism. 464；DhsA. 119；NdA. I. 55）。[&nbsp;↩&nbsp;](#fr-fn45)
 {: id="fn-fn45"}
 
 \[46\] 引自 UdA. 107。关于如理作意与出世间正见之间的联系，请参见同一出处。[&nbsp;↩&nbsp;](#fr-fn46)

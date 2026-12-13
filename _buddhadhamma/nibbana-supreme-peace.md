@@ -43,13 +43,13 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 只要人们无法接纳生命的这个根本层面，无法与苦的普遍特征和解，就无法真正解决问题。无论体验多少快乐，都摆脱不了苦的逼迫，也无缘体会真正、恒久的安乐，即内在圆满、完全知足的安乐。
 
-人生即是解决问题和寻求离苦的过程。但如果不知道通往自由的正确途径，我们为解决这些问题所做的尝试只会带来更多的苦。努力越大，苦恼越大，形成一个日益复杂的循环，也就是苦的漩涡。这种状况就是轮回（saṁsāra-vaṭṭa），即“流转”或生死轮回。佛陀在缘起（paṭiccasamuppāda）教法中，以生起过程（samudaya-vāra，又称顺观缘起 anuloma-paṭiccasamuppāda）说明了这种情形，揭示人的苦是如何依因缘而生起的。
+人生即是解决问题和寻求离苦的过程。但如果不知道通往自由的正确途径，我们为解决这些问题所做的尝试只会带来更多的苦。努力越大，苦恼越大，形成一个日益复杂的循环，也就是苦的漩涡。这种状况就是轮回（saṁsāra-vaṭṭa），即“流转”或生死轮回。佛陀在缘起（paṭiccasamuppāda）教法中，以生起过程（samudaya-vāra，又称顺观缘起〔anuloma-paṭiccasamuppāda〕）说明了这种情形，揭示人的苦是如何依因缘而生起的。
 
 如果人们能够面对真相并理解苦的真实本质，除了摆脱由未解决的苦所产生和加剧的心理纠结之外，还能培育智慧、使心获得解脱，甚至从生命固有的根本苦中解脱出来。自然中本有的逼迫仍只是自然的苦相，不再在他们心中添生苦恼。
 
 即使尚未达到完全解脱，只要不被未解决的苦所造成的不健康心结蒙蔽或阻碍，人也能充分、圆满地体验安乐。同时，他们有机会培育安乐，体验日益精细、独立、广阔、圆满而纯粹的安乐，直到最终亲证完全离苦的安乐。他们通往安乐的道路是畅通无阻且无限的。
 
-佛陀开示缘起，并不止于说明苦如何生起，也开示止息过程（paṭiccasamuppāda-nirodhavāra），说明轮回如何止息（vivaṭṭa）、苦如何不再生起。人的苦是可以化解的，而且有方法可以做到。佛陀进而揭示了至上的境界：人在这一境界中能够过着贤善的人生，享受真正的安乐，为生命带来真实的利益和意义。他们变得自由，无需依赖外在事物，也无需依赖由因缘和合之法所决定的安乐。
+佛陀开示缘起，并不止于说明苦如何生起，也开示止息过程（paṭiccasamuppāda-nirodhavāra），说明如何实现轮回止息（vivaṭṭa）、使苦不再生起。人的苦是可以化解的，而且有方法可以做到。佛陀进而揭示了至上的境界：人在这一境界中能够过着贤善的人生，享受真正的安乐，为生命带来真实的利益和意义。他们变得自由，无需依赖外在事物，也无需依赖由因缘和合之法所决定的安乐。
 
 有为法无法维持自身，更遑论维持我们的安乐。依赖外在事物的安乐始终受制于这些事物，无法提供真正的依靠。在这种不安稳的安乐中寻求意义，会使人失去自由和独立。
 
@@ -69,21 +69,21 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 与此相对，止息过程从无明止息说起：
 
-> 无明灭 → 行灭 → 识灭 → 名色灭 → 六处灭 → 触灭 → 受灭 → 爱灭 → 取灭 → 有灭 → 生灭 → 老死 + 愁……恼灭 = 苦的止息（dukkha-nirodha）（参见附注 6.2“缘起（paṭiccasamuppāda）的循环”）。
+> 无明灭 → 行灭 → 识灭 → 名色灭 → 六处灭 → 触灭 → 受灭 → 爱灭 → 取灭 → 有灭 → 生灭 → 老死 + 愁……恼灭 = 苦的止息（dukkha-nirodha）（参见附注 6.2“缘起的循环”）。
 
 灭（nirodha）这个词不仅是指某事物的终结，还是指它在未来不再出现或起作用：它被阻止生起，被平息或“净化”。缘起的止息过程（paṭiccasamuppāda-nirodhavāra）一词，是指现有之苦的终结和未来之苦的防止，也就是苦不再生起的过程。“无明灭”这一说法，是指现有无明的终结和未来无明的不再生起，也就是“明”（vijjā），即从无明中解脱。
 
-> **附注 6.2　缘起（paṭiccasamuppāda）的循环**
+> **附注 6.2　缘起的循环**
 > {: id="note-6-2"}
 >
 > 传统上，缘起（paṭiccasamuppāda）的生起过程（samudayavāra）与止息过程（nirodhavāra），有四种概述方式：
 >
 > 1.  从头到尾（常见形式）：无明（avijjā） → 行（saṅkhāra） → 识（viññāṇa） → 名色（nāmarūpa） → 六处（saḷāyatana） → 触（phassa） → 受（vedanā） → 爱（taṇhā） → 取（upādāna） → 有（bhava） → 生（jāti） → 老死（jarāmaraṇa） + 愁（soka）……恼（upāyāsa）（例如 [SN 12.1 / S ii 1-2](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#1-sn-121-法说经-paṭiccasamuppādasutta){: target="_blank" rel="noopener"}）。
-> 2.  从尾到头：老死（jarāmaraṇa）（苦） ← 生（jāti） ← 有（bhava） ← 取（upādāna） ← 爱（taṇhā） ← 受（vedanā） ← 触（phassa） ← 六处（saḷāyatana） ← 名色（nāmarūpa） ← 识（viññāṇa） ← 行（saṅkhāra） ← 无明（avijjā）（[MN 38 / M i 261-262](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}）。
+> 2.  从尾到头：老死（jarāmaraṇa，即苦） ← 生（jāti） ← 有（bhava） ← 取（upādāna） ← 爱（taṇhā） ← 受（vedanā） ← 触（phassa） ← 六处（saḷāyatana） ← 名色（nāmarūpa） ← 识（viññāṇa） ← 行（saṅkhāra） ← 无明（avijjā）（[MN 38 / M i 261-262](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}）。
 > 3.  从中间到头：四食（āhāra） ← 爱（taṇhā） ← 受（vedanā） ← 触（phassa） ← 六处（saḷāyatana） ← 名色（nāmarūpa） ← 识（viññāṇa） ← 行（saṅkhāra） ← 无明（avijjā）（[SN 12.11 / S ii 11-12](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#1-sn-1211-食经-āhārasutta){: target="_blank" rel="noopener"}）。
 > 4.  从中间到尾：（六处〔saḷāyatana〕 → 触〔phassa〕）→ 受（vedanā） →（爱〔taṇhā〕）→ 取（upādāna） → 有（bhava） → 生（jāti） → 老死（jarāmaraṇa） + 愁（soka）……恼（upāyāsa）（[MN 38 / M i 266](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}）。
 >
-> 在止息过程（nirodhavāra）中，以无明止息开始的完整式最常使用。在解释止息过程（nirodhavāra）的前三种形式时，会显示完整的序列（从或直到无明〔avijjā〕），但在第四种形式中，会呈现一个较短的序列，这将在稍后讨论。
+> 在止息过程（nirodhavāra）中，以无明止息开始的完整式最常使用。在解释止息过程的前三种形式时，会显示完整的序列（从或直到无明〔avijjā〕），但在第四种形式中，会呈现一个较短的序列，这将在稍后讨论。
 
 ### 简略式
 
@@ -146,12 +146,12 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 ## 涅槃的境界
 
-从词源学上讲，涅槃（nibbāna）源自前缀 ni-（意为“出离”“没有”“完成”或“结束”），以及 vāna（意为“吹”“去”“移动”，或者在另一种意义上是“束缚”）。它可以用于火或燃烧，意思是熄灭、平息、冷却或清凉——但不是消灭。对心而言，它是指平静、清凉和安乐，没有动荡和焦虑。[\[5\]](#fn-fn5){:id="fr-fn5"}同样，它指的是烦恼的终结：贪、嗔、痴的终结。义注和复注通常将涅槃定义为脱离渴爱、出离渴爱，因为渴爱把人束缚于一再的生死之中（参见附注 6.3“涅槃的定义”）。
+从词源学上讲，涅槃（nibbāna）源自前缀 ni-（意为“出离”“没有”“完成”或“结束”）和 vāna，后者意为“吹”“去”“移动”，在另一种意义上也指“束缚”。它可以用于火或燃烧，意思是熄灭、平息、冷却或清凉——但不是消灭。对心而言，它是指平静、清凉和安乐，没有动荡和焦虑。[\[5\]](#fn-fn5){:id="fr-fn5"}同样，它指的是烦恼的终结：贪、嗔、痴的终结。义注和复注通常将涅槃定义为脱离渴爱、出离渴爱，因为渴爱把人束缚于一再的生死之中（参见附注 6.3“涅槃的定义”）。
 
 > **附注 6.3　涅槃的定义**
 > {: id="note-6-3"}
 >
-> 对 nibbāna 这个词的分析出现在许多经文段落中，特别是：Nd2. 33；VinA.：Pārājikakaṇḍaṁ, Paṭhamapārājikaṁ, Sudinnabhāṇavāravaṇṇanā；DA. II. 464；AA. II. 283；KhA. 151；ItA. I. 165；SnA. I. 253, 299；NdA. I. 82, 104；DhsA. 409；Vism. 293-294；VinṬ.：Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā, Vinayapaññattiyācanakathā；VismṬ.：Paṭhamo Bhāgo, Samādhiniddesavaṇṇanā, Samādhi-ānisaṁsakathāvaṇṇanā；CompṬ.：Abhidhammatthavibhāvinīṭīkā, Paramatthadhammavaṇṇanā。
+> 对涅槃（nibbāna）一词的分析出现在许多经文段落中，特别是：Nd2. 33；VinA.：Pārājikakaṇḍaṁ, Paṭhamapārājikaṁ, Sudinnabhāṇavāravaṇṇanā；DA. II. 464；AA. II. 283；KhA. 151；ItA. I. 165；SnA. I. 253, 299；NdA. I. 82, 104；DhsA. 409；Vism. 293-294；VinṬ.：Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā, Vinayapaññattiyācanakathā；VismṬ.：Paṭhamo Bhāgo, Samādhiniddesavaṇṇanā, Samādhi-ānisaṁsakathāvaṇṇanā；CompṬ.：Abhidhammatthavibhāvinīṭīkā, Paramatthadhammavaṇṇanā。
 >
 > 这些解释大多相同或相似。
 >
@@ -246,7 +246,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 > anuttara：无上；至高。
 >
-> apalokita (-na)：不坏灭；不消融。
+> apalokita（-na）：不坏灭；不消融。
 >
 > abhaya：无怖畏。
 >
@@ -356,7 +356,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 > amaraṇa：无死。
 >
-> arūpa：无 rūpa（色）；无形。
+> arūpa：无“色”（rūpa）；无形。
 >
 > asapatta：无敌。
 >
@@ -423,7 +423,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 > 能被了知的境界（viññāṇa），非眼所见（anidassana）[\[31\]](#fn-fn31){:id="fr-fn31"}，无边（ananta），以及遍光（sabbato-pabhā）[\[32\]](#fn-fn32){:id="fr-fn32"}，它是大地之坚实所不能及的，水的湿性……火的热性……风的动性所不能及的，众生的存在……天神的威严……波阇波提（Pajāpati）的统治……梵天的宏伟……光音天梵天（Ābhassara）的光辉……遍净天梵天（Subhakiṇha）的美丽……广果天梵天（Vehapphala）的丰盛所不能及的，主宰者的主宰所不能及的，万物的全体性也不能及。
 >
-> 婆迦梵天对此回应说他要隐身不见，却没能做到。佛陀于是表示自己要隐身，随即隐没不见。梵天和他的随从只能听到佛陀的声音说：我见有之怖畏，也见寻求无有（vibhava）者仍在有中，我不称许任何有，也不执取于喜（即有爱 bhava-taṇhā）。  
+> 婆迦梵天对此回应说他要隐身不见，却没能做到。佛陀于是表示自己要隐身，随即隐没不见。梵天和他的随从只能听到佛陀的声音说：我见有之怖畏，也见寻求无有（vibhava）者仍在有中，我不称许任何有，也不执取于喜〔即有爱〕（bhava-taṇhā）。  
 > [MN 49 / M i 327-328](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-049-brahmanimantanika/){: target="_blank" rel="noopener"}, Brahmanimantanika Sutta
 
 另一个故事讲述了一位比丘穿越所有领域，直到到达梵天界，寻求一个问题的答案：
@@ -445,7 +445,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 这些对涅槃的描述导致了各种解释和争论。有些学者还进一步解释说，最后两段是借人物故事来说法的方式（puggalādhiṭṭhāna），在阐明佛法的同时，折服婆罗门教的信仰。请注意，在所有这些段落中，佛陀要么是在教导比丘们，这些比丘对佛法有基本认识；要么是对大梵天王讲话，大梵天王是一位理论大师。此处不详述这些细节，但请记住，这种解释上的差异，是因为涅槃无法被概念化，必须通过修行直接证知。
 
-巴利语有时翻译不同。例如，第一段中的 āyatana 一词可译为“处”，有些人将其解释为住所或地方。另一些人则将 āyatana 解释为另一个维度。第五和第六段中的 viññāṇa 一词，有些人认为它与眼识、耳识等表达中的 viññāṇa 相同。因此，他们将涅槃解释为某种形式的识，定义为眼睛看不见的识。
+巴利语有时翻译不同。例如，第一段中的 āyatana 一词可译为“处”，有些人将其解释为住所或地方。另一些人则将 āyatana 解释为另一个维度。第五和第六段中的“识”（viññāṇa）一词，有些人认为它与眼识、耳识等表达中的 viññāṇa 相同。因此，他们将涅槃解释为某种形式的识，定义为眼睛看不见的识。
 
 然而，在义注中，本段中的 viññāṇa 被解释为涅槃的名称，即上文所用的“能被了知的境界”。[\[35\]](#fn-fn35){:id="fr-fn35"}我们可以看到，在第六段中，viññāṇa 一词出现了两次。第一个指的是涅槃，有其独特的译法（“能被了知的境界”）；第二个在“识止息”这个短语中，指的是作为名色生起条件的识，如缘起法中所解释的。
 
@@ -482,7 +482,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 本质上，涅槃只有一个；它被分为不同的类别是为了描述与涅槃接触者的特性，或者描述涅槃本身的各种属性。[\[37\]](#fn-fn37){:id="fr-fn37"}《如是语》（Itivuttaka）中广为人知的涅槃划分是两种“涅槃界”（nibbāna-dhātu）：[\[38\]](#fn-fn38){:id="fr-fn38"}
 
-1.  有余依涅槃界（sa-upādisesa-nibbānadhātu）：尚有 upādi（“燃料”）剩余的涅槃。
+1.  有余依涅槃界（sa-upādisesa-nibbānadhātu）：尚有“燃料”（upādi）剩余的涅槃。
     
 2.  无余依涅槃界（anupādisesa-nibbānadhātu）：不再有“燃料”剩余的涅槃。
     
@@ -855,7 +855,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 这里有几点需要记住：
 
-所有关于自我或灵魂的信念都源于有爱（bhava-taṇhā），即对永恒生命的渴爱。这种渴望促使人们执取某种稳定持久的东西，从而产生了关于自我的假设、信念和理论。最初，人们将身体看作自我，但一旦清楚身体无法满足自己的欲望，就会寻找其他东西。当连心也无法满足自己的欲望时，人们会走得更远，例如把禅那中遇到的殊胜境界执取为真实自我。有些人将 attā 定义得比“我执”更广，认为它是万物之源或不朽的精神。但无论这些自我概念多么精妙，本质上都是相同的，都是为了满足对永恒生命的渴求。
+所有关于自我或灵魂的信念都源于有爱（bhava-taṇhā），即对永恒生命的渴爱。这种渴望促使人们执取某种稳定持久的东西，从而产生了关于自我的假设、信念和理论。最初，人们将身体看作自我，但一旦清楚身体无法满足自己的欲望，就会寻找其他东西。当连心也无法满足自己的欲望时，人们会走得更远，例如把禅那中遇到的殊胜境界执取为真实自我。有些人将自我（attā）定义得比“我执”更广，认为它是万物之源或不朽的精神。但无论这些自我概念多么精妙，本质上都是相同的，都是为了满足对永恒生命的渴求。
 
 这里的错误并不在于那些被认定为或执取为自我的对象本身。这些现象依照其自身的本性而存在。例如，如果它们是有为法（saṅkhata-dhamma），它们便依照特定的因缘而运行。它们不需要自我、核心或本质来干扰、凌驾或控制其自然过程。任何这种固定的“自我”都将与事物的无实体本性产生混乱和冲突。
 
@@ -888,13 +888,13 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 无我作为三法印的一部分，通常在经典中以以下短语提及：一切有为法无常，一切有为法是苦，一切法无我（anattā）。
 
-佛陀这段话表明，anattā 的含义范围比 anicca 和 dukkha 更广。前两句说明一切有为法（saṅkhāra 或 saṅkhata-dhamma）是无常和苦的，而第三句则说明一切“法”——所有事物——包括有为法和无为法（saṅkhata-dhamma 和 asaṅkhata-dhamma，或 saṅkhāra 和 visaṅkhāra），都是无我的。
+佛陀这段话表明，无我（anattā）的含义范围比无常（anicca）和苦（dukkha）更广。前两句说明一切有为法（saṅkhāra 或 saṅkhata-dhamma）是无常和苦的，而第三句则说明一切“法”——所有事物——包括有为法（saṅkhata-dhamma）和无为法（asaṅkhata-dhamma），或诸行（saṅkhāra）和离行（visaṅkhāra），都是无我的。
 
 而《律藏》（Vinaya Piṭaka）的《附随》（Parivāra）中以下段落清楚地重申，涅槃被包含在“一切法无我”的句子中：一切有为法无常、苦、无我；涅槃和概念（paññatti，又译“施设”）皆无我。[\[90\]](#fn-fn90){:id="fr-fn90"}
 
-尽管有证据表明《附随》是三藏中较晚的文本，但我们必须承认这是义注时代以前早期佛教的共识。无论如何，尽管存在这类文本材料，但在定义 anattā 时仍应谨慎。
+尽管有证据表明《附随》是三藏中较晚的文本，但我们必须承认这是义注时代以前早期佛教的共识。无论如何，尽管存在这类文本材料，但在定义无我（anattā）时仍应谨慎。
 
-即使是佛陀在讨论 attā/anattā 时也表现出谨慎。他的方法可以概括如下：首先，当听者具备足够的理解基础时，佛陀会解释被认为是自我的对象的本性以及需要舍弃的执取，这可以从他在三法印教导中提及五蕴和十二处看出。其次，如果有人问他关于自我是否存在或不存在的孤立的形而上学问题，佛陀会保持沉默，不作回答：
+即使是佛陀在讨论自我与无我（attā、anattā）时也表现出谨慎。他的方法可以概括如下：首先，当听者具备足够的理解基础时，佛陀会解释被认为是自我的对象的本性以及需要舍弃的执取，这可以从他在三法印教导中提及五蕴和十二处看出。其次，如果有人问他关于自我是否存在或不存在的孤立的形而上学问题，佛陀会保持沉默，不作回答：
 
 > 有一次，游方者婆蹉衢多（Vacchagotta）走近佛陀问道：有自我吗？佛陀保持沉默。婆蹉衢多又问：那么，没有自我吗？佛陀仍然保持沉默。婆蹉衢多于是从座位上站起来离开了。后来，尊者阿难（Ānanda）对佛陀说：为什么世尊被游方者提问时没有回答呢？佛陀答道：如果我回答“有自我”，这将是站在那些常见论者一边。如果我回答“没有自我”，这将是站在那些断灭论者一边。[\[91\]](#fn-fn91){:id="fr-fn91"}  
 > [SN 44.10 / S iv 400](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#110-sn-4410-阿难经-ānandasutta){: target="_blank" rel="noopener"}, Ānanda Sutta
@@ -911,9 +911,9 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 因此，佛陀没有简单地肯定或否定作答；他提到了缘起的过程。这种回应形式是为了消除我们对事物的误解。
 
-关于 anattā 的教导是为了去除由渴爱和邪见所捏造的自我概念。随着执着的解除，自我或自我概念便自动止息。然而，如果把无我（anattā）理解为一般未觉悟者所说的“没有自我”的信念，那就会陷入断灭论的邪见。
+关于无我（anattā）的教导是为了去除由渴爱和邪见所捏造的自我概念。随着执着的解除，自我或自我概念便自动止息。然而，如果把无我理解为一般未觉悟者所说的“没有自我”的信念，那就会陷入断灭论的邪见。
 
-在《经集》（Suttanipāta）中，佛陀经常将觉悟者描述为既没有 attā 也没有 nirattā：既没有“自我”也没有“无自我”。[\[92\]](#fn-fn92){:id="fr-fn92"}他们没有执着于自我的有爱（bhava-taṇhā），也不持有会导向我见（atta-diṭṭhi）或断见（uccheda-diṭṭhi）的有见（bhava-diṭṭhi）。另一种解释是，他们既不相信“既存的自我”，也不相信“已消逝的自我”：他们既不误以为有固定的自我身份，也不因此转而相信自我已经消失（参见附注 6.6“无造作者”）。
+在《经集》（Suttanipāta）中，佛陀经常将觉悟者描述为既没有“自我”（attā），也没有“无自我”（nirattā）。[\[92\]](#fn-fn92){:id="fr-fn92"}他们没有执着于自我的有爱（bhava-taṇhā），也不持有会导向我见（atta-diṭṭhi）或断见（uccheda-diṭṭhi）的有见（bhava-diṭṭhi）。另一种解释是，他们既不相信“既存的自我”，也不相信“已消逝的自我”：他们既不误以为有固定的自我身份，也不因此转而相信自我已经消失（参见附注 6.6“无造作者”）。
 
 > **附注 6.6　无造作者**
 > {: id="note-6-6"}
@@ -938,31 +938,31 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 现在，让我们转向一个具体的问题：涅槃是否构成一种自我（attā），或者涅槃是否具有某种可以描述为“自我”的实体本质。
 
-首先，所有存在的现象，可以用 dhamma（“事物”）、sabhāva（“现有现象”）或 sabhāva-dhamma（“自然现象”）等术语来定义，它们都依各自固有的本性而存在。就有为法（saṅkhāra、saṅkhata-dhamma）而言，它们依其因缘而存在。而涅槃是无为法（visaṅkhāra、asaṅkhata-dhamma）。它也依其自身的本性而存在，并具有其固有的属性，例如纯净和独立，这一点佛陀曾多次确认。
+首先，所有存在的现象，可以用“事物”（dhamma）、“现有现象”（sabhāva）或“自然现象”（sabhāva-dhamma）等术语来定义，它们都依各自固有的本性而存在。就有为法（saṅkhāra、saṅkhata-dhamma）而言，它们依其因缘而存在。而涅槃是无为法（visaṅkhāra、asaṅkhata-dhamma）。它也依其自身的本性而存在，并具有其固有的属性，例如纯净和独立，这一点佛陀曾多次确认。
 
 由于涅槃依照其自身的本性而存在，所以“自我”不可能干预、主宰、控制或支配它。如果存在一个“自我”——某种静止、主宰的本质——那么涅槃就不可能是它本来的样子。
 
 其次，一些讨论涅槃及其与自我关系问题的人，未能充分理解这些术语。他们自身缺乏学术上的清晰性，并给他人造成困惑。
 
-在我们自己觉悟之前，我们可以依靠佛陀用来描述和解释涅槃的言语。至于 attā（“自我”）这个词，我们应该依照他人向佛陀提出的传统哲学问题来界定它，而不是创造自己的定义或依赖当代对这个词的模糊定义。
+在我们自己觉悟之前，我们可以依靠佛陀用来描述和解释涅槃的言语。至于“自我”（attā）这个词，我们应该依照他人向佛陀提出的传统哲学问题来界定它，而不是创造自己的定义或依赖当代对这个词的模糊定义。
 
 有些人误解了自我与无我（anattā）这个主题，并开始思考，例如，他们自己是否存在。
 
-最终，“自我”（attā）的概念应该被理解为对“我”“他”和“她”等作为独立、固定实体的信念。然而，在巴利语中，attā 这个词也用来指代世俗意义上的自我，这在佛陀的教导中清楚可见：“自为自依怙”（attā hi attano nātho），字面意思是：“自我即自我的依怙。”尽管教法指出，实际上并没有常住、固定的本质或实体，但世俗语言中“自己”“自我”的称谓仍是恰当且有用的。然而，在讨论涅槃时，我们是在审视现象的真实本性，并提出以下问题：涅槃是否构成自我？涅槃是我的真实自我吗？证得涅槃是否就是证得自己的真实自我？
+最终，“自我”（attā）的概念应该被理解为对“我”“他”和“她”等作为独立、固定实体的信念。然而，在巴利语中，“自我”这个词也用来指代世俗意义上的自我，这在佛陀的教导中清楚可见：“自为自依怙”（attā hi attano nātho），字面意思是：“自我即自我的依怙。”尽管教法指出，实际上并没有常住、固定的本质或实体，但世俗语言中“自己”“自我”的称谓仍是恰当且有用的。然而，在讨论涅槃时，我们是在审视现象的真实本性，并提出以下问题：涅槃是否构成自我？涅槃是我的真实自我吗？证得涅槃是否就是证得自己的真实自我？
 
 如果涅槃是自己的真实自我，它就有能力按自己的欲望来控制和支配事物。而它唯一能指导和控制的将是有为法或五蕴。这样一来，涅槃就会越过无为的界限，并陷入有为法中。如果这是真的，涅槃将完全失去其无为的地位；它将不再与佛陀所描述的涅槃相符。它将不再是涅槃，至少不是佛陀所说的涅槃。
 
-第三，主张涅槃是自我，必然与执取和执着相关联。[\[93\]](#fn-fn93){:id="fr-fn93"}要想涅槃是自我，就必须有执取（upādāna）。然而，这与事实相悖，因为涅槃的证得只有在执取（upādāna）止息时才会发生。执取的止息构成了涅槃的证得。已证得涅槃的阿罗汉没有“我的涅槃”的概念，更遑论“涅槃是自我”了。相信涅槃是自我与涅槃完全不相容。
+第三，主张涅槃是自我，必然与执取和执着相关联。[\[93\]](#fn-fn93){:id="fr-fn93"}要想涅槃是自我，就必须有执取（upādāna）。然而，这与事实相悖，因为涅槃的证得只有在执取止息时才会发生。执取的止息构成了涅槃的证得。已证得涅槃的阿罗汉没有“我的涅槃”的概念，更遑论“涅槃是自我”了。相信涅槃是自我与涅槃完全不相容。
 
-第四，如果涅槃作为独立至高的自我而存在，它就会成为主宰者和主要推动者，控制和支配一切事物。从这个意义上说，它将类似于至高自我（Paramātman，又译“原始自我”）、梵天或上帝，在有神论宗教中，据说他们创造了世界，统治着所有人，并且是宇宙之主。然而，涅槃是一种纯净、安乐和独立的状态；它是无为法（visaṅkhāra）；它不以任何方式与有为法（saṅkhata-dhammā）交互。它属于截然不同的层次，可以说与有为世界正相反。因此，涅槃不可能作为自我而存在。
+第四，如果涅槃作为独立至高的自我而存在，它就会成为主宰者和主要推动者，控制和支配一切事物。从这个意义上说，它将类似于至高自我（paramātman，又译“原始自我”）、梵天或上帝，在有神论宗教中，据说他们创造了世界，统治着所有人，并且是宇宙之主。然而，涅槃是一种纯净、安乐和独立的状态；它是无为法（visaṅkhāra）；它不以任何方式与有为法（saṅkhata-dhammā）交互。它属于截然不同的层次，可以说与有为世界正相反。因此，涅槃不可能作为自我而存在。
 
 第五，佛法明确指出，相信或执取自我观念是一种烦恼（kilesa）——一种“执取”（upādāna），即执着、不正确地依附。这里用的是特定的术语“我语取”（attavādupādāna），即对自我见的执取。
 
 有爱（bhava-taṇhā）——渴求“自我”恒常地持续存在——是这种执取的原因。如果只是这种渴爱本身显现，问题尚未完全成形。但若从渴爱再往前走一步，就到了执取（upādāna），而这正是此处讨论问题的关键。
 
-请注意，这种执取的特定术语不仅含有 attā（“自我”），还包含 vāda 一词。这里执取的并非自我本身，而是自我见。
+请注意，这种执取的特定术语不仅含有“自我”（attā），还包含“语”（vāda）一词。这里执取的并非自我本身，而是自我见。
 
-事实上，并不存在作为永久、稳定实体的自我。因此，严格来说，执取自我是不可能的，因为本质上没有这样的自我存在。这里添加了 vāda（“信念”“观念”“教义”“主张”）这个词是为了清晰起见。任何对自我见的执取，包括对指示错误认同自我的语言的执取，都是一种心的染污。
+事实上，并不存在作为永久、稳定实体的自我。因此，严格来说，执取自我是不可能的，因为本质上没有这样的自我存在。这里添加了意为“信念”“观念”“教义”或“主张”的 vāda 一词，是为了清晰起见。任何对自我见的执取，包括对指示错误认同自我的语言的执取，都是一种心的染污。
 
 请注意，在一些经典段落中，这种执取是以笼统的方式来描述的，例如“舍弃自我”的说法。这里应该理解为“舍弃任何对自我见的执取”。
 
@@ -1157,16 +1157,16 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 ## 附录一：有余依与无余依
 
-《增支部》（Aṅguttara-Nikāya）[\[104\]](#fn-fn104){:id="fr-fn104"}将觉悟者分为两类：一是有余依者（sa-upādisesa-puggala），即有学，指须陀洹、斯陀含和阿那含，他们仍然受制于执取和烦恼；二是无余依者（anupādisesa-puggala），即无学，指阿罗汉，他们已从执取和烦恼中解脱。一些学者在解释这段经文时，将 upādi 译为 upādāna（“执取”），从而这样定义两种涅槃：
+《增支部》（Aṅguttara-Nikāya）[\[104\]](#fn-fn104){:id="fr-fn104"}将觉悟者分为两类：一是有余依者（sa-upādisesa-puggala），即有学，指须陀洹、斯陀含和阿那含，他们仍然受制于执取和烦恼；二是无余依者（anupādisesa-puggala），即无学，指阿罗汉，他们已从执取和烦恼中解脱。一些学者在解释这段经文时，将 upādi 译为“执取”（upādāna），从而这样定义两种涅槃：
 
 1.  有余依涅槃界（sa-upādisesa-nibbānadhātu）：有潜在烦恼者的涅槃，即须陀洹、斯陀含和阿那含的涅槃。
     
 2.  无余依涅槃界（anupādisesa-nibbānadhātu）：从执取中解脱者的涅槃，即阿罗汉的涅槃。
     
 
-这种译法源于把“状态”（bhava，即 sa-upādisesa-nibbāna 和 anupādisesa-nibbāna）与“人”（puggala，即 sa-upādisesa-puggala 和 anupādisesa-puggala）混为一谈。两种涅槃描述了涅槃与觉悟者之间的关系。两种人则描述了与涅槃接触者的属性。为了避免混淆，这两对应该明确区分。在这里，起区分作用的词是 upādi，它用于涅槃和用于觉悟者时，含义不同。然而请注意，一些义注段落强化了这种误解，认为 sa-upādisesa-nibbāna 是 sa-upādisesa-puggala 的涅槃。[\[105\]](#fn-fn105){:id="fr-fn105"}
+这种译法源于把代表“状态”（bhava）的有余依涅槃（sa-upādisesa-nibbāna）和无余依涅槃（anupādisesa-nibbāna），与代表“人”（puggala）的有余依者（sa-upādisesa-puggala）和无余依者（anupādisesa-puggala）混为一谈。两种涅槃描述了涅槃与觉悟者之间的关系。两种人则描述了与涅槃接触者的属性。为了避免混淆，这两对应该明确区分。在这里，起区分作用的词是“依”（upādi），它用于涅槃和用于觉悟者时，含义不同。然而请注意，一些义注段落强化了这种误解，认为 sa-upādisesa-nibbāna 是 sa-upādisesa-puggala 的涅槃。[\[105\]](#fn-fn105){:id="fr-fn105"}
 
-有余依涅槃（sa-upādisesa-nibbāna）和无余依涅槃（anupādisesa-nibbāna）这两个术语后来明显转向强调活动或事件，由此确立了烦恼般涅槃（kilesa-parinibbāna）和蕴般涅槃（khandha-parinibbāna）这两个术语。前者对应于 sa-upādisesa-nibbāna，而后者对应于 anupādisesa-nibbāna。尽管这些术语经常以这种方式使用，但义注师和复注师们都清楚 sa-upādisesa-nibbāna 意指一种状态的性质，这些例子可以证明：
+有余依涅槃（sa-upādisesa-nibbāna）和无余依涅槃（anupādisesa-nibbāna）这两个术语后来明显转向强调活动或事件，由此确立了烦恼般涅槃（kilesa-parinibbāna）和蕴般涅槃（khandha-parinibbāna）这两个术语。前者对应于有余依涅槃，而后者对应于无余依涅槃。尽管这些术语经常以这种方式使用，但义注师和复注师们都清楚“有余依涅槃”一词意指一种状态的性质，这些例子可以证明：
 
 > 佛陀安住于有余依涅槃界，为一切众生的利益而生活，安乐住于此世，直至证得无余依涅槃界。
 >
@@ -1177,7 +1177,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 ## 附录二：现世与来世
 
-现法的（diṭṭhadhammika）和后世的（samparāyika）这两个词，名词形式分别是 diṭṭhadhamma 和 samparāya。这四个词在《巴利三藏》和义注中被广泛使用，通常一方面指“现在”或“此生”，另一方面指“未来”“来世”或“他世”。[\[106\]](#fn-fn106){:id="fr-fn106"}与 attha（利益）复合的词——diṭṭhadhammikattha（“现法利益”）和 samparāyikattha（“后世利益”）——尤其为学者所熟知。后来，在较晚出的典籍中，偶尔会再加上究竟利益（paramattha），组成三项。[\[107\]](#fn-fn107){:id="fr-fn107"}然而，在原始经典中，只出现 diṭṭhadhammikattha 和 samparāyikattha 这一对。[\[108\]](#fn-fn108){:id="fr-fn108"}在这里，samparāyikattha 指超越 diṭṭhadhammikattha 的利益，并包含 paramattha 的定义。paramattha 最初单独用作涅槃的同义词。[\[109\]](#fn-fn109){:id="fr-fn109"}在后来的用法中，后世利益（samparāyikattha）的含义被缩小为“未来利益”“来世的利益”或“天界的利益”，成了低于究竟、尚未达到涅槃的利益。
+现法的（diṭṭhadhammika）和后世的（samparāyika）这两个词，名词形式分别是 diṭṭhadhamma 和 samparāya。这四个词在《巴利三藏》和义注中被广泛使用，通常一方面指“现在”或“此生”，另一方面指“未来”“来世”或“他世”。[\[106\]](#fn-fn106){:id="fr-fn106"}与“利益”（attha）复合的词——现法利益（diṭṭhadhammikattha）和后世利益（samparāyikattha）——尤其为学者所熟知。后来，在较晚出的典籍中，偶尔会再加上究竟利益（paramattha），组成三项。[\[107\]](#fn-fn107){:id="fr-fn107"}然而，在原始经典中，只出现 diṭṭhadhammikattha 和 samparāyikattha 这一对。[\[108\]](#fn-fn108){:id="fr-fn108"}在这里，后世利益指超越现法利益的利益，并包含究竟利益的定义。“究竟利益”一词最初单独用作涅槃的同义词。[\[109\]](#fn-fn109){:id="fr-fn109"}在后来的用法中，后世利益（samparāyikattha）的含义被缩小为“未来利益”“来世的利益”或“天界的利益”，成了低于究竟、尚未达到涅槃的利益。
 
 后世利益（samparāyikattha）按其本义使用的例子是年老的婆罗门梵寿（Brahmāyu）拜访佛陀的故事：
 
@@ -1194,41 +1194,41 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 > [MN 91 / M ii 144](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}, Brahmāyu Sutta
 
-在其原始意义上，samparāyika 也包含了 paramattha 的含义，如《普棘刺林经》（Kaṇṇakatthala Sutta）中，波斯匿王（Pasenadi）向佛陀询问四种姓成员之间的区别。[\[110\]](#fn-fn110){:id="fr-fn110"}佛陀回答说，就现法而言，刹帝利和婆罗门被认为是优越的，因为人们尊敬他们，但就修行成就而言，种姓不起作用；这里唯一重要的是个人努力的品质。至于解脱，佛陀指出不同社会阶层成员所获得的解脱没有区别。
+在其原始意义上，“后世的”（samparāyika）一词也包含了究竟利益（paramattha）的含义，如《普棘刺林经》（Kaṇṇakatthala Sutta）中，波斯匿王（Pasenadi）向佛陀询问四种姓成员之间的区别。[\[110\]](#fn-fn110){:id="fr-fn110"}佛陀回答说，就现法而言，刹帝利和婆罗门被认为是优越的，因为人们尊敬他们，但就修行成就而言，种姓不起作用；这里唯一重要的是个人努力的品质。至于解脱，佛陀指出不同社会阶层成员所获得的解脱没有区别。
 
 同样地，在《大义释》中：
 
 > 一个人从个人信仰中看到两种利益，世俗的和超越的。什么是源于信仰的世俗利益？在此，无论老师的教义是什么，弟子们都信受这一教义。他们恭敬、尊重、崇拜并敬畏这位老师，因此他们获得了袈裟、食物、住所和医药。什么是源于信仰的超越利益？那些弟子们期望未来：“愿此教义导向生为龙、迦楼罗……生为帝释天、梵天或天神。此教义足以带来清净和解脱。此见解导向清净和解脱。”  
 > Nd1. 73-74
 
-义注师倾向于把定义限缩为：现法的（diṭṭhadhammika）指此生和此世，后世的（samparāyika）指来世或他世。[\[111\]](#fn-fn111){:id="fr-fn111"}一些关于两种涅槃界的义注也沿用了同样狭义的定义，即 diṭṭhadhammika 意为“此生”，而 samparāyika 意为“未来”或“死后”。[\[112\]](#fn-fn112){:id="fr-fn112"}
+义注师倾向于把定义限缩为：现法的（diṭṭhadhammika）指此生和此世，后世的（samparāyika）指来世或他世。[\[111\]](#fn-fn111){:id="fr-fn111"}一些关于两种涅槃界的义注也沿用了同样狭义的定义，即“现法的”意为“此生”，而“后世的”意为“未来”或“死后”。[\[112\]](#fn-fn112){:id="fr-fn112"}
 
 ## 附录三：最后心
 
-最后心（carima-citta、carimaka-citta）和最后识（carima-viññāṇa、carimaka-viññāṇa）所指相同，更明确地说，就是“此生存在中的最后心”。它指的是阿罗汉之心的死没（cuti），也称为般涅槃心（parinibbāna-citta），是阿罗汉死亡时的心，或最终逝去那一刻的心。[\[113\]](#fn-fn113){:id="fr-fn113"}
+最后心（carima-citta 或 carimaka-citta）和最后识（carima-viññāṇa 或 carimaka-viññāṇa）所指相同，更明确地说，就是“此生存在中的最后心”。它指的是阿罗汉之心的死没（cuti），也称为般涅槃心（parinibbāna-citta），是阿罗汉死亡时的心，或最终逝去那一刻的心。[\[113\]](#fn-fn113){:id="fr-fn113"}
 
 最后识（carima-viññāṇa）一词最早见于三藏中较晚出的典籍《小义释》（Cūḷaniddesa），例如：
 
 > 阿罗汉般涅槃时，证得无余依涅槃界，由于最后识的止息，就在此刻，智慧与正念，色与名，也随之止息；它们变得寂静、安宁，不再建立。  
 > Nd2. 8（对 [Snp 56 / Sn 198-199](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#56-snp-56-阿耆多问经-ajitamāṇavapucchā){: target="_blank" rel="noopener"}, Ajitamāṇavapucchā 的解释）；DhsA. 236 亦引用此说
 
-义注中经常使用最后识（carima-viññāṇa）和最后心（carima-citta）这两个词，有时将最后心与证得无余依涅槃界联系起来，同样也将证得或最初安住于有余依涅槃与阿罗汉果联系起来。[\[114\]](#fn-fn114){:id="fr-fn114"}请注意，在许多泰国版三藏中，carima-citta 和 carima-viññāṇa 被印作 purima-citta 和 purima-viññāṇa（“前心或前识”）。[\[115\]](#fn-fn115){:id="fr-fn115"}这类不一致的情况包括：经文作 purima，而解释它的义注作 carima；或者同一段文字，在一卷中用一个词，在另一卷中用另一个词。然而，证据证实正确的用词是 carima。
+义注中经常使用最后识（carima-viññāṇa）和最后心（carima-citta）这两个词，有时将最后心与证得无余依涅槃界联系起来，同样也将证得或最初安住于有余依涅槃与阿罗汉果联系起来。[\[114\]](#fn-fn114){:id="fr-fn114"}请注意，在许多泰国版三藏中，carima-citta 和 carima-viññāṇa 被印作前心（purima-citta）和前识（purima-viññāṇa）。[\[115\]](#fn-fn115){:id="fr-fn115"}这类不一致的情况包括：经文作 purima，而解释它的义注作 carima；或者同一段文字，在一卷中用一个词，在另一卷中用另一个词。然而，证据证实正确的用词是 carima。
 
 ## 附录四：“证得”涅槃
 
 我偶尔使用“证得涅槃”这个表达，因为它通俗易懂，尽管更准确的术语是 sacchikiriyā（动词为 sacchikaroti，后期文献有时作 sacchikaraṇa），字面意思是“实现”或“亲证”。义注将它解释为“亲自体验或清楚看见”。虽然“证得涅槃”可能更方便，但使用“亲证涅槃”或许能减少误解的风险。“证得”更接近巴利语 adhigama（动词为 adhigacchati）和 patti（与涅槃连用的过去分词为 patta）。这两个词也常与涅槃连用，但多见于次要的语境和偈颂中。[\[116\]](#fn-fn116){:id="fr-fn116"}
 
-以下与涅槃连用的词语散见于经典中，主要用于偈颂：ārādheti（“证得”“成就”）、phusati（“触及”“触”）、gacchati（“抵达”）以及 labhati（“获得”）。
+以下与涅槃连用的词语散见于经典中，主要用于偈颂：“证得”或“成就”（ārādheti）、“触及”或“触”（phusati）、“抵达”（gacchati）以及“获得”（labhati）。
 
 ## 附录五：无取般涅槃
 
-MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘般涅槃（appaccaya-parinibbāna，即“究竟无缘涅槃”），而《中部复注》（Majjhima Nikāya Ṭīkā）[\[117\]](#fn-fn117){:id="fr-fn117"}指出 appaccaya-parinibbāna 等同于 anupādisesa-parinibbāna。[\[118\]](#fn-fn118){:id="fr-fn118"}因此，anupādisesa-parinibbāna、anupādā-parinibbāna 和 appaccaya-parinibbāna 三者相同，也就是本章前面讨论的涅槃的本质。DhA. I. 286、ItA. I. 170 和 BvA. 227 以 anupādā-parinibbāna 一词取代了 anupādisesa-parinibbāna。
+MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘般涅槃（appaccaya-parinibbāna，即“究竟无缘涅槃”），而《中部复注》（Majjhima Nikāya Ṭīkā）[\[117\]](#fn-fn117){:id="fr-fn117"}指出无缘般涅槃等同于无余依般涅槃（anupādisesa-parinibbāna）。[\[118\]](#fn-fn118){:id="fr-fn118"}因此，无余依般涅槃、无取般涅槃和无缘般涅槃三者相同，也就是本章前面讨论的涅槃的本质。DhA. I. 286、ItA. I. 170 和 BvA. 227 以“无取般涅槃”一词取代了“无余依般涅槃”。
 
 无取般涅槃（anupādā-parinibbāna）是指代涅槃的重要术语，它总是独立出现，并常用来表达佛法的终极目标，例如：
 
 “比丘，我所教导的法是为了无取般涅槃”[\[119\]](#fn-fn119){:id="fr-fn119"}，以及“在世尊座下修梵行是为了无取般涅槃”[\[120\]](#fn-fn120){:id="fr-fn120"}。
 
-义注师通常将 anupādā-parinibbāna 定义为无缘的究竟涅槃（appaccaya-parinibbāna），亦即不受任何“燃料”所限制，[\[121\]](#fn-fn121){:id="fr-fn121"}可以在此生中证得。一些老师主张把 anupādā-parinibbāna 解释为“无执取（upādāna）的究竟涅槃”，指的是阿罗汉果，但义注师驳斥了这一观点。[\[122\]](#fn-fn122){:id="fr-fn122"}
+义注师通常将无取般涅槃（anupādā-parinibbāna）定义为无缘的究竟涅槃（appaccaya-parinibbāna），亦即不受任何“燃料”所限制，[\[121\]](#fn-fn121){:id="fr-fn121"}可以在此生中证得。一些老师主张把“无取般涅槃”一词解释为“无执取（upādāna）的究竟涅槃”，指的是阿罗汉果，但义注师驳斥了这一观点。[\[122\]](#fn-fn122){:id="fr-fn122"}
 
 此外，在尊者觉音（Buddhaghosa）撰写《清净道论》之前，优波提舍长老（Upatissa）所撰写的《解脱道论》（Vimuttimagga）解释说，出离解脱（nissaraṇa-vimutti）即是无余依般涅槃（anupādisesa-parinibbāna）。[\[123\]](#fn-fn123){:id="fr-fn123"}有趣的是，这一观点与上文所表达的含义相符。关于解脱的讨论，请参阅第八章“止与观”。
 
@@ -1246,16 +1246,16 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[4\] 字面意思：“无明触”（[SN 22.47 / S iii 46](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#5-sn-2247-观见经-samanupassanāsutta){: target="_blank" rel="noopener"}；[SN 22.81 / S iii 96](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 在这层意义上，动词和形容词形式 nibbuta 最常被使用，例如：[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 3.67 / A i 197](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#6-an-367-沙罗经-sāḷhasutta){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 206-211](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[Snp 41 / Sn 153](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#41-snp-41-嗔怒八颂经-duṭṭhaṭṭhakasutta){: target="_blank" rel="noopener"}；AA. II. 259, 307；AA. III. 184；NdA. I. 199；特别是：DhA. I. 85；JatA. I. 60；BudA. 280。[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 在这层意义上，表示“寂灭”的动词和形容词形式 nibbuta 最常被使用，例如：[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 3.67 / A i 197](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#6-an-367-沙罗经-sāḷhasutta){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 206-211](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[Snp 41 / Sn 153](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#41-snp-41-嗔怒八颂经-duṭṭhaṭṭhakasutta){: target="_blank" rel="noopener"}；AA. II. 259, 307；AA. III. 184；NdA. I. 199；特别是：DhA. I. 85；JatA. I. 60；BudA. 280。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] 此处使用 saṁsāravaṭṭa 和 vivaṭṭa 这两个词以适应语言演变；它们并非原始的特定术语。在经典中，saṁsāravaṭṭa 的首选术语是 saṁsāra（例如 [SN 15.1 / S ii 178](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-15-anamatagga/sn-15-anamatagga/#11-sn-151-薪草经-tiṇakaṭṭhasutta){: target="_blank" rel="noopener"}；[AN 4.10 / A ii 12](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-001-010-bhandagama/#10-an-410-四轭经-yogasutta){: target="_blank" rel="noopener"}）和 vaṭṭa（例如 [SN 22.57 / S iii 64](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；[SN 35.83 / S iv 52](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#10-sn-3583-帕古那的提问-phaggunapañhāsutta){: target="_blank" rel="noopener"}；[Ud 7.2 / Ud 75](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-07-cula/#2-ud-72-尊者矮跋提二-dutiyalakuṇḍakabhaddiyasutta){: target="_blank" rel="noopener"}）。在后来的文本中，两者被用作复合词（例如 Nd1. 343；Nd2. 17）。至于 vivaṭṭa，它在经典中一般不以这个意义使用，除了在《无碍解道》（Paṭisambhidāmagga）中（例如 Ps. I. 2, 107-111.）。后来，在义注和复注中它被频繁使用（例如 Vism. 694；VinA.: Pācittiyakhaṇḍaṁ, Musāvādavaggo, Padasodhammasikkhāpadavaṇṇanā；AA. III. 337；VismṬ.: Paṭhamo Bhāgo, Sīlaniddesavaṇṇanā, Dutiyasīlapañcakavaṇṇanā.）。[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] 此处使用轮回流转（saṁsāravaṭṭa）和轮回止息（vivaṭṭa）这两个词以适应语言演变；它们并非原始的特定术语。在经典中，saṁsāravaṭṭa 的首选术语是 saṁsāra（例如 [SN 15.1 / S ii 178](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-15-anamatagga/sn-15-anamatagga/#11-sn-151-薪草经-tiṇakaṭṭhasutta){: target="_blank" rel="noopener"}；[AN 4.10 / A ii 12](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-001-010-bhandagama/#10-an-410-四轭经-yogasutta){: target="_blank" rel="noopener"}）和 vaṭṭa（例如 [SN 22.57 / S iii 64](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；[SN 35.83 / S iv 52](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#10-sn-3583-帕古那的提问-phaggunapañhāsutta){: target="_blank" rel="noopener"}；[Ud 7.2 / Ud 75](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-07-cula/#2-ud-72-尊者矮跋提二-dutiyalakuṇḍakabhaddiyasutta){: target="_blank" rel="noopener"}）。在后来的文本中，两者被用作复合词（例如 Nd1. 343；Nd2. 17）。至于 vivaṭṭa，它在经典中一般不以这个意义使用，除了在《无碍解道》（Paṭisambhidāmagga）中（例如 Ps. I. 2, 107-111.）。后来，在义注和复注中它被频繁使用（例如 Vism. 694；VinA.: Pācittiyakhaṇḍaṁ, Musāvādavaggo, Padasodhammasikkhāpadavaṇṇanā；AA. III. 337；VismṬ.: Paṭhamo Bhāgo, Sīlaniddesavaṇṇanā, Dutiyasīlapañcakavaṇṇanā.）。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
 \[7\] 另一种译法是：“此生可证的”。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
-\[8\] 请注意，这五种特质与法的后五种特质相同。这与对法的第一个特质（svākkhāto）是教导（后来称为 pariyatti-dhamma，即应学习的法）的解释是一致的。特质 2-6（sandiṭṭhiko 到 paccattaṁ veditabbo viññūhi）是出世间法（lokuttara-dhamma）的特有属性（Vism. 215-218）。[&nbsp;↩&nbsp;](#fr-fn8)
+\[8\] 请注意，这五种特质与法的后五种特质相同。这与将法的第一个特质“善说”（svākkhāto）解释为教导（后来称为应学习的法〔pariyatti-dhamma〕）是一致的。特质 2-6，即从“现见的”（sandiṭṭhiko）到“智者应各自证知的”（paccattaṁ veditabbo viññūhi），是出世间法（lokuttara-dhamma）的特有属性（Vism. 215-218）。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
 \[9\] 此处的“法”指的是缘起、涅槃或四圣谛——其核心含义是相同的。[&nbsp;↩&nbsp;](#fr-fn9)
@@ -1306,7 +1306,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[24\] 出处很多，重要的有：[SN 43.1–44 / S iv 359-373](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-43-asankhata/sn-43-asankhata/#11-sn-431-身经-kāyagatāsatisutta){: target="_blank" rel="noopener"}；[MN 26 / M i 173](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[SN 36.6 / S iv 210](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-36-vedana/sn-36-vedana/#16-sn-366-箭经-sallasutta){: target="_blank" rel="noopener"}；[AN 4.255 / A ii 247-248](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-254-263-abhinna/#2-an-4255-寻求经-pariyesanāsutta){: target="_blank" rel="noopener"}；[Ud 8.1–4 / Ud 80-81](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-08-pataligamiya/#1-ud-81-涅槃一-paṭhamanibbānapaṭisaṃyuttasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
-\[25\] kevala（梵语：kaivalya）是一个表达耆那教最终目标的词。在佛教《巴利三藏》中，这个词不直接指代涅槃，而是指已亲证涅槃者，例如 kevalī 或 kebalī，见于许多地方，例如：[MN 91 / M ii 144](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[SN 7.8 / S i 167](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-07-brahmana/sn-07-brahmana/#18-sn-78-拜火经-aggikasutta){: target="_blank" rel="noopener"}；[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 10.12 / A v 16](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#2-an-1012-五分-pañcaṅgasutta){: target="_blank" rel="noopener"}；[Snp 31 / Sn 88](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#31-snp-31-摩伽经-māghasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn25)
+\[25\] 意为“纯粹”“圆满”的 kevala（梵语：kaivalya）是一个表达耆那教最终目标的词。在佛教《巴利三藏》中，这个词不直接指代涅槃，而是指已亲证涅槃者，例如 kevalī 或 kebalī，见于许多地方，例如：[MN 91 / M ii 144](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[SN 7.8 / S i 167](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-07-brahmana/sn-07-brahmana/#18-sn-78-拜火经-aggikasutta){: target="_blank" rel="noopener"}；[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 10.12 / A v 16](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#2-an-1012-五分-pañcaṅgasutta){: target="_blank" rel="noopener"}；[Snp 31 / Sn 88](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#31-snp-31-摩伽经-māghasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
 \[26\] 此事在《弥兰王问经》（Milindapañhā）中讨论：Book IV, Sattamo vaggo, no. 8: Nibbānassa Atthibhāvapañho（困境 65）。〔译者注：本注出自英文译者。此段落从原文第 341-342 页提前。〕[&nbsp;↩&nbsp;](#fr-fn26)
@@ -1378,7 +1378,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[48\] 更多关于无取般涅槃（anupādā-parinibbāna）的信息，请见附录五。[&nbsp;↩&nbsp;](#fr-fn48)
 {: id="fn-fn48"}
 
-\[49\] 《胜义宝函》（Paramatthamañjūsā，VismṬ.：Dutiyo Bhāgo, Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā）指出，阿罗汉在生时进入想受灭尽定（saññāvedayita-nirodha，简称灭尽定 nirodha-samāpatti）时，便如同证得了无余依涅槃（anupādisesa-nibbāna），因为处于灭尽定者外表与已故之人相似。参见 [MN 43 / M i 296](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；[MN 44 / M i 302](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}；[MN 50 / M i 333](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-050-maratajjaniya/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn49)
+\[49\] 《胜义宝函》（Paramatthamañjūsā，VismṬ.：Dutiyo Bhāgo, Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā）指出，阿罗汉在生时进入想受灭尽定（saññāvedayita-nirodha，简称灭尽定〔nirodha-samāpatti〕）时，便如同证得了无余依涅槃（anupādisesa-nibbāna），因为处于灭尽定者外表与已故之人相似。参见 [MN 43 / M i 296](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；[MN 44 / M i 302](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}；[MN 50 / M i 333](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-050-maratajjaniya/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn49)
 {: id="fn-fn49"}
 
 \[50\] 使用无余依涅槃（anupādisesa-nibbāna）和有余依涅槃（sa-upādisesa-nibbāna）来表示涅槃的两种性质，在三藏中仅出现一次，如上文所引。除此之外，则只出现无余依者（anupādisesa-puggala）和有余依者（sa-upādisesa-puggala），或单独使用无余依涅槃（anupādisesa-nibbāna）来描述阿罗汉的般涅槃（见下文）。另请注意，近期将“涅槃”（nibbāna）一词用于佛陀和阿罗汉在世时，而将“般涅槃”（parinibbāna）一词用于佛陀和阿罗汉去世时的区分，就经典用语而言并不准确，因为它与经典术语相冲突。[&nbsp;↩&nbsp;](#fr-fn50)
@@ -1423,7 +1423,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[63\] 参见附录一。[&nbsp;↩&nbsp;](#fr-fn63)
 {: id="fn-fn63"}
 
-\[64\] UdA. 216；一些支持性的段落：SnA. I. 215 指出，nandi（= taṇhā）的止息等同于有余依，而 bhava 的止息等同于无余依；SA. I. 21 将有余依涅槃（sa-upādisesa-nibbāna）等同于四无所取蕴（anupādinnaka-khandha）的止息，并将无余依涅槃（anupādisesa-nibbāna）等同于五所取蕴（upādinnaka-khandha）的止息；VismṬ.（Paṭhamo Bhāgo, Cha-anussatiniddesavaṇṇanā, Dhammānussatikathāvaṇṇanā）将有余依涅槃（sa-upādisesa-nibbāna）等同于阿罗汉果（arahatta-phala），并将无余依涅槃（anupādisesa-nibbāna）等同于涅槃。[&nbsp;↩&nbsp;](#fr-fn64)
+\[64\] UdA. 216；一些支持性的段落：SnA. I. 215 指出，喜（nandi，这里指渴爱）的止息等同于有余依，而有（bhava）的止息等同于无余依；SA. I. 21 将有余依涅槃（sa-upādisesa-nibbāna）等同于四无所取蕴（anupādinnaka-khandha）的止息，并将无余依涅槃（anupādisesa-nibbāna）等同于五所取蕴（upādinnaka-khandha）的止息；VismṬ.（Paṭhamo Bhāgo, Cha-anussatiniddesavaṇṇanā, Dhammānussatikathāvaṇṇanā）将有余依涅槃（sa-upādisesa-nibbāna）等同于阿罗汉果（arahatta-phala），并将无余依涅槃（anupādisesa-nibbāna）等同于涅槃。[&nbsp;↩&nbsp;](#fr-fn64)
 {: id="fn-fn64"}
 
 \[65\] 烦恼般涅槃（kilesa-parinibbāna）：例如 DA. II. 565；DA. III. 842, 872, 1046；MA. II. 282；SA. I. 20, 315；SA. II. 391；AA. II. 128, 174；AA. III. 4, 373；AA. IV. 52, 116, 159, 207；SnA. I. 365；SnA. II. 506；蕴般涅槃（khandha-parinibbāna）：例如 SA. I. 224；SnA. I. 364；这两个术语同时出现：例如 UdA. 407；DA. III. 899；MA. IV. 116；VibA. 433；VinṬ.：Paṭhamo Bhāgo, Acariyaparamparakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn65)
@@ -1477,7 +1477,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[81\] [CV 10 / Vin ii 254-255](https://aipali.true-dhamma.com/vinaya/cv/cv-10-bhikkhuni/){: target="_blank" rel="noopener"}, Bhikkhunikkhandhaka。[&nbsp;↩&nbsp;](#fr-fn81)
 {: id="fn-fn81"}
 
-\[82\] 泰文译本将“两者的解脱是相同的”译为“两者都凭解脱而解脱”，因为泰文字母的巴利文本读作：yadidaṁ vimuttiyā vimuttanti。缅甸和罗马字版本读作：yadidaṁ vimuttiyā vimuttinti。此短语也出现在 [AN 5.31 / A iii 34](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#1-an-531-须摩那王童女经-sumanasutta){: target="_blank" rel="noopener"} 中，泰文译本对此有不同的翻译。义注（SA. III. 292 和 AA. III. 244）将“vimutti”解释为阿罗汉果解脱（arahattaphala-vimutti）。从公元前一世纪左右的典籍开始，例如《弥兰王问经》（Milindapañhā；Miln.：Book IV, Chaṭṭhavaggo, no. 3, Gihī-arahattapañho, dilemma 62），便有说法断言证得阿罗汉果的在家居士必须在同一天受具足戒（upasampadā），否则就会般涅槃。关于开悟的在家者为何要受戒的问题，参见 Miln: Book IV, Chaṭṭhavaggo, no. 9, Gihipabbajitasammāpaṭipattipañho（dilemma 54）。[&nbsp;↩&nbsp;](#fr-fn82)
+\[82\] 泰文译本将“两者的解脱是相同的”译为“两者都凭解脱而解脱”，因为泰文字母的巴利文本读作：yadidaṁ vimuttiyā vimuttanti。缅甸和罗马字版本读作：yadidaṁ vimuttiyā vimuttinti。此短语也出现在 [AN 5.31 / A iii 34](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#1-an-531-须摩那王童女经-sumanasutta){: target="_blank" rel="noopener"} 中，泰文译本对此有不同的翻译。义注（SA. III. 292 和 AA. III. 244）将“解脱”（vimutti）一词解释为阿罗汉果解脱（arahattaphala-vimutti）。从公元前一世纪左右的典籍开始，例如《弥兰王问经》（Milindapañhā；Miln.：Book IV, Chaṭṭhavaggo, no. 3, Gihī-arahattapañho, dilemma 62），便有说法断言证得阿罗汉果的在家居士必须在同一天受具足戒（upasampadā），否则就会般涅槃。关于开悟的在家者为何要受戒的问题，参见 Miln: Book IV, Chaṭṭhavaggo, no. 9, Gihipabbajitasammāpaṭipattipañho（dilemma 54）。[&nbsp;↩&nbsp;](#fr-fn82)
 {: id="fn-fn82"}
 
 \[83\] 参见附录二。[&nbsp;↩&nbsp;](#fr-fn83)
@@ -1486,7 +1486,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[84\] 如实知见（yathābhūta-ñāṇadassana）是处在转折点、起切断作用的知，但尚未是究竟的解脱知见（vimutti-ñāṇadassana）；厌离（nibbidā）在如实知见生起之后自然而然地随之而来（参见 [AN 10.2 / A v 3](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#2-an-102-不思经-cetanākaraṇīyasutta){: target="_blank" rel="noopener"}；[AN 11.2 / A v 313](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#2-an-112-不思经-cetanākaraṇīyasutta){: target="_blank" rel="noopener"}）；参见佛陀的教导，即随着无明的消退，智慧生起，执取止息：[MN 11 / M i 67](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-011-culasihanada/){: target="_blank" rel="noopener"}；关于终止执取需要多少智慧，例如可参见 [MN 102 / M ii 237-238](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-102-pancattaya/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn84)
 {: id="fn-fn84"}
 
-\[85\] 佛陀关于不执着的一段常被引用的话是：sabbe dhammā nālaṁ abhinivesāya，意为“没有什么值得执着”或“没有什么可以被抓住”（[MN 37 / M i 251](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-037-culatanhasankhaya/){: target="_blank" rel="noopener"}, [MN 37 / M i 254](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-037-culatanhasankhaya/){: target="_blank" rel="noopener"}；[SN 35.80 / S iv 50](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#7-sn-3580-舍离无明之二-dutiyaavijjāpahānasutta){: target="_blank" rel="noopener"}；[SN 35.108 / S iv 88](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-104-113-yogakkhemi/#5-sn-35108-胜经-seyyohamasmisutta){: target="_blank" rel="noopener"}）；abhinivesa 是 upādāna 的同义词（例如：Vbh. 149）。[&nbsp;↩&nbsp;](#fr-fn85)
+\[85\] 佛陀关于不执着的一段常被引用的话是：sabbe dhammā nālaṁ abhinivesāya，意为“没有什么值得执着”或“没有什么可以被抓住”（[MN 37 / M i 251](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-037-culatanhasankhaya/){: target="_blank" rel="noopener"}, [MN 37 / M i 254](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-037-culatanhasankhaya/){: target="_blank" rel="noopener"}；[SN 35.80 / S iv 50](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#7-sn-3580-舍离无明之二-dutiyaavijjāpahānasutta){: target="_blank" rel="noopener"}；[SN 35.108 / S iv 88](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-104-113-yogakkhemi/#5-sn-35108-胜经-seyyohamasmisutta){: target="_blank" rel="noopener"}）；执着（abhinivesa）是执取（upādāna）的同义词（例如：Vbh. 149）。[&nbsp;↩&nbsp;](#fr-fn85)
 {: id="fn-fn85"}
 
 \[86\] 就此可参照佛陀关于“知而未完全觉醒”的话语，即对因果关系理解不足，因此尚未完全解脱（[SN 22.109 / S iii 160-161](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-103-112-anta/#7-sn-22109-入流经-sotāpannasutta){: target="_blank" rel="noopener"}；[MN 35 / M i 234-235](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-035-culasaccaka/){: target="_blank" rel="noopener"}）。阿那含（anāgāmī）已舍弃有身见（sakkāya-diṭṭhi），但仍保留一些“我是”之慢（asmimāna）和微细的渴爱残余。他可能已舍弃了自我概念，但潜在的“我”和“我所”的感知尚未净化（参见 [SN 12.68 / S ii 117-118](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#8-sn-1268-憍赏弥经-kosambisutta){: target="_blank" rel="noopener"}；[SN 22.89 / S iii 127](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#7-sn-2289-差摩经-khemakasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn86)
@@ -1525,7 +1525,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[97\] [SN 22.86 / S iii 119](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#4-sn-2286-阿努罗陀经-anurādhasutta){: target="_blank" rel="noopener"} = [SN 44.2 / S iv 384](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#12-sn-442-阿努罗陀经-anurādhasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn97)
 {: id="fn-fn97"}
 
-\[98\] 也就是说，他看到了它的真实本性。此处“有”一词是 bhūta，意为“已成的”“存在的”或“已出现的”。它与 bhava（“有”“存在”）有相同的词根。义注将其定义为五蕴（ItA. I. 179）。[&nbsp;↩&nbsp;](#fr-fn98)
+\[98\] 也就是说，他看到了它的真实本性。此处“有”一词是 bhūta，意为“已成的”“存在的”或“已出现的”。它与“有”（bhava，意为“存在”）有相同的词根。义注将其定义为五蕴（ItA. I. 179）。[&nbsp;↩&nbsp;](#fr-fn98)
 {: id="fn-fn98"}
 
 \[99\] 尽管结尾的偈颂似乎与主要段落相辅相成，但义注将其解释如下：圣弟子们，他们见到了五蕴的真实本性，并见到了超越五蕴的道路，由于灭尽对存在的渴爱，在绝对的涅槃中获得解脱；由于完全理解五蕴，他们摆脱了对高低各种存在界的渴爱；脱离了五蕴，他们不再投生（ItA. I. 180）。对照佛陀在 [Ud 6.8 / Ud 71-72](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#8-ud-68-游女-gaṇikāsutta){: target="_blank" rel="noopener"} 中关于两个极端的说法。[&nbsp;↩&nbsp;](#fr-fn99)
@@ -1537,7 +1537,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[101\] 这段对话之后是一个冗长的譬喻。[&nbsp;↩&nbsp;](#fr-fn101)
 {: id="fn-fn101"}
 
-\[102\] Na upeti（义注使用 na yujjati）：“与此主题不‘相符’或‘不一致’。”[&nbsp;↩&nbsp;](#fr-fn102)
+\[102\] “不适用”的巴利原文作 na upeti（义注作 na yujjati），意为“与此主题不‘相符’或‘不一致’”。[&nbsp;↩&nbsp;](#fr-fn102)
 {: id="fn-fn102"}
 
 \[103\] 后来，游方者婆蹉衢多受戒成为比丘，并成为阿罗汉之一（[MN 73 / M i 497](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-073-mahavaccha/){: target="_blank" rel="noopener"}）；佛陀和婆蹉衢多还有另一段有趣的讨论，佛陀说：“就像火有燃料则燃烧，无燃料则不燃烧，同样，我宣称有燃料者有再生，无燃料者则无再生……渴爱就是燃料”（[SN 44.9 / S iv 398-400](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#19-sn-449-论议堂经-kutūhalasālāsutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn103)

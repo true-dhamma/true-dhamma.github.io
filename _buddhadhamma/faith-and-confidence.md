@@ -62,7 +62,7 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 > **附注 14.3　信心作为辅助条件**
 > {: id="note-14-3"}
 >
-> 信心导向喜（pīti），参见 [SN 12.23 / S ii 31](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#3-sn-1223-漏尽之缘经-upanisasutta){: target="_blank" rel="noopener"}；信心导向精进（viriya），参见 [SN 48.50 / S v 225](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-41-50-jara/#10-sn-4850-信经-āpaṇasutta){: target="_blank" rel="noopener"}。信心有助于产生心的力量和无畏，这些正是精进（viriya）的特质，参见《旗帜经》（Dhajagga Sutta）（[SN 11.3 / S i 218-220](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-11-sakka/sn-11-sakka/#13-sn-113-幢顶经-dhajaggasutta){: target="_blank" rel="noopener"}）。
+> 信心导向喜（pīti），参见 [SN 12.23 / S ii 31](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#3-sn-1223-漏尽之缘经-upanisasutta){: target="_blank" rel="noopener"}；信心导向精进（viriya），参见 [SN 48.50 / S v 225](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-41-50-jara/#10-sn-4850-信经-āpaṇasutta){: target="_blank" rel="noopener"}。信心有助于产生心的力量和无畏，这些正是精进的特质，参见《旗帜经》（Dhajagga Sutta）（[SN 11.3 / S i 218-220](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-11-sakka/sn-11-sakka/#13-sn-113-幢顶经-dhajaggasutta){: target="_blank" rel="noopener"}）。
 >
 > 请注意，缺乏智慧支持的信心是一种导向定的力量，乃至导向极高层次的定，这些定属于心解脱（cetovimutti）。然而，这些心境仍会退转、停滞，不一定导向智慧，甚至可能阻碍智慧。反之，伴随智慧的信心，则能生起有助于进一步培育智慧的定。到了最后阶段，信心和定导向慧解脱（paññā-vimutti），由此成就不可动摇的心解脱。
 
@@ -107,7 +107,7 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 >
 > 卡拉玛人啊，你们感到困惑是恰当的，你们感到怀疑是恰当的。你们对令人困惑的事情产生了怀疑。来吧，卡拉玛人：
 >
-> *   不要因执持口传（anussava）而相信〔参见附注 14.4“‘Anussava’一词”〕。
+> *   不要因执持口传（anussava）而相信〔参见附注 14.4“‘口传’一词”〕。
 > *   不要因执持传统（paramparā）而相信。
 > *   不要因道听途说（itikirā）而相信。
 > *   不要因引用经典（piṭaka-sampadāna）而相信。
@@ -135,10 +135,10 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 
 <!-- quotation-boundary -->
 
-> **附注 14.4　“Anussava”一词**
+> **附注 14.4　“口传”一词**
 > {: id="note-14-4"}
 >
-> 自从《佛法》（Buddhadhamma）最初写作阶段（在第一版印刷之前），我就觉得这里的“不相信”一词未能清晰传达巴利语的含义，但我尚未找到恰当的替代词。〔译者注：作者此处指的是泰语短语 yah yeut theu（อย่ายึดถือ）；这也可以表示“不执取”“不假定”。〕我的翻译基于《泰国巴利三藏：纪念佛教 25 世纪》（Thai Tipiṭaka: A Tribute to 25 Centuries of Buddhism，佛历 2500 年出版），该版本在此语境中采用了义注对 mā 的解释，即 mā gaṇhittha。在《佛法》的后续版本中，我继续使用 yah yeut theu 这个短语，但增加了脚注：“此处的‘不相信’一词是暂时的，因为尚未找到合适的替代词。应将此短语理解为‘不要仅凭这些因素中的任何一个，就以绝对、明确的方式做出判断或确立观点’。”1972 年，当我编写《佛教词典》（พจนานุกรมพุทธศาสน์ ฉบับประมวลธรรม）时，我决定采用“不要（断然）相信”（yah bplong jy cheua，อย่าปลงใจเชื่อ）的译法。后来，《佛法》的版本保留了最初的翻译，并补充了脚注：“yah yeut theu 的表达应理解为与 yah bplong jy cheua 相对应。”关于此主题的更多内容，请参见附录一。
+> 自从《佛法》（Buddhadhamma）最初写作阶段（在第一版印刷之前），我就觉得这里的“不相信”一词未能清晰传达巴利语的含义，但我尚未找到恰当的替代词。〔译者注：作者此处指的是泰语短语 yah yeut theu（อย่ายึดถือ）；这也可以表示“不执取”“不假定”。〕我的翻译基于《泰国巴利三藏：纪念佛教 25 世纪》（Thai Tipiṭaka: A Tribute to 25 Centuries of Buddhism，佛历 2500 年出版），该版本在此语境中采用了义注的解释，把“不要”（mā）解释为 mā gaṇhittha，意思是“不要执取”。在《佛法》的后续版本中，我继续使用 yah yeut theu 这个短语，但增加了脚注：“此处的‘不相信’一词是暂时的，因为尚未找到合适的替代词。应将此短语理解为‘不要仅凭这些因素中的任何一个，就以绝对、明确的方式做出判断或确立观点’。”1972 年，当我编写《佛教词典》（พจนานุกรมพุทธศาสน์ ฉบับประมวลธรรม）时，我决定采用“不要（断然）相信”（yah bplong jy cheua，อย่าปลงใจเชื่อ）的译法。后来，《佛法》的版本保留了最初的翻译，并补充了脚注：“yah yeut theu 的表达应理解为与 yah bplong jy cheua 相对应。”关于此主题的更多内容，请参见附录一。
 
 对不遵循特定学说或宗教的人，佛陀会慈悲、中立、客观地教导。他会鼓励听者从独立的立场思惟真理。他不把这些教导据为己有，也不会试图说服人们对他表示虔诚或皈依“佛教”。
 
@@ -207,13 +207,13 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 
 佛陀在另一部经中阐明了这种正确的行为。有一次，比丘们正在讨论其他人对佛法的赞扬和批评，佛陀这样解释道：
 
-> “比丘们，如果有人诋毁我、法（Dhamma）或僧伽（Sangha），你们不应因此而生气、怨恨或心烦。如果你们因此类诋毁而生气或不悦，那只会对你们造成危害。如果他人诋毁我、法（Dhamma）或僧伽（Sangha），而你们生气或不悦，你们能否辨别他们所说的是否正确？”
+> “比丘们，如果有人诋毁我、法（Dhamma）或僧伽（Saṅgha），你们不应因此而生气、怨恨或心烦。如果你们因此类诋毁而生气或不悦，那只会对你们造成危害。如果他人诋毁我、法（Dhamma）或僧伽（Saṅgha），而你们生气或不悦，你们能否辨别他们所说的是否正确？”
 >
 > “不能，世尊。”
 >
-> “如果他人虚假地诋毁我、法（Dhamma）或僧伽（Sangha），那么你们必须解释何处不正确，说：‘因为这个原因，那是不正确的；因为这个原因，那是虚假的；那不是我们的方式；那不存于我们之中。’
+> “如果他人虚假地诋毁我、法（Dhamma）或僧伽（Saṅgha），那么你们必须解释何处不正确，说：‘因为这个原因，那是不正确的；因为这个原因，那是虚假的；那不是我们的方式；那不存于我们之中。’
 >
-> “比丘们，如果他人赞扬我、法（Dhamma）或僧伽（Sangha），你们不应因此而高兴、快乐或得意。如果你们因此类赞扬而高兴或得意，那只会对你们造成危害。如果他人正确地赞扬我、法（Dhamma）或僧伽（Sangha），你们应该承认何处真实，说：‘因为这个原因，那是正确的；因为这个原因，那是对的；那是我们的方式；那存于我们之中。’”  
+> “比丘们，如果他人赞扬我、法（Dhamma）或僧伽（Saṅgha），你们不应因此而高兴、快乐或得意。如果你们因此类赞扬而高兴或得意，那只会对你们造成危害。如果他人正确地赞扬我、法（Dhamma）或僧伽（Saṅgha），你们应该承认何处真实，说：‘因为这个原因，那是正确的；因为这个原因，那是对的；那是我们的方式；那存于我们之中。’”  
 > [DN 1 / D i 2](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}, Brahmajāla Sutta
 
 在前述关于守护真理（saccānurakkha）的经文中，佛陀接着描述了证悟真理（saccānubodhi）和抵达真理（saccānupatti）的修习方式，其中包含信心的生起。这段描述解释了信心的重要性及其局限性：
@@ -549,16 +549,16 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 
 试图翻译《卡拉玛经》中与信念相关的十个因素，正说明巴利语的词汇和短语多么难以译得准确而令人满意。造成这一困难的原因之一，是这些短语缺乏动词，只含 mā 一词，译作“不要”（语法上称为不变词，即 nipāta）。下面以前三个因素为例：
 
-1.  Mā anussavena（“不要……凭坚持口传传统”）。
+1.  “不要……凭坚持口传传统”（Mā anussavena）。
     
-2.  Mā paramparāya（“不要……凭传承下来的教导”）。
+2.  “不要……凭传承下来的教导”（Mā paramparāya）。
     
-3.  Mā itikirāya（“不要……凭传闻”）。
+3.  “不要……凭传闻”（Mā itikirāya）。
     
 
 译者在这里遇到的问题，是决定在省略号处补入哪个动词。传统上，译者把此短语译为“不要相信……”来解决这个问题。为更仔细地检查此事，应查阅《巴利三藏》泰文译本。《佛法》于 1971 年首次出版时，只有一个泰文译本，即《泰国巴利三藏：纪念佛教 25 世纪》（佛历 2500 年），它将此短语译为 yah yeut theu……（อย่ายึดถือ，意为“不要执着”“不要假定”）。
 
-我对这种译法的准确性存疑，于是查阅了义注对此短语的解释。义注补入了动词 gaṇhittha，同样将该短语解释为“不要执着”“不要假定”。[\[25\]](#fn-fn25){:id="fr-fn25"}这种解释与其他义注一致（这十个因素也见于其他经，如《萨拉经》〔Sāḷha Sutta〕和《跋提经》〔Bhaddiya Sutta〕）。[\[26\]](#fn-fn26){:id="fr-fn26"}例如，《跋提经》的义注也给出了 mā gaṇhittha 这一相同的解释。[\[27\]](#fn-fn27){:id="fr-fn27"}
+我对这种译法的准确性存疑，于是查阅了义注对此短语的解释。义注补入了动词“执取”（gaṇhittha），同样将该短语解释为“不要执着”“不要假定”。[\[25\]](#fn-fn25){:id="fr-fn25"}这种解释与其他义注一致（这十个因素也见于其他经，如《萨拉经》〔Sāḷha Sutta〕和《跋提经》〔Bhaddiya Sutta〕）。[\[26\]](#fn-fn26){:id="fr-fn26"}例如，《跋提经》的义注也给出了“不要执取”（mā gaṇhittha）这一相同的解释。[\[27\]](#fn-fn27){:id="fr-fn27"}
 
 这表明《泰国巴利三藏：纪念佛教 25 世纪》（佛历 2500 年）的译者是根据义注来翻译这段话的。然而，我对这种翻译仍不完全满意，需要考虑其他替代方案。
 
@@ -578,27 +578,27 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 
 《佛法》的初版（1971 年，收录于 Wan Waithayakon 文集）包含以下脚注：“此处的‘不要假定’只是权宜之词，因为尚未找到合适的替代词。此短语应理解为‘不要仅仅根据这些因素中的任何一个，就以绝对、断然的方式做出判断或确立观点’。”
 
-一年后，在 1972 年，我开始编写《佛教词典》（พจนานุกรมพุทธศาสน์ ฉบับประมวลธรรม），该书于 1975 年首次出版。在这部词典中，对于《卡拉玛经》所载十种对待可疑之事的准则（kālāmasutta-kaṅkhāniyaṭṭhāna），我开始改用一种似乎更令人满意的译法，即 yah bplong jy cheua（อย่าปลงใจเชื่อ，意为“不要〔断然地〕相信”“不要被……引导”）。这种翻译与义注的解释 mā gaṇhittha 并不冲突。
+一年后，在 1972 年，我开始编写《佛教词典》（พจนานุกรมพุทธศาสน์ ฉบับประมวลธรรม），该书于 1975 年首次出版。在这部词典中，对于《卡拉玛经》所载十种对待可疑之事的准则（kālāmasutta-kaṅkhāniyaṭṭhāna），我开始改用一种似乎更令人满意的译法，即 yah bplong jy cheua（อย่าปลงใจเชื่อ，意为“不要〔断然地〕相信”“不要被……引导”）。这种翻译与义注的解释“不要执取”（mā gaṇhittha）并不冲突。
 
-1.  不要被口传引导（anussava）。
+1.  不要被口传（anussava）引导。
     
-2.  不要被传统引导（paramparā）。
+2.  不要被传统（paramparā）引导。
     
-3.  不要被道听途说引导（itikirā）。
+3.  不要被道听途说（itikirā）引导。
     
-4.  不要被经文的权威引导（piṭaka-sampadāna）。
+4.  不要被经文的权威（piṭaka-sampadāna）引导。
     
-5.  不要被单纯的思度引导（takka）。
+5.  不要被单纯的思度（takka）引导。
     
-6.  不要被推论引导（naya）。
+6.  不要被推论（naya）引导。
     
-7.  不要被考虑表象引导（ākāra-parivitakka）。
+7.  不要被考虑表象（ākāra-parivitakka）引导。
     
-8.  不要被符合经思量而认可的理论引导（diṭṭhi-nijjhānakkhanti）。
+8.  不要被符合经思量而认可的理论（diṭṭhi-nijjhānakkhanti）引导。
     
-9.  不要被看似可信的样子引导（bhabba-rūpatā）。
+9.  不要被看似可信的样子（bhabba-rūpatā）引导。
     
-10.  不要被“这是我们的老师”的想法引导（samaṇo no garūti）。[\[28\]](#fn-fn28){:id="fr-fn28"}
+10.  不要被“这是我们的老师”（samaṇo no garūti）的想法引导。[\[28\]](#fn-fn28){:id="fr-fn28"}
     
 
 1996 年，《泰国巴利三藏：摩诃朱拉隆功大学版》（Thai Tipiṭaka: Mahachulalongkornrajavidyalaya University Edition）出版，其中这十个因素的译文都用了“不要断然相信”（yah bplong jy cheua）。
@@ -624,13 +624,13 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 4.  对佛陀觉悟的信心（tathāgatabodhi-saddhā）
     
 
-除了 tathāgatabodhi-saddhā（由巴利语 saddahati tathāgatassa bodhiṁ 构成的术语）之外，这四种说法在《巴利三藏》乃至义注中都未见记载。它们的内容汇集自各处的教导，但并非以这些特定名称出现在《巴利三藏》中。
+除了对佛陀觉悟的信心（tathāgatabodhi-saddhā，源自巴利语 saddahati tathāgatassa bodhiṁ）之外，这四种说法在《巴利三藏》乃至义注中都未见记载。它们的内容汇集自各处的教导，但并非以这些特定名称出现在《巴利三藏》中。
 
-例如，kammassakatā-saddhā 在《巴利三藏》中仅作为 kammassakatā-ñāṇa 出现；[\[30\]](#fn-fn30){:id="fr-fn30"}在早期经文中只有 kammassakatā。[\[31\]](#fn-fn31){:id="fr-fn31"}义注中则有 kammassakatā-paññā[\[32\]](#fn-fn32){:id="fr-fn32"}和 kammassakata-diṭṭhi[\[33\]](#fn-fn33){:id="fr-fn33"}，但这些都与智慧有关。
+例如，对“众生是自身业的主人”的信心（kammassakatā-saddhā）在《巴利三藏》中仅以知业为己有之智（kammassakatā-ñāṇa）的形式出现；[\[30\]](#fn-fn30){:id="fr-fn30"}在早期经文中只有“业为己有”（kammassakatā）一词。[\[31\]](#fn-fn31){:id="fr-fn31"}义注中则有知业为己有之慧（kammassakatā-paññā）[\[32\]](#fn-fn32){:id="fr-fn32"}和知业为己有之见（kammassakata-diṭṭhi）[\[33\]](#fn-fn33){:id="fr-fn33"}，但这些都与智慧有关。
 
-kamma-saddhā 和 vipāka-saddhā 源自关于业的教导，这些教导通常与邪见（micchā-diṭṭhi）和正见（sammā-diṭṭhi）相关联，[\[34\]](#fn-fn34){:id="fr-fn34"}但这些特定术语并未出现在《巴利三藏》中。即使是“相信业”这一说法，作为优婆塞五法（upāsaka-dhamma）之一，也是从 kammaṁ pacceti 翻译而来，意为专注于以行动取得成就，而非依赖运气。这反映了佛教思想和传统在后经典时代的演变。
+对业的信心（kamma-saddhā）和对业报的信心（vipāka-saddhā）源自关于业的教导，这些教导通常与邪见（micchā-diṭṭhi）和正见（sammā-diṭṭhi）相关联，[\[34\]](#fn-fn34){:id="fr-fn34"}但这些特定术语并未出现在《巴利三藏》中。即使是“相信业”这一说法，作为优婆塞五法（upāsaka-dhamma）之一，也是从 kammaṁ pacceti 翻译而来，意为专注于以行动取得成就，而非依赖运气。这反映了佛教思想和传统在后经典时代的演变。
 
-\[1\] 译者注：saddhā 源自巴利语动词 saddahati，意为“托付于心”。它源自梵语词根 śrad，一般认为这一词根与 hṛid（“心”）和 dhā（“放置”）相关；英语 heart（心、心脏）和 cardiac（心脏的）在词源上也与词根 śrad 有关。另请注意，在《佛法》泰文版中，本章并入“善友”一章。[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 译者注：信心（saddhā）源自巴利语动词 saddahati，意为“托付于心”。它源自梵语词根 śrad，一般认为这一词根与“心”（hṛd）和“放置”（dhā）相关；英语 heart（心、心脏）和 cardiac（心脏的）在词源上也与词根 śrad 有关。另请注意，在《佛法》泰文版中，本章并入“善友”一章。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
 \[2\] 关于戒行对信心的依赖，请参见 Vism. 511；VismṬ.: Indriyasaccaniddesavaṇṇanā, Magganiddesakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn2)
@@ -651,7 +651,7 @@ kamma-saddhā 和 vipāka-saddhā 源自关于业的教导，这些教导通常�
 \[7\] 译者注：《中部义注》（Majjhima Nikāya Aṭṭhakathā）指出，此处“存在止息”（bhava-nirodha）指的是涅槃。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
-\[8\] Devā arūpino saññāmayā。[&nbsp;↩&nbsp;](#fr-fn8)
+\[8\] devā arūpino saññāmayā。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
 \[9\] 另请参阅《翅吒山经》（Kīṭāgiri Sutta），其中将阿罗汉果的证悟描述为渐进学习和实践的结果，[MN 70 / M i 480](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-070-kitagiri/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn9)
@@ -663,13 +663,13 @@ kamma-saddhā 和 vipāka-saddhā 源自关于业的教导，这些教导通常�
 \[11\] 五心缚是另一组法，与当前主题没有直接关联，故在此不列出。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
-\[12\] dassana-mūlikā：义注指出，此信心根植于须陀洹道。[&nbsp;↩&nbsp;](#fr-fn12)
+\[12\] 以见为根基（dassana-mūlikā）：义注指出，此信心根植于须陀洹道。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] āsabhi-vācā：字面意思是“以雄牛般洪亮的声音”。[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] “言之凿凿”（āsabhi-vācā）：字面意思是“以雄牛般洪亮的声音”。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
-\[14\] “法的尺度”：dhammanvaya。〔译者注：正文“证悟佛法之道”即此词的意译。〕[&nbsp;↩&nbsp;](#fr-fn14)
+\[14\] “法的尺度”（dhammanvaya）。〔译者注：正文“证悟佛法之道”即此词的意译。〕[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
 \[15\] 更详细的记述，请参阅 [DN 28 / D iii 102-116](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-28-sampasadaniya/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn15)
@@ -699,7 +699,7 @@ kamma-saddhā 和 vipāka-saddhā 源自关于业的教导，这些教导通常�
 \[23\] 请参阅前一章“善友”。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
-\[24\] dhammānudhamma-paṭipatti 等同于 dhammānudhamma-paṭipadā，即道（magga）或导向涅槃的修行（nibbāna-gāminī-paṭipadā），这一术语在经典中经常出现，例如 Nd. I. 365。[&nbsp;↩&nbsp;](#fr-fn24)
+\[24\] 法随法行（dhammānudhamma-paṭipatti）等同于 dhammānudhamma-paṭipadā，即道（magga）或导向涅槃的修行（nibbāna-gāminī-paṭipadā），这一术语在经典中经常出现，例如 Nd. I. 365。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
 \[25\] AA. II. 305。[&nbsp;↩&nbsp;](#fr-fn25)

@@ -28,7 +28,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
     
     2.  离两舌（pisuṇāya vācāya veramaṇī）。
     
-    3.  离恶口（pharusā vācāya veramaṇī）。
+    3.  离恶口（pharusāya vācāya veramaṇī）。
     
     4.  离绮语（samphappalāpā veramaṇī）。
     
@@ -180,7 +180,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 *   在自然真理之教（sabhāva-niyāma）即佛法中，道德行为的原则依自然的因果法则而确立、界定；在有神论宗教中，道德原则是依神的意志颁布的神圣诫命。
     
-*   从“否定”或“约束”的角度看，佛法中的道德行为是自我约束、自我修学的原则，所以所制定的戒条称为“学处”（sikkhā-pada）。有神论宗教中的道德行为，则由禁令构成，是从上而降的诫命。
+*   从“否定”或“约束”的角度看，佛法中的道德行为是自我约束、自我修学的原则，所以所制定的戒条称为学处（sikkhā-pada）。有神论宗教中的道德行为，则由禁令构成，是从上而降的诫命。
     
 *   在佛法中，道德行为的关键动力是有根基的信心（ākāravatī-saddhā），即信任自然法则，初步明白造作及其结果都依因缘而运行。有神论宗教中，道德行为的关键动力是虔信（bhatti），即相信、接受并服从神所规定的一切，完全信赖这些规定，不必追问是否合理。
     
@@ -234,7 +234,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 这条道由戒、定、慧组成，三者必须完全配合，才能证得道的成果。这里虽然重点讨论道德行为，但要明白，它只是整体修行进程中的一个阶段。在这条道上前进时，道德行为必须与另外两者相配合，才能真正见效。
 
-诸道支完全配合而达到的圆满，称为“诸法和合”（dhamma-sāmaggī）。即使到了最高层次，也就是完全觉悟，也必须有诸道支这样的配合。明白了这一点，即使专注于与道德行为有关的道支，也不会忘记其余的道支，以及它们各自的作用。
+诸道支完全配合而达到的圆满，称为诸法和合（dhamma-sāmaggī）。即使到了最高层次，也就是完全觉悟，也必须有诸道支这样的配合。明白了这一点，即使专注于与道德行为有关的道支，也不会忘记其余的道支，以及它们各自的作用。
 
 十善业道的教导把道支加以扩展，使所有人都能运用；这十项称为人法（manussa-dhamma），即成就真正人性的法。从这项教导中不难看出，戒总是伴随着修心和修慧（前七项属于戒，第八、第九项属于定，第十项属于慧）。
 
@@ -259,7 +259,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 许多佛教徒只关心道德行为。他们也许了解教法的其他方面，可是佛陀明明已清楚讲出戒、定、慧这一完整的修行次第，他们的了解却往往零散、不成系统。佛陀一再讲述在家居士应当怎样具足信（saddhā）、戒（sīla，特别是五戒）、多闻（suta）、施（cāga）、慧（paññā）。在这个层次上达到诸法和合，就可以修习圣道（ariya-magga）了。
 
-巴利语 sīla 的含义非常广，既可以用在很具体的场合，也可以泛指。如前所述，必须能把它与律（vinaya）区分开来。
+巴利语的“戒”（sīla）一词含义非常广，既可以用在很具体的场合，也可以泛指。如前所述，必须能把它与律（vinaya）区分开来。
 
 法的原则可以分为戒（sīla）、定（samādhi）和慧（paññā）这三个因素。定和慧纯属法的范畴，道德行为则可分为法的原则和制定的律（vinaya）两方面。律是戒的一个方面（参见下面的“法层面的戒与律层面的戒”一节）。
 
@@ -715,7 +715,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 此外，有些人的性情和才能，正适合以分享财物来帮助他人；这样，他们的财富就能利益他人。
 
-“正命”一词的含义，不限于以正当手段付出劳动、生产商品或获取生活必需品，也包括尽到自己的责任：以正当的行为或生活方式，使自己配得上这些必需品。例如，比丘奉行“沙门法”（samaṇa-dhamma），因而受用在家信众供养的四资具，这就是比丘的正命。同样，孩子品行良好，所作所为配得上父母的养育，也可以算是孩子的“正命”。
+“正命”一词的含义，不限于以正当手段付出劳动、生产商品或获取生活必需品，也包括尽到自己的责任：以正当的行为或生活方式，使自己配得上这些必需品。例如，比丘奉行沙门法（samaṇa-dhamma），因而受用在家信众供养的四资具，这就是比丘的正命。同样，孩子品行良好，所作所为配得上父母的养育，也可以算是孩子的“正命”。
 
 此外，在衡量劳动的价值时，佛法之道并不只看是否生产了商品来满足人们的需求和欲望，因为这些需求究竟受贪欲支配，还是关乎生命的真正需要，往往难以分辨；佛法之道更看重劳动的成果是有益于个人生命和社会福祉，还是带来危害。
 
@@ -832,7 +832,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 > 大王，正是如此！世间得了巨额财富，却不骄慢放逸、不沉迷欲乐、不欺凌其他众生的人，是极少数；得了巨额财富就骄慢放逸、沉迷欲乐、欺凌其他众生的人，则多得多。  
 > [SN 3.6 / S i 74](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#16-sn-36-少数经-appakasutta){: target="_blank" rel="noopener"}, Appaka Sutta
 
-积聚财富却不用、不分享的人，被比作“我的鸟”（mayhaka）：它栖在结满熟果的无花果树上，叫着 mayhaṁ, mayhaṁ（巴利语，意为“我的，我的”）。别的鸟成群飞来，啄完果子又飞走了，mayhaka 鸟还在那里喋喋不休。[\[34\]](#fn-fn34){:id="fr-fn34"}
+积聚财富却不用、不分享的人，被比作“我的鸟”（mayhaka）：它栖在结满熟果的无花果树上，叫着 mayhaṁ, mayhaṁ，在巴利语中意为“我的，我的”。别的鸟成群飞来，啄完果子又飞走了，“我的鸟”还在那里喋喋不休。[\[34\]](#fn-fn34){:id="fr-fn34"}
 
 经典中有许多故事，批评吝啬的人把钱财据为己有，不用来帮助别人。这些故事通常讲富有而吝啬的商人怎样转变心念，深刻地阐明了佛法关于正确拥有和使用财富的教导。[\[35\]](#fn-fn35){:id="fr-fn35"}
 
@@ -840,7 +840,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 ### 导论
 
-泰国有一个普遍的习俗：居士们请求受持五戒。[\[36\]](#fn-fn36){:id="fr-fn36"}在家众受戒并决意守持之后，授戒的比丘会唱诵一段偈颂，总说持戒的福报：Sīlena sugatiṁ yanti, sīlena bhogasampadā, sīlena nibbutiṁ.... 这段偈颂可译为：“因戒而往天界，因戒而得财富丰足，因戒而证涅槃……”
+泰国有一个普遍的习俗：居士们请求受持五戒。[\[36\]](#fn-fn36){:id="fr-fn36"}在家众受戒并决意守持之后，授戒的比丘会唱诵一段偈颂，总说持戒的福报：“因戒而往天界，因戒而得财富丰足，因戒而证涅槃……”（Sīlena sugatiṁ yanti, sīlena bhogasampadā, sīlena nibbutiṁ....）
 
 这里要讲的是其中财富丰足一句：持戒能带来财富，从而促进健康的经济。这首偈颂虽然出现得较晚，既不见于《巴利三藏》，也不见于义注和复注，但它在传统中很重要，仍值得关注。
 
@@ -1105,7 +1105,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 佛陀这样安排，用意很可能是在更广的社会中建立一个独立的团体，在正义和真理上起平衡作用，维系社会中的真理原则，也为那些渴望并已准备好获得这种自由的人，开辟一条摆脱社会控制和影响的途径。
 
-这个团体既有物质形态，也有理想形态。作为有形存在的独立团体，是比丘僧团，有时称为世俗僧团（sammati-saṅgha），它与更广大的在家居士群体并存，又独立于其外。[\[57\]](#fn-fn57){:id="fr-fn57"}作为理想的独立团体，是“声闻僧团”（sāvaka-saṅgha），有时称为“圣僧团”（ariya-saṅgha），它与更广大的未觉悟众生并存，又超然其上。
+这个团体既有物质形态，也有理想形态。作为有形存在的独立团体，是比丘僧团，有时称为世俗僧团（sammati-saṅgha），它与更广大的在家居士群体并存，又独立于其外。[\[57\]](#fn-fn57){:id="fr-fn57"}作为理想的独立团体，是声闻僧团（sāvaka-saṅgha），有时称为圣僧团（ariya-saṅgha），它与更广大的未觉悟众生并存，又超然其上。
 
 这一原则的要旨是：模范社会，不是人人都一样的社会（这样的社会无法实现），而是所有成员虽然各有不同，却都致力于修行上的成长，和睦共处，为同一目标努力的社会。这样的模式，也为不愿再受更广社会束缚的人开了一条有益的路。据说即使在未来弥勒佛的时代，人人平等，也仍会有一个独立的比丘僧团。
 
@@ -1128,7 +1128,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 义注将僧伽的道德行为分为四个方面，统称为四遍净戒（pārisuddhi-sīla），如下：[\[59\]](#fn-fn59){:id="fr-fn59"}
 
-1.  别解脱律仪戒（pāṭimokkhasaṁvara-sīla）：以波罗提木叉约束自己，戒除所禁止的，奉行所允许的，严守学处。义注说，这一戒以信成就。
+1.  别解脱律仪戒（pāṭimokkhasaṁvara-sīla）：以波罗提木叉约束自己，戒除所禁止的，奉行所允许的，严守学处。义注说，这一戒以信（saddhā）成就。
     
 2.  根律仪戒（indriyasaṁvara-sīla）：守护根门，眼见色、耳闻声、鼻嗅香、舌尝味、身觉触、意知法时，小心不让贪欲、执着、厌恶、愤慨等恶的、不善的心境控制内心。义注说，这一戒以念（sati）成就。
     
@@ -1201,15 +1201,15 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 许多巴利语术语都有不同的细微含义，因此显得有些复杂。其中一些术语已被泰语吸收，但意思有时偏离了原意，有的甚至变得与原意相反。所以，这些术语需要时常重新审视。
 
-与戒行这一主题有关的主要术语有三个：sīla、vinaya 和 sikkhāpada。总的来说，在巴利原典中，这三个术语的含义区分得很清楚。它们偶尔也在广义或口语意义上使用，可以互换；但作为专门术语，为避免混淆，它们的含义有严格的界定和区分。
+与戒行这一主题有关的主要术语有三个：戒（sīla）、律（vinaya）和学处（sikkhāpada）。总的来说，在巴利原典中，这三个术语的含义区分得很清楚。它们偶尔也在广义或口语意义上使用，可以互换；但作为专门术语，为避免混淆，它们的含义有严格的界定和区分。
 
 以下是这三个术语的基本含义：
 
-*   sīla：身、语所表现的德行与正直。sīla 是集合名词，只作单数，不分成一条一条。
+*   戒（sīla）：身、语所表现的德行与正直。sīla 是集合名词，只作单数，不分成一条一条。
     
-*   vinaya：一套既定的行为和实践准则；一种生活框架，包含规则、戒条、法律、规定等，协调、全面地指导和监督人的行为，使之达到秩序、纪律、成功和圆满。这个术语也是集合名词，作单数用。
+*   律（vinaya）：一套既定的行为和实践准则；一种生活框架，包含规则、戒条、法律、规定等，协调、全面地指导和监督人的行为，使之达到秩序、纪律、成功和圆满。这个术语也是集合名词，作单数用。
     
-*   sikkhāpada：修行与实践的规则，特别指佛陀所制定的，规定应当做或戒除的事，以成就正当、正直的品行。这个术语可作单数，也可作复数。
+*   学处（sikkhāpada）：修行与实践的规则，特别指佛陀所制定的，规定应当做或戒除的事，以成就正当、正直的品行。这个术语可作单数，也可作复数。
     
 
 总的来说，所有学处（sikkhāpada）合起来构成一套律（vinaya）。依学处修行、安住于律中（或者说，行为与学处和律相协调），就称为戒（sīla）。
@@ -1220,21 +1220,21 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 这些是严格的定义。不过，如前所述，这三个术语有时也作广义使用，这时就可以互换。常见的例子是把五学处（pañca-sikkhāpada）称为五戒（pañca-sīla）。pañca-sīla 这个词在《巴利三藏》中很少用，用它可能只是为了简洁，特别是在偈颂中；在义注中则常用。sikkhāpada 这个词，有些人在这种用法里也许感到陌生，但在正式的受戒偈中却清清楚楚。
 
-sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学处或戒条。这时，它的含义就不只是依律或一套戒条正确行事的人所具有的道德品格了。
+“戒”（sīla）一词用来取代“学处”（sikkhāpada）时，也可以作复数，涵盖种种学处或戒条。这时，它的含义就不只是依律或一套戒条正确行事的人所具有的道德品格了。
 
-在巴利原典中，vinaya 是一个非常重要的术语，含义细微而丰富。例如，它代表一套关键的行为体系，在复合词 Dhammavinaya 中与 dhamma 配对。这个术语的许多细微含义，都超出了上述 sīla、vinaya、sikkhāpada 三者的范围。至少在泰语中（读作“vinai”，วินัย），它的含义已变得相当模糊、不精确；即使在佛教界，vinaya 一词也用得模糊不精确。
+在巴利原典中，“律”（vinaya）是一个非常重要的术语，含义细微而丰富。例如，它代表一套关键的行为体系，在复合词“法与律”（Dhammavinaya）中与“法”（dhamma）配对。这个术语的许多细微含义，都超出了上述戒、律、学处三者的范围。至少在泰语中（读作“vinai”，วินัย），它的含义已变得相当模糊、不精确；即使在佛教界，vinaya 一词也用得模糊不精确。
 
-在泰国，vinai 一词常用于商业活动和其他日常事务，但这样用时，含义大为收窄，指自制、守纪律、遵守规章制度等，例如“交通纪律”（“vinai jarahjawn”，vinaya carācara）一语。因此，vinai 一词发展出一种与个人素质有关的含义：能坚定地自制，能遵守特定的规则和原则（这里，它的含义开始与 sīla 重叠）。
+在泰国，vinai 一词常用于商业活动和其他日常事务，但这样用时，含义大为收窄，指自制、守纪律、遵守规章制度等，例如“交通纪律”（“vinai jarahjawn”，vinaya carācara）一语。因此，vinai 一词发展出一种与个人素质有关的含义：能坚定地自制，能遵守特定的规则和原则，这时它的含义就开始与戒（sīla）重叠了。
 
-看来出现了一种分化：在寺院里，或与宗教事务有关时，人们用 sīla 一词（泰语读作“seen”，ศีล）；处理世俗事务时，则用 vinaya 一词。尽管这两个术语对佛法都至关重要，现实情况却正是如此。
+看来出现了一种分化：在寺院里，或与宗教事务有关时，人们用“戒”（sīla，泰语读作“seen”，ศีล）一词；处理世俗事务时，则用“律”（vinaya）一词。尽管这两个术语对佛法都至关重要，现实情况却正是如此。
 
-佛教徒（包括比丘）一旦疏远了法与律的精髓，对相关术语的理解就模糊了。上述三个术语中，sīla 指个人的道德品格，是另外两者的目标。依戒条修行、受律指导，目的就在于培养人的道德完整。后来，sīla 一词被用来涵盖这三个术语的含义，vinaya 和 sikkhāpada 退居幕后，而 sīla 作为总称，也变得模糊不清了。
+佛教徒（包括比丘）一旦疏远了法与律的精髓，对相关术语的理解就模糊了。上述三个术语中，戒（sīla）指个人的道德品格，是另外两者的目标。依戒条修行、受律指导，目的就在于培养人的道德完整。后来，“戒”一词被用来涵盖这三个术语的含义，“律”和“学处”退居幕后，而“戒”作为总称，也变得模糊不清了。
 
 道德行为是三学（tisso sikkhā）的第一项；依三学，人们修增上戒学（adhisīla-sikkhā）、增上心学（adhicitta-sikkhā）、增上慧学（adhipaññā-sikkhā）。这是个人修行的事。要让个人乃至整个世界都安乐，就必须让人们得到适当的修学引导，使他们在修行上有所成就。这种修学从个人开始，个人再积极投入社会。
 
-然而，细看这一修行过程就会发现，修行要有进展，需要具备与社会上其他人相处的能力。每个人都参与特定的社会活动，这些活动在修行的各个层次上都可能有帮助，从修习诸根到修习智慧。人们还要管理自己的物质环境，分配四资具和其他物品，安排饮食、生计和治理事务等。所有这些活动都与 vinaya 的概念有关。
+然而，细看这一修行过程就会发现，修行要有进展，需要具备与社会上其他人相处的能力。每个人都参与特定的社会活动，这些活动在修行的各个层次上都可能有帮助，从修习诸根到修习智慧。人们还要管理自己的物质环境，分配四资具和其他物品，安排饮食、生计和治理事务等。所有这些活动都与律（vinaya）的概念有关。
 
-尽管 vinaya 与 sīla 并列，但它具有独特的范围或界限。这些术语不能互换使用，也不应相互混淆。[\[73\]](#fn-fn73){:id="fr-fn73"}
+尽管律（vinaya）与戒（sīla）并列，但它具有独特的范围或界限。这些术语不能互换使用，也不应相互混淆。[\[73\]](#fn-fn73){:id="fr-fn73"}
 
 这些解释是为这次讨论道德行为打基础的。清楚理解这些相关术语，有助于讨论，也有助于避免混淆。
 
@@ -1315,17 +1315,17 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 
 十善业道：
 
-1.  戒除杀生（pāṇātipāta veramaṇī）。
+1.  戒除杀生（pāṇātipātā veramaṇī）。
     
-2.  戒除不与取（adinnādāna veramaṇī）。
+2.  戒除不与取（adinnādānā veramaṇī）。
     
-3.  戒除邪淫（kāmesumicchācāra veramaṇī）。
+3.  戒除邪淫（kāmesumicchācārā veramaṇī）。
     
-4.  戒除妄语（musāvāda veramaṇī）。
+4.  戒除妄语（musāvādā veramaṇī）。
     
 5.  戒除两舌（pisuṇāya vācāya veramaṇī）。
     
-6.  戒除恶口（pharusā vācāya veramaṇī）。
+6.  戒除恶口（pharusāya vācāya veramaṇī）。
     
 7.  戒除绮语（samphappalāpā veramaṇī）。
     
@@ -1343,7 +1343,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 > **附注 17.5　在家戒律**
 > {: id="note-17-5"}
 >
-> 此戒律等同于 āgāriya-vinaya。《善生经》（Siṅgālaka Sutta 或 Sigālovāda Sutta）见于《长部》[DN 31 / D iii 180-193](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}，内容包括：
+> 此戒律等同于居士戒律（āgāriya-vinaya）。《善生经》（Siṅgālaka Sutta 或 Sigālovāda Sutta）见于《长部》[DN 31 / D iii 180-193](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}，内容包括：
 >
 > 1.  舍弃四种行为垢染（kamma-kilesa）；
 > 2.  戒除四种偏袒；
@@ -1353,9 +1353,9 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 > 6.  如何使用财富；
 > 7.  四摄事（saṅgaha-vatthu）。
 >
-> 义注有这样的说法，可能是因为当时的佛教徒坚守这些原则。当代佛教徒应以此为例，从本经及其他经文（例如居士的五种品质，upāsaka-dhamma）中选取道德行为的教导，为自己建立一套戒律。这套戒律也许只适用于自己的群体，不一定适用于所有佛教徒，但仍会有益。
+> 义注有这样的说法，可能是因为当时的佛教徒坚守这些原则。当代佛教徒应以此为例，从本经及其他经文（例如居士的五种品质〔upāsaka-dhamma〕）中选取道德行为的教导，为自己建立一套戒律。这套戒律也许只适用于自己的群体，不一定适用于所有佛教徒，但仍会有益。
 >
-> 这类特殊的戒行规范，各个时代都有。例如 kula-dhamma（家庭、族群、种姓或职业特有的行为规范，也就是某种职业、行会或机构的道德规范）和 desa-dhamma（某一地方特有的伦理规范）这些概念，都被看作“传统”形式的道德（Vism. 15；VismṬ.：Sīlaniddesavaṇṇanā, Sīlappabhedakathāvaṇṇanā）。
+> 这类特殊的戒行规范，各个时代都有。例如家族之法（kula-dhamma）和地方之法（desa-dhamma）这些概念，都被看作“传统”形式的道德（Vism. 15；VismṬ.：Sīlaniddesavaṇṇanā, Sīlappabhedakathāvaṇṇanā）。家族之法指家庭、族群、种姓或职业特有的行为规范，也就是某种职业、行会或机构的道德规范；地方之法指某一地方特有的伦理规范。
 
 ## 比丘戒律及其与社会的关系
 
@@ -1487,7 +1487,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
     
 *   比丘过着一种佛教徒认为既能自我成长、又能为世界带来福祉与安乐的生活。这种生活方式值得尊崇和赞扬。
     
-*   比丘是僧伽（sangha）的一部分：他们属于一个与佛法直接相关的僧团。比丘僧伽是贤德之人聚集之处，大多数成员品德高尚，是培养善行最好的环境；它是佛法的象征，或佛法稳固的象征。每位比丘都代表比丘僧团；从这个意义上（而非针对某个人）向比丘致敬，就是尊崇僧团、礼敬佛法。
+*   比丘是僧伽（saṅgha）的一部分：他们属于一个与佛法直接相关的僧团。比丘僧伽是贤德之人聚集之处，大多数成员品德高尚，是培养善行最好的环境；它是佛法的象征，或佛法稳固的象征。每位比丘都代表比丘僧团；从这个意义上（而非针对某个人）向比丘致敬，就是尊崇僧团、礼敬佛法。
     
 *   比丘僧伽是一个佛教团体，以最好、最有效的方式担负研习、修行和弘扬佛法的职责。它维护法与律（修行体系），协助佛教的传承。比丘被看作佛法的继承者。向代表僧伽的比丘致敬，就等于支持僧团，使它能为世间带来福祉和安乐。
     
@@ -1746,11 +1746,11 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 
 ## 附录一：宣说法与制定律
 
-法，指依其本然而存在、按自然法则运行的真理。佛陀发现了这一真理，并开示给他人。所以通常用巴利语 dhamma-desanā，意为“说法”或“开示法”。dhamma-paññatti 一词在《巴利三藏》中出现过一次，其含义与 dhamma-desanā 相同，或指为了让法更易理解而把法加以表述、编排。[\[133\]](#fn-fn133){:id="fr-fn133"}
+法，指依其本然而存在、按自然法则运行的真理。佛陀发现了这一真理，并开示给他人。所以通常用巴利语 dhamma-desanā，意为“说法”或“开示法”。“法的施设”（dhamma-paññatti）一词在《巴利三藏》中出现过一次，其含义与 dhamma-desanā 相同，或指为了让法更易理解而把法加以表述、编排。[\[133\]](#fn-fn133){:id="fr-fn133"}
 
-律，是佛陀为了他所建立的僧伽（saṅgha）的利益而专门制定的规章制度。律与法直接相关：律之所以存在，是为了让僧伽能从法中受益，或以最好的方式证得法。所以这里用 vinaya-paññatti 一词，意为制定律，或指构成律的条文规章。vinaya-desanā 一词偶有使用，但只见于非常晚期的文献，特指律的术语或律的制定方法。[\[134\]](#fn-fn134){:id="fr-fn134"}
+律，是佛陀为了他所建立的僧伽（saṅgha）的利益而专门制定的规章制度。律与法直接相关：律之所以存在，是为了让僧伽能从法中受益，或以最好的方式证得法。所以这里用 vinaya-paññatti 一词，意为制定律，或指构成律的条文规章。“说律”（vinaya-desanā）一词偶有使用，但只见于非常晚期的文献，特指律的术语或律的制定方法。[\[134\]](#fn-fn134){:id="fr-fn134"}
 
-尽管 paññatti 一词偶尔用于法的语境，[\[135\]](#fn-fn135){:id="fr-fn135"}但只是把已有的真理加以表述、编排、分类、归组，使之更易理解和实践，并不像律那样制定新的条文。
+尽管“施设”（paññatti）一词偶尔用于法的语境，[\[135\]](#fn-fn135){:id="fr-fn135"}但只是把已有的真理加以表述、编排、分类、归组，使之更易理解和实践，并不像律那样制定新的条文。
 
 注意，佛陀在《大般涅槃经》（Mahāparinibbāna Sutta）中所说的 Mayā dhammo ca vinayo desito paññatto，义注师解释为“我所宣说、所制定的法，以及我所宣说、所制定的律”。[\[136\]](#fn-fn136){:id="fr-fn136"}这里的“宣说”和“制定”，应依上述解释来理解和区分。
 
@@ -1760,11 +1760,11 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 
 尚未明确列为律（vinaya）条文的戒（sīla），可以定义为“戒层面的法”。这不可与泰语词 sīla-dhamma（ศีลธรรม）混淆；该词另有泰国式的含义，只限于道德和美德，其中 sīla 指离恶或不犯禁条，dhamma 指良好的行为或劝人行善的教导。按照佛教的原理，法的整个修行就是三学（tisso sikkhā），分为戒（sīla）、定（samādhi）、慧（paññā）三个层次。戒、定、慧都是法，因此有戒层面的法、定层面的法和慧层面的法。
 
-有些人想扩大 sīla-dhamma 的定义，例如解释为 sīla 和 dhamma，实际上就涵盖了佛陀的全部教导，但一般人的理解并不会随之扩大。大多数泰国人说到 sīla-dhamma，并不会想到禅定、四念住、观三相的观禅等。因此，扩大这个词的定义，只限于学术研究。当然，也可以将定义拓宽为“贤善行为以及其他品质”，把禅定和智慧包括进来；或者将这里的 sīla 等同于 vinaya，使 sīla-dhamma 成为“律和法”，对应原有的“法与律”（Dhammavinaya）一词。
+有些人想扩大戒法（sīla-dhamma）的定义，例如解释为戒（sīla）和法（dhamma），实际上就涵盖了佛陀的全部教导，但一般人的理解并不会随之扩大。大多数泰国人说到戒法，并不会想到禅定、四念住、观三相的观禅等。因此，扩大这个词的定义，只限于学术研究。当然，也可以将定义拓宽为“贤善行为以及其他品质”，把禅定和智慧包括进来；或者将这里的 sīla 等同于律（vinaya），使 sīla-dhamma 成为“律和法”，对应原有的“法与律”（Dhammavinaya）一词。
 
-然而按一般的理解，sīla-dhamma 指“戒层面的法”。泰国皇家学术院词典对 sīla-dhamma 的释义很简单：“良好的行为”。这个词的含义无论怎样扩大，都不出十善业道（kusala-kammapatha）的范围，也就是所谓的法行（dhamma-cariyā）。事实上，“法行”一词正好可以代替“良好的行为”（sīla、sīla-dhamma）。注意：sīla-dhamma 的两个组成词在词源上虽与巴利语、梵语相通，但这种复合词只见于泰语。
+然而按一般的理解，戒法（sīla-dhamma）指“戒层面的法”。泰国皇家学术院词典对 sīla-dhamma 的释义很简单：“良好的行为”。这个词的含义无论怎样扩大，都不出十善业道（kusala-kammapatha）的范围，也就是所谓的法行（dhamma-cariyā）。事实上，“法行”一词正好可以代替“良好的行为”（sīla、sīla-dhamma）。注意：sīla-dhamma 的两个组成词在词源上虽与巴利语、梵语相通，但这种复合词只见于泰语。
 
-有时会看到 sīla 的一个简单定义：“一套禁令”。这种“否定式”定义，是为了从最基本的层面解释 sīla 而来的，但只认这一种定义，就既狭隘又不正确。事实上，即使是作为律（vinaya）的 sīla，例如比丘律，也不仅有禁令，还有积极行事的规定：集会作羯磨，承担僧团职责（例如负责食物分配的比丘的职责），谦逊和尊重地行事，努力服务他人等；这些都属于 sīla 的范畴。[\[137\]](#fn-fn137){:id="fr-fn137"}
+有时会看到“戒”（sīla）的一个简单定义：“一套禁令”。这种“否定式”定义，是为了从最基本的层面解释戒而来的，但只认这一种定义，就既狭隘又不正确。事实上，即使是作为律（vinaya）的戒，例如比丘律，也不仅有禁令，还有积极行事的规定：集会作羯磨，承担僧团职责（例如负责食物分配的比丘的职责），谦逊和尊重地行事，努力服务他人等；这些都属于戒的范畴。[\[137\]](#fn-fn137){:id="fr-fn137"}
 
 此外，讨论良好的行为时，常常忽略谋生的问题，而谋生是戒的重要部分。为免把戒理解得过于狭窄，应当有更全面的认识，把正语、正业、正命都包括进来。
 
@@ -1780,13 +1780,13 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 
 看来，当代一般的佛法教导，大多强调十善业道（或称法行）消极的一面，即避免什么、不做什么，而较少强调积极的一面，即应当做什么、实践什么，尽管《巴利三藏》对积极与消极两面都有描述。
 
-除了五戒和十法行之外，戒（sīla）也按八正道的道支（相当于法行 dhamma-cariyā 的前七项），[\[141\]](#fn-fn141){:id="fr-fn141"}或按四种行为垢染（kamma-kilesa）的教导来讲述。[\[142\]](#fn-fn142){:id="fr-fn142"}
+除了五戒和十法行之外，戒（sīla）也按八正道的道支（相当于法行〔dhamma-cariyā〕的前七项），[\[141\]](#fn-fn141){:id="fr-fn141"}或按四种行为垢染（kamma-kilesa）的教导来讲述。[\[142\]](#fn-fn142){:id="fr-fn142"}
 
 ## 附录四：将十种法行归入三学
 
 〔译者注：本注出自英文译者。本附录附于《佛法》泰文版第十一章，关于中道。〕
 
-请注意，在 [AN 3.118 / A i 269-270](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-114-123-apayika/#5-an-3118-缺损与圆满经-vipattisampadāsutta){: target="_blank" rel="noopener"} 中，佛陀把法行（dhamma-cariyā，即十善业道 kusala-kammapatha）的第八、第九项，即不贪欲（anabhijjhā）和不嗔恚（abyāpāda），归入心圆满（citta-sampadā，即心的成就）；也就是说，这两项属于增上心学（adhicitta-sikkhā），属于定（samādhi）；法行的前七项则归入戒圆满（sīla-sampadā），第十项归入见圆满（diṭṭhi-sampadā）。这是因为第八、第九项远离了前两种盖（nīvaraṇa）：贪欲盖（abhijjhā）和嗔恚盖（byāpāda）。[\[143\]](#fn-fn143){:id="fr-fn143"}舍弃五盖，是证得安止定（appanā-samādhi）、进入禅那的第一步。[\[144\]](#fn-fn144){:id="fr-fn144"}不贪欲和不嗔恚，就是远离前两种盖的状态；没有盖，本身就是定。
+请注意，在 [AN 3.118 / A i 269-270](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-114-123-apayika/#5-an-3118-缺损与圆满经-vipattisampadāsutta){: target="_blank" rel="noopener"} 中，佛陀把法行（dhamma-cariyā，即十善业道〔kusala-kammapatha〕）的第八、第九项，即不贪欲（anabhijjhā）和不嗔恚（abyāpāda），归入心圆满（citta-sampadā，即心的成就）；也就是说，这两项属于增上心学（adhicitta-sikkhā），属于定（samādhi）；法行的前七项则归入戒圆满（sīla-sampadā），第十项归入见圆满（diṭṭhi-sampadā）。这是因为第八、第九项远离了前两种盖（nīvaraṇa）：贪欲盖（abhijjhā）和嗔恚盖（byāpāda）。[\[143\]](#fn-fn143){:id="fr-fn143"}舍弃五盖，是证得安止定（appanā-samādhi）、进入禅那的第一步。[\[144\]](#fn-fn144){:id="fr-fn144"}不贪欲和不嗔恚，就是远离前两种盖的状态；没有盖，本身就是定。
 
 不过，也有段落把这两项归入慧的范畴。这两项之所以或归入定，或归入慧，原因在于：具有不贪欲、不嗔恚的心境，或在心中培养这两项，属于增上心学，是定；由这两项构成的思惟或意图，则属于正思惟（sammā-saṅkappa），是增上慧学。在 [MN 41 / M i 287-288](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-041-saleyyaka/){: target="_blank" rel="noopener"} 讲善业道时，重点在由这两项构成的思惟和意图，所以归入正思惟。[\[145\]](#fn-fn145){:id="fr-fn145"}但若把它们看作单纯的心所，则如上所述，归入心的修习。
 
@@ -1842,7 +1842,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 
 这里特别值得注意的是：在社会关系方面，这关乎外在条件，佛陀选择以戒腊为恭敬的标准；但在为达到最高目标而修学方面，这是内在的因素，也是佛陀教导的核心，他认为修行德行才是理想的、真正的恭敬标准。
 
-依律的规定或社会交往的规矩而受人尊敬的比丘，应当明白：真正使人值得恭敬的，是自己所证得的修行品质，或正行（例如僧伽[\[160\]](#fn-fn160){:id="fr-fn160"}九德中的“善行者”，supaṭipanno），而这些修行品质必须在自己身上培养。
+依律的规定或社会交往的规矩而受人尊敬的比丘，应当明白：真正使人值得恭敬的，是自己所证得的修行品质，或正行（例如僧伽[\[160\]](#fn-fn160){:id="fr-fn160"}九德中的“善行者”〔supaṭipanno〕），而这些修行品质必须在自己身上培养。
 
 佛陀多次以这个道理提醒僧伽中的长老，例如《法句经》（Dhammapada）的这几首偈：
 
@@ -1861,7 +1861,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 
 “有神论道德与自然真理之教”一节所引尊者舍利弗的那段话，阿尔伯特·史怀哲（Albert Schweitzer）在《印度思想及其发展》（Indian Thought and Its Development）中曾经引用。[\[163\]](#fn-fn163){:id="fr-fn163"}约瑟夫·L·萨顿（Joseph L. Sutton）的《泰国政治与行政问题》（Problems of Politics and Administration in Thailand）又转引了这段话。[\[164\]](#fn-fn164){:id="fr-fn164"}
 
-萨顿教授在后一本书中（第 2-8 页）还援引了其他教理，例如业（kamma）、再生和出离世间的教导，来佐证他的批评。佛教的业（karma/kamma）论，我在前面几章已经谈过。至于“再生之说使人拖延”（与强调只有一生的基督教教义相反）的说法，可以用佛教“人身难得”的教导来回答：得生为人的机会，比大海中的盲龟把头伸进漂流木板上的孔还要小。此外，佛教也教导，救赎不可能通过洗礼或忏悔罪过而得到。
+萨顿教授在后一本书中（第 2-8 页）还援引了其他教理，例如业（kamma）、再生和出离世间的教导，来佐证他的批评。佛教的业（karma 或 kamma）论，我在前面几章已经谈过。至于“再生之说使人拖延”（与强调只有一生的基督教教义相反）的说法，可以用佛教“人身难得”的教导来回答：得生为人的机会，比大海中的盲龟把头伸进漂流木板上的孔还要小。此外，佛教也教导，救赎不可能通过洗礼或忏悔罪过而得到。
 
 至于远离世间事务的问题，萨顿教授引了这样一句话：“世间若无所爱者，则福乐盈满，无忧无恼。”这句引文出自《自说经》（Udāna）：Tasmā hi te sukhino vītasokā yesaṁ piyaṁ natthi kuhiñci loke.[\[165\]](#fn-fn165){:id="fr-fn165"}这里“爱”的巴利语是 piya，指使人产生私人执着的那种贪恋。这段话描述的是觉悟者的特质，强调解脱和解脱之乐：远离自私的贪恋，具足无量的慈（mettā）。心离开了苦和自私的执着，就有充分的余地，以慈悲行事、以慈悲而住，纯粹为众生的福祉而行，正如经句 bahujana-sukhāya lokānukampāya 所概括的：“为了多数人的安乐，为了悲悯世间。”
 
@@ -1903,7 +1903,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 \[8\] 对饮食的正确态度，包括接受这一点：人还走在道上、尚未到达目标时，有时不得不做不情愿的事，因为别无选择。佛陀教导，看待食物，要像父母在沙漠途中孩子死去、不得已吃孩子的肉那样（参见 [SN 12.63 / S ii 98-99](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#3-sn-1263-子肉经-puttamaṃsasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
-\[9\] 译者注：ājīvaṭṭhamaka-sīla 的前七项与善业道（kusala-kammapatha）的前七项相同，第八项是正命（sammā-ājīva）。[&nbsp;↩&nbsp;](#fr-fn9)
+\[9\] 译者注：以正命为第八的戒（ājīvaṭṭhamaka-sīla）的前七项与善业道（kusala-kammapatha）的前七项相同，第八项是正命（sammā-ājīva）。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
 \[10\] 这一组称为圣者的增长（ariyā vaḍḍhi）；详见第七章“觉悟者”。[&nbsp;↩&nbsp;](#fr-fn10)
@@ -2023,7 +2023,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 \[48\] 义注解释说：业（kamma） = 正业；明（vijjā） = 正见和正思惟；法（dhamma） = 定蕴的三项（正精进、正念、正定，即培养心的品质）；戒（sīla） = 正语和正命；最上命（jīvitamuttama） = 八正道或正命（参见 MA. V. 81；SA. I. 88；VismṬ.: Paṭhamo Bhāgo, Nidānādikathāvaṇṇanā 的其他解释）。[&nbsp;↩&nbsp;](#fr-fn48)
 {: id="fn-fn48"}
 
-\[49\] 译者注：泰语“silapa-vitayah”（ศิลปวิทยา，“技艺和学问”）源自梵语 ṡilpa-vidyā。[&nbsp;↩&nbsp;](#fr-fn49)
+\[49\] 译者注：泰语“silapa-vitayah”（ศิลปวิทยา，“技艺和学问”）源自梵语 śilpa-vidyā。[&nbsp;↩&nbsp;](#fr-fn49)
 {: id="fn-fn49"}
 
 \[50\] 无过失的事业，指有德、无害的行为，尤其是有益的行为，例如为他人服务、开辟园林、植树造林、修建桥梁，以及受持布萨戒（参见 KhA. 141）。[&nbsp;↩&nbsp;](#fr-fn50)
@@ -2098,7 +2098,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 \[73\] “律”（vinaya）一词与整个社会的关系，参见第五章“业的法则”。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
-\[74\] 译者注：英文译者在此把“法”（Dhamma）译为“究竟真理”，中文正文作“法”。这里指 paramattha-sacca，与世俗谛（sammati-sacca）形成对比。关于胜义谛（paramattha-sacca）的更多信息，请参阅第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn74)
+\[74\] 译者注：英文译者在此把“法”（Dhamma）译为“究竟真理”，中文正文作“法”。这里指胜义谛（paramattha-sacca），与世俗谛（sammati-sacca）形成对比。关于胜义谛的更多信息，请参阅第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn74)
 {: id="fn-fn74"}
 
 \[75\] 关于开示真理（“宣说法”）和制定行为规范（“制定律”），参见附录一。[&nbsp;↩&nbsp;](#fr-fn75)
@@ -2110,7 +2110,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 \[77\] 义注把这一组戒称为以正命为第八的戒（ājīvaṭṭhamaka-sīla），或含正命的八支戒。八项为：正语（sammā-vācā），即四种贤善的语业（vacī-sucarita）；正业（sammā-kammanta），即三种贤善的身业（kāya-sucarita）；再加正命（sammā-ājīva）一项。参见 Vism. 11-12。[&nbsp;↩&nbsp;](#fr-fn77)
 {: id="fn-fn77"}
 
-\[78\] sīla、vinaya 和 sīla-dhamma 这几个词，参见附录二。[&nbsp;↩&nbsp;](#fr-fn78)
+\[78\] 戒（sīla）、律（vinaya）和戒法（sīla-dhamma）这几个词，参见附录二。[&nbsp;↩&nbsp;](#fr-fn78)
 {: id="fn-fn78"}
 
 \[79\] 以思为戒（sīla）、以心所（cetasika）为戒、以律仪为戒、以不违犯（avītikkama）为戒：Ps. I. 44-45；Vism. 6-7 有解释。〔译者注：以上段落引自《佛法》第 722-723 页。〕[&nbsp;↩&nbsp;](#fr-fn79)
@@ -2140,7 +2140,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 \[87\] “律”（vinaya）一词含义的进一步讨论，参见附录六。[&nbsp;↩&nbsp;](#fr-fn87)
 {: id="fn-fn87"}
 
-\[88\] 男沙弥：sāmaṇera；女沙弥尼：sāmaṇerī。[MV 1 / Vin i 83-84](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[PV 7 / Vin v 138](https://aipali.true-dhamma.com/vinaya/pv/pv-07-ekuttarikanaya/){: target="_blank" rel="noopener"}；[Khp 2 / Kh 1](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#2-十学处-dasasikkhāpada){: target="_blank" rel="noopener"}。沙弥的这十条学处，后来俗称十戒。《律藏》对沙弥、沙弥尼的定义很简单：“持守十学处者”（dasasikkhā-padika 或 dasasikkhā-padikā）：[BV 5.6.9 / Vin iv 122](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-06-surapana/#9-单堕五十九净施不舍-vikappanasikkhāpada){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn88)
+\[88\] 男沙弥（sāmaṇera）、女沙弥尼（sāmaṇerī）。[MV 1 / Vin i 83-84](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[PV 7 / Vin v 138](https://aipali.true-dhamma.com/vinaya/pv/pv-07-ekuttarikanaya/){: target="_blank" rel="noopener"}；[Khp 2 / Kh 1](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#2-十学处-dasasikkhāpada){: target="_blank" rel="noopener"}。沙弥的这十条学处，后来俗称十戒。《律藏》对沙弥、沙弥尼的定义很简单：“持守十学处者”（dasasikkhā-padika 或 dasasikkhā-padikā）：[BV 5.6.9 / Vin iv 122](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-06-surapana/#9-单堕五十九净施不舍-vikappanasikkhāpada){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn88)
 {: id="fn-fn88"}
 
 \[89\] 佛陀所制的学处，大多如此：参见《律藏》第三、第四卷，从 [BV 1.1 / Vin iii 20](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-01-pathama/){: target="_blank" rel="noopener"} 开始。[&nbsp;↩&nbsp;](#fr-fn89)
@@ -2248,13 +2248,13 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 \[123\] VinA. 3/212。[&nbsp;↩&nbsp;](#fr-fn123)
 {: id="fn-fn123"}
 
-\[124\] 第一次宣说 sārāṇīya-dhamma，例如：[AN 6.11 / A iii 288-289](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#1-an-611-六可念法之一-paṭhamasāraṇīyasutta){: target="_blank" rel="noopener"}；第二次宣说 sārāṇīya-dhamma 见于 [AN 10.50 / A v 89](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-041-050-akkosa/#10-an-1050-争讼经-bhaṇḍanasutta){: target="_blank" rel="noopener"}，常称为“作护法”（nāthakaraṇa-dhamma），例如：[AN 10.17 / A v 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#7-an-1017-救护之一-paṭhamanāthasutta){: target="_blank" rel="noopener"}。kiṅkaraṇīyesu-dakkhatā 这一项还见于其他许多法数，例如：[MV 1 / Vin i 70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[AN 5.87 / A iii 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-081-090-thera/#7-an-587-戒等五法-sīlavantasutta){: target="_blank" rel="noopener"}；[AN 11.14 / A v 338](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#4-an-1114-须菩提-subhūtisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn124)
+\[124\] 第一次宣说六和敬法（sārāṇīya-dhamma），例如：[AN 6.11 / A iii 288-289](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#1-an-611-六可念法之一-paṭhamasāraṇīyasutta){: target="_blank" rel="noopener"}；第二次宣说见于 [AN 10.50 / A v 89](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-041-050-akkosa/#10-an-1050-争讼经-bhaṇḍanasutta){: target="_blank" rel="noopener"}，常称为“作护法”（nāthakaraṇa-dhamma），例如：[AN 10.17 / A v 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#7-an-1017-救护之一-paṭhamanāthasutta){: target="_blank" rel="noopener"}。“乐于帮忙”（kiṅkaraṇīyesu-dakkhatā）这一项还见于其他许多法数，例如：[MV 1 / Vin i 70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[AN 5.87 / A iii 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-081-090-thera/#7-an-587-戒等五法-sīlavantasutta){: target="_blank" rel="noopener"}；[AN 11.14 / A v 338](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#4-an-1114-须菩提-subhūtisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn124)
 {: id="fn-fn124"}
 
 \[125\] 例如：[DN 16 / D ii 76](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[AN 7.23 / A iv 21](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-021-031-vajjisattaka/#3-an-723-七不衰法之一经-paṭhamasattakasutta){: target="_blank" rel="noopener"}。“和合散会”（samaggā vuṭṭhahissanti）也可译为“和合协作”（DA. II. 524）。[&nbsp;↩&nbsp;](#fr-fn125)
 {: id="fn-fn125"}
 
-\[126\] 译者注：kuṭī，禅修小屋，即僧人的住处。[&nbsp;↩&nbsp;](#fr-fn126)
+\[126\] 译者注：kuṭī 指禅修小屋，即僧人的住处。[&nbsp;↩&nbsp;](#fr-fn126)
 {: id="fn-fn126"}
 
 \[127\] [SN 21.4 / S ii 277-278](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-21-bhikkhu/sn-21-bhikkhu/#14-sn-214-年少经-navasutta){: target="_blank" rel="noopener"}, Nava Sutta。[&nbsp;↩&nbsp;](#fr-fn127)
@@ -2356,7 +2356,7 @@ sīla 一词用来取代 sikkhāpada 时，也可以作复数，涵盖种种学�
 \[159\] 为尊重法而不依戒腊敬礼的例外，参见 [CV 6 / Vin ii 168-169](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；另参见 [SN 35.133 / S iv 122-123](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-124-133-gahapati/#10-sn-35133-鞞罗诃遮尼族婆罗门女经-verahaccānisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn159)
 {: id="fn-fn159"}
 
-\[160\] 译者注：本注出自英文译者。英文中我用小写“sangha”指僧团，大写“Sangha”指觉悟弟子众。参见前面“僧伽的双重自由”一节，其中讨论了世俗僧团（sammati-saṅgha）与“声闻僧团”（sāvaka-saṅgha，有时称为“圣僧团”ariya-saṅgha）的对比。[&nbsp;↩&nbsp;](#fr-fn160)
+\[160\] 译者注：本注出自英文译者。英文中我用小写“sangha”指僧团，大写“Sangha”指觉悟弟子众。参见前面“僧伽的双重自由”一节，其中讨论了世俗僧团（sammati-saṅgha）与声闻僧团（sāvaka-saṅgha）的对比，后者有时称为圣僧团（ariya-saṅgha）。[&nbsp;↩&nbsp;](#fr-fn160)
 {: id="fn-fn160"}
 
 \[161\] [DN 33 / D iii 218](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。义注师把成为长老的条件（vuḍḍhi）分为三种：出身之长（jāti-vuḍḍhi）、年岁之长（vaya-vuḍḍhi）、功德之长（guṇa-vuḍḍhi），见 JA. I. 220；\[VinṬ. 4/399\] 和 SnA. I. 332 又加上“智慧之长”（paññā-vuḍḍhi），成为四种。[&nbsp;↩&nbsp;](#fr-fn161)

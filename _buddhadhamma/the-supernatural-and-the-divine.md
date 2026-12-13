@@ -171,7 +171,7 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
 >
 > 这个主题包括圣物和魔法物品、神秘力量，以及佛陀所称的低劣或“旁生术”（tiracchāna-vijjā）。低劣之术是指那些阻碍通往天界和涅槃之道，或与佛法目标不符的外道教义。它们主要关乎占卜、预言和治病；比丘若为谋生或私利而从事这些技艺，在戒行上就是错误的、有害的。
 >
-> “旁生术”不同于神通神变（iddhi-pāṭihāriya）。《长部》[DN 1 / D i 9-12](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"} 对它有所讨论，《长部》的 Sīlakkhandhavagga 也反复提及。《律藏》（Vinaya Piṭaka）中有禁止学习和教授这些技艺的学处，例如 [CV 5 / Vin ii 140](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}；[NV 4.5.10 / Vin iv 306](https://aipali.true-dhamma.com/vinaya/nv/kanda-04-pacittiya/nv-04-05-cittagara/#10-单堕五十教畜生咒-dasamasikkhāpada){: target="_blank" rel="noopener"}；相关解释例如 DA. I. 131；Nd1A. II. 402。
+> “旁生术”不同于神通神变（iddhi-pāṭihāriya）。《长部》[DN 1 / D i 9-12](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"} 对它有所讨论，《长部》的《戒蕴品》（Sīlakkhandhavagga）也反复提及。《律藏》（Vinaya Piṭaka）中有禁止学习和教授这些技艺的学处，例如 [CV 5 / Vin ii 140](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}；[NV 4.5.10 / Vin iv 306](https://aipali.true-dhamma.com/vinaya/nv/kanda-04-pacittiya/nv-04-05-cittagara/#10-单堕五十教畜生咒-dasamasikkhāpada){: target="_blank" rel="noopener"}；相关解释例如 DA. I. 131；Nd1A. II. 402。
 
 即使没有沦为自称拥有神通者的受害者，迷恋或沉溺于这些事物也与两条重要的佛法原则背道而驰：
 
@@ -206,12 +206,12 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
 
 ### 人与天人
 
-前面关于神变和神通的大部分内容，也适用于天人（devatā）这个主题（参见附注 9.3“天人〔devatā〕”）。人们通常出于实际原因对天人感兴趣：他们希望并祈求拥有特殊力量的天人帮助，就像他们寻求其他形式超自然力量的帮助一样。因此，上述原则，特别是关于超自然力量的利弊，同样适用于天人。不过，还有一些问题需要另外考虑。
+前面关于神变和神通的大部分内容，也适用于天人（devatā）这个主题（参见附注 9.3“天人”）。人们通常出于实际原因对天人感兴趣：他们希望并祈求拥有特殊力量的天人帮助，就像他们寻求其他形式超自然力量的帮助一样。因此，上述原则，特别是关于超自然力量的利弊，同样适用于天人。不过，还有一些问题需要另外考虑。
 
-> **附注 9.3　天人（devatā）**
+> **附注 9.3　天人**
 > {: id="note-9-3"}
 >
-> deva 或 devatā 这两个词涵盖所有天人，包括梵天。天人分为三类：
+> “天人”（deva 或 devatā）一词涵盖所有天人，包括梵天。天人分为三类：
 >
 > 1.  欲界天人：仍执着于欲的众生，其居所有时称为“六欲天”（chakāmāvacara-sagga），包括四大天王天（cātummahārājikā）、三十三天（tāvatiṁsā）、夜摩天（yāmā）、兜率天（tusitā）、化乐天（nimmānaratī）、他化自在天（paranimmitavasavattī）。
 > 2.  色界梵天（rūpa-brahmā）：共有十六层。
@@ -585,7 +585,7 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
     
 *   儿子被毒箭射中后治愈（JA. VI. 91.）。
     
-*   拯救即将被献祭、身为国王的丈夫（JA. VI. 219., Candakumara Jātaka）。
+*   拯救即将被献祭、身为国王的丈夫（JA. VI. 219., Candakumāra Jātaka）。
     
 *   一名妓女使恒河倒流（Miln. Chapter 8, Sīvirañño Cakkhudāna-pañhā）。
     
@@ -662,11 +662,11 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
 8.  能知道自己以前是否曾生于这些天人之中。[\[109\]](#fn-fn109){:id="fr-fn109"}
     
 
-adhideva-ñāṇadassana 也可以译为“超越天人者的知见”或“使人超越天人的知见”，因为它使人比天人更了解天人自己，例如梵天不知道自己的寿数，误以为自己不死。[\[110\]](#fn-fn110){:id="fr-fn110"}这一知见（adhideva-ñāṇadassana）是天眼的一个方面，和其他如来十力（tathāgata-balañāṇa）一样，是圆满觉悟的佛陀必具的特征，但并非证得阿罗汉果所必需。[\[111\]](#fn-fn111){:id="fr-fn111"}自古以来，甚至在佛陀时代之前，人们就对天人怀有根深蒂固的敬意。因此，为了显示人的卓越，有必要表明人如何能够超越天人。
+adhideva-ñāṇadassana 也可以译为“超越天人者的知见”或“使人超越天人的知见”，因为它使人比天人更了解天人自己，例如梵天不知道自己的寿数，误以为自己不死。[\[110\]](#fn-fn110){:id="fr-fn110"}这一知见是天眼的一个方面，和其他如来十力（tathāgata-balañāṇa）一样，是圆满觉悟的佛陀必具的特征，但并非证得阿罗汉果所必需。[\[111\]](#fn-fn111){:id="fr-fn111"}自古以来，甚至在佛陀时代之前，人们就对天人怀有根深蒂固的敬意。因此，为了显示人的卓越，有必要表明人如何能够超越天人。
 
 ## 附录六：对天人的供养
 
-对天人的供养（devatā-bali）是佛陀推荐给在家居士的五种如法供养之一。[\[112\]](#fn-fn112){:id="fr-fn112"}其他四种是：对亲属的援助（ñāti-bali）、招待客人的礼物（atithi-bali）、为已故者修福（pubbapeta-bali）和供养国王（rāja-bali），例如纳税。bali 是佛陀沿用并纳入佛法的少数几个源自婆罗门教的词语之一，其含义没有改变，或者说只略有改变。yañña（祭祀）和 tapa（苦行）等词语也被采用，但含义变化很大。这是因为 bali 本义是献供，作为一种援助或支持，也含有尊敬之意。在婆罗门教中，这些供养（bali）是献给天人、精灵、人，甚至鸟类和其他动物的。供养物包括米、酪乳、花、香油、熏香、檀香、槟榔、香料等。《宝经》（Ratana Sutta）中有一段话，劝请天人对供养者培养慈心并加以保护。[\[113\]](#fn-fn113){:id="fr-fn113"}义注解释说，把善行的功德回向给其他众生（patti-dāna），是佛教对 bali 的一种界定；经典倡导这种供养，正说明人如何能帮助天人。接受这些供养的天人应当心怀感激，反过来保护人们。[\[114\]](#fn-fn114){:id="fr-fn114"}
+对天人的供养（devatā-bali）是佛陀推荐给在家居士的五种如法供养之一。[\[112\]](#fn-fn112){:id="fr-fn112"}其他四种是：对亲属的援助（ñāti-bali）、招待客人的礼物（atithi-bali）、为已故者修福（pubbapeta-bali）和供养国王（rāja-bali），例如纳税。bali 是佛陀沿用并纳入佛法的少数几个源自婆罗门教的词语之一，其含义没有改变，或者说只略有改变。“祭祀”（yañña）和“苦行”（tapa）等词语也被采用，但含义变化很大。这是因为 bali 本义是献供，作为一种援助或支持，也含有尊敬之意。在婆罗门教中，这些供养是献给天人、精灵、人，甚至鸟类和其他动物的。供养物包括米、酪乳、花、香油、熏香、檀香、槟榔、香料等。《宝经》（Ratana Sutta）中有一段话，劝请天人对供养者培养慈心并加以保护。[\[113\]](#fn-fn113){:id="fr-fn113"}义注解释说，把善行的功德回向给其他众生（patti-dāna），是佛教对 bali 的一种界定；经典倡导这种供养，正说明人如何能帮助天人。接受这些供养的天人应当心怀感激，反过来保护人们。[\[114\]](#fn-fn114){:id="fr-fn114"}
 
 \[1\] 参见附录一：经典中记载的神通事迹。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
@@ -737,7 +737,7 @@ adhideva-ñāṇadassana 也可以译为“超越天人者的知见”或“使�
 \[23\] 关于经典中展现神通的记载，请参见附录一。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
-\[24\] āmisa-iddhi：物质的成功或繁荣；物质作为一种创造力。dhamma-iddhi：依佛法而得的成功或繁荣；修行上的丰足；佛法作为一种创造力；正义的力量。参见 [AN 2.159 / A i 93-94](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-119-180-tatiyapannasaka/#48-an-2159-财成就与法成就){: target="_blank" rel="noopener"}。拥有美丽的容貌、长寿、健康和魅力，也称为“成就”（iddhi）；参见 [DN 17 / D ii 177](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-17-mahasudassana/){: target="_blank" rel="noopener"}；[MN 129 / M iii 176](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-129-balapandita/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn24)
+\[24\] 物质的力量（āmisa-iddhi）：物质的成功或繁荣；物质作为一种创造力。法的力量（dhamma-iddhi）：依佛法而得的成功或繁荣；修行上的丰足；佛法作为一种创造力；正义的力量。参见 [AN 2.159 / A i 93-94](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-119-180-tatiyapannasaka/#48-an-2159-财成就与法成就){: target="_blank" rel="noopener"}。拥有美丽的容貌、长寿、健康和魅力，也称为“成就”（iddhi）；参见 [DN 17 / D ii 177](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-17-mahasudassana/){: target="_blank" rel="noopener"}；[MN 129 / M iii 176](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-129-balapandita/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
 \[25\] [DN 11 / D i 215-216](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-11-kevatta/){: target="_blank" rel="noopener"}；[SN 2.26 / S i 61-62](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-02-devaputta/sn-02-21-30-nanatitthiya/#6-sn-226-赤马经-rohitassasutta){: target="_blank" rel="noopener"}；[AN 4.45 / A ii 47-48](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-041-050-rohitassa/#5-an-445-赤马天子经-rohitassasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn25)
@@ -809,7 +809,7 @@ adhideva-ñāṇadassana 也可以译为“超越天人者的知见”或“使�
 \[47\] 参见 [Iti 3.33 / It 75](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#43-iti-333-天声经){: target="_blank" rel="noopener"}；[Thag 12.2 / Thag 第 628 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-122-须泥多长老偈-sunītattheragāthā){: target="_blank" rel="noopener"}；[Thig 13.5 / Thīg 第 365 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-13-16-visati-maha/#thig-135-美好铁匠之女的偈颂-subhākammāradhītutherīgāthā){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn47)
 {: id="fn-fn47"}
 
-\[48\] 译者注：巴利语：Inda。[&nbsp;↩&nbsp;](#fr-fn48)
+\[48\] 译者注：帝释天（Indra）在巴利语中作 Inda。[&nbsp;↩&nbsp;](#fr-fn48)
 {: id="fn-fn48"}
 
 \[49\] 关于帝释天的协助与扰乱，请参见附录二。[&nbsp;↩&nbsp;](#fr-fn49)
@@ -851,7 +851,7 @@ adhideva-ñāṇadassana 也可以译为“超越天人者的知见”或“使�
 \[61\] 对仍希望得到外在力量帮助的人，谛语（sacca-kiriyā）是一个积极的解决办法，请参见附录三。[&nbsp;↩&nbsp;](#fr-fn61)
 {: id="fn-fn61"}
 
-\[62\] 经典中有许多指修学与调伏的术语，例如 dama、bhāvanā、vinaya、vinīta 和 sikkhā；可惜，这些词语在近代泰语中的一些含义已偏离了原意。[&nbsp;↩&nbsp;](#fr-fn62)
+\[62\] 经典中有许多指修学与调伏的术语，例如调御（dama）、修习（bhāvanā）、调伏（vinaya）、已受调伏（vinīta）和修学（sikkhā）；可惜，这些词语在近代泰语中的一些含义已偏离了原意。[&nbsp;↩&nbsp;](#fr-fn62)
 {: id="fn-fn62"}
 
 \[63\] [MV 1 / Vin i 24-33](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}。damana 意为“降伏”“驯服”，源自动词 dameti，意为“训练”，即消除傲慢、引人走上正确的修行方式；在这里不表示惩罚或责骂。[&nbsp;↩&nbsp;](#fr-fn63)

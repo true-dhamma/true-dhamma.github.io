@@ -324,7 +324,7 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
 >
 > 有漏的正思惟……是出离思惟、无嗔恚思惟、无害思惟。
 >
-> 圣的、无漏的、出世间的、是道支的正思惟，是具圣心、心无漏、具足圣道并正在修习圣道者所具有的思度（takka）、寻（vitakka）、思惟（saṅkappa）、安止（appanā）、坚固安止（byappanā）、心的专向、语行（vacī-saṅkhāra，言语的前导）。  
+> 圣的、无漏的、出世间的、是道支的正思惟，是具圣心、心无漏、具足圣道并正在修习圣道者所具有的思度（takka）、寻（vitakka）、思惟（saṅkappa）、安止（appanā）、坚固安止（byappanā）、心的专向（cetaso abhiniropanā）、语行（vacī-saṅkhāra，言语的前导）。  
 > [MN 117 / M iii 73](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}, Mahācattārīsaka Sutta；Vbh. 110, 237
 
 为求简明，这里只解释作为世间道支的正思惟。依这一定义，正思惟（sammā-saṅkappa）指正确的意图，或朝向正确方向的思惟。与之相对的是邪思惟（micchā-saṅkappa），也有三种：
@@ -384,7 +384,7 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
     例如，无嗔恚思惟（abyāpāda-saṅkappa）指完全没有嗔恚的思惟，也就是无边无际、至高无上的慈心。这与其他一些宗教关于慈心和悲心的教导不同，那些教导声称只有特定群体的人或特定种类的众生才配得到慈爱，从而局限了这些品质。实际上，一切有情众生都值得慈爱。
     
 
-一般而言，人们思惟，多半是为了以这样或那样的方式满足渴爱（taṇhā）。思惟可能微妙地受定见（diṭṭhi），例如个人价值观的影响；也可能受当下生起的粗重渴爱支配。这种渴爱以三种方式显现：一是直接、明确的渴爱（taṇhā），即欲望；二是我慢（māna），即自我夸大、抬高自己、维护自己的地位等；三是对所珍视之见解（diṭṭhi）的执着。因此，凡夫的思惟伴随着“我作”（ahaṅkāra）、“我所作”（mamaṅkāra）以及潜在的慢随眠（mānānusaya），与见（diṭṭhi）、渴爱（taṇhā）和我慢（māna）纠缠不清。总而言之，可以说他们的思惟是为了服务于渴爱而运作的。
+一般而言，人们思惟，多半是为了以这样或那样的方式满足渴爱（taṇhā）。思惟可能微妙地受定见（diṭṭhi），例如个人价值观的影响；也可能受当下生起的粗重渴爱支配。这种渴爱以三种方式显现：一是直接、明确的渴爱（taṇhā），即欲望；二是我慢（māna），即自我夸大、抬高自己、维护自己的地位等；三是对所珍视之见解（diṭṭhi）的执着。因此，凡夫的思惟伴随着“我作”（ahaṅkāra）、“我所作”（mamaṅkāra）以及潜在的慢随眠（mānānusaya），与见解（diṭṭhi）、渴爱（taṇhā）和我慢（māna）纠缠不清。总而言之，可以说他们的思惟是为了服务于渴爱而运作的。
 
 为了满足渴爱而起的思惟有正反两种表现。正面是欲思惟，即求取、自我满足、自我放纵的思惟；反面是嗔恚思惟，即冲突、消极、不满、对抗、竞争（怕别人妨碍自己）、敌意和嗔恨的思惟，或者是害思惟，即想要压迫、掠夺或毁灭他人。
 
@@ -432,7 +432,7 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
 
 了解慈心的成就（sampatti）与缺陷（vipatti）非常重要。这里的成就也可以理解为慈心的“圆满”或“利益”，缺陷可以理解为慈心的“败坏”或“缺点”，或者与之相关的“错误修行”。
 
-据典籍记载，慈心的成就是能平息嗔恚（byāpādupasamo etissā sampatti）。[\[22\]](#fn-fn22){:id="fr-fn22"}慈心的缺陷是生起爱恋（sinehasambhavo vipatti）。[\[23\]](#fn-fn23){:id="fr-fn23"}
+据典籍记载，“慈心的成就是能平息嗔恚”（byāpādūpasamo etissā sampatti）。[\[22\]](#fn-fn22){:id="fr-fn22"}“慈心的缺陷是生起爱恋”（sinehasambhavo vipatti）。[\[23\]](#fn-fn23){:id="fr-fn23"}
 
 关于这种缺陷，有一点特别需要留意：爱恋（sineha）一词指对某个人的爱和感情，即个人的喜爱和执着，例如对子女的爱恋（putta-sineha）、对妻子的爱恋（bhariyā-sineha）。
 
@@ -498,13 +498,13 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
 \[3\] 例如 [SN 12.15 / S ii 17](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#5-sn-1215-迦旃延经-kaccānagottasutta){: target="_blank" rel="noopener"}；[MN 9 / M i 47-55](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-009-sammaditthi/){: target="_blank" rel="noopener"}。这样的定义还有很多。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
-\[4\] 在《巴利三藏》（Tipiṭaka）中，有两个近义词常与见（diṭṭhi）并列成组：见（diṭṭhi）、忍（khanti，符合个人理解的事物）和欲（ruci，偏好或喜爱的观念），例如 [MV 1 / Vin i 69-70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；Nd. I. 40；Ps. I. 176；Vbh. 245, 324-325。另参见第二章“六处”中关于各种“知”及其层次的部分。英语 attitude（态度）一词虽可对应见（diṭṭhi），但在某种程度上也对应第二个道支思惟（saṅkappa，意图）。[&nbsp;↩&nbsp;](#fr-fn4)
+\[4\] 在《巴利三藏》（Tipiṭaka）中，有两个近义词常与见并列成组：见（diṭṭhi）、忍（khanti，符合个人理解的事物）和欲（ruci，偏好或喜爱的观念），例如 [MV 1 / Vin i 69-70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；Nd. I. 40；Ps. I. 176；Vbh. 245, 324-325。另参见第二章“六处”中关于各种“知”及其层次的部分。英语 attitude（态度）一词虽可对应见（diṭṭhi），但在某种程度上也对应第二个道支思惟（saṅkappa，意图）。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 见（diṭṭhi）在业道（kamma-patha）教法中属于意业，例如 [AN 10.176 / A v 264-268](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；[AN 10.217 / A v 292](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#7-an-10217-故思业之一经-paṭhamasañcetanikasutta){: target="_blank" rel="noopener"}。关于见（diṭṭhi）极为重要这一点，参见 [MN 56 / M i 373](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}；[AN 10.104 / A v 212](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#4-an-10104-种子经-bījasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 见（diṭṭhi）在业道（kamma-patha）教法中属于意业，例如 [AN 10.176 / A v 264-268](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；[AN 10.217 / A v 292](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#7-an-10217-故思业之一经-paṭhamasañcetanikasutta){: target="_blank" rel="noopener"}。关于见极为重要这一点，参见 [MN 56 / M i 373](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}；[AN 10.104 / A v 212](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#4-an-10104-种子经-bījasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] Saddhāmūlikā ca sammādiṭṭhi（“以信为根源的正见”）：DA. I. 231；MA. I. 132；AA. II. 109；ItA. II. 45。[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] “以信为根源的正见”（saddhāmūlikā ca sammādiṭṭhi）：DA. I. 231；MA. I. 132；AA. II. 109；ItA. II. 45。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
 \[7\] 例如 Vbh. 328。[&nbsp;↩&nbsp;](#fr-fn7)

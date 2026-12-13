@@ -29,9 +29,9 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 已完全证悟涅槃者，以及已初次瞥见终极目标、因而必定会抵达的人，都属于佛陀的真实弟子。他们被称为“声闻僧团”（sāvaka-saṅgha），赞颂僧团功德的颂文中就说：“世尊的声闻弟子众善于修行。”
 
-有许多专门的称谓用来形容这些真实弟子。最常用的是“圣者”（ariya-puggala，或 ariya），意为“有教养的”“高尚的”或“远离怨敌者”（即远离烦恼）。[\[2\]](#fn-fn2){:id="fr-fn2"}“圣者”一词最初用于广义，后来才专门用来指证悟的阶位。《巴利三藏》（Tipiṭaka）中用来区分证悟阶位的原始术语是“应受供养者”（dakkhiṇeyya，或 dakkhiṇeyya-puggala）。不过，“圣者”和“应受供养者”这两个词原本都借自婆罗门教。佛陀改变了它们的含义，正如他也改变了许多其他词语的含义，例如梵（brahmā）、婆罗门（brāhmaṇa）、沐浴者（nahātaka，意为“已洗净”）和明达者（vedagū）。
+有许多专门的称谓用来形容这些真实弟子。最常用的是“圣者”（ariya-puggala 或 ariya），意为“有教养的”“高尚的”或“远离怨敌者”（即远离烦恼）。[\[2\]](#fn-fn2){:id="fr-fn2"}“圣者”一词最初用于广义，后来才专门用来指证悟的阶位。《巴利三藏》（Tipiṭaka）中用来区分证悟阶位的原始术语是“应受供养者”（dakkhiṇeyya 或 dakkhiṇeyya-puggala）。不过，“圣者”和“应受供养者”这两个词原本都借自婆罗门教。佛陀改变了它们的含义，正如他也改变了许多其他词语的含义，例如梵（brahmā）、婆罗门（brāhmaṇa）、沐浴者（nahātaka，意为“已洗净”）和明达者（vedagū）。
 
-佛陀赋予“圣者”（ariya）一词新的定义，与婆罗门教规定的不同。ariya（梵语：ārya），即雅利安人，这个词最初指的是几千年前从西北地区迁徙并入侵印度次大陆的一个民族。由于这次入侵，当地居民要么向南撤退，要么躲入森林和山脉。雅利安人自认为有教养，鄙视当地人，称他们为野蛮人并加以奴役。后来，雅利安人巩固统治、建立种姓制度之后，当地人被置于最低等的首陀罗（śūdra）阶层，即劳动者；而 ariya（“高尚的”）一词则指三个上层种姓：刹帝利（kṣatriya），即武士、国王、行政官；婆罗门（brāhmaṇa），即学者、祭司、教师；以及吠舍（vaiśya），即商人。首陀罗及其他所有人则被划为“非雅利安”（anariya，意为“低贱的”“卑劣的”）。[\[3\]](#fn-fn3){:id="fr-fn3"}人的种姓在出生时就已确定，无法选择或改变自己的地位。
+佛陀赋予“圣者”（ariya）一词新的定义，与婆罗门教规定的不同。ariya（梵语：ārya），即雅利安人，这个词最初指的是几千年前从西北地区迁徙并入侵印度次大陆的一个民族。由于这次入侵，当地居民要么向南撤退，要么躲入森林和山脉。雅利安人自认为有教养，鄙视当地人，称他们为野蛮人并加以奴役。后来，雅利安人巩固统治、建立种姓制度之后，当地人被置于最低等的首陀罗（śūdra）阶层，即劳动者；而 ariya 一词意为“高尚的”，用来指三个上层种姓：刹帝利（kṣatriya），即武士、国王、行政官；婆罗门（brāhmaṇa），即学者、祭司、教师；以及吠舍（vaiśya），即商人。首陀罗及其他所有人则被划为“非雅利安”（anariya，意为“低贱的”“卑劣的”）。[\[3\]](#fn-fn3){:id="fr-fn3"}人的种姓在出生时就已确定，无法选择或改变自己的地位。
 
 佛陀开始弘法时宣称，高尚与否不取决于出身，而取决于正法，正法源于修行与修学。无论出身或种姓如何，凡依循圣法（ariya-dhamma）而行的人就是“圣者”（ariya），不依循者就是“非圣者”（anariya）。真理并不局限于婆罗门与《吠陀》（Veda）[\[4\]](#fn-fn4){:id="fr-fn4"}的教条，而是客观而普遍的。一个人即使从未学过《吠陀》，只要证悟了这些普遍真理，就是圣者。正因为了知这些真理能使人成为圣者，它们才被称为“圣谛”。[\[5\]](#fn-fn5){:id="fr-fn5"}严格来说，理解圣谛的人是须陀洹及以上的圣者。因此，经典通常将“圣者”用作“应受供养者”（dakkhiṇeyya-puggala）的同义词，这一术语下文再谈。
 
@@ -57,9 +57,9 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 >
 > J. II. 42, 280；J. III. 354；J. IV. 291
 
-佛陀扩展了 ariya 一词的含义，用以指代一个新社群的成员，即通过修习中道而变得高尚的佛陀弟子。这些弟子过着有德行、非暴力、和谐的生活。他们致力于为一切众生的福祉而努力。他们的行为不受宗教权威的诱惑和威胁所左右，因为后者往往迎合人们的自私需求。道德原则可能因这些宗教权威的决定而遭到扭曲，婆罗门所行的动物祭祀就是一例。
+佛陀扩展了“圣者”（ariya）一词的含义，用以指代一个新社群的成员，即通过修习中道而变得高尚的佛陀弟子。这些弟子过着有德行、非暴力、和谐的生活。他们致力于为一切众生的福祉而努力。他们的行为不受宗教权威的诱惑和威胁所左右，因为后者往往迎合人们的自私需求。道德原则可能因这些宗教权威的决定而遭到扭曲，婆罗门所行的动物祭祀就是一例。
 
-dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这个词在婆罗门教中的原意，指举行仪式、尤其是祭祀（yañña；梵语：yajña）所获得的报酬。《吠陀》中描述了报酬的形式，包括：黄金、白银、家庭用品、家具、车辆、谷物、牲畜、年轻女子和土地。仪式越隆重，报酬就越丰厚。例如，在“皇家马祭”（Ashvamedha）中，国王将战争的战利品与祭司分享。这些礼物的接受者始终是婆罗门，因为只有他们有资格执行仪式。
+“应受供养者”（dakkhiṇeyya）一词，[\[15\]](#fn-fn15){:id="fr-fn15"}在婆罗门教中的原意，指举行仪式、尤其是祭祀（yañña；梵语：yajña）所获得的报酬。《吠陀》中描述了报酬的形式，包括：黄金、白银、家庭用品、家具、车辆、谷物、牲畜、年轻女子和土地。仪式越隆重，报酬就越丰厚。例如，在“皇家马祭”（Ashvamedha）中，国王将战争的战利品与祭司分享。这些礼物的接受者始终是婆罗门，因为只有他们有资格执行仪式。
 
 佛陀开始教导时，他主张废除动物祭祀，并改变了“祭祀”（yañña）和“供养”（dakkhiṇā）这两个词的含义。他把“祭祀”的含义发展为不伤害生命的布施，而佛法中的“供养”指的是适宜的礼物和真诚的布施，而不是费用或报酬。[\[16\]](#fn-fn16){:id="fr-fn16"}如果说这是一种报酬，那它是德行的报酬，但更恰当地说，它是为了尊崇德行而作的供养。此外，这些礼物并非过度奢华，而是简单的、基本的生活必需品。[\[17\]](#fn-fn17){:id="fr-fn17"}
 
@@ -137,9 +137,9 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 
 有学（sekha）必须努力断除诸结，并逐步证得直至阿罗汉果位。无学（asekha），即阿罗汉，是已圆满者；他们已无须再修学。他们已完成了自身的修行，并根除了所有烦恼。他们已达到了至善；没有更高的证悟可追求了。
 
-有余依者（sa-upādisesa-puggala）等同于上述前三种应受供养者（dakkhiṇeyya-puggala）。他们仍有 upādi（“燃料”），也就是说，仍有执取（upādāna），心中仍有染污。无余依者（anupādisesa-puggala），即阿罗汉，则无执取、无垢染。请注意，这里的“依”（upādi）被解释为“执取”（upādāna）的同义词。[\[34\]](#fn-fn34){:id="fr-fn34"}这与有余依涅槃（sa-upādisesa-nibbāna）和无余依涅槃（anupādisesa-nibbāna）中的“依”有所不同，后者意为“被执取之物”，即五蕴。将 upādi 等同于 upādāna 与佛陀关于基本修行要素的教导相符，例如四念住（sati-paṭṭhāna）、四神足（iddhi-pāda）和五根（indriya），这些教导结尾常常勉励说，培养这些要素可以期望获得两种结果之一：要么在今生证得阿罗汉果，要么如果仍有执取的残留，则证得阿那含果。[\[35\]](#fn-fn35){:id="fr-fn35"}在这些地方，upādi 一词指的是 upādāna 或泛指烦恼（kilesa）。
+有余依者（sa-upādisesa-puggala）等同于上述前三种应受供养者（dakkhiṇeyya-puggala）。他们仍有作为“燃料”的依（upādi），也就是说，仍有执取（upādāna），心中仍有染污。无余依者（anupādisesa-puggala），即阿罗汉，则无执取、无垢染。请注意，这里的“依”（upādi）被解释为“执取”（upādāna）的同义词。[\[34\]](#fn-fn34){:id="fr-fn34"}这与有余依涅槃（sa-upādisesa-nibbāna）和无余依涅槃（anupādisesa-nibbāna）中的“依”有所不同，后者意为“被执取之物”，即五蕴。将“依”等同于“执取”，与佛陀关于基本修行要素的教导相符，例如四念住（sati-paṭṭhāna）、四神足（iddhi-pāda）和五根（indriya），这些教导结尾常常勉励说，培养这些要素可以期望获得两种结果之一：要么在今生证得阿罗汉果，要么如果仍有执取的残留，则证得阿那含果。[\[35\]](#fn-fn35){:id="fr-fn35"}在这些地方，“依”一词指的是执取，或泛指烦恼（kilesa）。
 
-这八种圣者正是上述的四种 ariya-puggala，但每个觉悟层次都被细分为一对：[\[36\]](#fn-fn36){:id="fr-fn36"}
+这八种圣者（ariya-puggala）正是上述四种圣者，但每个觉悟层次都被细分为一对：[\[36\]](#fn-fn36){:id="fr-fn36"}
 
 1.  须陀洹（已证得须陀洹果的人）。
     
@@ -161,11 +161,11 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 > **附注 7.2　对偶翻译**
 > {: id="note-7-2"}
 >
-> 现今人们将这些对偶翻译为“须陀洹果”（sotāpatti-phala）、“须陀洹道”（sotāpatti-magga）、“斯陀含果”（sakadāgāmi-phala）、“斯陀含道”（sakadāgāmi-magga）等。这种翻译遵循义注术语：关于 maggaṭṭha 和 phalaṭṭha，请参见 Nd1A. II. 254；Nd2A. 15；KhA. 183；DhA. I. 334；VinṬ.: Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā；DA. II. 515 = AA. IV. 3 = PañcA. 191；MA. II. 120；UdA. 306。术语 sotāpatti-magga、sakadāgāmi-magga 和 anāgāmi-magga 并未出现在早期三藏文献中；它们首次出现在《义释》（Niddesa）、《无碍解道》（Paṭisambhidāmagga）和阿毗达摩（Abhidhamma）中。在早期文献中，术语 arahatta-magga 仅见于以下段落：arahā vā assasi arahattamaggaṁ vā samāpanno 和 arahanto vā arahattamaggaṁ vā samāpannā：[MV 1 / Vin i 32](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 39](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[DN 5 / D i 144](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[SN 3.11 / S i 78](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#21-sn-311-结发行者经-sattajaṭilasutta){: target="_blank" rel="noopener"}；[AN 4.39 / A ii 42](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#9-an-439-郁阇耶婆罗门-ujjayasutta){: target="_blank" rel="noopener"}；[AN 6.59 / A iii 391](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#5-an-659-木材商经-dārukammikasutta){: target="_blank" rel="noopener"}；[Ud 1.10 / Ud 7](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-01-bodhi/#10-ud-110-婆醯-bāhiyasutta){: target="_blank" rel="noopener"}；[Ud 6.2 / Ud 65](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#2-ud-62-外道-sattajaṭilasutta){: target="_blank" rel="noopener"}。在后来的文献，例如《义释》《无碍解道》和阿毗达摩中，则被广泛使用。
+> 现今人们将这些对偶翻译为“须陀洹果”（sotāpatti-phala）、“须陀洹道”（sotāpatti-magga）、“斯陀含果”（sakadāgāmi-phala）、“斯陀含道”（sakadāgāmi-magga）等。这种翻译遵循义注术语：关于住于道者（maggaṭṭha）和住于果者（phalaṭṭha），请参见 Nd1A. II. 254；Nd2A. 15；KhA. 183；DhA. I. 334；VinṬ.: Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā；DA. II. 515 = AA. IV. 3 = PañcA. 191；MA. II. 120；UdA. 306。“须陀洹道”（sotāpatti-magga）、“斯陀含道”（sakadāgāmi-magga）和“阿那含道”（anāgāmi-magga）这些术语并未出现在早期三藏文献中；它们首次出现在《义释》（Niddesa）、《无碍解道》（Paṭisambhidāmagga）和阿毗达摩（Abhidhamma）中。在早期文献中，阿罗汉道（arahatta-magga）这一术语仅见于以下段落：arahā vā assasi arahattamaggaṁ vā samāpanno 和 arahanto vā arahattamaggaṁ vā samāpannā：[MV 1 / Vin i 32](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 39](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[DN 5 / D i 144](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[SN 3.11 / S i 78](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#21-sn-311-结发行者经-sattajaṭilasutta){: target="_blank" rel="noopener"}；[AN 4.39 / A ii 42](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#9-an-439-郁阇耶婆罗门-ujjayasutta){: target="_blank" rel="noopener"}；[AN 6.59 / A iii 391](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#5-an-659-木材商经-dārukammikasutta){: target="_blank" rel="noopener"}；[Ud 1.10 / Ud 7](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-01-bodhi/#10-ud-110-婆醯-bāhiyasutta){: target="_blank" rel="noopener"}；[Ud 6.2 / Ud 65](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#2-ud-62-外道-sattajaṭilasutta){: target="_blank" rel="noopener"}。在后来的文献，例如《义释》《无碍解道》和阿毗达摩中，则被广泛使用。
 
 这四对圣者称为声闻僧团，是佛陀的弟子，被看作人的典范，也是佛教中三宝之一。赞颂僧伽的唱诵包括：“这四双八辈，是世尊的弟子”（yadidaṁ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvaka-saṅgho）。[\[37\]](#fn-fn37){:id="fr-fn37"}
 
-在经典中，佛陀的这些弟子后来被称为“圣僧团”（ariya-saṅgha）。在较早的经文中，“圣僧团”一词仅在《增支部》（Aṅguttara-Nikāya）的一首偈颂中作为“声闻僧团”的同义词出现过一次。[\[38\]](#fn-fn38){:id="fr-fn38"}在义注中，它被频繁使用，尤其是在《清净道论》（Visuddhimagga）中。[\[39\]](#fn-fn39){:id="fr-fn39"}当“圣僧团”一词比“声闻僧团”更通行后，sammati-saṅgha 一词便被用来指比丘僧团。sammati-saṅgha 意为“约定僧团”或“授权僧团”，指任何四位或以上比丘的集会。这些术语通常成对出现：声闻僧团与比丘僧团，圣僧团与约定僧团。无论如何，圣僧团和约定僧团这两个术语与旧有术语并不矛盾，也有助于理解“僧团”一词的含义。
+在经典中，佛陀的这些弟子后来被称为“圣僧团”（ariya-saṅgha）。在较早的经文中，“圣僧团”一词仅在《增支部》（Aṅguttara-Nikāya）的一首偈颂中作为“声闻僧团”的同义词出现过一次。[\[38\]](#fn-fn38){:id="fr-fn38"}在义注中，它被频繁使用，尤其是在《清净道论》（Visuddhimagga）中。[\[39\]](#fn-fn39){:id="fr-fn39"}当“圣僧团”一词比“声闻僧团”更通行后，比丘僧团便改用 sammati-saṅgha 一词来称呼，这个词意为“约定僧团”或“授权僧团”，指任何四位或以上比丘的集会。这些术语通常成对出现：声闻僧团与比丘僧团，圣僧团与约定僧团。无论如何，圣僧团和约定僧团这两个术语与旧有术语并不矛盾，也有助于理解“僧团”一词的含义。
 
 表 7.1：四双八辈圣者详表
 {: style="text-align:center"}
@@ -293,7 +293,7 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 
 “修行圆满者”（bhāvitatta）[\[49\]](#fn-fn49){:id="fr-fn49"}是一个“赞叹之词”（guṇa-pada），一个描述佛陀和阿罗汉美德或殊胜功德的术语，指那些已自我培育并完成修行的人。当人们将这个词的含义扩展为身的修习圆满（bhāvita-kāya）、戒行的修习圆满（bhāvita-sīla）、心的修习圆满（bhāvita-citta）和智慧的修习圆满（bhāvita-paññā）这四重成就时，这便与关于四种修习（bhāvanā）的教导相关：身的修习（kāya-bhāvanā）、戒行的修习（sīla-bhāvanā）、心的修习（citta-bhāvanā）和智慧的修习（paññā-bhāvanā）。
 
-在此，需要了解巴利语的一些基本知识。bhāvita 这个词用来描述一个人的品质，可作形容词，也可用在修饰语的位置。另一方面，bhāvanā 这个词是一个名词，描述一种行动、一种原则或一种修行形式。这两个术语彼此相应，因为 bhāvita 指的是已充分从事 bhāvanā 的人。因此，身修习圆满（bhāvita-kāya）的人已从事身的修习（kāya-bhāvanā），戒行修习圆满（bhāvita-sīla）的人已从事戒行的修习（sīla-bhāvanā），心修习圆满（bhāvita-citta）的人已从事心的修习（citta-bhāvanā），智慧修习圆满（bhāvita-paññā）的人已从事智慧的修习（paññā-bhāvanā）。
+在此，需要了解巴利语的一些基本知识。“修习圆满”（bhāvita）这个词用来描述一个人的品质，可作形容词，也可用在修饰语的位置。另一方面，“修习”（bhāvanā）这个词是一个名词，描述一种行动、一种原则或一种修行形式。这两个术语彼此相应，因为 bhāvita 指的是已充分从事 bhāvanā 的人。因此，身修习圆满（bhāvita-kāya）的人已从事身的修习（kāya-bhāvanā），戒行修习圆满（bhāvita-sīla）的人已从事戒行的修习（sīla-bhāvanā），心修习圆满（bhāvita-citta）的人已从事心的修习（citta-bhāvanā），智慧修习圆满（bhāvita-paññā）的人已从事智慧的修习（paññā-bhāvanā）。
 
 这等同于说，阿罗汉是已完成四种修习的人：他已在身修习、戒行修习、心修习和智慧修习方面有所成就。
 
@@ -346,7 +346,7 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
     2.  业门（kamma-dvāra）：身和语（结合意的交汇点，这构成了三门）。
     
     
-    这个要素可以简单地称为“与世间的互动”，并用 sīla（“行为”）这个词来表示。
+    这个要素可以简单地称为“与世间的互动”，并用意为“行为”的 sīla 一词来表示。
     
 2.  心：心的活动，它有许多心所和特质。首先是“思”，即心的意向作用，也可从意志、思虑、决心或动机等方面来说明。此外，人的心通常兼有正面和负面的特质、优点和缺点。心会体验到乐受和苦受、安乐和不安乐，以及漠然和自满的感觉，并对这些感受起反应，如喜悦和厌恶，以及追求、占有、逃避或摆脱的欲望，这些都会影响人体验事物和行事的方式，例如是否去看某物，选择说什么，以及对谁说话。这个要素简单地称为“心”（citta）或定的范畴（samādhi）。
     
@@ -378,11 +378,11 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 
 这种视角提供了一个概览，其中人们关注过程每个阶段的主要活动。人们分别突出三个要素中的每一个，以便粗糙的要素准备好支持更精细要素的成长并促进其成功。
 
-以砍伐一棵大树为例。首先，必须准备周围区域，以便能够轻松、安全、稳妥地移动（= sīla）。其次，必须准备好力量、勇气、正念、决心、不散乱以及使用斧头的技巧（= samādhi）。第三，必须拥有合适的工具，例如一把优质、锋利且尺寸正确的斧头（= paññā）。如果满足这三个要求，就能成功砍倒大树。
+以砍伐一棵大树为例。首先，必须准备周围区域，以便能够轻松、安全、稳妥地移动，这相当于戒（sīla）。其次，必须准备好力量、勇气、正念、决心、不散乱以及使用斧头的技巧，这相当于定（samādhi）。第三，必须拥有合适的工具，例如一把优质、锋利且尺寸正确的斧头，这相当于慧（paññā）。如果满足这三个要求，就能成功砍倒大树。
 
 然而，就日常生活而言，更仔细的分析揭示了这三个要素始终相互关联、相互依存地运作。因此，为了让人们真正有效地修行，应该鼓励他们觉知这三个要素。他们应当协同发展这些要素：用如理作意（yoniso-manasikāra）来增进理解，用念（sati）来成就实效。
 
-就修行而言，无论从事何种活动，都能够根据三学的原则来审视和修练自己。因此，目标是在所有情况下同时修习戒、定、慧这三个要素。从事一项活动时，会考虑自己的行为是否导致他人的苦恼或痛苦，是否造成伤害，或者是否有助于扶持、鼓励并成就他人（= sīla）。在这些活动中，心处于什么状态？是出于自私、恶意、贪、嗔或痴而行动，还是出于慈爱、祝愿、信心、正念、精进和责任感而行动？当从事一项活动时，心是躁动、焦虑、困惑和沮丧，还是平静、快乐、喜悦、满足和光明（= samādhi）？从事一项活动时，是否以清晰的理解行事？是否辨识其目的、目标和相关原则？是否认识到其潜在的益处和缺点，并完全理解调整和改进活动的方式（= paññā）？
+就修行而言，无论从事何种活动，都能够根据三学的原则来审视和修练自己。因此，目标是在所有情况下同时修习戒、定、慧这三个要素。从事一项活动时，会考虑自己的行为是否导致他人的苦恼或痛苦，是否造成伤害，或者是否有助于扶持、鼓励并成就他人，这属于戒（sīla）。在这些活动中，心处于什么状态？是出于自私、恶意、贪、嗔或痴而行动，还是出于慈爱、祝愿、信心、正念、精进和责任感而行动？当从事一项活动时，心是躁动、焦虑、困惑和沮丧，还是平静、快乐、喜悦、满足和光明？这属于定（samādhi）。从事一项活动时，是否以清晰的理解行事？是否辨识其目的、目标和相关原则？是否认识到其潜在的益处和缺点，并完全理解调整和改进活动的方式？这属于慧（paññā）。
 
 这样，有经验的人能够随时随地修练和审视自己，并评估他们的修行。他们在单一活动中培养三学的所有三个要素。
 
@@ -419,7 +419,7 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 
 请注意，“身的修习圆满”（bhāvita-kāya）在这里定义为培育通过五根与世间的互动，但有时也有不同的解释，即按“身”（kāya）的字面义理解为“身体”，或指物质对象。
 
-如果以这种替代方式扩展 bhāvita-kāya 的含义，那么第二个因素“戒行的修习圆满”（bhāvita-sīla）的定义也会相应调整，如下所示：“戒行的修习圆满”是指培育自己与他人之间的关系或参与社会，以促进和平共处、合作、和谐与相互支持。
+如果以这种替代方式扩展“身的修习圆满”（bhāvita-kāya）的含义，那么第二个因素“戒行的修习圆满”（bhāvita-sīla）的定义也会相应调整，如下所示：“戒行的修习圆满”是指培育自己与他人之间的关系或参与社会，以促进和平共处、合作、和谐与相互支持。
 
 这两个因素的这些替代定义与四种清净戒（pārisuddhi-sīla）的教导相关：
 
@@ -440,9 +440,9 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 
 ### 身的修习圆满
 
-尽管在三藏中有许多佛陀提及 bhāvita-kāya 一词的段落，但并没有对此词的明确解释，仿佛听者总是理解其含义。然而，有时非佛教徒，特别是尼乾陀派教团的成员，会根据他们自己的理解谈论这个主题，佛陀也对此作出了相应的回应。
+尽管在三藏中有许多佛陀提及“身的修习圆满”（bhāvita-kāya）一词的段落，但并没有对此词的明确解释，仿佛听者总是理解其含义。然而，有时非佛教徒，特别是尼乾陀派教团的成员，会根据他们自己的理解谈论这个主题，佛陀也对此作出了相应的回应。
 
-例如，《大萨遮迦经》（Mahāsaccaka Sutta）就记载了这样一段对话，其中讨论了 bhāvita-kāya 和 bhāvita-citta 这两个词：
+例如，《大萨遮迦经》（Mahāsaccaka Sutta）就记载了这样一段对话，其中讨论了“身的修习圆满”（bhāvita-kāya）和“心的修习圆满”（bhāvita-citta）这两个词：
 
 一天早上，著名的尼乾陀派教徒萨遮迦（Saccaka）（他是跋祇地区离车王子的老师）来到佛陀住处，与佛陀交谈。他首先谈到身的修习（kāya-bhāvanā）和心的修习（citta-bhāvanā）。他告诉佛陀，在他看来，佛陀的弟子们只在心修方面精进，而不修身。义注中提到，萨遮迦之所以持这种观点，是因为他观察到比丘们去僻静处修行，但并没有实行严格的苦行。
 
@@ -500,7 +500,7 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 > 已修习诸根的圣者便是这样。[\[56\]](#fn-fn56){:id="fr-fn56"}  
 > [MN 152 / M iii 298](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-152-indriyabhavana/){: target="_blank" rel="noopener"}, Indriyabhāvanā Sutta（节选）
 
-如前所述，如果扩展含义或转换考察的焦点，kāya-bhāvanā 和 bhāvita-kāya 这两个术语就有不同的定义。焦点不再是认知之门或感官，而是转向整个世界，或与感官接触的外部对象——认知对象。接着再区分这些不同的感官对象。如此一来，“身的修习”就定义为通过身体培育人与周围环境的关系，或者发展人与物质事物（包括作为认知对象的其他人）的关系。
+如前所述，如果扩展含义或转换考察的焦点，“身的修习”（kāya-bhāvanā）和“身的修习圆满”（bhāvita-kāya）这两个术语就有不同的定义。焦点不再是认知之门或感官，而是转向整个世界，或与感官接触的外部对象——认知对象。接着再区分这些不同的感官对象。如此一来，“身的修习”就定义为通过身体培育人与周围环境的关系，或者发展人与物质事物（包括作为认知对象的其他人）的关系。
 
 人们大量接触的一组对象是四资具（paccaya）：食物、衣服、住所和药品。引申开来，这组对象还包括所有其他物质物品、消费品、工作中使用的工具和电器等，它们构成了我们与外界互动的大部分。人生的这一领域需要自律和修练，正如关于明智受用四资具的资具依止戒（paccayapaṭisevana-sīla）所示。因此，对物质资具的明智受用，就像根律仪一样，可以包含在身的修习（kāya-bhāvanā）这一因素中。
 
@@ -532,7 +532,7 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 > 是不死法的施予者。  
 > [SN 1.42 / S i 32](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-41-50-aditta/#2-sn-142-给与什么-kiṃdadasutta){: target="_blank" rel="noopener"}, Kiṁdada Sutta
 
-对僧团而言，“住所”涵盖了所有建筑物，从个人僧房（kuṭī）到公共建筑，包括各个寺院，佛陀最初称之为 ārāma（“公园”“树林”）。这些寺院从林地（vana）和皇家公园（uyyāna）发展而来。频婆娑罗王（Bimbisāra）献给佛陀的第一座寺院是竹林园（Veḷuvanaṁ Uyyānaṁ，即“竹林及王家园林”）；佛陀居住时间最长的寺院是祇陀王家园林（Jetavana），后来称为祇树给孤独园。[\[58\]](#fn-fn58){:id="fr-fn58"}
+对僧团而言，“住所”涵盖了所有建筑物，从个人僧房（kuṭī）到公共建筑，包括各个寺院，佛陀最初称之为 ārāma，意为“公园”“树林”。这些寺院从林地（vana）和皇家公园（uyyāna）发展而来。频婆娑罗王（Bimbisāra）献给佛陀的第一座寺院是竹林园（Veḷuvanaṁ Uyyānaṁ，即“竹林及王家园林”）；佛陀居住时间最长的寺院是祇陀王家园林（Jetavana），后来称为祇树给孤独园。[\[58\]](#fn-fn58){:id="fr-fn58"}
 
 寺院住所的含义从城镇和村庄郊区的小林地或大森林边缘的寺院，扩展到包含森林深处（arañña）的地方，包括洞穴、陡峭的峡谷和山脉。最终，僧团的“住所”（senāsana）概念涵盖了整个森林、山脉和居民区，直到它意指人的整个环境——整个世界。
 
@@ -544,11 +544,11 @@ dakkhiṇeyya 意为“应受供养者”。[\[15\]](#fn-fn15){:id="fr-fn15"}这
 
 不仅如此，“园林”一词还将人们与自身存在的根本状态和修行方式联系起来。它把人与感官体验的领域（也就是心）联系起来。在这里，人的“安住之处”或“安住”是喜悦的，这在各种佛法原则中有所体现，例如：独居为愉悦之地（pavivekārāma）；寂静为愉悦之地（paṭisallānārāma）；舍弃不善法为愉悦安住（pahānārāma）；以及培养善法为愉悦安住（bhāvanārāmā）。[\[59\]](#fn-fn59){:id="fr-fn59"}
 
-这里的 ārāma 指的是对一个适当的接触对象所产生的有利感受或态度。这就像是佛法修行者有责任将他们所接触的事物变成快乐的源泉，从他们的住处或居所（对僧侣而言，这已经称为 ārāma）开始，然后将这种感受扩展到他们的一般环境中。
+这里的“愉悦”（ārāma）指的是对一个适当的接触对象所产生的有利感受或态度。这就像是佛法修行者有责任将他们所接触的事物变成快乐的源泉，从他们的住处或居所（对僧侣而言，这已经称为 ārāma）开始，然后将这种感受扩展到他们的一般环境中。
 
 关于人们与住所和周围环境的关系，除了“园林”一词，在描述僧侣、佛法修行者和阿罗汉的生活时，另一个常用的词（可能比“园林”更常用）是 ramaṇīya，译为“令人愉悦的”“清爽的”“宜人的”。这个词指向一种鼓舞人心的周围氛围，这对修行者来说极为有利，并有助于善心的发展。对阿罗汉来说，进入这种愉悦的氛围是容易的，或者说很自然地发生，因为他们与世界的接触没有任何隐藏的烦恼。此外，阿罗汉能够使他们的周围环境变得令人愉悦和清爽，无论对自己还是对那些住在他们身边的人。
 
-ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿佛是三藏本身的一个特色。例如，早在佛陀觉悟前，在他作为菩萨寻找合适的禅修地点，最终在优楼频螺（Uruvelā）找到这样一个地方的故事中，我们就能看到这种表达：
+“宜人”（ramaṇīya）一词在三藏中频繁出现，这种愉悦或清爽的氛围仿佛是三藏本身的一个特色。例如，早在佛陀觉悟前，在他作为菩萨寻找合适的禅修地点，最终在优楼频螺（Uruvelā）找到这样一个地方的故事中，我们就能看到这种表达：
 
 > “这片地方确实令人愉悦（ramaṇīyo vata），有着幽静宜人的树林，清澈流淌的河流，平坦的河岸，附近还有可供乞食的村庄。这确实适合立志精进的族姓子修行。”我便在那里坐下，心想：“这将适合精进。”  
 > [MN 26 / M i 167](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}, Pāsarāsi Sutta
@@ -651,7 +651,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 阿罗汉能够以纯然的悲心帮助他人，因为他们已圆满自身的福祉。他们已“达成自利”（anuppatta-sadattha），且“所作已办”（kata-karaṇīya）。当自身之事（attattha）完成时，个人福祉即圆满（attahita-sampatti）；内心圆满，不再需要为自己担忧。此时，便能全身心投入他人的福祉和关切（parattha），并以利益他人（parahita-paṭipatti）的方式生活。[\[69\]](#fn-fn69){:id="fr-fn69"}凭借这种圆满，阿罗汉获得了“普友”（sabba-mitta）、“普伴”（sabba-sakhi）和“遍愍一切有情”（sabba-bhūtānukampaka）的品质。[\[70\]](#fn-fn70){:id="fr-fn70"}
 
-此处 attha（上文译作“福祉”）一词，并非指通常的“利益”之意。[\[71\]](#fn-fn71){:id="fr-fn71"}它指的是真正的利益，即人生中最重要的一面，特别是那些能促进繁荣、成熟、足智多谋和自力更生的个人特质。（这与所谓的个人利益形成对比，后者往往造成伤害，例如暴饮暴食美味食物。）这种“内在财富”的主要目的是培养美德，特别是智慧，并导向从无明、渴爱和执取的控制力中解脱出来。
+此处的“福祉”（attha）一词，并非指通常的“利益”之意。[\[71\]](#fn-fn71){:id="fr-fn71"}它指的是真正的利益，即人生中最重要的一面，特别是那些能促进繁荣、成熟、足智多谋和自力更生的个人特质。（这与所谓的个人利益形成对比，后者往往造成伤害，例如暴饮暴食美味食物。）这种“内在财富”的主要目的是培养美德，特别是智慧，并导向从无明、渴爱和执取的控制力中解脱出来。
 
 阿罗汉的行为可以分为两类：工作和个人活动。在履行职责方面，阿罗汉往往是引领者。他们以最圆满的方式履行佛陀弟子的职责，因为他们已经摆脱了烦恼的“束缚之网”。佛陀在弘法第一年派遣弟子出去宣扬教法时，在反复强调的教导中，已清楚地揭示了佛陀弟子的职责：为了多数人的利益和安乐（bahujanahitāya bahujanasukhāya）而行，为了悲悯世间（lokānukampāya）而行，以及为了诸天与人的利益、福祉和安乐（atthāya hitāya sukhāya devamanussānaṁ）而行。[\[72\]](#fn-fn72){:id="fr-fn72"}这些品质是梵行（brahmacariya）的重要目标；[\[73\]](#fn-fn73){:id="fr-fn73"}它们是比丘的行为和修行的标准；[\[74\]](#fn-fn74){:id="fr-fn74"}它们是根据佛陀教法被认为是至上人物所具备的美德。[\[75\]](#fn-fn75){:id="fr-fn75"}因此，佛陀弟子在履行职责和工作时，始终会考量这些因素。
 
@@ -858,7 +858,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 > 〔佛陀回答说：〕“随着见的止息，多闻圣弟子不会对那些我未曾解释的事生起疑惑……一个无闻、未开悟的人，不清楚了知见、见的起源、见的止息，以及导致见止息之道。这些见会增长，他将无法从老、死、愁、悲、苦、忧、恼中解脱。”  
 > [AN 7.54 / A iv 67-68](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-054-064-abyakata/#1-an-754-无记经-abyākatasutta){: target="_blank" rel="noopener"}, Abyākata Sutta
 
-阿罗汉智慧的另一个特征是，他不再依赖信，这种特质在巴利语中称为 assaddha（“无信”）。这种品质不同于普通意义上因对他人缺乏信心或固执己见而导致的不信。此处它是指不需要信，因为已清楚地知晓和看见。他亲自了知，不必依赖他人所知。信心是指自己尚未清楚了知时，先依从他人的认识；一旦亲自如实见到，便不再需要依信而知。这是超越信心或信念的亲自了知：
+阿罗汉智慧的另一个特征是，他不再依赖信，这种特质在巴利语中称为“无信”（assaddha）。这种品质不同于普通意义上因对他人缺乏信心或固执己见而导致的不信。此处它是指不需要信，因为已清楚地知晓和看见。他亲自了知，不必依赖他人所知。信心是指自己尚未清楚了知时，先依从他人的认识；一旦亲自如实见到，便不再需要依信而知。这是超越信心或信念的亲自了知：
 
 > 对他自己已完全了知、于他自己已显现的事物，他不对他人抱有信心，无论是沙门、婆罗门、天神、魔罗还是梵天；对这些他自己已完全了知、于他自己已显现的事物，他也不再依他人的话而相信，即：“诸行是无常的；诸行是苦的；诸法是无我的；以无明为缘，有诸行……”[\[126\]](#fn-fn126){:id="fr-fn126"}  
 > Nd. I. 235
@@ -906,7 +906,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 若把未觉悟的众生看作被束缚的人，那么智慧就是斩断束缚的刀，解脱就是从束缚中获得自由，而悲悯则是在不再为自己的事情烦躁不安之后，转向那些仍然被束缚的人，并将他们解救出来。
 
-严格来说，vijjā 是道（magga），而 vimutti 通常被认为是果（phala）。然而，后来的作者将 vimutti 更详细地分为两部分，即道和果。他们说解脱的行为或瞬间是道；已解脱并安住于自由的状态是果。[\[127\]](#fn-fn127){:id="fr-fn127"}涅槃的证悟完成于智慧和解脱；悲悯是随后为他人采取行动。换句话说，自利（attattha）在智慧和解脱时结束；为他人所做之事（parattha）是悲悯随后采取的行动。
+严格来说，明（vijjā）是道（magga），而解脱（vimutti）通常被认为是果（phala）。然而，后来的作者将解脱更详细地分为两部分，即道和果。他们说解脱的行为或瞬间是道；已解脱并安住于自由的状态是果。[\[127\]](#fn-fn127){:id="fr-fn127"}涅槃的证悟完成于智慧和解脱；悲悯是随后为他人采取行动。换句话说，自利（attattha）在智慧和解脱时结束；为他人所做之事（parattha）是悲悯随后采取的行动。
 
 要注意的是，在智慧、解脱和悲悯这三种品质中，解脱是一种结果，是一种已完成的状态，能促成进一步的行动，但它本身不是动因。智慧和悲悯才是行动的主体。智慧是证悟涅槃、成办自身之事的动因；悲悯是帮助成办他人之事的动因。因此，智慧和悲悯被称为佛陀的主要特质。智慧是个人福祉（attattha）或个人利益圆满（attahita-sampatti）的根本要素，而悲悯是他人福祉（parattha）或利益他人实践（parahita-paṭipatti）的根本要素。
 
@@ -973,7 +973,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 > 我等待我的时机，  
 > 就像仆人完成工作  
 > 等待工资一样。  
-> [Thag 17.2 / Thag 第 1002-1003 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-172-舍利弗长老偈-sāriputtattheragāthā){: target="_blank" rel="noopener"}；例如可对照[Thag 14.1 / Thag 第 654-655 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-141-离婆多长老偈-khadiravaniyarevatattheragāthā){: target="_blank" rel="noopener"}, [Thag 15.1 / Thag 第 685-686 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-151-憍陈如长老偈-aññāsikoṇḍaññattheragāthā){: target="_blank" rel="noopener"}
+> [Thag 17.2 / Thag 第 1002-1003 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-172-舍利弗长老偈-sāriputtattheragāthā){: target="_blank" rel="noopener"}；例如可对照 [Thag 14.1 / Thag 第 654-655 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-141-离婆多长老偈-khadiravaniyarevatattheragāthā){: target="_blank" rel="noopener"}, [Thag 15.1 / Thag 第 685-686 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-151-憍陈如长老偈-aññāsikoṇḍaññattheragāthā){: target="_blank" rel="noopener"}
 
 有一次，尊者优波先那（Upasena）在尸陀林（Sītavana）的一个山洞里打坐。两条毒蛇互相追逐时，其中一条蛇落到优波先那身上并咬了他。毒液迅速蔓延。他知道自己快要死了，但他的举止没有改变。他请同住的比丘们把他安置在床上，抬到外面，以便他在露天进入般涅槃。[\[134\]](#fn-fn134){:id="fr-fn134"}
 
@@ -1071,7 +1071,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 此时可以探讨七种圣者（dakkhiṇeyya-puggala）与诸根和解脱之间的联系。通常，七种圣者是从最高到最低列出，但为与前面介绍的八种圣者保持一致，此处从最低到最高列出：[\[143\]](#fn-fn143){:id="fr-fn143"}
 
-有学（sekha 或 sa-upādisesa-puggala）
+有学（sekha）或有余依者（sa-upādisesa-puggala）
 
 1.  随信行者（saddhānusārī）：即以信为主导根，努力证得须陀洹果并修习圣道的人。如果此人证得须陀洹果，他便成为“信解脱者”（saddhā-vimutta）。
     
@@ -1084,7 +1084,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 5.  身证者（kāya-sakkhī）：安住于并“以身触证”八种解脱，并以智慧断除部分漏（āsava）的人。这指的是从证得须陀洹果起，以定为主导根、努力证得阿罗汉果的所有人。如果他们证得阿罗汉果，他们便成为“俱解脱者”（ubhatobhāga-vimutta）。
     
 
-无学（asekha 或 anupādisesa-puggala）
+无学（asekha）或无余依者（anupādisesa-puggala）
 
 {:start="6"}
 6.  慧解脱者（paññā-vimutta）：不住于且不以身触证八种解脱（vimokkha），但以智慧理解圣谛而完全断除诸漏的人。这指的是以观禅（vipassanā）为主要禅修法，直至完全觉悟的阿罗汉。
@@ -1135,7 +1135,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 为避免混淆，在此区分两种教学方式非常重要：（1）间接解释或将考察范围限于特定方面（pariyāya）；（2）直接、绝对和全面解释（nippariyāya）。特别相关的是关于两种阿罗汉的讨论：慧解脱（paññā-vimutta）和俱解脱（ubhatobhāga-vimutta）。俱解脱者以两种方式解脱：他们已证得阿罗汉果，并且也已证得无色界禅那。慧解脱者已证得阿罗汉果，但如果他们证得禅那，其境界不会高于四禅。
 
-虽然只有这两种阿罗汉，但人们在遇到例如将阿罗汉描述为“心解脱者”（cetovimutta）时可能会感到困惑。需要说明的是，心解脱者（cetovimutta）是俱解脱者的另一个名称，这个词只是强调在达到阿罗汉果之前首选的修行模式（在此情况下是止）。并不是说解脱仅由定力获得。
+虽然只有这两种阿罗汉，但人们在遇到例如将阿罗汉描述为“心解脱者”（cetovimutta）时可能会感到困惑。需要说明的是，心解脱者是俱解脱者的另一个名称，这个词只是强调在达到阿罗汉果之前首选的修行模式（在此情况下是止）。并不是说解脱仅由定力获得。
 
 在某些地方，那些同时修习止与观的阿罗汉，会根据哪种根更强而被宽泛地称为心解脱者或慧解脱者（paññā-vimutta）。例如，义注称尊者舍利弗为慧解脱者（paññā-vimutta），而尊者摩诃目犍连（Mahā Moggallāna）为心解脱者（cetovimutta）。[\[151\]](#fn-fn151){:id="fr-fn151"}在某些情况下，这两个术语会被一起使用来描述一位同时达到这两种解脱方式的阿罗汉。[\[152\]](#fn-fn152){:id="fr-fn152"}另一个说明术语如何以不同方式描述阿罗汉的例子是在《无碍解道》中，它对修行者一直到完全觉悟之前，都沿用“信解脱者”（saddhā-vimutta）、“见至者”（diṭṭhippatta）和“身证者”（kāya-sakkhī）这些固定称谓。[\[153\]](#fn-fn153){:id="fr-fn153"}如果未能理解这种间接的解释方式，可能会导致困惑；突然之间就出现了多种类型的阿罗汉。
 
@@ -1503,7 +1503,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 > **附注 7.6　贤善凡夫**
 > {: id="note-7-6"}
 >
-> 这个术语在义注中经常使用，常与盲痴凡夫（andhabāla-puthujjana）成对出现。在《巴利三藏》中，它见于 Nd. I. 131, 138, 232, 313-314, 477-478。在某些地方，它拼写为 puthujjana-kalyāṇaka，例如：Ps. I. 176；Ps. II. 190, 193。在《巴利三藏》中，盲痴凡夫（andhabāla-puthujjana）仅见于：[SN 22.94 / S iii 140](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#2-sn-2294-花经-pupphasutta){: target="_blank" rel="noopener"} 和 [Thag 10.5 / Thag 第 575 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-105-劫波长老偈-kappattheragāthā){: target="_blank" rel="noopener"}；更常用的是“未闻法凡夫”（assutavā puthujjana）这一术语，例如：[MN 1 / M i 1](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-001-mulapariyaya/){: target="_blank" rel="noopener"}；Nd. II. 44；Ps. I. 149；Dhs. 182；Vbh. 364, 368, 375；这个术语经常与多闻圣弟子（sutavā ariyasāvaka）成对使用。义注将这些“贤善凡夫”（kalyāṇa-puthujjana），特别是那些在修行中付出巨大努力、其德行表明他们即将证得须陀洹果的人，归类为“有学”（sekha），与其余七种已觉悟的有学并列。这些贤善凡夫从随信行者和随法行者的阶段起就被纳入此分类。
+> “贤善凡夫”（kalyāṇa-puthujjana）这个术语在义注中经常使用，常与盲痴凡夫（andhabāla-puthujjana）成对出现。在《巴利三藏》中，它见于 Nd. I. 131, 138, 232, 313-314, 477-478。在某些地方，它拼写为 puthujjana-kalyāṇaka，例如：Ps. I. 176；Ps. II. 190, 193。在《巴利三藏》中，盲痴凡夫（andhabāla-puthujjana）仅见于：[SN 22.94 / S iii 140](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#2-sn-2294-花经-pupphasutta){: target="_blank" rel="noopener"} 和 [Thag 10.5 / Thag 第 575 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-105-劫波长老偈-kappattheragāthā){: target="_blank" rel="noopener"}；更常用的是“未闻法凡夫”（assutavā puthujjana）这一术语，例如：[MN 1 / M i 1](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-001-mulapariyaya/){: target="_blank" rel="noopener"}；Nd. II. 44；Ps. I. 149；Dhs. 182；Vbh. 364, 368, 375；这个术语经常与多闻圣弟子（sutavā ariyasāvaka）成对使用。义注将这些“贤善凡夫”（kalyāṇa-puthujjana），特别是那些在修行中付出巨大努力、其德行表明他们即将证得须陀洹果的人，归类为“有学”（sekha），与其余七种已觉悟的有学并列。这些贤善凡夫从随信行者和随法行者的阶段起就被纳入此分类。
 >
 > 对照附注 7.5“随信行者与随法行者”中提到的“小须陀洹”。
 >
@@ -1583,14 +1583,14 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 > **附注 7.7　不可动摇的信心**
 > {: id="note-7-7"}
 >
-> aveccappasāda 有时被翻译为“不可动摇的信心”。此处采用“坚定的智慧信心”这一翻译，以扩展其含义并显示信心与智慧的关系。智慧是平衡的修行中固有的一部分，它以越来越大的清晰度展现自己，直到不再需要提及“信心”这个词。至少，人们应该理解这里的信心是建立在智慧基础上的。avecca 可以翻译为“知晓”“审视”和“以智慧洞察”，参见 [DN 30 / D iii 158](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target="_blank" rel="noopener"}；[Khp 6 / Kh 4](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#6-三宝经-ratanasutta){: target="_blank" rel="noopener"}；[Snp 13 / Sn 40](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#13-snp-13-三宝经-ratanasutta){: target="_blank" rel="noopener"}；[Snp 26 / Sn 66](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#26-snp-26-如法经-dhammikasutta){: target="_blank" rel="noopener"}（DA. III. 933；KhA. 185；SnA. I. 277, 368 有解释）；对照 Rūpa Siddhi Pakaraṇa \[16/17\]中的 avicca 和 [AN 10.48 / A v 88](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-041-050-akkosa/#8-an-1048-出家者应常省察的十法经-pabbajitaabhiṇhasutta){: target="_blank" rel="noopener"} 中的 anuvicca（AA. IV. 98 有解释）。关于 aveccappasāda 的义注段落，参见 AA. II. 333；AA. III. 363；DA. II. 544。一个简洁的定义将 aveccappasāda 等同于 acalappasāda，例如：DA. II. 646；DA. III. 1021；SA. II. 74；SA. III. 90, 276；AA. I. 396；AA. V. 44。另参见 aveccappasāda 与 [MN 7 / M i 37](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-007-vattha/){: target="_blank" rel="noopener"} 中舍弃十六种 upakkilesa 之间的关系。
+> 此处把 aveccappasāda 译作“坚定的智慧信心”，而不取有时所用的“不可动摇的信心”，以扩展其含义并显示信心与智慧的关系。智慧是平衡的修行中固有的一部分，它以越来越大的清晰度展现自己，直到不再需要提及“信心”这个词。至少，人们应该理解这里的信心是建立在智慧基础上的。avecca 可以翻译为“知晓”“审视”和“以智慧洞察”，参见 [DN 30 / D iii 158](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target="_blank" rel="noopener"}；[Khp 6 / Kh 4](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#6-三宝经-ratanasutta){: target="_blank" rel="noopener"}；[Snp 13 / Sn 40](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#13-snp-13-三宝经-ratanasutta){: target="_blank" rel="noopener"}；[Snp 26 / Sn 66](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#26-snp-26-如法经-dhammikasutta){: target="_blank" rel="noopener"}（DA. III. 933；KhA. 185；SnA. I. 277, 368 有解释）；对照《词形成就论》（Rūpa Siddhi Pakaraṇa）\[16/17\] 中的 avicca 和 [AN 10.48 / A v 88](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-041-050-akkosa/#8-an-1048-出家者应常省察的十法经-pabbajitaabhiṇhasutta){: target="_blank" rel="noopener"} 中的 anuvicca（AA. IV. 98 有解释）。关于 aveccappasāda 的义注段落，参见 AA. II. 333；AA. III. 363；DA. II. 544。一个简洁的定义将 aveccappasāda 等同于“不动摇的信心”（acalappasāda），例如：DA. II. 646；DA. III. 1021；SA. II. 74；SA. III. 90, 276；AA. I. 396；AA. V. 44。另参见 aveccappasāda 与 [MN 7 / M i 37](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-007-vattha/){: target="_blank" rel="noopener"} 中舍弃十六种随烦恼（upakkilesa）之间的关系。
 
 <!-- quotation-boundary -->
 
 > **附注 7.8　无可指责的**
 > {: id="note-7-8"}
 >
-> 根据 DA. II. 537；AA. III. 345；VinṬ.：Parivāra-ṭīkā, Antarapeyyālaṁ, Katipucchāvāravaṇṇanā 等，aparāmaṭṭha 一词可以有两种翻译：第一，“无可指责的”：行为是完美的，没有人能真正找到它的缺点。第二，行为不被渴爱和邪见所染污——它是纯净的，并且按照道德行为应有的方式去实践——它没有歧义或隐藏的动机，例如为了获得个人利益或地位。这种戒行受到圣者珍视（ariyakanta-sīla）；佛陀说这是最高的行为模式（[AN 5.32 / A iii 36](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#2-an-532-准提王童女经-cundīsutta){: target="_blank" rel="noopener"}）。
+> 根据 DA. II. 537；AA. III. 345；VinṬ.：Parivāra-ṭīkā, Antarapeyyālaṁ, Katipucchāvāravaṇṇanā 等，“无可指责的”（aparāmaṭṭha）一词可以有两种翻译：第一，“无可指责的”：行为是完美的，没有人能真正找到它的缺点。第二，行为不被渴爱和邪见所染污——它是纯净的，并且按照道德行为应有的方式去实践——它没有歧义或隐藏的动机，例如为了获得个人利益或地位。这种戒行受到圣者珍视（ariyakanta-sīla）；佛陀说这是最高的行为模式（[AN 5.32 / A iii 36](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#2-an-532-准提王童女经-cundīsutta){: target="_blank" rel="noopener"}）。
 
 在这三项准则中，四入流支是须陀洹直接的特质。其余两项准则分别是四入流支的因和果。理解“圣理”（缘起之法）是入流支的因，因为当智慧洞察此自然法则时，信心就稳定且基于理性，行为也符合道德原则。第一项准则则是果，因为当信心和行为达到此阶段时，“恐怖的恶报”就止息了。因此，《巴利三藏》通常只提及四入流支，作为须陀洹不变的特质：
 
@@ -1615,7 +1615,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 > 比丘们，一位女性圣弟子若在五方面增长，便是在圣者的增长上增长，从而获得此身的精髓，获得最殊胜的成果。哪五方面呢？她增长信心、戒行、多闻、布施和智慧。
 >
 > 当她在信心、戒行、多闻、布施和智慧方面成长时，有德行而明智的女性弟子就在当下为自己获得了精髓。[\[215\]](#fn-fn215){:id="fr-fn215"}  
-> [AN 5.64 / A iii 80](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#4-an-564-五增长经之二-dutiyavaḍḍhisutta){: target="_blank" rel="noopener"}；[SN 37.34 / S iv 250](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-37-matugama/sn-37-matugama/#310-sn-3734-增长经-vaḍḍhīsutta){: target="_blank" rel="noopener"}；对照[AN 10.74 / A v 137](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-071-080-akankha/#4-an-1074-十增长经-vaḍḍhisutta){: target="_blank" rel="noopener"}
+> [AN 5.64 / A iii 80](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#4-an-564-五增长经之二-dutiyavaḍḍhisutta){: target="_blank" rel="noopener"}；[SN 37.34 / S iv 250](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-37-matugama/sn-37-matugama/#310-sn-3734-增长经-vaḍḍhīsutta){: target="_blank" rel="noopener"}；对照 [AN 10.74 / A v 137](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-071-080-akankha/#4-an-1074-十增长经-vaḍḍhisutta){: target="_blank" rel="noopener"}
 >
 > 一位比丘具足信心、戒行、多闻、布施和智慧。他思忖：“啊，愿我以亲身证知，就在当下进入并安住于那因诸漏灭尽而无漏的心解脱和慧解脱！”而他以亲身证知，就在当下进入并安住于那因诸漏灭尽而无漏的心解脱和慧解脱。[\[216\]](#fn-fn216){:id="fr-fn216"}  
 > [MN 120 / M iii 103](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-120-sankharupapatti/){: target="_blank" rel="noopener"}, Saṅkhārupapatti Sutta
@@ -1765,7 +1765,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 > 〔摩诃那摩：〕世尊，怎样才算是居士在智慧上圆满呢？
 >
 > 〔佛陀：〕在此，一位圣弟子有智慧；他拥有……洞察真理的智慧，导向苦的彻底灭尽。如此，这位居士就在智慧上圆满。[\[238\]](#fn-fn238){:id="fr-fn238"}  
-> [SN 55.37 / S v 395](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#7-sn-5537-摩诃那摩-mahānāmasutta){: target="_blank" rel="noopener"}；对照[AN 8.25–26 / A iv 220-223](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#5-an-825-摩诃那摩经-mahānāmasutta){: target="_blank" rel="noopener"}
+> [SN 55.37 / S v 395](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#7-sn-5537-摩诃那摩-mahānāmasutta){: target="_blank" rel="noopener"}；对照 [AN 8.25–26 / A iv 220-223](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#5-an-825-摩诃那摩经-mahānāmasutta){: target="_blank" rel="noopener"}
 
 下面再次看看随信行者（saddhānusārī）和随法行者（dhammānusārī），他们的级别仅次于须陀洹：
 
@@ -1840,7 +1840,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 “闻”，即由听闻、阅读、学习、新闻媒体或任何其他来源获得的知识，也就是对觉悟者的教法“圣法”（ariya-dhamma）的知识，这些教法揭示了最高的生命之道和觉醒之路。为世间的职业和日常活动（例如艺术和科学）获得的知识，不足以成为“圣弟子”。世间知识因人而异，并非总是无害。尽管它被开发出来以解决问题并产生安乐，但往往事与愿违，制造出各种复杂问题。因此，它与此处所指的多闻不同。
 
-圣弟子的知识总是有益的。它是每个人过上美好生活所需的知识。它使人们能够运用专业知识来促进个人和社会福祉。它能有效地防止伤害并解决问题。最重要的是，唯有它能将凡夫导向觉悟。为了使专业知识成为解决问题的有效工具，它必须与圣法的知识保持一致。然而，所有这些形式的知识，包括圣法的知识，最初都像一个储存原材料的仓库。这些知识尚未被应用来真正解决自己的事务。在获得知识后，人会加以吸收、化为己有，成为某种观点或信念。但要使知识真正有效，它必须成为智慧的工具，此时它发展成为分析和辨别性的知识，并融入到系统、全面的修行中（dhammānudhamma-paṭipatti）。
+圣弟子的知识总是有益的。它是每个人过上美好生活所需的知识。它使人们能够运用专业知识来促进个人和社会福祉。它能有效地防止伤害并解决问题。最重要的是，唯有它能将凡夫导向觉悟。为了使专业知识成为解决问题的有效工具，它必须与圣法的知识保持一致。然而，所有这些形式的知识，包括圣法的知识，最初都像一个储存原材料的仓库。这些知识尚未被应用来真正解决自己的事务。在获得知识后，人会加以吸收、化为己有，成为某种观点或信念。但要使知识真正有效，它必须成为智慧的工具，此时它发展成为分析和辨别性的知识，并融入系统、全面的修行（dhammānudhamma-paṭipatti）之中。
 
 ### 布施
 
@@ -1919,9 +1919,9 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 >
 > 或者说，“对真理发现者智慧的信心”。值得注意的是，佛陀在此处使用“如来”一词来指代自己，因为佛陀有许多称号，每个称号都强调不同的特质。
 >
-> 在此处使用“如来”一词与佛陀描述自然法则的段落相符，这些法则自主存在，不依赖如来的出现；如来仅仅是这些真理的发现者和揭示者（参见[AN 3.137 / A i 286](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-134-146-yodhajiva/#4-an-3137-如来出世经-uppādāsutta){: target="_blank" rel="noopener"}；[SN 12.20 / S ii 25](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#10-sn-1220-缘经-paccayasutta){: target="_blank" rel="noopener"}）。
+> 在此处使用“如来”一词与佛陀描述自然法则的段落相符，这些法则自主存在，不依赖如来的出现；如来仅仅是这些真理的发现者和揭示者（参见 [AN 3.137 / A i 286](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-134-146-yodhajiva/#4-an-3137-如来出世经-uppādāsutta){: target="_blank" rel="noopener"}；[SN 12.20 / S ii 25](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#10-sn-1220-缘经-paccayasutta){: target="_blank" rel="noopener"}）。
 >
-> 在许多场合，“如来”一词被翻译为“众生”（例如：[MN 63 / M i 426](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-063-culamalukya/){: target="_blank" rel="noopener"}；[SN 44.7–8 / S iv 395](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#17-sn-447-目犍连经-moggallānasutta){: target="_blank" rel="noopener"}；MA. III. 142 有解释）。有兴趣的学者可以对照此处的 bodhi 与大乘传统中的佛性概念。
+> 在许多场合，“如来”一词被翻译为“众生”（例如：[MN 63 / M i 426](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-063-culamalukya/){: target="_blank" rel="noopener"}；[SN 44.7–8 / S iv 395](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#17-sn-447-目犍连经-moggallānasutta){: target="_blank" rel="noopener"}；MA. III. 142 有解释）。有兴趣的学者可以对照此处的“菩提”（bodhi）与大乘传统中的佛性概念。
 
 实际上，对佛陀觉悟的信心涵盖了对三宝的信心：相信人能够培育智慧，直至解决心中最微细的烦恼，并且能够达到最高的解脱和彻底的安乐，就像佛陀所能成就的那样；相信这些修行原则和最高目标是基于自然法则的真理的一部分；并且相信有人已经达到了这个目标，他们组成了一个圣者的僧团，已经验证了真理，传播佛法，散播福祉，并已充分准备好帮助他人加入这个圣者的僧团。
 
@@ -1988,7 +1988,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 戒禁取是十结中最常被误解的一结。在《经集》中，佛陀经常谈到某些人的邪见，他们相信仅仅通过持守戒律和宗教仪式就能获得清净。[\[255\]](#fn-fn255){:id="fr-fn255"}这里所说的“清净”（suddhi）指的是宗教生活的目的，等同于解脱（vimutti）。[\[256\]](#fn-fn256){:id="fr-fn256"}这种邪见可能表现为为了升天而遵守戒律和仪式，如同经文中的常见段落所揭示的：“他有这样的见解：‘以此戒、此苦行、此梵行，我将成为某位天神或天众之一。’”[\[257\]](#fn-fn257){:id="fr-fn257"}圣弟子，也就是觉悟者和真实贤者，不持此见，并且“放下了”戒律和宗教仪式。[\[258\]](#fn-fn258){:id="fr-fn258"}在《大义释》（Mahāniddesa）和《小义释》中有许多段落解释这种对戒和仪轨的执着。例如：
 
 > 一些婆罗门和沙门将清净等同于戒行。他们相信清净、无垢、解脱、离缚和自在仅仅来自戒、节制（saññama）、律仪（saṁvara）和顺从……一些婆罗门和沙门将清净等同于宗教苦行。他们奉行象行（hatthi-vata）、马行（assa-vata）、牛行（go-vata）等禁行……他们遵守梵天仪轨、天人仪轨、向四方祈祷……[\[259\]](#fn-fn259){:id="fr-fn259"}  
-> Nd. I. 88-89。对照Nd. I. 92-93, 188, 310；Nd. II. 11, 28。
+> Nd. I. 88-89。对照 Nd. I. 92-93, 188, 310；Nd. II. 11, 28。
 
 这个解释有助于澄清阿毗达摩中戒禁取的定义：戒禁取是此法与律之外的沙门和婆罗门所持的这种见解和信念：“清净源于持戒和苦行。”[\[260\]](#fn-fn260){:id="fr-fn260"}“此法与律之外的”这一限定语可能导致一些人误解戒禁取只存在于其他宗教中。这段来自论藏的经文仅仅是一个例子；它可以改写为：像其他（非佛教）沙门和婆罗门那样的信仰。事实上，根本不需要添加“其他”或“之外”这些词。在《经集》《大义释》[\[261\]](#fn-fn261){:id="fr-fn261"}或义注[\[262\]](#fn-fn262){:id="fr-fn262"}中，这些词都没有被使用。因为如果执着于这种邪见，即使是佛教徒，也是“之外”的。
 
@@ -1996,11 +1996,11 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 戒禁取（sīlabbata-parāmāsa）由戒、禁、取三部分组成：戒是戒行（sīla），禁是禁行或仪轨（vata），取是执取（parāmāsa）。戒和禁这两个词在《大义释》中有解释，如上所述。[\[263\]](#fn-fn263){:id="fr-fn263"}《大义释》进一步阐述说，有些事物既是戒也是禁，而有些是禁但不是戒。例如，在比丘戒律（律）中，那些与防护（saṁyama 或 saññama）、律仪（saṁvara）和戒行清净相关的方面是戒。那些与誓愿或奉行相关的方面是禁。作为禁但不是戒的行持例子是头陀支（dhutaṅga-vata），例如发愿住森林、只食托钵所得食物和穿粪扫衣。[\[264\]](#fn-fn264){:id="fr-fn264"}关于其他传统的僧侣，例如为了投生天界而遵守“狗行”（kukkura-vata）者，义注说戒是模仿狗的行为，而禁是这种行持的特定程序。[\[265\]](#fn-fn265){:id="fr-fn265"}对佛教徒来说，戒的例子是持守五戒，禁的例子是遵守头陀行。[\[266\]](#fn-fn266){:id="fr-fn266"}对比丘来说，义注偶尔会说四遍净戒（pārisuddhi-sīla）是戒，而十三头陀支是禁。[\[267\]](#fn-fn267){:id="fr-fn267"}
 
-取（parāmāsa）有时被翻译为“抚摸”或“爱抚”，但在《巴利三藏》中，其一般含义是“执取”或“抓住”，例如：比丘“抓住”居士；[\[268\]](#fn-fn268){:id="fr-fn268"}长生“抓住”迦尸国国王的头欲将其杀死；[\[269\]](#fn-fn269){:id="fr-fn269"}佛陀不“执着”于他所知；[\[270\]](#fn-fn270){:id="fr-fn270"}不应“取”他人不随意施予之物；[\[271\]](#fn-fn271){:id="fr-fn271"}“执取”棍棒和刀剑以战斗。[\[272\]](#fn-fn272){:id="fr-fn272"}“抚摸”的定义可能来自《本生经》（Jātaka）中描述睒子、古萨和曼达维亚出生的故事，其中一位圣者触摸了母亲的肚脐。[\[273\]](#fn-fn273){:id="fr-fn273"}也许它也受到 [BV 2.2 / Vin iii 121](https://aipali.true-dhamma.com/vinaya/bv/kanda-02-sanghadisesa/bv-02-02-kayasamsagga/){: target="_blank" rel="noopener"} 的影响，该处将 parāmasanā 定义为“抚摸”或“摩擦”（ito cito ca sañcopanā）。然而，取的主要含义被清楚地定义为：sabhāvaṁ atikkamitvā parato āmasatīti parāmāso——“越过本性而从他处执取”，即越过或扭曲真相，将某事物看得比实际情况更重要。[\[274\]](#fn-fn274){:id="fr-fn274"}例如，可能错误地相信某物是常住的，而事实上它是无常的。戒律和宗教仪式本是为修行奠定基础，人却可能没有领会要点，而相信解脱仅仅来自遵守这些戒律和仪式。
+取（parāmāsa）有时被翻译为“抚摸”或“爱抚”，但在《巴利三藏》中，其一般含义是“执取”或“抓住”，例如：比丘“抓住”居士；[\[268\]](#fn-fn268){:id="fr-fn268"}长生“抓住”迦尸国国王的头欲将其杀死；[\[269\]](#fn-fn269){:id="fr-fn269"}佛陀不“执着”于他所知；[\[270\]](#fn-fn270){:id="fr-fn270"}不应“取”他人不随意施予之物；[\[271\]](#fn-fn271){:id="fr-fn271"}“执取”棍棒和刀剑以战斗。[\[272\]](#fn-fn272){:id="fr-fn272"}“抚摸”的定义可能来自《本生经》（Jātaka）中描述睒子、古萨和曼达维亚出生的故事，其中一位圣者触摸了母亲的肚脐。[\[273\]](#fn-fn273){:id="fr-fn273"}也许它也受到 [BV 2.2 / Vin iii 121](https://aipali.true-dhamma.com/vinaya/bv/kanda-02-sanghadisesa/bv-02-02-kayasamsagga/){: target="_blank" rel="noopener"} 的影响，该处将 parāmasanā 定义为“抚摸”或“摩擦”（ito cito ca sañcopanā）。然而，取的主要含义被清楚地定义为：“越过本性而从他处执取”（sabhāvaṁ atikkamitvā parato āmasatīti parāmāso），即越过或扭曲真相，将某事物看得比实际情况更重要。[\[274\]](#fn-fn274){:id="fr-fn274"}例如，可能错误地相信某物是常住的，而事实上它是无常的。戒律和宗教仪式本是为修行奠定基础，人却可能没有领会要点，而相信解脱仅仅来自遵守这些戒律和仪式。
 
 戒禁取是一种见解（diṭṭhi）。[\[275\]](#fn-fn275){:id="fr-fn275"}有人可能会问，这一结与第一结，也就是有身见（sakkāya-diṭṭhi），有何区别，因为后者也是一种见解。义注解释说，有身见，即对“自我”的坚定信念，是多数人固有的见解，不需要逻辑推理或他人传授。戒禁取具有外部或社会情境；它与人所认为的对错行为有关。[\[276\]](#fn-fn276){:id="fr-fn276"}因为它关乎修行，义注因此将戒禁取归类为“自我折磨”（attakilamathānuyoga），这是佛教徒为行走中道而必须避免的两种极端之一。[\[277\]](#fn-fn277){:id="fr-fn277"}
 
-取（parāmāsa）常以过去分词形式 parāmaṭṭha（“触及”“执取”）出现，意为染污。事物被染污是因为它被渴爱所“玷污”：持戒是为了换取回报（财富、名誉、赞扬、安乐等），或投生到其宗教所宣说的某种境界。纯净的戒行被称为“未被执取的”（aparāmaṭṭha），即不被渴爱所玷污，以智慧自主地持守戒行，不沦为渴爱和成见的奴隶。这是须陀洹的戒。[\[278\]](#fn-fn278){:id="fr-fn278"}
+取（parāmāsa）常以过去分词形式 parāmaṭṭha 出现，这个形式字面意为“触及”“执取”，在此指染污。事物被染污是因为它被渴爱所“玷污”：持戒是为了换取回报（财富、名誉、赞扬、安乐等），或投生到其宗教所宣说的某种境界。纯净的戒行被称为“未被执取的”（aparāmaṭṭha），即不被渴爱所玷污，以智慧自主地持守戒行，不沦为渴爱和成见的奴隶。这是须陀洹的戒。[\[278\]](#fn-fn278){:id="fr-fn278"}
 
 对戒律和仪式的这种执着所带来的进一步后果是人们之间关于谁对谁错的争论。它可能产生傲慢和自负，轻视那些被认为不那么严格或不那么有道德的人。[\[279\]](#fn-fn279){:id="fr-fn279"}
 
@@ -2016,11 +2016,11 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 ## 附录二：四种修习成就与四种修习的关联
 
-在《巴利三藏》中，尽管佛陀在许多段落中提及了阿罗汉圆满修行的四个方面，也就是他在身（bhāvita-kāya）、戒（bhāvita-sīla）、心（bhāvita-citta）和慧（bhāvita-paññā）方面都已培育圆满，但没有一个段落将这四个方面一起定义。只有在特定情况下，例如为纠正对这些修行的一个或几个方面的误解，才会有对其中一个或几个方面的定义。这可能是因为在佛陀时代，他的弟子们熟悉这些术语，因此无需定义它们。包含定义的段落，往往是佛陀回答或开示游方者、外道沙门等非佛教徒时所说。
+在《巴利三藏》中，尽管佛陀在许多段落中提及了阿罗汉圆满修行的四个方面，也就是他已达到身的修习圆满（bhāvita-kāya）、戒的修习圆满（bhāvita-sīla）、心的修习圆满（bhāvita-citta）和慧的修习圆满（bhāvita-paññā），但没有一个段落将这四个方面一起定义。只有在特定情况下，例如为纠正对这些修行的一个或几个方面的误解，才会有对其中一个或几个方面的定义。这可能是因为在佛陀时代，他的弟子们熟悉这些术语，因此无需定义它们。包含定义的段落，往往是佛陀回答或开示游方者、外道沙门等非佛教徒时所说。
 
 同样，导向修习成就（bhāvita）的四种修习（bhāvanā）在《巴利三藏》中也没有作为一个整体出现，除非算上缅甸版本，其中包含了《藏释》（Peṭakopadesa）。该文本包含以下段落：“以八正道，一个人也获得了四种修习：戒的修习（sīla-bhāvanā）、身的修习（kāya-bhāvanā）、心的修习（citta-bhāvanā）和慧的修习（paññā-bhāvanā）。”[\[287\]](#fn-fn287){:id="fr-fn287"}
 
-《巴利三藏》中的其他段落最多只提及三种修习。继三学之后，《众集经》（Saṅgīti Sutta）将三种修习安排如下：“三学包括增上戒学（adhisīla-sikkhā）、增上心学（adhicitta-sikkhā）和增上慧学（adhipaññā-sikkhā）；三种修习包括身的修习、心的修习和慧的修习。”[\[288\]](#fn-fn288){:id="fr-fn288"}另请注意，术语 sīla-bhāvanā（戒的修习）根本没有出现在《巴利三藏》中（除了前面提到的《藏释》）。因此，术语 sīla-bhāvanā 仅隐含在术语 bhāvita-sīla（戒的修习圆满）中。
+《巴利三藏》中的其他段落最多只提及三种修习。继三学之后，《众集经》（Saṅgīti Sutta）将三种修习安排如下：“三学包括增上戒学（adhisīla-sikkhā）、增上心学（adhicitta-sikkhā）和增上慧学（adhipaññā-sikkhā）；三种修习包括身的修习、心的修习和慧的修习。”[\[288\]](#fn-fn288){:id="fr-fn288"}另请注意，“戒的修习”（sīla-bhāvanā）这一术语根本没有出现在《巴利三藏》中（除了前面提到的《藏释》）。因此，sīla-bhāvanā 仅隐含在“戒的修习圆满”（bhāvita-sīla）这一术语中。
 
 相比之下，义注经常将四种修习成就（bhāvita）和四种修习（bhāvanā）作为一个统一的整体提及，并对这些术语提供了相当多的解释。然而，这些解释有时相互矛盾。
 
@@ -2030,13 +2030,13 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 现将此段落与同样收入缅甸《巴利三藏》的《导论》（Nettipakaraṇa）对照。在此，四种修习（bhāvanā）没有被解释，但与修习本质相关的四种修习成就（bhāvita）却得到了解释。可见这里的解释与《藏释》相矛盾：“三聚（khandha）之中，戒蕴（sīla-khandha）和定蕴（samādhi-khandha）构成止（samatha），而慧蕴（paññā-khandha）构成观（vipassanā）……那位比丘身的修习圆满，戒的修习圆满，心的修习圆满，慧的修习圆满。当身的修习圆满时，两种道支得以完善：正业和正精进；当戒的修习圆满时，两种道支得以完善：正语和正命；当心的修习圆满时，两种道支得以完善：正念和正定；当慧的修习圆满时，两种道支得以完善：正见和正思惟。”[\[290\]](#fn-fn290){:id="fr-fn290"}
 
-请注意，“修习”（bhāvanā）和“修习成就”（bhāvita）也可以译为“培育”或“（圆满）培育”。经文使用术语 vaḍḍhanā 作为这些术语的同义词，例如：bhāvita-kāyoti vaḍḍhita-kāyo[\[291\]](#fn-fn291){:id="fr-fn291"}和 bhāvita-sīloti vaḍḍhita-sīlo。[\[292\]](#fn-fn292){:id="fr-fn292"}
+请注意，“修习”（bhāvanā）和“修习成就”（bhāvita）也可以译为“培育”或“（圆满）培育”。经文使用“增长”（vaḍḍhanā）一词作为这些术语的同义词，例如：“身的修习圆满，即身已增长”（bhāvita-kāyoti vaḍḍhita-kāyo）[\[291\]](#fn-fn291){:id="fr-fn291"}和“戒的修习圆满，即戒已增长”（bhāvita-sīloti vaḍḍhita-sīlo）。[\[292\]](#fn-fn292){:id="fr-fn292"}
 
 大多数义注的解释都与《导论》一致，这似乎与《藏释》相悖。例如，取自《导论》义注的一段话：“随着增上威仪戒（abhisamācārika-sīla）的圆满，一个人身的修习圆满（bhāvita-kāya）；随着梵行初阶戒（ādibrahmacariyaka-sīla）的圆满，一个人戒的修习圆满（bhāvita-sīla）。此外，以根律仪（indriya-saṁvara），一个人〔五根门之〕身的修习圆满（bhāvita-kāya）；以其他形式的道德行为，一个人戒的修习圆满。”[\[293\]](#fn-fn293){:id="fr-fn293"}
 
 《增支部》的义注提供了一个类似但独特的解释：“以身的修习（kāya-bhāvanā），即以身随观（kāyānupassanā），一个人被称为身的修习圆满（bhāvita-kāya）……此外，以完善五根门（pañcadvāra），一个人身的修习圆满。这里的术语‘身的修习圆满’指的是作为根律仪（indriyasaṁvara-sīla）的戒；术语‘戒的修习圆满’（bhāvita-sīla）指的是其余三种戒。”[\[294\]](#fn-fn294){:id="fr-fn294"}其他义注和复注书包含对术语 bhāvanā 和 bhāvita 的零星解释。例如，《相应部》（Saṁyutta Nikāya）的义注指出：“术语 bhāvita-kāya 指的是具足五根门的身。”[\[295\]](#fn-fn295){:id="fr-fn295"}这段话与上面引用的两段义注内容一致。
 
-此外，一些义注和复注书强调，在四种修习中，术语 bhāvanā 并非指正在进行中、为达到目标而应用的修行，而是指阿罗汉已完成或已达到目标的修行。例如：“它是已修习圆满所成的修习。”[\[296\]](#fn-fn296){:id="fr-fn296"}
+此外，一些义注和复注书强调，在四种修习中，“修习”（bhāvanā）一词并非指正在进行中、为达到目标而应用的修行，而是指阿罗汉已完成或已达到目标的修行。例如：“它是已修习圆满所成的修习。”[\[296\]](#fn-fn296){:id="fr-fn296"}
 
 ## 附录三：多闻者、圣弟子和圣法
 
@@ -2044,7 +2044,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 
 在《巴利三藏》中，“圣法”（ariya-dhamma）一词可以指十善业道（kusala-kammapatha），[\[297\]](#fn-fn297){:id="fr-fn297"}指十无学法（asekha-dhamma），也称为十正性（sammatta）：八正道加上正智（sammā-ñāṇa）和正解脱（sammā-vimutti），[\[298\]](#fn-fn298){:id="fr-fn298"}或者仅仅指五戒。[\[299\]](#fn-fn299){:id="fr-fn299"}解释这些圣典引用的义注对 ariya-dhamma 给出了广义的定义，意为“种种修行素质”，例如念住（satipaṭṭhāna）。
 
-关于术语 ariya（或 ariya-puggala，圣者），这些义注说它通常指佛陀、独觉佛和佛教弟子，但当“圣者”（ariya）与“善士”（sappurisa）成对出现时，前者仅指佛陀，而“善士”（或 sappurisa-jana）则指独觉佛和佛教弟子。[\[300\]](#fn-fn300){:id="fr-fn300"}
+关于“圣者”（ariya 或 ariya-puggala）这一术语，这些义注说它通常指佛陀、独觉佛和佛教弟子，但当“圣者”（ariya）与“善士”（sappurisa）成对出现时，前者仅指佛陀，而“善士”（亦作 sappurisa-jana）则指独觉佛和佛教弟子。[\[300\]](#fn-fn300){:id="fr-fn300"}
 
 ## 附录四：布施的动机
 
@@ -2259,7 +2259,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[4\] 译者注：吠陀指古婆罗门教神圣文本的集合。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] [SN 56.23 / S v 433](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-21-30-kotigama/#3-sn-5623-正等正觉者-sammāsambuddhasutta){: target="_blank" rel="noopener"}（引用于 Vism. 495；在《巴利三藏》中，“ariyoti”一词已消失。另参见 ItA. I. 85；PsA. I. 62）。对照[SN 56.27–28 / S v 435](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-21-30-kotigama/#7-sn-5627-真如经-tathasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] [SN 56.23 / S v 433](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-21-30-kotigama/#3-sn-5623-正等正觉者-sammāsambuddhasutta){: target="_blank" rel="noopener"}（引用于 Vism. 495；在《巴利三藏》中，意为“称为圣者”的 ariyoti 一词已消失。另参见 ItA. I. 85；PsA. I. 62）。对照 [SN 56.27–28 / S v 435](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-21-30-kotigama/#7-sn-5627-真如经-tathasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
 \[6\] 亦作：ārya-dhamma。[Snp 24 / Sn 62](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#24-snp-24-尼拘律劫波经-nigrodhakappasutta){: target="_blank" rel="noopener"}；SnA. I. 350.[&nbsp;↩&nbsp;](#fr-fn6)
@@ -2277,7 +2277,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[10\] 译者注：“独觉佛”指独自证得至上觉悟，但不向世人宣说此真理的人。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
-\[11\] VinA. I. 165；DA. III. 1009；Nd1A. II. 379；NdA. \[2/200\]；Vism. 425. 阿毗达摩（Abhidhamma）的《分别论》（Vibhaṅga）将“圣（ariya）”定义为包括佛陀和佛陀的弟子（Vbh. 259）。〔译者注：尽管“圣”（ariya）通常指“已觉悟的”弟子，但也有例外。见下文。〕[&nbsp;↩&nbsp;](#fr-fn11)
+\[11\] VinA. I. 165；DA. III. 1009；Nd1A. II. 379；NdA. \[2/200\]；Vism. 425. 阿毗达摩（Abhidhamma）的《分别论》（Vibhaṅga）将“圣”（ariya）定义为包括佛陀和佛陀的弟子（Vbh. 259）。〔译者注：尽管“圣”（ariya）通常指“已觉悟的”弟子，但也有例外。见下文。〕[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
 \[12\] 例如：MA. I. 60；SA. III. 208；Nd1A. II. 272；DhsA. 349.[&nbsp;↩&nbsp;](#fr-fn12)
@@ -2289,7 +2289,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[14\] “圣”（ariya）一词有时也可指世间（lokiya）的，例如：SA. I. 35；SA. III. 303.[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
-\[15\] 供养 = 布施（dakkhiṇā；梵语：dakshiṇā）。dakkhiṇā + neyya（taddhita，即“次生词”后缀）= 应受供养者（dakkhiṇeyya）。[&nbsp;↩&nbsp;](#fr-fn15)
+\[15\] 供养 = 布施（dakkhiṇā；梵语：dakṣiṇā）。dakkhiṇā + neyya（taddhita，即“次生词”后缀）= 应受供养者（dakkhiṇeyya）。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
 \[16\] 义注提及那些基于对业（kamma）和业果（kamma-vipāka）的信心而给予之物，而非期望医疗援助或其他恩惠而给予；参见\[KhA. 200\]。有些地方提及那些相信“来世”（paraloka）者所供养之物；例如：Vism. 220；ItA. I. 88；VinṬ.: Pārājikakaṇḍaṁ, Sikkhāpaccakkhānavibhaṅgavaṇṇanā.[&nbsp;↩&nbsp;](#fr-fn16)
@@ -2316,7 +2316,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[23\] VinṬ.: Nissaggiyakaṇḍaṁ, Kosiyavaggo, Rūpiyasikkhāpadavaṇṇanā；MA. III. 343；SA. II. 199；AA. I. 72；Vism. 43；VismṬ.: Sīlaniddesavaṇṇanā, Catupārisuddhisampādanavidhivaṇṇanā.[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
-\[24\] 参见[Dhp 49](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-033-075-citta-puppha-bala/#45-dhp-49-吝啬富翁憍尸罗的故事-macchariyakosiyaseṭṭhivatthu){: target="_blank" rel="noopener"}, Pupphavagga。[&nbsp;↩&nbsp;](#fr-fn24)
+\[24\] 参见 [Dhp 49](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-033-075-citta-puppha-bala/#45-dhp-49-吝啬富翁憍尸罗的故事-macchariyakosiyaseṭṭhivatthu){: target="_blank" rel="noopener"}, Pupphavagga。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
 \[25\] 参见《转轮王经》（Cakkavatti Sutta）：[DN 26 / D iii 61](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn25)
@@ -2328,7 +2328,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[27\] 例如：[SN 45.180–181 / S v 61](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#109-sn-45180-五下分结经-orambhāgiyasutta){: target="_blank" rel="noopener"}；[AN 10.13 / A v 17](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#3-an-1013-十结经-saṃyojanasutta){: target="_blank" rel="noopener"}；Vbh. 377；DA. I. 312。在《巴利三藏》中，第四和第五结是贪欲（kāma-chanda）和嗔恚（byāpāda），但 [AN 3.95 / A i 242](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#3-an-395-秋日破暗-saradasutta){: target="_blank" rel="noopener"} 除外，那里是贪求（abhijjhā）和嗔恚（byāpāda）。常见的欲贪（kāma-rāga）和嗔（paṭigha）这一对词来自次要文献和复注，例如：Ps2. 94；Vism. 683；Comp.: Samuccayaparicchedo, Akusalasaṅgaho.[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
-\[28\] 参见[MN 44 / M i 300](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}；[SN 41.3 / S iv 287](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#13-sn-413-伊西达多经之二-dutiyaisidattasutta){: target="_blank" rel="noopener"}；Dhs. 182-183；Vbh. 364.[&nbsp;↩&nbsp;](#fr-fn28)
+\[28\] 参见 [MN 44 / M i 300](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}；[SN 41.3 / S iv 287](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#13-sn-413-伊西达多经之二-dutiyaisidattasutta){: target="_blank" rel="noopener"}；Dhs. 182-183；Vbh. 364.[&nbsp;↩&nbsp;](#fr-fn28)
 {: id="fn-fn28"}
 
 \[29\] 参阅附录一关于戒禁取（sīlabbata-parāmāsa）。[&nbsp;↩&nbsp;](#fr-fn29)
@@ -2373,7 +2373,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[42\] 其中有些词语常用，有些则不常用。例如：[MN 35 / M i 235](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-035-culasaccaka/){: target="_blank" rel="noopener"}；[MN 39 / M i 280](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target="_blank" rel="noopener"}；[MN 65 / M i 446-447](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-065-bhaddali/){: target="_blank" rel="noopener"}；[MN 78 / M ii 29](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-078-samanamundika/){: target="_blank" rel="noopener"}；[SN 22.57 / S iii 61-62](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；[AN 10.12 / A v 16](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#2-an-1012-五分-pañcaṅgasutta){: target="_blank" rel="noopener"}；[AN 10.111 / A v 221-222](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#11-an-10111-无学之一经-paṭhamaasekhasutta){: target="_blank" rel="noopener"}；Nd. II. 10。特别是最后几个词语是从古婆罗门教的表达中借用而来，但赋予了符合佛教原则的新含义。例如，婆罗门（brāhmaṇa）最初指通过在圣河（如恒河）中沐浴而超越邪恶的人。然而，在佛教中，此术语指通过遵循八正道而摆脱邪恶的人，或用作隐喻，指“沐浴于法”的人。[&nbsp;↩&nbsp;](#fr-fn42)
 {: id="fn-fn42"}
 
-\[43\] 这些译文是巴利语“bhāvitatto”一词的翻译，其意义等同于“attānaṁ bhāvetvā vaḍḍhetvā ṭhito”这个短语。bhāvitatta 指已发展自身、安住于这种修习的人；SA. I. 207.[&nbsp;↩&nbsp;](#fr-fn43)
+\[43\] 这些是“修行圆满者”（bhāvitatto）一词的译文，其意义等同于“attānaṁ bhāvetvā vaḍḍhetvā ṭhito”这个短语。bhāvitatta 指已发展自身、安住于这种修习的人；SA. I. 207.[&nbsp;↩&nbsp;](#fr-fn43)
 {: id="fn-fn43"}
 
 \[44\] 译者注：作者拼写此河流为“Kakudhā”。[&nbsp;↩&nbsp;](#fr-fn44)
@@ -2391,7 +2391,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[48\] 即他们将正式接受他人为自己的学生。[&nbsp;↩&nbsp;](#fr-fn48)
 {: id="fn-fn48"}
 
-\[49\] 偶尔会使用具有类似含义的其他术语来代替 bhāvitatta，特别是“调伏自心者（atta-danta）”，如赞颂佛陀的偈颂：“manussabhūtaṁ sambuddhaṁ attadantaṁ samāhitaṁ ... devāpi taṁ namassanti”（“诚然，虽然是人，但圆满正觉者已证得调伏自心，其心善修习……甚至天人也敬仰他。”）——[AN 6.43 / A iii 345-346](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#1-an-643-象经-nāgasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn49)
+\[49\] 偶尔会使用具有类似含义的其他术语来代替“修行圆满者”（bhāvitatta），特别是“调伏自心者”（atta-danta），如赞颂佛陀的偈颂：“诚然，虽然是人，但圆满正觉者已证得调伏自心，其心善修习……甚至天人也敬仰他。”（manussabhūtaṁ sambuddhaṁ attadantaṁ samāhitaṁ ... devāpi taṁ namassanti）——[AN 6.43 / A iii 345-346](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#1-an-643-象经-nāgasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn49)
 {: id="fn-fn49"}
 
 \[50\] 在说明其功能或实际用途时，这六个认知门户通常称为六“处”（āyatana）；当指其正在运作或起作用时，通常称为六“根”（indriya）。[&nbsp;↩&nbsp;](#fr-fn50)
@@ -2412,7 +2412,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[55\] 译者注：作者使用“Pārāsiriya”这个拼写。[&nbsp;↩&nbsp;](#fr-fn55)
 {: id="fn-fn55"}
 
-\[56\] 警惕将“可厌（paṭikkūla）”一词解释得过于狭隘，只理解为“肮脏”或“令人恶心”。经文中在可厌中观见不可厌的例子包括以慈爱心看待身体不具吸引力的人，或从构成元素的角度看待不愉快的物质对象，从而将其看作可取或悦目的。同样，从无常的角度或经分析其组成元素来看待通常被认为是美丽的人或物，则是在不可厌中观见可厌的例子。更多解释请参见Ps. II. 212.[&nbsp;↩&nbsp;](#fr-fn56)
+\[56\] 警惕将“可厌”（paṭikkūla）一词解释得过于狭隘，只理解为“肮脏”或“令人恶心”。经文中在可厌中观见不可厌的例子包括以慈爱心看待身体不具吸引力的人，或从构成元素的角度看待不愉快的物质对象，从而将其看作可取或悦目的。同样，从无常的角度或经分析其组成元素来看待通常被认为是美丽的人或物，则是在不可厌中观见可厌的例子。更多解释请参见 Ps. II. 212.[&nbsp;↩&nbsp;](#fr-fn56)
 {: id="fn-fn56"}
 
 \[57\] 偶尔，此教导是就正在使用这些资具时的省察来阐述的；这里，每一段都以“如理省察……”（paṭisaṅkhā yoniso...）开头。例如，关于乞食的段落开头是：“如理省察，我食用乞食，既非为了娱乐，亦非为了沉溺于美味，更非为了夸耀和身体美观，而仅为了支持和维持此身体……”例如：[AN 6.58 / A iii 388-389](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#4-an-658-诸漏经-āsavasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn57)
@@ -2574,13 +2574,13 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[109\] [DN 34 / D iii 275](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}, Dasuttara Sutta.[&nbsp;↩&nbsp;](#fr-fn109)
 {: id="fn-fn109"}
 
-\[110\] [SN 1.20 / S i 12](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-11-20-nandana/#10-sn-120-三弥提经-samiddhisutta){: target="_blank" rel="noopener"}；[SN 1.34 / S i 23](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-31-40-satullapakayika/#4-sn-134-非然经-nasantisutta){: target="_blank" rel="noopener"}；[SN 6.3 / S i 141](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-06-brahma/sn-06-brahma/#13-sn-63-梵天经-brahmadevasutta){: target="_blank" rel="noopener"}；[Snp 58 / Sn 201](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#58-snp-58-富楼那问经-puṇṇakamāṇavapucchā){: target="_blank" rel="noopener"}；[Snp 62 / Sn 208](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#62-snp-62-难陀问经-nandamāṇavapucchā){: target="_blank" rel="noopener"}。佛陀倾向于在偈颂中，就智慧而言，使用“无望”（nirāsa），即“无所期待”，作为对日常词语的玩味，就像“无信（assaddha）”一样。在散文中，则使用另一个词——“离期待（vigatāsa）”——意指所愿之物的离去，或期待的终结，以区别于绝望或失望（[AN 3.13 / A i 107](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-011-020-rathakara/#3-an-313-正希望者-āsaṃsasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn110)
+\[110\] [SN 1.20 / S i 12](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-11-20-nandana/#10-sn-120-三弥提经-samiddhisutta){: target="_blank" rel="noopener"}；[SN 1.34 / S i 23](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-31-40-satullapakayika/#4-sn-134-非然经-nasantisutta){: target="_blank" rel="noopener"}；[SN 6.3 / S i 141](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-06-brahma/sn-06-brahma/#13-sn-63-梵天经-brahmadevasutta){: target="_blank" rel="noopener"}；[Snp 58 / Sn 201](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#58-snp-58-富楼那问经-puṇṇakamāṇavapucchā){: target="_blank" rel="noopener"}；[Snp 62 / Sn 208](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#62-snp-62-难陀问经-nandamāṇavapucchā){: target="_blank" rel="noopener"}。佛陀倾向于在偈颂中，就智慧而言，使用“无望”（nirāsa），即“无所期待”，作为对日常词语的玩味，就像“无信”（assaddha）一样。在散文中，则使用另一个词——“离期待”（vigatāsa）——意指所愿之物的离去，或期待的终结，以区别于绝望或失望（[AN 3.13 / A i 107](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-011-020-rathakara/#3-an-313-正希望者-āsaṃsasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn110)
 {: id="fn-fn110"}
 
 \[111\] 例如：[MN 26 / M i 174](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[SN 2.19 / S i 55](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-02-devaputta/sn-02-11-20-anathapindika/#9-sn-219-郁多罗经-uttarasutta){: target="_blank" rel="noopener"}；[AN 3.35 / A i 137-138](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-031-040-devaduta/#5-an-335-诃哆王子经-hatthakasutta){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 208](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[Ud 2.10 / Ud 19-20](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-02-mucalinda/#10-ud-210-尊者跋提-bhaddiyasutta){: target="_blank" rel="noopener"}；[Snp 35 / Sn 119-120](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}；[Snp 53 / Sn 185](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#53-snp-53-执杖经-attadaṇḍasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn111)
 {: id="fn-fn111"}
 
-\[112\] 请注意，正文“导向证悟真理的随顺忍（anulomikā khanti）”一语，原书译作“有助于证悟真理的考察”。“忍（khanti）”在此用作智慧的一个方面，而不仅仅指忍耐；此义可对照 Ps. I. 123-124；Ps. II. 236, 238；Vbh. 324-325, 340。VbhA. 411 指出，“忍”（khanti）是“慧”（paññā）的同义词；VbhA. 459 指出，“随顺忍”（anulomikā khanti）是观智（vipassanā-ñāṇa）；此意义上的“忍”有时被译为“忍智”（khanti-ñāṇa）。[&nbsp;↩&nbsp;](#fr-fn112)
+\[112\] 请注意，正文“导向证悟真理的随顺忍”（anulomikā khanti）一语，原书译作“有助于证悟真理的考察”。“忍”（khanti）在此用作智慧的一个方面，而不仅仅指忍耐；此义可对照 Ps. I. 123-124；Ps. II. 236, 238；Vbh. 324-325, 340。VbhA. 411 指出，“忍”（khanti）是“慧”（paññā）的同义词；VbhA. 459 指出，“随顺忍”（anulomikā khanti）是观智（vipassanā-ñāṇa）；此意义上的“忍”有时被译为“忍智”（khanti-ñāṇa）。[&nbsp;↩&nbsp;](#fr-fn112)
 {: id="fn-fn112"}
 
 \[113\] [MN 1 / M i 4-5](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-001-mulapariyaya/){: target="_blank" rel="noopener"}, Mūlapariyāya Sutta.[&nbsp;↩&nbsp;](#fr-fn113)
@@ -2610,13 +2610,13 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[121\] 参见 [AN 10.99 / A v 202](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#9-an-1099-优波离-upālisutta){: target="_blank" rel="noopener"}, Upāli Sutta.[&nbsp;↩&nbsp;](#fr-fn121)
 {: id="fn-fn121"}
 
-\[122\] 关于此主题，请参见[SN 35.134 / S iv 124-125](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-134-145-devadaha/#1-sn-35134-天臂经-devadahasutta){: target="_blank" rel="noopener"}；[SN 35.132 / S iv 120-121](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-124-133-gahapati/#9-sn-35132-鲁酰遮经-lohiccasutta){: target="_blank" rel="noopener"}；[MN 152 / M iii 299-300](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-152-indriyabhavana/){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn122)
+\[122\] 关于此主题，请参见 [SN 35.134 / S iv 124-125](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-134-145-devadaha/#1-sn-35134-天臂经-devadahasutta){: target="_blank" rel="noopener"}；[SN 35.132 / S iv 120-121](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-124-133-gahapati/#9-sn-35132-鲁酰遮经-lohiccasutta){: target="_blank" rel="noopener"}；[MN 152 / M iii 299-300](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-152-indriyabhavana/){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn122)
 {: id="fn-fn122"}
 
 \[123\] [SN 22.60 / S iii 69](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#8-sn-2260-摩诃梨经-mahālisutta){: target="_blank" rel="noopener"}, Mahāli Sutta.[&nbsp;↩&nbsp;](#fr-fn123)
 {: id="fn-fn123"}
 
-\[124\] 参见[MN 13 / M i 85-90](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}；[SN 22.26–28 / S iii 27-31](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#5-sn-2226-味经一-assādasuttaṃ){: target="_blank" rel="noopener"}；[AN 3.105 / A i 259-260](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#2-an-3105-滋味之一经-paṭhamaassādasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn124)
+\[124\] 参见 [MN 13 / M i 85-90](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}；[SN 22.26–28 / S iii 27-31](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#5-sn-2226-味经一-assādasuttaṃ){: target="_blank" rel="noopener"}；[AN 3.105 / A i 259-260](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#2-an-3105-滋味之一经-paṭhamaassādasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn124)
 {: id="fn-fn124"}
 
 \[125\] 例如，佛陀没有回答的问题，如世间是永恒还是非永恒。[&nbsp;↩&nbsp;](#fr-fn125)
@@ -2643,7 +2643,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[132\] 译者注：波斯匿王（Pasenadi）提到了十个原因，其中包括比丘们和睦相处、相互赞赏、没有争执，以及比丘僧伽纪律严明。[&nbsp;↩&nbsp;](#fr-fn132)
 {: id="fn-fn132"}
 
-\[133\] 此段落指佛陀是一位大丈夫。然而，许多段落证明，这是所有漏尽者（khīṇāsava）的属性。参见[MN 20 / M i 121-122](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-020-vitakkasanthana/){: target="_blank" rel="noopener"}；[MN 32 / M i 214-215](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-032-mahagosinga/){: target="_blank" rel="noopener"}；AA. III. 5；\[2/471\].[&nbsp;↩&nbsp;](#fr-fn133)
+\[133\] 此段落指佛陀是一位大丈夫。然而，许多段落证明，这是所有漏尽者（khīṇāsava）的属性。参见 [MN 20 / M i 121-122](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-020-vitakkasanthana/){: target="_blank" rel="noopener"}；[MN 32 / M i 214-215](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-032-mahagosinga/){: target="_blank" rel="noopener"}；AA. III. 5；\[2/471\].[&nbsp;↩&nbsp;](#fr-fn133)
 {: id="fn-fn133"}
 
 \[134\] [SN 35.69 / S iv 40-41](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#7-sn-3569-优波先那与毒蛇经-upasenaāsīvisasutta){: target="_blank" rel="noopener"}, Upasenaāsīvisa Sutta.[&nbsp;↩&nbsp;](#fr-fn134)
@@ -2652,7 +2652,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[135\] 这些段落和 [MN 28 / M i 185-186](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-028-mahahatthipadopama/){: target="_blank" rel="noopener"} 是为渴望涅槃（nibbāna）的人提供的指导。阿罗汉已圆满了这种慈心。[&nbsp;↩&nbsp;](#fr-fn135)
 {: id="fn-fn135"}
 
-\[136\] 这是佛陀的一种品质。然而，阿罗汉也遵循这种修行，而且“大丈夫（mahāpurisa）”是阿罗汉常见的称号。例如：[Dhp 352](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-290-359-pakinnaka-niraya-naga-tanha/#248-dhp-351-352-魔罗恐吓罗睺罗-māravatthu){: target="_blank" rel="noopener"}；[Snp 57 / Sn 199](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#57-snp-57-提舍弥勒问经-tissametteyyamāṇavapucchā){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn136)
+\[136\] 这是佛陀的一种品质。然而，阿罗汉也遵循这种修行，而且“大丈夫”（mahāpurisa）是阿罗汉常见的称号。例如：[Dhp 352](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-290-359-pakinnaka-niraya-naga-tanha/#248-dhp-351-352-魔罗恐吓罗睺罗-māravatthu){: target="_blank" rel="noopener"}；[Snp 57 / Sn 199](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#57-snp-57-提舍弥勒问经-tissametteyyamāṇavapucchā){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn136)
 {: id="fn-fn136"}
 
 \[137\] 例如：[MN 91 / M ii 138](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[SN 11.3 / S i 219-220](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-11-sakka/sn-11-sakka/#13-sn-113-幢顶经-dhajaggasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn137)
@@ -2661,13 +2661,13 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[138\] Vism. 634-635；VbhA. 489.[&nbsp;↩&nbsp;](#fr-fn138)
 {: id="fn-fn138"}
 
-\[139\] 除了第八种解脱（想受灭，saññāvedayita-nirodha 或灭尽定，nirodha-samāpatti），那是只有阿那含和阿罗汉才能达到的境界。[&nbsp;↩&nbsp;](#fr-fn139)
+\[139\] 除了第八种解脱（想受灭〔saññāvedayita-nirodha〕或灭尽定〔nirodha-samāpatti〕），那是只有阿那含和阿罗汉才能达到的境界。[&nbsp;↩&nbsp;](#fr-fn139)
 {: id="fn-fn139"}
 
-\[140\] 解脱（vimokkha）与心解脱（cetovimutti）中的“解脱（vimutti）”一词相对应，即凭借定（samādhi）的力量获得的解脱。[&nbsp;↩&nbsp;](#fr-fn140)
+\[140\] 解脱（vimokkha）与心解脱（cetovimutti）中的“解脱”（vimutti）一词相对应，即凭借定（samādhi）的力量获得的解脱。[&nbsp;↩&nbsp;](#fr-fn140)
 {: id="fn-fn140"}
 
-\[141\] 例如：[DN 33 / D iii 262](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 8.66 / A iv 306-307](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-061-070-bhumicala/#6-an-866-八解脱-vimokkhasutta){: target="_blank" rel="noopener"}。解释参见Ps. II. 38-40；DA. II. 513；MA. III. 255；AA. IV. 146.[&nbsp;↩&nbsp;](#fr-fn141)
+\[141\] 例如：[DN 33 / D iii 262](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 8.66 / A iv 306-307](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-061-070-bhumicala/#6-an-866-八解脱-vimokkhasutta){: target="_blank" rel="noopener"}。解释参见 Ps. II. 38-40；DA. II. 513；MA. III. 255；AA. IV. 146.[&nbsp;↩&nbsp;](#fr-fn141)
 {: id="fn-fn141"}
 
 \[142\] 译者注：遍处（kasiṇa）指以蓝色、黄色、红色和白色，以及地、水、火、风、空和识（或光）等元素为所缘的十种禅修。[&nbsp;↩&nbsp;](#fr-fn142)
@@ -2676,7 +2676,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[143\] [DN 28 / D iii 105](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-28-sampasadaniya/){: target="_blank" rel="noopener"}；[DN 33 / D iii 253-254](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 7.14 / A iv 10-11](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-011-020-anusaya/#4-an-714-七等人-puggalasutta){: target="_blank" rel="noopener"}；[AN 7.56 / A iv 76-77](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-054-064-abyakata/#3-an-756-帝须梵经-tissabrahmāsutta){: target="_blank" rel="noopener"}；Ps. II. 53-54。关于不同解释，请参阅附录七。[&nbsp;↩&nbsp;](#fr-fn143)
 {: id="fn-fn143"}
 
-\[144\] 此图表遵循《巴利三藏》中的大纲（对照[AN 3.21 / A i 120](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-021-030-puggala/#1-an-321-萨弥达经-samiddhasutta){: target="_blank" rel="noopener"}；Pug. 74），《胜义宝函》（Paramatthamañjūsā）说明这是一种直接的呈现。《无碍解道》（Paṭisambhidāmagga）使用了一个它称之为“间接”或“比喻性”的大纲，其差异很大（Ps. II. 53-55）。为了避免给读者造成困惑，此处不呈现后者的大纲。后来的文献如《清净道论》（Visuddhimagga）则依后者的纲要来解释。参见 Vism. 659-660；VismṬ.: Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā。对照 [AN 3.21 / A i 120](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-021-030-puggala/#1-an-321-萨弥达经-samiddhasutta){: target="_blank" rel="noopener"} 和 Pug. 72.[&nbsp;↩&nbsp;](#fr-fn144)
+\[144\] 此图表遵循《巴利三藏》中的大纲（对照 [AN 3.21 / A i 120](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-021-030-puggala/#1-an-321-萨弥达经-samiddhasutta){: target="_blank" rel="noopener"}；Pug. 74），《胜义宝函》（Paramatthamañjūsā）说明这是一种直接的呈现。《无碍解道》（Paṭisambhidāmagga）使用了一个它称之为“间接”或“比喻性”的大纲，其差异很大（Ps. II. 53-55）。为了避免给读者造成困惑，此处不呈现后者的大纲。后来的文献如《清净道论》（Visuddhimagga）则依后者的纲要来解释。参见 Vism. 659-660；VismṬ.: Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā。对照 [AN 3.21 / A i 120](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-021-030-puggala/#1-an-321-萨弥达经-samiddhasutta){: target="_blank" rel="noopener"} 和 Pug. 72.[&nbsp;↩&nbsp;](#fr-fn144)
 {: id="fn-fn144"}
 
 \[145\] Paṭivedhakāle paññindriyaṁ ādhipateyyaṁ hoti（Ps. II. 50-51；另参见 [SN 48.45 / S v 222](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-41-50-jara/#5-sn-4845-东园之一-paṭhamapubbārāmasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn145)
@@ -2688,22 +2688,22 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[147\] 例如：DA. II. 514；Vism. 660；VismṬ.: Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā.[&nbsp;↩&nbsp;](#fr-fn147)
 {: id="fn-fn147"}
 
-\[148\] 参见[SN 12.70 / S ii 121-127](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#10-sn-1270-须深游方者经-susimaparibbājakasutta){: target="_blank" rel="noopener"}, Susimaparibbājaka Sutta.[&nbsp;↩&nbsp;](#fr-fn148)
+\[148\] 参见 [SN 12.70 / S ii 121-127](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#10-sn-1270-须深游方者经-susimaparibbājakasutta){: target="_blank" rel="noopener"}, Susimaparibbājaka Sutta.[&nbsp;↩&nbsp;](#fr-fn148)
 {: id="fn-fn148"}
 
 \[149\] 慧解脱者（paññā-vimutta）和俱解脱者（ubhatobhāga-vimutta）的比较见 [DN 15 / D ii 68-71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn149)
 {: id="fn-fn149"}
 
-\[150\] 一些藏外及后世文献将解脱分为三种，并根据对三法印（tilakkhaṇa）中每一个的辨别，并与主导根（indriya）相关联，将其扩展为不同的类别。这三种解脱是空解脱（suññata-vimokkha）、无相解脱（animitta-vimokkha）和无愿解脱（appaṇihita-vimokkha）。为避免读者负担过重，此处不列出这些类别。参见Ps. II. 35-71；Vism. 657-659；Comp.: Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo。《律藏》（Vinaya Piṭaka）列出了这三种解脱，但义注的解释不同；参见[BV 1.4 / Vin iii 92-93](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-04-catuttha/){: target="_blank" rel="noopener"}；[BV 5.1.8 / Vin iv 25-26](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/#8-单堕八证上人法-bhūtārocanasikkhāpada){: target="_blank" rel="noopener"}；VinA. II. 493。此外，义注将这里的五种慧解脱者（paññā-vimutta）和五种俱解脱者（ubhatobhāga-vimutta）按止禅（samatha）的基础来分类，例如：DA. II. 512；DA. III. 889；MA. III. 188；PañcA. 191.[&nbsp;↩&nbsp;](#fr-fn150)
+\[150\] 一些藏外及后世文献将解脱分为三种，并根据对三法印（tilakkhaṇa）中每一个的辨别，并与主导根（indriya）相关联，将其扩展为不同的类别。这三种解脱是空解脱（suññata-vimokkha）、无相解脱（animitta-vimokkha）和无愿解脱（appaṇihita-vimokkha）。为避免读者负担过重，此处不列出这些类别。参见 Ps. II. 35-71；Vism. 657-659；Comp.: Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo。《律藏》（Vinaya Piṭaka）列出了这三种解脱，但义注的解释不同；参见 [BV 1.4 / Vin iii 92-93](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-04-catuttha/){: target="_blank" rel="noopener"}；[BV 5.1.8 / Vin iv 25-26](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/#8-单堕八证上人法-bhūtārocanasikkhāpada){: target="_blank" rel="noopener"}；VinA. II. 493。此外，义注将这里的五种慧解脱者（paññā-vimutta）和五种俱解脱者（ubhatobhāga-vimutta）按止禅（samatha）的基础来分类，例如：DA. II. 512；DA. III. 889；MA. III. 188；PañcA. 191.[&nbsp;↩&nbsp;](#fr-fn150)
 {: id="fn-fn150"}
 
-\[151\] 参见[MN 64 / M i 437](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target="_blank" rel="noopener"}；MA. III. 191.[&nbsp;↩&nbsp;](#fr-fn151)
+\[151\] 参见 [MN 64 / M i 437](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target="_blank" rel="noopener"}；MA. III. 191.[&nbsp;↩&nbsp;](#fr-fn151)
 {: id="fn-fn151"}
 
 \[152\] [AN 5.71 / A iii 84](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#1-an-571-心解脱果经之一-paṭhamacetovimuttiphalasutta){: target="_blank" rel="noopener"}。从本质上讲，所有已证得阿罗汉果的人都已完成了这两种解脱——见下文。[&nbsp;↩&nbsp;](#fr-fn152)
 {: id="fn-fn152"}
 
-\[153\] Ps. II. 53-55；对照[AN 9.43–45 / A iv 451-453](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-042-051-samanna/#2-an-943-身证者经-kāyasakkhīsutta){: target="_blank" rel="noopener"}。另参见 [AN 1.198–208 / A i 24](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#52-an-1198-208-比丘第一其二){: target="_blank" rel="noopener"}，其中尊者跋迦梨（Vakkali）被誉为所有信解脱者（saddhā-vimutta，或作信胜解者 saddhādhimutta）中最杰出的弟子。《清净道论》依《无碍解道》（Paṭisambhidāmagga）来解释（Vism. 659-660）。[&nbsp;↩&nbsp;](#fr-fn153)
+\[153\] Ps. II. 53-55；对照 [AN 9.43–45 / A iv 451-453](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-042-051-samanna/#2-an-943-身证者经-kāyasakkhīsutta){: target="_blank" rel="noopener"}。另参见 [AN 1.198–208 / A i 24](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#52-an-1198-208-比丘第一其二){: target="_blank" rel="noopener"}，其中尊者跋迦梨（Vakkali）被誉为所有信解脱者（saddhā-vimutta，或作信胜解者〔saddhādhimutta〕）中最杰出的弟子。《清净道论》依《无碍解道》（Paṭisambhidāmagga）来解释（Vism. 659-660）。[&nbsp;↩&nbsp;](#fr-fn153)
 {: id="fn-fn153"}
 
 \[154\] 例如：[DN 22 / D ii 313](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}, Mahāsatipaṭṭhāna Sutta.[&nbsp;↩&nbsp;](#fr-fn154)
@@ -2712,31 +2712,31 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[155\] 例如：[DN 33 / D iii 222-223](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}, Saṅgīti Sutta.[&nbsp;↩&nbsp;](#fr-fn155)
 {: id="fn-fn155"}
 
-\[156\] 对照[DN 18 / D ii 216-217](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-18-janavasabha/){: target="_blank" rel="noopener"}；[MN 117 / M iii 71](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}；[SN 45.28 / S v 21](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-21-30-micchatta/#8-sn-4528-定经-samādhisutta){: target="_blank" rel="noopener"}；[AN 7.45 / A iv 40](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#2-an-745-七定资粮经-samādhiparikkhārasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn156)
+\[156\] 对照 [DN 18 / D ii 216-217](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-18-janavasabha/){: target="_blank" rel="noopener"}；[MN 117 / M iii 71](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}；[SN 45.28 / S v 21](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-21-30-micchatta/#8-sn-4528-定经-samādhisutta){: target="_blank" rel="noopener"}；[AN 7.45 / A iv 40](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#2-an-745-七定资粮经-samādhiparikkhārasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn156)
 {: id="fn-fn156"}
 
 \[157\] 比丘尼法施（Dhammadinnā）指出，定的修习包括对所专注的相（nimitta）以及辅助的修行要素的培养（[MN 44 / M i 301](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn157)
 {: id="fn-fn157"}
 
-\[158\] 例如：[AN 4.172 / A ii 160](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-171-180-sancetaniya/#2-an-4172-四无碍解经-vibhattisutta){: target="_blank" rel="noopener"}；Ps. I. 119-120；Vbh. 294-295。并非必须是俱解脱者（ubhatobhāga-vimutta）才能获得四无碍解（paṭisambhidā）（参见Vism. 277, 442；VbhA. 388）。[&nbsp;↩&nbsp;](#fr-fn158)
+\[158\] 例如：[AN 4.172 / A ii 160](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-171-180-sancetaniya/#2-an-4172-四无碍解经-vibhattisutta){: target="_blank" rel="noopener"}；Ps. I. 119-120；Vbh. 294-295。并非必须是俱解脱者（ubhatobhāga-vimutta）才能获得四无碍解（paṭisambhidā）（参见 Vism. 277, 442；VbhA. 388）。[&nbsp;↩&nbsp;](#fr-fn158)
 {: id="fn-fn158"}
 
-\[159\] 这些慧解脱者（paññā-vimutta）和俱解脱者（ubhatobhāga-vimutta）的定义遵循义注和复注的解释，例如：DA. II. 514, 515；Vism. 659-660；VismṬ.: Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā。对照[DN 15 / D ii 70-71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}；[SN 12.70 / S ii 123-127](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#10-sn-1270-须深游方者经-susimaparibbājakasutta){: target="_blank" rel="noopener"}。关于三明（vijjā），参见[DN 33 / D iii 220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 275-276](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 10.102 / A v 211](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#2-an-10102-七觉支经-bojjhaṅgasutta){: target="_blank" rel="noopener"}。关于六神通（abhiññā），例如：[DN 34 / D iii 281](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 6.2 / A iii 280](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-001-010-ahuneyya/#2-an-62-应请之二-dutiyaāhuneyyasutta){: target="_blank" rel="noopener"}。〔译者注：请注意，“俱解脱者”（ubhatobhāga-vimutta）一词在此既用作标题，也用作副标题。〕[&nbsp;↩&nbsp;](#fr-fn159)
+\[159\] 这些慧解脱者（paññā-vimutta）和俱解脱者（ubhatobhāga-vimutta）的定义遵循义注和复注的解释，例如：DA. II. 514, 515；Vism. 659-660；VismṬ.: Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā。对照 [DN 15 / D ii 70-71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}；[SN 12.70 / S ii 123-127](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#10-sn-1270-须深游方者经-susimaparibbājakasutta){: target="_blank" rel="noopener"}。关于三明（vijjā），参见 [DN 33 / D iii 220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 275-276](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 10.102 / A v 211](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#2-an-10102-七觉支经-bojjhaṅgasutta){: target="_blank" rel="noopener"}。关于六神通（abhiññā），例如：[DN 34 / D iii 281](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 6.2 / A iii 280](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-001-010-ahuneyya/#2-an-62-应请之二-dutiyaāhuneyyasutta){: target="_blank" rel="noopener"}。〔译者注：请注意，“俱解脱者”（ubhatobhāga-vimutta）一词在此既用作标题，也用作副标题。〕[&nbsp;↩&nbsp;](#fr-fn159)
 {: id="fn-fn159"}
 
-\[160\] 这六个术语中，“纯观行者（sukkhavipassaka）”来自义注；其余的则见于《巴利三藏》。这六种阿罗汉列于 Vism. 710，但第一种是信解脱者（saddhāvimutta）而非纯观行者（sukkhavipassaka）。信解脱者（saddhāvimutta）是指以信为主要根，直至证得须陀洹果的人。《无碍解道》（Ps. II. 53-54）保留了该词用于指称从须陀洹果到阿罗汉果位的人（尽管写作信胜解者，saddhādhimutta）；然而，在 Vism. 659 中，则写作信解脱者（saddhāvimutta）。[&nbsp;↩&nbsp;](#fr-fn160)
+\[160\] 这六个术语中，“纯观行者”（sukkhavipassaka）来自义注；其余的则见于《巴利三藏》。这六种阿罗汉列于 Vism. 710，但第一种是信解脱者（saddhāvimutta）而非纯观行者（sukkhavipassaka）。信解脱者（saddhāvimutta）是指以信为主要根，直至证得须陀洹果的人。《无碍解道》（Ps. II. 53-54）保留了该词用于指称从须陀洹果到阿罗汉果位的人（尽管写作信胜解者〔saddhādhimutta〕）；然而，在 Vism. 659 中，则写作信解脱者（saddhāvimutta）。[&nbsp;↩&nbsp;](#fr-fn160)
 {: id="fn-fn160"}
 
 \[161\] 安稳（yogakkhema）：从烦恼中解脱，这些烦恼将众生束缚于存在；等同于阿罗汉果位。在一般用语中，它可指“安全”或“保障”。[&nbsp;↩&nbsp;](#fr-fn161)
 {: id="fn-fn161"}
 
-\[162\] 义注将这里的“已生成的（bhūta）”定义为五蕴。义注师指出，这只是描述有学和无学修行方式的一种方法。事实上，“已生成的”在这里可以通过多种方式定义，例如作为处、界或缘起中的因素（SA. II. 61）。[&nbsp;↩&nbsp;](#fr-fn162)
+\[162\] 义注将这里的“已生成的”（bhūta）定义为五蕴。义注师指出，这只是描述有学和无学修行方式的一种方法。事实上，“已生成的”在这里可以通过多种方式定义，例如作为处、界或缘起中的因素（SA. II. 61）。[&nbsp;↩&nbsp;](#fr-fn162)
 {: id="fn-fn162"}
 
-\[163\] 遍知法者（saṅkhāta-dhamma）：已完全审察法者 = 阿罗汉；参见SA. II. 59；UdA. 116；SnA. I. 124；SnA. II. 587.[&nbsp;↩&nbsp;](#fr-fn163)
+\[163\] 遍知法者（saṅkhāta-dhamma）：已完全审察法者 = 阿罗汉；参见 SA. II. 59；UdA. 116；SnA. I. 124；SnA. II. 587.[&nbsp;↩&nbsp;](#fr-fn163)
 {: id="fn-fn163"}
 
-\[164\] 《相应部》（Saṁyutta Nikāya）的《大品》（Mahāvagga）中有两部相似的经文：在 [SN 48.2–5 / S v 193](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#2-sn-482-入流经之一-paṭhamasotāpannasutta){: target="_blank" rel="noopener"} 中，五蕴被五根（5 indriya）取代，而在 [SN 48.26–27 / S v 205](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-21-30-chalindriya/#6-sn-4826-入流-sotāpannasutta){: target="_blank" rel="noopener"} 中，它们被六根（6 indriya）取代。[&nbsp;↩&nbsp;](#fr-fn164)
+\[164\] 《相应部》（Saṁyutta Nikāya）的《大品》（Mahāvagga）中有两部相似的经文：在 [SN 48.2–5 / S v 193](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#2-sn-482-入流经之一-paṭhamasotāpannasutta){: target="_blank" rel="noopener"} 中，五蕴被五根（indriya）取代，而在 [SN 48.26–27 / S v 205](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-21-30-chalindriya/#6-sn-4826-入流-sotāpannasutta){: target="_blank" rel="noopener"} 中，它们被六根（indriya）取代。[&nbsp;↩&nbsp;](#fr-fn164)
 {: id="fn-fn164"}
 
 \[165\] 即须陀洹；参阅下文关于须陀洹的章节。[&nbsp;↩&nbsp;](#fr-fn165)
@@ -2757,7 +2757,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[170\] 前面已讨论过八解脱。[&nbsp;↩&nbsp;](#fr-fn170)
 {: id="fn-fn170"}
 
-\[171\] 义注将“善于道者（maggavidū）”解释为“道的宣说者”（SA. II. 308）。[&nbsp;↩&nbsp;](#fr-fn171)
+\[171\] 义注将“善于道者”（maggavidū）解释为“道的宣说者”（SA. II. 308）。[&nbsp;↩&nbsp;](#fr-fn171)
 {: id="fn-fn171"}
 
 \[172\] “入流支”（sotāpattiyaṅga）有时指导致证得须陀洹的要素，有时指须陀洹的品质。[&nbsp;↩&nbsp;](#fr-fn172)
@@ -2787,13 +2787,13 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[180\] 佛、法、僧。[&nbsp;↩&nbsp;](#fr-fn180)
 {: id="fn-fn180"}
 
-\[181\] 圣者的教导；善法。关于“闻法者（sutavant）”、“圣弟子（ariya-sāvaka）”和“圣法（ariya-dhamma）”，请参阅附录三。[&nbsp;↩&nbsp;](#fr-fn181)
+\[181\] 圣者的教导；善法。关于“闻法者”（sutavant）、“圣弟子”（ariya-sāvaka）和“圣法”（ariya-dhamma），请参阅附录三。[&nbsp;↩&nbsp;](#fr-fn181)
 {: id="fn-fn181"}
 
 \[182\] 译者注：由于此教导是针对比丘的，此美德指分享布施和其他捐赠，这可能成为冲突和不和谐的来源。[&nbsp;↩&nbsp;](#fr-fn182)
 {: id="fn-fn182"}
 
-\[183\] 这些特殊特性是正见的属性，属于慧的范畴，但由于其详细解释，我已创建了一个单独的标题。佛陀在谈到比丘须陀洹时讲授此经（[MN 48 / M i 320-325](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-048-kosambiya/){: target="_blank" rel="noopener"}），但也适用于在家须陀洹。关于违反律（Vinaya）的规定，请参见[AN 3.87–89 / A i 231-234](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}。佛陀说，即使阿罗汉也会犯轻微过失。然而，所有觉悟阶段的觉悟者都无法违反圣洁生活的根本戒律，他们的轻微过失是无意的。参见 [PV 7 / Vin v 117](https://aipali.true-dhamma.com/vinaya/pv/pv-07-ekuttarikanaya/){: target="_blank" rel="noopener"}，并参见 AA. II. 348 中的违犯示例。[&nbsp;↩&nbsp;](#fr-fn183)
+\[183\] 这些特殊特性是正见的属性，属于慧的范畴，但由于其详细解释，我已创建了一个单独的标题。佛陀在谈到比丘须陀洹时讲授此经（[MN 48 / M i 320-325](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-048-kosambiya/){: target="_blank" rel="noopener"}），但也适用于在家须陀洹。关于违反律（Vinaya）的规定，请参见 [AN 3.87–89 / A i 231-234](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}。佛陀说，即使阿罗汉也会犯轻微过失。然而，所有觉悟阶段的觉悟者都无法违反圣洁生活的根本戒律，他们的轻微过失是无意的。参见 [PV 7 / Vin v 117](https://aipali.true-dhamma.com/vinaya/pv/pv-07-ekuttarikanaya/){: target="_blank" rel="noopener"}，并参见 AA. II. 348 中的违犯示例。[&nbsp;↩&nbsp;](#fr-fn183)
 {: id="fn-fn183"}
 
 \[184\] 也翻译为“吝啬”“心胸狭隘”或“嫉妒”。[&nbsp;↩&nbsp;](#fr-fn184)
@@ -2817,7 +2817,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[190\] [SN 13.1–11 / S ii 133-140](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-13-abhisamaya/sn-13-abhisamaya/#11-sn-131-爪尖经-nakhasikhāsutta){: target="_blank" rel="noopener"}；[SN 55.28 / S v 388](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#8-sn-5528-怖畏与怨仇息止经之一-paṭhamabhayaverūpasantasutta){: target="_blank" rel="noopener"}, [SN 56.36 / S v 441-442](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-31-40-sisapavana/#6-sn-5636-生类经-pāṇasutta){: target="_blank" rel="noopener"}, [SN 56.49–60 / S v 457-465](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-41-50-papata/#9-sn-5649-须弥之一经-paṭhamasinerupabbatarājasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn190)
 {: id="fn-fn190"}
 
-\[191\] [AN 6.54 / A iii 371-374](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#12-an-654-昙弥经-dhammikasutta){: target="_blank" rel="noopener"}；对照[AN 7.73 / A iv 135-136](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-065-074-maha/#9-an-773-善眼经-sunettasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn191)
+\[191\] [AN 6.54 / A iii 371-374](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#12-an-654-昙弥经-dhammikasutta){: target="_blank" rel="noopener"}；对照 [AN 7.73 / A iv 135-136](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-065-074-maha/#9-an-773-善眼经-sunettasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn191)
 {: id="fn-fn191"}
 
 \[192\] 须陀洹果。[&nbsp;↩&nbsp;](#fr-fn192)
@@ -2829,10 +2829,10 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[194\] [AN 2.49 / A i 74](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-001-052-pathamapannasaka/#57-an-249-重财与重法){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn194)
 {: id="fn-fn194"}
 
-\[195\] 关于多闻圣弟子是贤善凡夫（kalyāṇa-puthujjana）的，请参见[MN 2 / M i 8](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}；MA. I. 72；关于须陀洹或更高阶位的，请参阅下文。[&nbsp;↩&nbsp;](#fr-fn195)
+\[195\] 关于多闻圣弟子是贤善凡夫（kalyāṇa-puthujjana）的，请参见 [MN 2 / M i 8](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}；MA. I. 72；关于须陀洹或更高阶位的，请参阅下文。[&nbsp;↩&nbsp;](#fr-fn195)
 {: id="fn-fn195"}
 
-\[196\] 针对获得正见的两个因素，多闻（suta）是来自他人的知识（他人的教导，paratoghosa）——它依赖有智慧和值得信赖的同伴。这种多闻随后导致了信和如理作意（yoniso-manasikāra）。[&nbsp;↩&nbsp;](#fr-fn196)
+\[196\] 针对获得正见的两个因素，多闻（suta）是来自他人的知识，即他人的教导（paratoghosa）——它依赖有智慧和值得信赖的同伴。这种多闻随后导致了信和如理作意（yoniso-manasikāra）。[&nbsp;↩&nbsp;](#fr-fn196)
 {: id="fn-fn196"}
 
 \[197\] [AN 5.46 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#6-an-546-五圆足-sampadāsutta){: target="_blank" rel="noopener"}, Sampadā Sutta.[&nbsp;↩&nbsp;](#fr-fn197)
@@ -2841,7 +2841,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[198\] [AN 5.47 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#7-an-547-五财-dhanasutta){: target="_blank" rel="noopener"}；这五种宝藏也称为五圣财（ariya-dhana），尽管更常见的圣财组合包含另外两种品质：惭（hiri）和愧（ottappa），例如：[DN 33 / D iii 251](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 7.6 / A iv 5-6](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-001-010-dhana/#6-an-76-广说七财-vitthatadhanasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn198)
 {: id="fn-fn198"}
 
-\[199\] [BV 6 / Vin iv 180](https://aipali.true-dhamma.com/vinaya/bv/kanda-06-patidesaniya/){: target="_blank" rel="noopener"}；即使他去他们家拜访，他们供养食物，他也不应接受，更不用说去乞食了，因为这在任何情况下都是犯戒（亲戚或已正式邀请者除外）；参见[MV 1 / Vin i 45](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[BV 5.4.9 / Vin iv 87](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-04-bhojana/#9-单堕三十九乞求美食-paṇītabhojanasikkhāpada){: target="_blank" rel="noopener"}；[BV 7 / Vin iv 193](https://aipali.true-dhamma.com/vinaya/bv/kanda-07-sekhiya/){: target="_blank" rel="noopener"}。其他三种资具也是如此（参见[BV 2.6 / Vin iii 148](https://aipali.true-dhamma.com/vinaya/bv/kanda-02-sanghadisesa/bv-02-06-kutikara/){: target="_blank" rel="noopener"}；[BV 4.1.6 / Vin iii 212](https://aipali.true-dhamma.com/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/#6-舍堕六无故乞衣-aññātakaviññattisikkhāpada){: target="_blank" rel="noopener"}；[BV 4.3.6 / Vin iii 256](https://aipali.true-dhamma.com/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/#6-舍堕二十六乞纱织衣-suttaviññattisikkhāpada){: target="_blank" rel="noopener"}；[BV 5.5.7 / Vin iv 102-103](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-05-acelaka/#7-单堕四十七索药无度-mahānāmasikkhāpada){: target="_blank" rel="noopener"}）。另参见[DN 33 / D iii 224-225](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[SN 16.1 / S ii 195](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-16-kassapa/sn-16-kassapa/#11-sn-161-满足经-santuṭṭhasutta){: target="_blank" rel="noopener"}；[AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target="_blank" rel="noopener"}；[AN 5.80 / A iii 108-109](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#10-an-580-未来怖畏经之四-catutthaanāgatabhayasutta){: target="_blank" rel="noopener"}；Nd. I. 495；Nd. II. 59；Vism. 39-42.[&nbsp;↩&nbsp;](#fr-fn199)
+\[199\] [BV 6 / Vin iv 180](https://aipali.true-dhamma.com/vinaya/bv/kanda-06-patidesaniya/){: target="_blank" rel="noopener"}；即使他去他们家拜访，他们供养食物，他也不应接受，更不用说去乞食了，因为这在任何情况下都是犯戒（亲戚或已正式邀请者除外）；参见 [MV 1 / Vin i 45](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[BV 5.4.9 / Vin iv 87](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-04-bhojana/#9-单堕三十九乞求美食-paṇītabhojanasikkhāpada){: target="_blank" rel="noopener"}；[BV 7 / Vin iv 193](https://aipali.true-dhamma.com/vinaya/bv/kanda-07-sekhiya/){: target="_blank" rel="noopener"}。其他三种资具也是如此（参见 [BV 2.6 / Vin iii 148](https://aipali.true-dhamma.com/vinaya/bv/kanda-02-sanghadisesa/bv-02-06-kutikara/){: target="_blank" rel="noopener"}；[BV 4.1.6 / Vin iii 212](https://aipali.true-dhamma.com/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/#6-舍堕六无故乞衣-aññātakaviññattisikkhāpada){: target="_blank" rel="noopener"}；[BV 4.3.6 / Vin iii 256](https://aipali.true-dhamma.com/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/#6-舍堕二十六乞纱织衣-suttaviññattisikkhāpada){: target="_blank" rel="noopener"}；[BV 5.5.7 / Vin iv 102-103](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-05-acelaka/#7-单堕四十七索药无度-mahānāmasikkhāpada){: target="_blank" rel="noopener"}）。另参见 [DN 33 / D iii 224-225](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[SN 16.1 / S ii 195](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-16-kassapa/sn-16-kassapa/#11-sn-161-满足经-santuṭṭhasutta){: target="_blank" rel="noopener"}；[AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target="_blank" rel="noopener"}；[AN 5.80 / A iii 108-109](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#10-an-580-未来怖畏经之四-catutthaanāgatabhayasutta){: target="_blank" rel="noopener"}；Nd. I. 495；Nd. II. 59；Vism. 39-42.[&nbsp;↩&nbsp;](#fr-fn199)
 {: id="fn-fn199"}
 
 \[200\] 例如：[MV 1 / Vin i 12](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 16](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；在大多数情况下，法眼指须陀洹道智（sotāpattimagga-ñāṇa），例如：VinA. V. 973；DA. I. 278；AA. II. 356；AA. IV. 102；UdA. 283；Nd2A. 8。有时此术语包括斯陀含道和阿那含道，例如：VinA. III. 537；DA. I. 237；PsA. I. 77；DhsA. 306。有时它指所有三道和三果，例如：SA. III. 297。在某些地方，它指所有四道和四果，包括阿罗汉果，例如：NdA. 83；MA. III. 92；MA. V. 99；SA. II. 392；VinṬ.: Mahākhandhakaṁ, Dhammacakkappavattanasuttavaṇṇanā。《巴利三藏》中有一处提及法眼生起的两次场合；第一次是须陀洹道，第二次是阿那含道（[AN 3.95 / A i 242](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#3-an-395-秋日破暗-saradasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn200)
@@ -2850,7 +2850,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[201\] DhA. III. 9；J. I. 226.[&nbsp;↩&nbsp;](#fr-fn201)
 {: id="fn-fn201"}
 
-\[202\] “具足正见者（diṭṭhi-sampanna）”和“具足洞见者（dassana-sampanna）”这两个术语常单独使用作为须陀洹的同义词；关于“具足正见者（diṭṭhi-sampanna）”，例如：[MN 48 / M i 322-325](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-048-kosambiya/){: target="_blank" rel="noopener"}；[MN 115 / M iii 64-65](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-115-bahudhatuka/){: target="_blank" rel="noopener"}；[SN 12.50 / S ii 80](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#10-sn-1250-圣弟子经之二-dutiyaariyasāvakasutta){: target="_blank" rel="noopener"}；[SN 13.1–10 / S ii 133-139](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-13-abhisamaya/sn-13-abhisamaya/#11-sn-131-爪尖经-nakhasikhāsutta){: target="_blank" rel="noopener"}；[SN 56.36 / S v 441-442](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-31-40-sisapavana/#6-sn-5636-生类经-pāṇasutta){: target="_blank" rel="noopener"}；[SN 56.49–60 / S v 457-465](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-41-50-papata/#9-sn-5649-须弥之一经-paṭhamasinerupabbatarājasutta){: target="_blank" rel="noopener"}；[AN 1.268 / A i 26-27](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#61-an-1268-277-知见与重罪的无有是处){: target="_blank" rel="noopener"}；[AN 6.54 / A iii 373](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#12-an-654-昙弥经-dhammikasutta){: target="_blank" rel="noopener"}；[AN 6.90–95 / A iii 438-440](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-085-095-siti/#6-an-690-已断经-pahīnasutta){: target="_blank" rel="noopener"}；[AN 10.63 / A v 119-120](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#3-an-1063-达究竟者经-niṭṭhaṅgatasutta){: target="_blank" rel="noopener"}；Ps. I. 161；Vbh. 335-336；（义注解释，例如：SA. II. 59；MA. IV. 107；AA. III. 387；AA. IV. 185）；“具足洞见者（dassana-sampanna）”仅见于偈颂中，例如：[AN 3.45 / A i 151](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-041-051-cula/#5-an-345-智者经-paṇḍitasutta){: target="_blank" rel="noopener"}；[AN 5.31 / A iii 34](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#1-an-531-须摩那王童女经-sumanasutta){: target="_blank" rel="noopener"}；[Thag 1.45 / Thag 第 45 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-01-ekaka/#thag-145-罗摩尼耶毗诃梨长老偈-ramaṇīyavihārittheragāthā){: target="_blank" rel="noopener"}；[Thag 2.27 / Thag 第 174 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-227-难达克长老偈-nandakattheragāthā){: target="_blank" rel="noopener"}；（义注解释，例如：AA. III. 244）。“具穿透性智慧的圣者（ariyo nibbedhikapañño）”也可翻译为“具穿透烦恼智慧的圣者”“具解脱智慧的圣者”或“具无障碍智慧的圣者”（参见Ps. II. 201-202；DA. III. 1029, \[3/300\]；MA. III. 31, 326；MA. IV. 85；SA. I. 122；AA. II. 86；AA. III. 223, 258, 406；Nd1A. II. 285, 353, 359；Vism. 88；VismṬ.: Kammaṭṭhānaggahaṇaniddesavaṇṇanā, Samādhicatukkavaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn202)
+\[202\] “具足正见者”（diṭṭhi-sampanna）和“具足洞见者”（dassana-sampanna）这两个术语常单独使用作为须陀洹的同义词；关于“具足正见者”（diṭṭhi-sampanna），例如：[MN 48 / M i 322-325](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-048-kosambiya/){: target="_blank" rel="noopener"}；[MN 115 / M iii 64-65](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-115-bahudhatuka/){: target="_blank" rel="noopener"}；[SN 12.50 / S ii 80](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#10-sn-1250-圣弟子经之二-dutiyaariyasāvakasutta){: target="_blank" rel="noopener"}；[SN 13.1–10 / S ii 133-139](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-13-abhisamaya/sn-13-abhisamaya/#11-sn-131-爪尖经-nakhasikhāsutta){: target="_blank" rel="noopener"}；[SN 56.36 / S v 441-442](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-31-40-sisapavana/#6-sn-5636-生类经-pāṇasutta){: target="_blank" rel="noopener"}；[SN 56.49–60 / S v 457-465](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-41-50-papata/#9-sn-5649-须弥之一经-paṭhamasinerupabbatarājasutta){: target="_blank" rel="noopener"}；[AN 1.268 / A i 26-27](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#61-an-1268-277-知见与重罪的无有是处){: target="_blank" rel="noopener"}；[AN 6.54 / A iii 373](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#12-an-654-昙弥经-dhammikasutta){: target="_blank" rel="noopener"}；[AN 6.90–95 / A iii 438-440](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-085-095-siti/#6-an-690-已断经-pahīnasutta){: target="_blank" rel="noopener"}；[AN 10.63 / A v 119-120](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#3-an-1063-达究竟者经-niṭṭhaṅgatasutta){: target="_blank" rel="noopener"}；Ps. I. 161；Vbh. 335-336；（义注解释，例如：SA. II. 59；MA. IV. 107；AA. III. 387；AA. IV. 185）；“具足洞见者”（dassana-sampanna）仅见于偈颂中，例如：[AN 3.45 / A i 151](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-041-051-cula/#5-an-345-智者经-paṇḍitasutta){: target="_blank" rel="noopener"}；[AN 5.31 / A iii 34](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#1-an-531-须摩那王童女经-sumanasutta){: target="_blank" rel="noopener"}；[Thag 1.45 / Thag 第 45 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-01-ekaka/#thag-145-罗摩尼耶毗诃梨长老偈-ramaṇīyavihārittheragāthā){: target="_blank" rel="noopener"}；[Thag 2.27 / Thag 第 174 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-227-难达克长老偈-nandakattheragāthā){: target="_blank" rel="noopener"}；（义注解释，例如：AA. III. 244）。“具穿透性智慧的圣者”（ariyo nibbedhikapañño）也可翻译为“具穿透烦恼智慧的圣者”“具解脱智慧的圣者”或“具无障碍智慧的圣者”（参见 Ps. II. 201-202；DA. III. 1029, \[3/300\]；MA. III. 31, 326；MA. IV. 85；SA. I. 122；AA. II. 86；AA. III. 223, 258, 406；Nd1A. II. 285, 353, 359；Vism. 88；VismṬ.: Kammaṭṭhānaggahaṇaniddesavaṇṇanā, Samādhicatukkavaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn202)
 {: id="fn-fn202"}
 
 \[203\] 更多关于多闻圣弟子（sutavā ariyasāvaka）、圣法（ariya-dhamma）和善士（sappurisa）的信息，请参阅附录三。[&nbsp;↩&nbsp;](#fr-fn203)
@@ -2889,19 +2889,19 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[214\] [SN 55.26 / S v 382-385](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#6-sn-5526-给孤独经之一-paṭhamaanāthapiṇḍikasutta){: target="_blank" rel="noopener"}, Paṭhamaanāthapiṇḍika Sutta。[&nbsp;↩&nbsp;](#fr-fn214)
 {: id="fn-fn214"}
 
-\[215\] Ariyā vaḍḍhi 也可以拼写为 ariyā vaḍḍhanā 或 ariyā vuḍḍhi。[&nbsp;↩&nbsp;](#fr-fn215)
+\[215\] 圣者的增长（ariyā vaḍḍhi）也可以拼写为 ariyā vaḍḍhanā 或 ariyā vuḍḍhi。[&nbsp;↩&nbsp;](#fr-fn215)
 {: id="fn-fn215"}
 
 \[216\] 在这部经（[MN 120 / M iii 99-103](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-120-sankharupapatti/){: target="_blank" rel="noopener"}）的早些部分指出，拥有这五种特质的人可以根据自己的愿望选择投生到任何天界或梵天界。[&nbsp;↩&nbsp;](#fr-fn216)
 {: id="fn-fn216"}
 
-\[217\] 这部经提到了比丘、比丘尼、优婆塞和优婆夷，他们听过觉悟者的名声，从阿罗汉到须陀洹；这里提供了一个例子（参见[MN 68 / M i 465-468](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-068-nalakapana/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn217)
+\[217\] 这部经提到了比丘、比丘尼、优婆塞和优婆夷，他们听过觉悟者的名声，从阿罗汉到须陀洹；这里提供了一个例子（参见 [MN 68 / M i 465-468](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-068-nalakapana/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn217)
 {: id="fn-fn217"}
 
-\[218\] 这五种品质：信、戒、闻、施、慧有时称为五种“成就”（sampadā）——参见[AN 5.46 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#6-an-546-五圆足-sampadāsutta){: target="_blank" rel="noopener"}；[AN 5.91 / A iii 118](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-091-100-kakudha/#1-an-591-五圆足之一-paṭhamasampadāsutta){: target="_blank" rel="noopener"}。有时它们称为五种“财”（dhana）——例如：[AN 5.47 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#7-an-547-五财-dhanasutta){: target="_blank" rel="noopener"}。它们在许多不同的场合被提及，例如：[DN 30 / D iii 164-165](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target="_blank" rel="noopener"}；[MN 96 / M ii 179](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-096-esukari/){: target="_blank" rel="noopener"}；[AN 3.71 / A i 210-211](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target="_blank" rel="noopener"}；[AN 5.157 / A iii 181](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-151-160-saddhamma/#7-an-5157-难言经-dukkathāsutta){: target="_blank" rel="noopener"}；[AN 6.25 / A iii 314](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#5-an-625-六随念住-anussatiṭṭhānasutta){: target="_blank" rel="noopener"}；[AN 11.12 / A v 333-334](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#2-an-1112-摩诃那摩之二-dutiyamahānāmasutta){: target="_blank" rel="noopener"}；[Ud 5.3 / Ud 50](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target="_blank" rel="noopener"}。偶尔，闻（suta）会被省略，其余的品质则称为“四种成就”；这表明这四种是基本品质（见，例如：[AN 4.61 / A ii 66](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-061-070-pattakamma/#1-an-461-能作四业-pattakammasutta){: target="_blank" rel="noopener"}；[AN 8.54 / A iv 281](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}；[AN 8.55 / A iv 285-286](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#5-an-855-郁阇迦经-ujjayasutta){: target="_blank" rel="noopener"}；[AN 8.76 / A iv 324-325](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#6-an-876-具足之二-dutiyasampadāsutta){: target="_blank" rel="noopener"}；[AN 9.5 / A iv 363-364](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#5-an-95-力经四力与五怖-balasutta){: target="_blank" rel="noopener"}）。有时这些品质没有被提及名称（例如：[AN 8.49–50 / A iv 270-272](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-041-050-uposatha/#9-an-849-此世胜福之一经-paṭhamaidhalokikasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn218)
+\[218\] 这五种品质：信、戒、闻、施、慧有时称为五种“成就”（sampadā）——参见 [AN 5.46 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#6-an-546-五圆足-sampadāsutta){: target="_blank" rel="noopener"}；[AN 5.91 / A iii 118](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-091-100-kakudha/#1-an-591-五圆足之一-paṭhamasampadāsutta){: target="_blank" rel="noopener"}。有时它们称为五种“财”（dhana）——例如：[AN 5.47 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#7-an-547-五财-dhanasutta){: target="_blank" rel="noopener"}。它们在许多不同的场合被提及，例如：[DN 30 / D iii 164-165](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target="_blank" rel="noopener"}；[MN 96 / M ii 179](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-096-esukari/){: target="_blank" rel="noopener"}；[AN 3.71 / A i 210-211](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target="_blank" rel="noopener"}；[AN 5.157 / A iii 181](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-151-160-saddhamma/#7-an-5157-难言经-dukkathāsutta){: target="_blank" rel="noopener"}；[AN 6.25 / A iii 314](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#5-an-625-六随念住-anussatiṭṭhānasutta){: target="_blank" rel="noopener"}；[AN 11.12 / A v 333-334](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#2-an-1112-摩诃那摩之二-dutiyamahānāmasutta){: target="_blank" rel="noopener"}；[Ud 5.3 / Ud 50](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target="_blank" rel="noopener"}。偶尔，闻（suta）会被省略，其余的品质则称为“四种成就”；这表明这四种是基本品质（见，例如：[AN 4.61 / A ii 66](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-061-070-pattakamma/#1-an-461-能作四业-pattakammasutta){: target="_blank" rel="noopener"}；[AN 8.54 / A iv 281](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}；[AN 8.55 / A iv 285-286](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#5-an-855-郁阇迦经-ujjayasutta){: target="_blank" rel="noopener"}；[AN 8.76 / A iv 324-325](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#6-an-876-具足之二-dutiyasampadāsutta){: target="_blank" rel="noopener"}；[AN 9.5 / A iv 363-364](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#5-an-95-力经四力与五怖-balasutta){: target="_blank" rel="noopener"}）。有时这些品质没有被提及名称（例如：[AN 8.49–50 / A iv 270-272](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-041-050-uposatha/#9-an-849-此世胜福之一经-paṭhamaidhalokikasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn218)
 {: id="fn-fn218"}
 
-\[219\] 对如来菩提的信心也出现在精进者的因素（padhāniyaṅga）中；参见[DN 33 / D iii 237](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 90 / M ii 128](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-090-kannakatthala/){: target="_blank" rel="noopener"}；[AN 10.11 / A v 15](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#1-an-1011-坐卧处经-senāsanasutta){: target="_blank" rel="noopener"}。它也是信根（saddhindriya）的定义；参见[SN 48.10 / S v 197-198](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#10-sn-4810-解说五根经之二-dutiyavibhaṅgasutta){: target="_blank" rel="noopener"}；[SN 48.11 / S v 199](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-11-20-mudutara/#1-sn-4811-获得-paṭilābhasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn219)
+\[219\] 对如来菩提的信心也出现在精进者的因素（padhāniyaṅga）中；参见 [DN 33 / D iii 237](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 90 / M ii 128](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-090-kannakatthala/){: target="_blank" rel="noopener"}；[AN 10.11 / A v 15](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#1-an-1011-坐卧处经-senāsanasutta){: target="_blank" rel="noopener"}。它也是信根（saddhindriya）的定义；参见 [SN 48.10 / S v 197-198](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#10-sn-4810-解说五根经之二-dutiyavibhaṅgasutta){: target="_blank" rel="noopener"}；[SN 48.11 / S v 199](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-11-20-mudutara/#1-sn-4811-获得-paṭilābhasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn219)
 {: id="fn-fn219"}
 
 \[220\] 同前一脚注。[&nbsp;↩&nbsp;](#fr-fn220)
@@ -2937,7 +2937,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[230\] 比较阿罗汉的九种不可能之处和五种不可能之处（abhabbaṭṭhāna），在：[DN 29 / D iii 133](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}；[DN 33 / D iii 235](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；例如，阿罗汉无法故意杀害有情众生。[&nbsp;↩&nbsp;](#fr-fn230)
 {: id="fn-fn230"}
 
-\[231\] 译者注：macchariya 也译作“吝啬”或“小气”。[&nbsp;↩&nbsp;](#fr-fn231)
+\[231\] 译者注：“悭吝”（macchariya）也译作“吝啬”或“小气”。[&nbsp;↩&nbsp;](#fr-fn231)
 {: id="fn-fn231"}
 
 \[232\] 证得前四禅和其余三个觉悟阶段也是如此。下一部经（[AN 5.264 / A iii 273](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-251-271-upasampada/#14-an-5264-续初禅经){: target="_blank" rel="noopener"}）内容相同，只是悭吝（macchariya）被替换为忘恩负义（akataññutā akataveditā）。[&nbsp;↩&nbsp;](#fr-fn232)
@@ -2949,7 +2949,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[234\] 四入流支。[&nbsp;↩&nbsp;](#fr-fn234)
 {: id="fn-fn234"}
 
-\[235\] 译为“苦痛有限”的这处文字，字面直译是“其苦已尽”。泰文字母版此段落中插入了 na 字，但这似乎是多余的——缅甸版不含此字。[&nbsp;↩&nbsp;](#fr-fn235)
+\[235\] 译为“苦痛有限”的这处文字，字面直译是“其苦已尽”。泰文字母版此段落中插入了否定词“不”（na），但这似乎是多余的——缅甸版不含此字。[&nbsp;↩&nbsp;](#fr-fn235)
 {: id="fn-fn235"}
 
 \[236\] 爱尽之乐 = taṇhakkhaya-sukha。[&nbsp;↩&nbsp;](#fr-fn236)
@@ -3036,7 +3036,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[263\] Nd. I. 88-89。[&nbsp;↩&nbsp;](#fr-fn263)
 {: id="fn-fn263"}
 
-\[264\] 参见Nd. I. 66, 475。[&nbsp;↩&nbsp;](#fr-fn264)
+\[264\] 参见 Nd. I. 66, 475。[&nbsp;↩&nbsp;](#fr-fn264)
 {: id="fn-fn264"}
 
 \[265\] 参见 MA. I. 151。[&nbsp;↩&nbsp;](#fr-fn265)
@@ -3045,7 +3045,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[266\] Nd2A. 133。[&nbsp;↩&nbsp;](#fr-fn266)
 {: id="fn-fn266"}
 
-\[267\] DhA. III. 399；对照AA. III. 326。[&nbsp;↩&nbsp;](#fr-fn267)
+\[267\] DhA. III. 399；对照 AA. III. 326。[&nbsp;↩&nbsp;](#fr-fn267)
 {: id="fn-fn267"}
 
 \[268\] [BV 4.1.10 / Vin iii 220](https://aipali.true-dhamma.com/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/#10-舍堕十索取布料-rājasikkhāpada){: target="_blank" rel="noopener"}, VinA. III. 672。[&nbsp;↩&nbsp;](#fr-fn268)
@@ -3063,10 +3063,10 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[272\] Nd. I. 216。[&nbsp;↩&nbsp;](#fr-fn272)
 {: id="fn-fn272"}
 
-\[273\] J. IV. 379；J. V. 281；J. VI. 73；对照DhsA. 238；MA. II. 310。[&nbsp;↩&nbsp;](#fr-fn273)
+\[273\] J. IV. 379；J. V. 281；J. VI. 73；对照 DhsA. 238；MA. II. 310。[&nbsp;↩&nbsp;](#fr-fn273)
 {: id="fn-fn273"}
 
-\[274\] Nd1A. II. 339, 349；另参见Nd1A. I. 163；Nd1A. II. 304；DhsA. 49。[&nbsp;↩&nbsp;](#fr-fn274)
+\[274\] Nd1A. II. 339, 349；另参见 Nd1A. I. 163；Nd1A. II. 304；DhsA. 49。[&nbsp;↩&nbsp;](#fr-fn274)
 {: id="fn-fn274"}
 
 \[275\] 例如：[Snp 43 / Sn 156-157](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#43-snp-43-胜八颂经-paramaṭṭhakasutta){: target="_blank" rel="noopener"}；Dhs. 183；[MN 57 / M i 388](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-057-kukkuravatika/){: target="_blank" rel="noopener"}；Nd1A. \[1/122\]。[&nbsp;↩&nbsp;](#fr-fn275)
@@ -3078,10 +3078,10 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[277\] 参见 UdA. 351。[&nbsp;↩&nbsp;](#fr-fn277)
 {: id="fn-fn277"}
 
-\[278\] 例如：[SN 55.1 / S v 343](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#1-sn-551-转轮王经-cakkavattirājasutta){: target="_blank" rel="noopener"}。亦解释于：VinA. VII. 1317；DA. I. 108；DA. II. 536；SA. III. 277；AA. III. 345；Vism. 13-14。对照SA. II. 98。亦译作“无可指责的”：超越了责备和过错。[&nbsp;↩&nbsp;](#fr-fn278)
+\[278\] 例如：[SN 55.1 / S v 343](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#1-sn-551-转轮王经-cakkavattirājasutta){: target="_blank" rel="noopener"}。亦解释于：VinA. VII. 1317；DA. I. 108；DA. II. 536；SA. III. 277；AA. III. 345；Vism. 13-14。对照 SA. II. 98。亦译作“无可指责的”：超越了责备和过错。[&nbsp;↩&nbsp;](#fr-fn278)
 {: id="fn-fn278"}
 
-\[279\] 参见[Snp 43 / Sn 156-157](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#43-snp-43-胜八颂经-paramaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 50 / Sn 171-172](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#50-snp-50-小集积经-cūḷabyūhasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn279)
+\[279\] 参见 [Snp 43 / Sn 156-157](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#43-snp-43-胜八颂经-paramaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 50 / Sn 171-172](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#50-snp-50-小集积经-cūḷabyūhasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn279)
 {: id="fn-fn279"}
 
 \[280\] [MV 5 / Vin i 183-184](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}；[AN 6.55 / A iii 376](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#1-an-655-尊者守笼那经-soṇasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn280)
@@ -3099,7 +3099,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[284\] 例如：[SN 55.1 / S v 343](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#1-sn-551-转轮王经-cakkavattirājasutta){: target="_blank" rel="noopener"}；[SN 55.54 / S v 408-409](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#4-sn-5554-疾病经-gilānasutta){: target="_blank" rel="noopener"}。请参阅前面关于须陀洹的章节。[&nbsp;↩&nbsp;](#fr-fn284)
 {: id="fn-fn284"}
 
-\[285\] 参见[AN 3.79 / A i 225](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#8-an-379-戒禁经-sīlabbatasutta){: target="_blank" rel="noopener"}；[Ud 6.8 / Ud 71](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#8-ud-68-游女-gaṇikāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn285)
+\[285\] 参见 [AN 3.79 / A i 225](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#8-an-379-戒禁经-sīlabbatasutta){: target="_blank" rel="noopener"}；[Ud 6.8 / Ud 71](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#8-ud-68-游女-gaṇikāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn285)
 {: id="fn-fn285"}
 
 \[286\] 例如：[AN 3.87 / A i 231](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}, Paṭhamasikkhā Sutta。[&nbsp;↩&nbsp;](#fr-fn286)
@@ -3111,7 +3111,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[288\] [DN 33 / D iii 219-220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}, Saṅgīti Sutta。[&nbsp;↩&nbsp;](#fr-fn288)
 {: id="fn-fn288"}
 
-\[289\] 此处的心（citta）指止禅（samatha），paññā 指观禅（vipassanā）。[&nbsp;↩&nbsp;](#fr-fn289)
+\[289\] 此处的心（citta）指止禅（samatha），智慧（paññā）指观禅（vipassanā）。[&nbsp;↩&nbsp;](#fr-fn289)
 {: id="fn-fn289"}
 
 \[290\] Nett. 76。请注意，这仅是该文本解释的选段。[&nbsp;↩&nbsp;](#fr-fn290)
@@ -3144,7 +3144,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[299\] [AN 5.179 / A iii 213](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-171-180-upasaka/#9-an-5179-在家五戒-gihisutta){: target="_blank" rel="noopener"}；解释于 AA. III. 100, 304。[&nbsp;↩&nbsp;](#fr-fn299)
 {: id="fn-fn299"}
 
-\[300\] 参见MA. I. 21；SA. II. 97；AA. I. 63；DhsA. 349；对照Nd. I. 146-147, 248-249；DA. I. 59；Nd1A. II. 273；PsA. I. 205, 266；VinṬ.: Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VinṬ.: Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn300)
+\[300\] 参见 MA. I. 21；SA. II. 97；AA. I. 63；DhsA. 349；对照 Nd. I. 146-147, 248-249；DA. I. 59；Nd1A. II. 273；PsA. I. 205, 266；VinṬ.: Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VinṬ.: Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn300)
 {: id="fn-fn300"}
 
 \[301\] 本组和后续各组的因素按从低到高的动机排列。[&nbsp;↩&nbsp;](#fr-fn301)
@@ -3153,7 +3153,7 @@ ramaṇīya 一词在三藏中频繁出现，这种愉悦或清爽的氛围仿�
 \[302\] 常见论（sassata-vāda）。[&nbsp;↩&nbsp;](#fr-fn302)
 {: id="fn-fn302"}
 
-\[303\] 断灭论（uccheda-vāda）（参见[SN 22.81 / S iii 99](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}）。尽管这是一种邪见，但佛陀说在佛教之外的所有学说中，断灭论是最好的，因为它的倡导者会厌离“有”（bhava），而不会厌离“有尽”。参见[AN 10.29 / A v 64](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}；AA. V. 27；SA. II. 306。[&nbsp;↩&nbsp;](#fr-fn303)
+\[303\] 断灭论（uccheda-vāda）（参见 [SN 22.81 / S iii 99](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}）。尽管这是一种邪见，但佛陀说在佛教之外的所有学说中，断灭论是最好的，因为它的倡导者会厌离“有”（bhava），而不会厌离“有尽”。参见 [AN 10.29 / A v 64](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}；AA. V. 27；SA. II. 306。[&nbsp;↩&nbsp;](#fr-fn303)
 {: id="fn-fn303"}
 
 \[304\] 虚无论（natthika-vāda）。[&nbsp;↩&nbsp;](#fr-fn304)

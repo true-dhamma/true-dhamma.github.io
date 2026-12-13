@@ -21,7 +21,7 @@ title: 第五章：业的法则 | 佛法 | Buddhadhamma
 
 在这些辅助教法中，也许最常被解释的是关于业的教法。[\[1\]](#fn-fn1){:id="fr-fn1"}原因有二：第一，人们对这个主题极感兴趣；第二，对业的理解是理解缘起的一座桥梁。事实上，透彻解释业，也是让缘起更容易说明的一种方法。
 
-业只是缘起所述过程的一部分，这一过程可分为三种轮转（vaṭṭa）：烦恼（kilesa）、业（kamma）和业果（vipāka）。缘起描述的是造业（kamma）并承受业果的整个过程，始于作为业之源的烦恼，最终结出业果（vipāka）。
+业只是缘起所述过程的一部分，这一过程可分为三种轮转（vaṭṭa）：烦恼（kilesa）、业（kamma）和业果（vipāka）。缘起描述的是造业并承受业果的整个过程，始于作为业之源的烦恼，最终结出业果。
 
 在描述了缘起法及各缘起支之后，似乎没有必要单独解释业。有人可能会说，理解了缘起，也就清楚理解了业。
 
@@ -244,7 +244,7 @@ title: 第五章：业的法则 | 佛法 | Buddhadhamma
 
 ### 善与不善
 
-巴利语 kusala（善）与 akusala（不善）有明确的法义，不能简单等同于日常所谓的“好”与“坏”。某些法虽属善，日常却未必称之为“好”；某些法虽属不善，日常也未必称之为“坏”。下文将进一步说明。
+巴利语中的善（kusala）与不善（akusala）有明确的法义，不能简单等同于日常所谓的“好”与“坏”。某些法虽属善，日常却未必称之为“好”；某些法虽属不善，日常也未必称之为“坏”。下文将进一步说明。
 
 善和不善生起于心中，它们首先对心产生影响，并影响人的性格；这些影响随后才向外表达。因此，善（kusala）和不善（akusala）这两个术语的含义聚焦于善和不善行为的根本基础：重点在于心的内部运作。
 
@@ -341,7 +341,7 @@ title: 第五章：业的法则 | 佛法 | Buddhadhamma
 
 从字面意义上讲，“福德”（puñña，又作“善行”）一词有两种定义：净化心性的因素，以及使有福的生存状态成熟的因素。其他定义包括：导致神圣的因素，以及使人的愿望得以满足的因素。
 
-恶（pāpa）一词的字面定义是导致轮回之苦（vaṭṭa-dukkha）的因素，或导致恶趣（duggati）的因素。恶（pāpa）的常见释义包括“肮脏”“不体面”“邪恶”“恶毒”和“卑劣”。偶尔，pāpa 一词也被用作业的果报（vipāka）的限定形容词，此时是指“痛苦的”（dukkha）或“不可乐的”（aniṭṭha）。[\[29\]](#fn-fn29){:id="fr-fn29"}
+恶（pāpa）一词的字面定义是导致轮回之苦（vaṭṭa-dukkha）的因素，或导致恶趣（duggati）的因素。恶的常见释义包括“肮脏”“不体面”“邪恶”“恶毒”和“卑劣”。偶尔，“恶”一词也被用作业的果报（vipāka）的限定形容词，此时是指“痛苦的”（dukkha）或“不可乐的”（aniṭṭha）。[\[29\]](#fn-fn29){:id="fr-fn29"}
 
 请注意，这些定义是由语言学家建立的，只揭示了这些术语含义的某些方面。从佛法（Dhamma）来理解它们的真实含义也极为重要。
 
@@ -360,7 +360,7 @@ title: 第五章：业的法则 | 佛法 | Buddhadhamma
 > 以身、语、意培育出世间、无量的善法。以布施培育世间福德之后，〔修习法布施〕，鼓励他人安住于正法，安住于梵行。  
 > [Iti 3.34 / It 77-78](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#44-iti-334-五前相经){: target="_blank" rel="noopener"}, Pañcapubbanimitta Sutta
 
-一般来说，佛陀所用的福德（puñña）一词，指的是有依福德（opadhika-puñña）。虽然没有加上 opadhika 一词，但含义是隐含的，因此其意义等同于世间善（lokiya-kusala）。福德（puñña）只是善法（kusala）的一部分，善法（kusala）还包含出世间善。只有极少数的义注段落把福德（puñña）与善法（kusala）完全等同起来。[\[33\]](#fn-fn33){:id="fr-fn33"}
+一般来说，佛陀所用的福德（puñña）一词，指的是有依福德（opadhika-puñña）。虽然没有加上 opadhika 一词，但含义是隐含的，因此其意义等同于世间善（lokiya-kusala）。福德（puñña）只是善法（kusala）的一部分，善法还包含出世间善。只有极少数的义注段落把福德（puñña）与善法（kusala）完全等同起来。[\[33\]](#fn-fn33){:id="fr-fn33"}
 
 义注解释了福德（puñña）一词的各种细微差别。例如，《胜义灯》（Paramatthadīpanī，《如是语》〔Itivuttaka〕的义注）为此词提供了五个定义：[\[34\]](#fn-fn34){:id="fr-fn34"}
 
@@ -377,7 +377,7 @@ title: 第五章：业的法则 | 佛法 | Buddhadhamma
 
 第五个定义是主要的，与《大义释》（Mahāniddesa）中的解释相符：
 
-> 三界（dhātu，即 kāma-dhātu、rūpa-dhātu、arūpa-dhātu）中任何善行（kusalābhisaṅkhāra）都称为“福德”（puñña）。所有不善法都称为“非福”（apuñña = pāpa，即“恶”）。  
+> 欲界（kāma-dhātu）、色界（rūpa-dhātu）、无色界（arūpa-dhātu）三界中任何善行（kusalābhisaṅkhāra）都称为“福德”（puñña）。所有不善法都称为“非福”（apuñña = pāpa，即“恶”）。  
 > Nd. I. 90；解释：[Snp 42 / Sn 155](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#42-snp-42-净八颂经-suddhaṭṭhakasutta){: target="_blank" rel="noopener"}；在 NdA. I. 219 处扩展；对照 [Dhp 39](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-033-075-citta-puppha-bala/#35-dhp-38-39-质多舍利弗的故事-cittahatthattheravatthu){: target="_blank" rel="noopener"}；[Dhp 267](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-197-289-sukha-piya-kodha-mala-dhammattha-magga/#197-dhp-266-267-勤修梵行者-aññatarabrāhmaṇavatthu){: target="_blank" rel="noopener"}；[Dhp 412](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-360-423-bhikkhu-brahmana/#2629-dhp-412-离婆多沙弥超越善恶-revatattheravatthu){: target="_blank" rel="noopener"}
 
 总而言之，“福德”（puñña）指的是世间善（kusala）；“恶”（pāpa）指的是所有不善法（akusala）。善法（kusala）分为世间善和出世间善，而不善法（akusala）则完全是世间的。福德（puñña）和恶（pāpa）都指的是世间现象。[\[40\]](#fn-fn40){:id="fr-fn40"}
@@ -474,7 +474,7 @@ title: 第五章：业的法则 | 佛法 | Buddhadhamma
 
 尽管一个决心杀人的人可能会受到社会的赞扬和奖励，但在杀戮时，他的思伴随着恶意和残忍，或是狂妄的野心。如果他经常这样杀戮，这些心境就可能塑造出他的整个人格，他的心性会变得粗糙，失去细腻、敏锐和温柔。
 
-这里需要更仔细地理解“思”（cetanā），即心的意向作用。英文版用 intention（意图）来表达这个词，但《巴利三藏》中 cetanā 的含义比这个英语词通常所表达的更为细腻丰富。一般英语用 intention 将内在的考量与外在行为联系起来。例如，人们可能会说：“他一时失言；他不是故意要那样说的”，或者“她是有意而为的”。然而，依佛法中业的原理，有意的言语、身体行为和思想，乃至记忆、回忆以及对五根所接触之物的情绪反应，无论多么微细或短暂，都有思这一意向作用相伴。
+这里需要更仔细地理解“思”（cetanā），即心的意向作用。英文版用 intention（意图）来表达这个词，但《巴利三藏》中“思”一词的含义比这个英语词通常所表达的更为细腻丰富。一般英语用 intention 将内在的考量与外在行为联系起来。例如，人们可能会说：“他一时失言；他不是故意要那样说的”，或者“她是有意而为的”。然而，依佛法中业的原理，有意的言语、身体行为和思想，乃至记忆、回忆以及对五根所接触之物的情绪反应，无论多么微细或短暂，都有思这一意向作用相伴。
 
 思（cetanā）因此指的是意志、目的和审虑，以及选择注意的对象。思是引导和激活心的主要因素，心由此倾向或远离事物，或追求特定方向。它是心的领导者、指导者和主宰者，决定了人如何与各种事物互动。它塑造了心的轨迹，最终制约着人的特定心境。
 
@@ -857,7 +857,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 2.  作为之缺陷：例如具备足够的知识，其他个人特质也很好，却沉迷于赌博，因此没有被特定工作聘用；跑得非常快，有潜力成为一名优秀短跑运动员，却利用这项天赋去抢夺他人物品；是技艺精湛的工匠，却从事自己并不擅长的办公室工作。
     
 
-在大多数情况下，生活方式层次（前述第三层次）的结果与“世间法”（loka-dhamma）有关，这些世间法受波动和不确定性影响；它们相对肤浅，不触及生命的核心。它们对生命影响的程度取决于执着的程度。如果能够坦然接受这些事，安乐就会保持稳定，或者苦难会降到最低。因此，佛陀鼓励人们培养伴随正念的智慧，并要精进和警惕。在幸福的时候，不要冲昏头脑。在困难的时候，不要沮丧或过度心烦意乱，滑入不道德或破坏性的行为方式；相反，要以智慧和觉知来化解困境。
+在大多数情况下，生活方式层次（前述第三层次）的结果与世间法（loka-dhamma）有关，这些世间法受波动和不确定性影响；它们相对肤浅，不触及生命的核心。它们对生命影响的程度取决于执着的程度。如果能够坦然接受这些事，安乐就会保持稳定，或者苦难会降到最低。因此，佛陀鼓励人们培养伴随正念的智慧，并要精进和警惕。在幸福的时候，不要冲昏头脑。在困难的时候，不要沮丧或过度心烦意乱，滑入不道德或破坏性的行为方式；相反，要以智慧和觉知来化解困境。
 
 一个仍然希求称心如意的世间事物（iṭṭhārammaṇa）的人，会认清自己的优势（sampatti）和劣势（vipatti），也就是自己的长处和短处，从而发挥前者、避开后者；继而努力达成期望的目标，并从善行中受益，因为善行能为他生活的各个方面带来深厚的稳定。他克制不善的行为，因为个人的优势和劣势是不确定的；当有利的时机过去后，他可能犯下的任何恶行都有机会结果。
 
@@ -881,7 +881,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 
 由于这种无明，人们面对由思造作最终带来的现象或境遇时，对因果的理解往往是割裂的。他们没有识别出其中的相关因素，或者至少没有全面地识别，最终将原因归于或归咎于各种其他事物。无明的人不承认业的法则，即他们不相信因果法则，或不相信自然的因果过程。拒绝承认业的法则，或错误地归咎于其他因素，本身又是另一层的业，它有其自身的不利影响，即白白浪费了改进自己和调整那些导致期望结果的方法的机会。更严重的是，可能会出于嗔恨而迁怒于人，造作其他后果更严重的恶业。
 
-无论如何，佛陀指出，业如何成熟结果，其间的错综关系极为复杂，超出了思惟所能及的范围。人们无法凭思惟来了解此事的真相。在《巴利三藏》中，此事被归类为 acinteyya（“不可思议”）：一个不应思考的问题。[\[72\]](#fn-fn72){:id="fr-fn72"}如果不听从这个警告，试图凭思考来解开这种复杂性，就有可能发疯。这并不是说佛陀禁止我们思考业果。佛陀只是说明，这种复杂性是“不可思议的”，无法单凭推理完全理解。然而，此事可以凭证悟来理解。此外，过度思索此事而导致的疯狂，并不是佛陀所规定的惩罚；它仅仅是未解决和混乱的烦恼的自然结果。
+无论如何，佛陀指出，业如何成熟结果，其间的错综关系极为复杂，超出了思惟所能及的范围。人们无法凭思惟来了解此事的真相。在《巴利三藏》中，此事被归类为不可思议（acinteyya）：一个不应思考的问题。[\[72\]](#fn-fn72){:id="fr-fn72"}如果不听从这个警告，试图凭思考来解开这种复杂性，就有可能发疯。这并不是说佛陀禁止我们思考业果。佛陀只是说明，这种复杂性是“不可思议的”，无法单凭推理完全理解。然而，此事可以凭证悟来理解。此外，过度思索此事而导致的疯狂，并不是佛陀所规定的惩罚；它仅仅是未解决和混乱的烦恼的自然结果。
 
 虽然这个主题被归类为“不可思议”，但这并不是说我们不应该对它感兴趣。我们可以根据我们有限的理解来探讨这个主题，并从这种理解中获得信心。我们能够思索那些在我们辨别能力范围之内的事物，即那些存在于当下，从微小的事情开始，延伸到更重要、更深远的事情。我们可以观察我们的思想和意图的影响。善念如何导致我们生活中的积极结果，反之，不善念如何产生消极结果并造成损害？这些影响如何对其他人、社会和世界产生更广泛的后果？它们又如何反作用于我们自己的生活？于是我们开始超越最初的设想，理解这种多方面因果过程的复杂和微妙，进而对自然界固有的因果关系生起信心。
 
@@ -1115,11 +1115,11 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 
 补救（paṭikamma）在业的教法中是一个重要的术语。依其本义，或就字面稍作引申，它可以理解为“业的修正”，指修复、纠正、改正，或放弃恶业而行善业。
 
-paṭikamma 最初是一个普通日常用语，用于指修复损坏之物、纠正缺陷之物、改正错误，甚至与治疗疾病有关。
+“补救”（paṭikamma）一词最初是一个普通日常用语，用于指修复损坏之物、纠正缺陷之物、改正错误，甚至与治疗疾病有关。
 
 在佛法中，补救（paṭikamma）这个词本质上指的是承认自己的过错，放弃不善和有害的行为，远离恶行并因此而行善行，以善行自我提升，以及改正自己的缺点以达到正直和圆满。
 
-在僧团方面，佛陀运用补救（paṭikamma）的原则制定了两种律制规定：忏悔（āpatti-paṭikamma）和自恣（pavāraṇā-kamma）。此外，在更广泛的背景下，包括出家众和在家众，佛陀强调作出弥补，同时意识到并承认自己的过失（称为“忏悔过失”，accaya-desanā），这被认为是与圣者之律（ariya-vinaya）相应的修行。
+在僧团方面，佛陀运用补救（paṭikamma）的原则制定了两种律制规定：忏悔（āpatti-paṭikamma）和自恣（pavāraṇā-kamma）。此外，在更广泛的背景下，包括出家众和在家众，佛陀强调作出弥补，同时意识到并承认自己的过失，即忏悔过失（accaya-desanā），这被认为是与圣者之律（ariya-vinaya）相应的修行。
 
 在法与律（Dhammavinaya）[\[85\]](#fn-fn85){:id="fr-fn85"}中，因此有三种基本的程序在社会背景下纠正自己的过失：
 
@@ -1182,7 +1182,7 @@ paṭikamma 最初是一个普通日常用语，用于指修复损坏之物、�
 
 在佛陀时代的其他宗教传统，特别是尼乾陀派的教义，也包含关于业尽的教导。
 
-尼乾陀派的教义主张宿作论（pubbekata-vāda）、业灭（karma-kshaya），以及以极端苦行（tapa 或 tapo-kamma）使自己受苦的原则。
+尼乾陀派的教义主张宿作论（pubbekata-vāda）、业灭（梵语：karma-kṣaya），以及以极端苦行（tapa 或 tapo-kamma）使自己受苦的原则。
 
 如果无法清楚地区分这三个原则与佛教教义，就会产生混淆和误解。但如果能够做出这种区分，就能更清楚地理解佛法。
 
@@ -1641,7 +1641,7 @@ paṭikamma 最初是一个普通日常用语，用于指修复损坏之物、�
 
 这就是事物根据自然规律真实存在的方式。然而，为了方便与他人交流，人们可能会选择使用约定俗成的名称，给这些相续变化的过程加上名字和称谓，例如“陈刚”“何丽”“公爵”“公爵夫人”“老板”等等。当人们被这些标签识别时，他们可以根据具体情况，合理地称为拥有者、发动者、接收者等。然而，无论这些名称和称谓是否存在或是否被使用，实际的身心过程仍依其因缘条件、循自然规律而进行。这里的关键在于能够清楚地区分自然现象本身及其特定的约定俗成之称谓。不应将这两个方面混淆。在使用约定俗成之称谓之前，应当对作为基础的现象有一个透彻的理解。
 
-自然现象本身及其世俗概念都是不可或缺的。自然现象（常称为“究竟法”，即 paramattha）属于自然的层面。世俗概念则与人的日常事务有关。问题之所以产生，是因为人们常常混淆这两者，即他们试图使现象符合概念，从而导致各种麻烦。现象本身不遭受任何苦恼；它们只是按照自己的本性运行；它们不关心人们是否执着于它们。唯有人遭受苦恼。而且，由于现象本身对人们的苦恼无动于衷，人们感到自己的欲望受挫，从而遭受更多痛苦。
+自然现象本身及其世俗概念都是不可或缺的。自然现象（常称为究竟法〔paramattha〕）属于自然的层面。世俗概念则与人的日常事务有关。问题之所以产生，是因为人们常常混淆这两者，即他们试图使现象符合概念，从而导致各种麻烦。现象本身不遭受任何苦恼；它们只是按照自己的本性运行；它们不关心人们是否执着于它们。唯有人遭受苦恼。而且，由于现象本身对人们的苦恼无动于衷，人们感到自己的欲望受挫，从而遭受更多痛苦。
 
 在前面的经文中，很明显，心生疑惑的比丘将他所学到的关于究竟法的道理与他个人执着的世俗概念混淆了，从而产生了困惑和迷惘。在“非我所造之业，将影响何我呢？”这句话中，“非我所造之业”反映了这位比丘对自然现象的理解，而“将影响何我呢？”则揭示了他对世俗名称的执着。很自然地，这两个短语是相互矛盾的。
 
@@ -1949,7 +1949,7 @@ paṭikamma 最初是一个普通日常用语，用于指修复损坏之物、�
 > 第二组 = 第三组  
 > 第三组 = 第二组
 
-《满足希望》（Manorathapūraṇī）比任何其他文献更详细地解释了十二种业。[\[107\]](#fn-fn107){:id="fr-fn107"}它将这种业的分类定义为经论专家（suttantika-pariyāya）的阐述。它只计算了十一种不同种类的业，因为它将 ahosi-kamma 看作各种形式的业不结果的简单条件。它认为，这个术语出现在各处，只是为了描述其他各种业，因此本身并不是一种独立的业。
+《满足希望》（Manorathapūraṇī）比任何其他文献更详细地解释了十二种业。[\[107\]](#fn-fn107){:id="fr-fn107"}它将这种业的分类定义为经论专家（suttantika-pariyāya）的阐述。它只计算了十一种不同种类的业，因为它将无效业（ahosi-kamma）看作各种形式的业不结果的简单条件。它认为，这个术语出现在各处，只是为了描述其他各种业，因此本身并不是一种独立的业。
 
 它接着解释说，与阿毗达摩理路（abhidhamma-pariyāya）一致的阐述，指的是基于四种成就（sampatti）和四种缺陷（vipatti）的十六种业。[\[108\]](#fn-fn108){:id="fr-fn108"}
 
@@ -1980,13 +1980,13 @@ paṭikamma 最初是一个普通日常用语，用于指修复损坏之物、�
 
 第四种人也造作十种善业道，但身坏命终之后，却投生到恶趣、恶道、险难、地狱。这是因为他先前造作了招致苦报的恶业，或者后来造作了招致苦报的恶业，或者在临终时持有邪见。不过，既然他造作了十种善业道，他仍将在现世、来生或某个后续场合体验其果报。
 
-义注用 diṭṭhadhamma-vedanīya、uppajja-vedanīya 和 aparāpariya-vedanīya 这些术语来解释这一段落。[\[111\]](#fn-fn111){:id="fr-fn111"}此外，人们在此可以看到 āsanna-kamma（临死前所造或所思的业）概念的暗示或来源。
+义注用现法受业（diṭṭhadhamma-vedanīya）、来世受业（uppajja-vedanīya）和不定时受业（aparāpariya-vedanīya）这些术语来解释这一段落。[\[111\]](#fn-fn111){:id="fr-fn111"}此外，人们在此可以看到近业（āsanna-kamma，即临死前所造或所思的业）概念的暗示或来源。
 
-《譬喻经》（Apadāna）记载了各种弟子的前世故事，其中在许多段落中提到了近业（āsanna-kamma）。[\[112\]](#fn-fn112){:id="fr-fn112"}一个例子是一位长老前世是猎人的故事。有一天，他遇到了底沙佛。出于信心，他献上了一把草供底沙佛坐，结果他的心清净明亮。不久之后，他被狮子袭击并杀死。因为他在临死前的行为，即遇到底沙佛、献供和生起信心，他得以生天。这些段落揭示了，在这个早期文本创作时，对临死前行为的考量以及在这方面使用 āsanna-kamma 一词是很普遍的。
+《譬喻经》（Apadāna）记载了各种弟子的前世故事，其中在许多段落中提到了近业（āsanna-kamma）。[\[112\]](#fn-fn112){:id="fr-fn112"}一个例子是一位长老前世是猎人的故事。有一天，他遇到了底沙佛。出于信心，他献上了一把草供底沙佛坐，结果他的心清净明亮。不久之后，他被狮子袭击并杀死。因为他在临死前的行为，即遇到底沙佛、献供和生起信心，他得以生天。这些段落揭示了，在这个早期文本创作时，对临死前行为的考量以及在这方面使用“近业”一词是很普遍的。
 
-现法受报（diṭṭhadhamma-vedanīya-(kamma)）一词在《巴利三藏》的其他几个段落中也有提及，[\[113\]](#fn-fn113){:id="fr-fn113"}但它与 samparāya-vedanīya（“未来受报”）一词在一组十项中配对出现。其余八项是：以乐受报（sukha-vedanīya）、以苦受报（dukkha-vedanīya）、于成熟者受报（paripakka-vedanīya，即于时机已到者受报）、于未成熟者受报（aparipakka-vedanīya）、多受报（bahu-vedanīya）、少受报（appa-vedanīya）、必受报（vedanīya）和不必受报（avedanīya）。
+现法受报（diṭṭhadhamma-vedanīya-〔kamma〕）一词在《巴利三藏》的其他几个段落中也有提及，[\[113\]](#fn-fn113){:id="fr-fn113"}但它与“未来受报”（samparāya-vedanīya）一词在一组十项中配对出现。其余八项是：以乐受报（sukha-vedanīya）、以苦受报（dukkha-vedanīya）、于成熟者受报（paripakka-vedanīya，即于时机已到者受报）、于未成熟者受报（aparipakka-vedanīya）、多受报（bahu-vedanīya）、少受报（appa-vedanīya）、必受报（vedanīya）和不必受报（avedanīya）。
 
-diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanīya-kamma 这些术语以完整形式清晰地出现在《论事》（Kathāvatthu）中，该书由目犍连子帝须长老（Moggaliputta-Tissa）在大约佛历 218 年（公元前 325 年）第三次结集时编撰。[\[114\]](#fn-fn114){:id="fr-fn114"} ahosi-kamma 一词也从早期开始清晰地出现在《无碍解道》（Paṭisambhidāmagga）中。[\[115\]](#fn-fn115){:id="fr-fn115"}
+现法受业（diṭṭhadhammavedanīya-kamma）、来世受业（uppajjavedanīya-kamma）和不定时受业（aparāpariyavedanīya-kamma）这些术语以完整形式清晰地出现在《论事》（Kathāvatthu）中，该书由目犍连子帝须长老（Moggaliputta-Tissa）在大约佛历 218 年（公元前 325 年）第三次结集时编撰。[\[114\]](#fn-fn114){:id="fr-fn114"} “无效业”（ahosi-kamma）一词也从早期开始清晰地出现在《无碍解道》（Paṭisambhidāmagga）中。[\[115\]](#fn-fn115){:id="fr-fn115"}
 
 义注提出了另外一组十二种业：
 
@@ -2017,7 +2017,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 
 义注按照前面十二种业的分类来解释这一组。[\[116\]](#fn-fn116){:id="fr-fn116"}这一教导的要旨是，有六种业会结果，有六种业不会结果。请注意，这里的 ahosi-kamma 指的是“先前已造作的业”。
 
-其他术语，例如 garuka 和 āciṇṇa，在《巴利三藏》中用于其他语境。只有在义注中，它们才被用来描述不同种类的业。
+其他术语，例如“重”（garuka）和“惯行”（āciṇṇa），在《巴利三藏》中用于其他语境。只有在义注中，它们才被用来描述不同种类的业。
 
 ![image](./images/illustrations/head-spiral.jpg)
 
@@ -2027,7 +2027,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[2\] 佛陀描述了缘起与业的法则之间的密切联系：“智者如是如实见业：他们是缘起的见者，善知业及其果报……”（[MN 98 / M ii 196](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-098-vasettha/){: target="_blank" rel="noopener"}；[Snp 35 / Sn 123](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 例如：DA. II. 439；DhsA. 272。学者对 niyāma 的英译各有不同，例如“自然秩序”和“自然法则的五个方面”。另参见第三章“三法印”开头的脚注。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 例如：DA. II. 439；DhsA. 272。学者对“法则”（niyāma）一词的英译各有不同，例如“自然秩序”和“自然法则的五个方面”。另参见第三章“三法印”开头的脚注。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] [MN 98 / M ii 196](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-098-vasettha/){: target="_blank" rel="noopener"}；[Snp 35 / Sn 123](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}。也可译为“世间因业而存在”。〔译者注：菩提比丘的译文是：“行动使世间运转。”〕[&nbsp;↩&nbsp;](#fr-fn4)
@@ -2036,7 +2036,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[5\] 阿毗达摩学者会指出，虽然由五蕴组成的人受制于所有自然法则，但五蕴中只有部分是作为业的结果而生起并直接受业支配的。例如，阿毗达摩将色法（rūpa-dhamma）的生起之因区分为四种：业（kamma）、心（citta）、时节（utu）与食（āhāra）。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] 译者注：请注意，niyamana 一词在词源上与 niyāma 相关。[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] 译者注：请注意，“规制”（niyamana）一词在词源上与“法则”（niyāma）相关。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
 \[7\] [AN 6.63 / A iii 413-414](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#9-an-663-决择法经-nibbedhikasutta){: target="_blank" rel="noopener"}, Nibbedhika Sutta。[&nbsp;↩&nbsp;](#fr-fn7)
@@ -2048,13 +2048,13 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[9\] [SN 22.57 / S iii 63-64](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；对照 Vism. 526-527, 530-531。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
-\[10\] 巴利语 satta（“有情”）通常指人。佛陀在觉悟前称为 bodhisatta 或 mahāsatta。即使在觉悟后，他有时也称为“超越一切妄想的有情”（例如：[MN 4 / M i 21](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}；[MN 12 / M i 83](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-012-mahasihanada/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn10)
+\[10\] 巴利语 satta 意为“有情”，通常指人。佛陀在觉悟前称为菩萨（bodhisatta）或大士（mahāsatta）。即使在觉悟后，他有时也称为“超越一切妄想的有情”（例如：[MN 4 / M i 21](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}；[MN 12 / M i 83](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-012-mahasihanada/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
 \[11\] “提供”一词是 anupadāna 的翻译，它也可以翻译为“管理”“分享”“分配”或“给予”。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
-\[12\] 参见 [AN 3.6 / A i 104](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-001-010-bala/#6-an-36-不善经-akusalasutta){: target="_blank" rel="noopener"}；[AN 3.112 / A i 263](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#9-an-3112-缘之一经-paṭhamanidānasutta){: target="_blank" rel="noopener"}；[Iti 2.3–4 / It 25-26](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-02-duka/#13-iti-23-焦恼经){: target="_blank" rel="noopener"}；[Iti 3.16 / It 54-55](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#26-iti-316-妙行经){: target="_blank" rel="noopener"}。关于不善根和善根，参见 [DN 34 / D iii 275](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 3.70 / A i 201-202](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#9-an-370-不善根经-akusalamūlasutta){: target="_blank" rel="noopener"}；Dhs. 180。关于三善根，无贪是指那些对抗贪（lobha）的品质，包括布施（cāga，即“舍弃”）；无嗔（adosa，即“无恶意”）是指那些对抗嗔的品质，尤其是慈心（mettā）；而无痴是指那些对抗痴的品质，尤其是智慧（paññā）（参见 Dhs. 188-189；Majjhimanikāya Ṭīkā \[缅甸版 1/56\]）。[&nbsp;↩&nbsp;](#fr-fn12)
+\[12\] 参见 [AN 3.6 / A i 104](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-001-010-bala/#6-an-36-不善经-akusalasutta){: target="_blank" rel="noopener"}；[AN 3.112 / A i 263](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#9-an-3112-缘之一经-paṭhamanidānasutta){: target="_blank" rel="noopener"}；[Iti 2.3–4 / It 25-26](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-02-duka/#13-iti-23-焦恼经){: target="_blank" rel="noopener"}；[Iti 3.16 / It 54-55](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#26-iti-316-妙行经){: target="_blank" rel="noopener"}。关于不善根和善根，参见 [DN 34 / D iii 275](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 3.70 / A i 201-202](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#9-an-370-不善根经-akusalamūlasutta){: target="_blank" rel="noopener"}；Dhs. 180。关于三善根，无贪（alobha）是指那些对抗贪（lobha）的品质，包括布施（cāga，即“舍弃”）；无嗔（adosa，即“无恶意”）是指那些对抗嗔（dosa）的品质，尤其是慈心（mettā）；而无痴（amoha）是指那些对抗痴（moha）的品质，尤其是智慧（paññā）（参见 Dhs. 188-189；Majjhimanikāya Ṭīkā \[缅甸版 1/56\]）。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
 \[13\] [MN 56 / M i 373](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}；[AN 3.6 / A i 104](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-001-010-bala/#6-an-36-不善经-akusalasutta){: target="_blank" rel="noopener"}；Dhs. 180。[&nbsp;↩&nbsp;](#fr-fn13)
@@ -2102,7 +2102,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[27\] 这一组强调阿罗汉的自由。它在三藏中多处出现，略有变异。参见 [MN 111 / M iii 25](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-111-anupada/){: target="_blank" rel="noopener"}；[MN 112 / M iii 30](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-112-chabbisodhana/){: target="_blank" rel="noopener"}；[SN 22.28 / S iii 30-31](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#7-sn-2228-味经三-tatiyaassādasuttaṃ){: target="_blank" rel="noopener"}；[SN 35.17 / S iv 11-12](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-13-22-yamaka/#5-sn-3517-若无乐味之一-paṭhamanoceassādasutta){: target="_blank" rel="noopener"}；[AN 3.106 / A i 260](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#3-an-3106-滋味之二经-dutiyaassādasutta){: target="_blank" rel="noopener"}；[AN 10.81 / A v 152](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-081-090-thera/#1-an-1081-瓦哈那经-vāhanasutta){: target="_blank" rel="noopener"}；并且在《大义释》中不少于十五次出现，例如：Nd. I. 55-56, 71, 90, 133。[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
-\[28\] 这里的“渴望”“希望”等词是巴利语 rāga 的翻译，它与 lobha 同义。rāga 的翻译有时仅限于“淫欲”的定义，但它具有更广的含义范围。参见 Paṭ: 154-155, 168-169。[&nbsp;↩&nbsp;](#fr-fn28)
+\[28\] 这里的“渴望”“希望”等词是巴利语 rāga 的翻译，它与贪（lobha）同义。rāga 的翻译有时仅限于“淫欲”的定义，但它具有更广的含义范围。参见 Paṭ: 154-155, 168-169。[&nbsp;↩&nbsp;](#fr-fn28)
 {: id="fn-fn28"}
 
 \[29\] 关于这些定义，参见 ItA. I. 78, 152-153；AA. II. 42, 91；UdA. 220；VinA. II. 404；VbhA. 142；VinT. \[2/142\]；VinṬ.: Tatiyapārājikaṁ, Paṭhamapaññatinidānavaṇṇanā；VismṬ.: Khandhaniddesavaṇṇanā, Viññāṇakkhandhakathāvaṇṇanā；VismṬ.: Paññābhūminiddesavaṇṇanā, Avijjāpaccayāsaṅkhārapadakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn29)
@@ -2123,7 +2123,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[34\] ItA. I. 73。[&nbsp;↩&nbsp;](#fr-fn34)
 {: id="fn-fn34"}
 
-\[35\] [DN 26 / D iii 78-79](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"}。请注意，此段落的义注使用了 lokuttara-puñña 一词（DA. III. 858）。[&nbsp;↩&nbsp;](#fr-fn35)
+\[35\] [DN 26 / D iii 78-79](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"}。请注意，此段落的义注使用了“出世间福德”（lokuttara-puñña）一词（DA. III. 858）。[&nbsp;↩&nbsp;](#fr-fn35)
 {: id="fn-fn35"}
 
 \[36\] 例如：[SN 12.51 / S ii 82](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}, Parivīmaṁsana Sutta。[&nbsp;↩&nbsp;](#fr-fn36)
@@ -2135,7 +2135,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[38\] [Iti 3.11 / It 51-52](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#21-iti-311-福业事经){: target="_blank" rel="noopener"}, Puññakiriyavatthu Sutta。[&nbsp;↩&nbsp;](#fr-fn38)
 {: id="fn-fn38"}
 
-\[39\] [Iti 1.22 / It 15](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#32-iti-122-慈心经){: target="_blank" rel="noopener"}。如前所述，如果 puñña 意指出世间的福德，则会添加修饰语（例如 lokuttara-puñña）。[&nbsp;↩&nbsp;](#fr-fn39)
+\[39\] [Iti 1.22 / It 15](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#32-iti-122-慈心经){: target="_blank" rel="noopener"}。如前所述，如果福德（puñña）一词指出世间的福德，就会加上修饰语，如出世间福德（lokuttara-puñña）。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
 \[40\] 参见脚注 46。[&nbsp;↩&nbsp;](#fr-fn40)
@@ -2144,7 +2144,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[41\] 参见脚注 47。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
-\[42\] 善（kusala）与福德（puñña）经常并列出现，在以下段落中具有相同含义：puññābhisanda kusalābhisanda（[AN 5.45 / A iii 51-52](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#5-an-545-五者生福-puññābhisandasutta){: target="_blank" rel="noopener"}；[AN 8.39 / A iv 245-246](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-031-040-dana/#9-an-839-等流果-abhisandasutta){: target="_blank" rel="noopener"}；对照 [SN 55.31–32 / S v 391](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#1-sn-5531-润泽之一-paṭhamapuññābhisandasutta){: target="_blank" rel="noopener"}）；“尽管他想：‘让我行福德之事’，他却行了非福之事。尽管他想：‘让我做善事’，他却做了不善事”（[AN 7.47 / A iv 42-43](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#4-an-747-火之二经-dutiyaaggisutta){: target="_blank" rel="noopener"}）。另请注意上文 [Iti 3.34 / It 77-78](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#44-iti-334-五前相经){: target="_blank" rel="noopener"} 中，无依善（nirūpadhi-kusala）与有依福德（opadhika-puñña）的配对。[&nbsp;↩&nbsp;](#fr-fn42)
+\[42\] 善（kusala）与福德（puñña）经常并列出现，在以下段落中具有相同含义：“福德润泽、善润泽”（puññābhisanda kusalābhisanda）一语（[AN 5.45 / A iii 51-52](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#5-an-545-五者生福-puññābhisandasutta){: target="_blank" rel="noopener"}；[AN 8.39 / A iv 245-246](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-031-040-dana/#9-an-839-等流果-abhisandasutta){: target="_blank" rel="noopener"}；对照 [SN 55.31–32 / S v 391](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#1-sn-5531-润泽之一-paṭhamapuññābhisandasutta){: target="_blank" rel="noopener"}）；“尽管他想：‘让我行福德之事’，他却行了非福之事。尽管他想：‘让我做善事’，他却做了不善事”（[AN 7.47 / A iv 42-43](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#4-an-747-火之二经-dutiyaaggisutta){: target="_blank" rel="noopener"}）。另请注意上文 [Iti 3.34 / It 77-78](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#44-iti-334-五前相经){: target="_blank" rel="noopener"} 中，无依善（nirūpadhi-kusala）与有依福德（opadhika-puñña）的配对。[&nbsp;↩&nbsp;](#fr-fn42)
 {: id="fn-fn42"}
 
 \[43\] 例如：[MV 5 / Vin i 182](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}；[MN 67 / M i 461](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-067-catuma/){: target="_blank" rel="noopener"}；[AN 4.122 / A ii 125](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-121-130-bhaya/#2-an-4122-浪怖畏-ūmibhayasutta){: target="_blank" rel="noopener"}；[AN 6.55 / A iii 374-375](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#1-an-655-尊者守笼那经-soṇasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn43)
@@ -2228,7 +2228,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[69\] 译者注：deva 即天人。[&nbsp;↩&nbsp;](#fr-fn69)
 {: id="fn-fn69"}
 
-\[70\] 诸义注仅就投生之处来解释 gati-sampatti 和 gati-vipatti。[&nbsp;↩&nbsp;](#fr-fn70)
+\[70\] 诸义注仅就投生之处来解释投生之成就（gati-sampatti）和投生之缺陷（gati-vipatti）。[&nbsp;↩&nbsp;](#fr-fn70)
 {: id="fn-fn70"}
 
 \[71\] 另参见下文描述的以“慈心解脱”（mettā-cetovimutti）来终止业或消除业的教法。[&nbsp;↩&nbsp;](#fr-fn71)
@@ -2276,7 +2276,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[85\] 译者注：法和律。[&nbsp;↩&nbsp;](#fr-fn85)
 {: id="fn-fn85"}
 
-\[86\] [MV 2 / Vin i 126](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}. Ahaṁ āvuso itthannāmāya āpattiyā vematiko yadā nibbematiko bhavissāmi tadā taṁ āpattiṁ paṭikarissāmi. 注意 paṭikamma 的动词（过去分词）形式是 paṭikara。[&nbsp;↩&nbsp;](#fr-fn86)
+\[86\] [MV 2 / Vin i 126](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}. Ahaṁ āvuso itthannāmāya āpattiyā vematiko yadā nibbematiko bhavissāmi tadā taṁ āpattiṁ paṭikarissāmi. 注意“补救”（paṭikamma）的动词（过去分词）形式是 paṭikara。[&nbsp;↩&nbsp;](#fr-fn86)
 {: id="fn-fn86"}
 
 \[87\] [MV 4 / Vin i 159-160](https://aipali.true-dhamma.com/vinaya/mv/mv-04-pavarana/){: target="_blank" rel="noopener"}. Saṅghaṁ āvuso pavāremi diṭṭhena vā sutena vā parisaṅkāya vā vadantu maṁ āyasmanto anukampaṁ upādāya passanto paṭikarissāmi.[&nbsp;↩&nbsp;](#fr-fn87)
@@ -2318,7 +2318,7 @@ diṭṭhadhammavedanīya-kamma、uppajjavedanīya-kamma 和 aparāpariyavedanī
 \[99\] 译者注：也称为萨拉斯瓦蒂（Sarasvatī）。[&nbsp;↩&nbsp;](#fr-fn99)
 {: id="fn-fn99"}
 
-\[100\] Bhovādī。〔译者注：婆罗门的习俗是用 bho（“先生”“吾友”）来称呼他人，暗示说话者某种程度上的优越感。〕[&nbsp;↩&nbsp;](#fr-fn100)
+\[100\] Bhovādī。〔译者注：婆罗门的习俗是用“先生”“吾友”（bho）来称呼他人，暗示说话者某种程度上的优越感。〕[&nbsp;↩&nbsp;](#fr-fn100)
 {: id="fn-fn100"}
 
 \[101\] 如前所述，业（kamma）一词字面意思是“行动”，但在某些情况下，如本段，它具有更广泛的含义，指与谋生相关的职业（“工作”“专业”）。[&nbsp;↩&nbsp;](#fr-fn101)

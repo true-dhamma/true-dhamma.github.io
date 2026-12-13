@@ -10,7 +10,7 @@ title: 缩写 | 佛法 | Buddhadhamma
 
 斜杠前是 VRI 式经号（此例为《中部》第 18 经），链接至“[AIPali 巴利三藏智能化工程](https://aipali.true-dhamma.com/){: target="_blank" rel="noopener"}”，点击即可阅读经文；斜杠后是 PTS 版卷页号（此例为第 1 卷第 111 至 112 页），照录英文原书；最后是经名。《律藏》的标签和编号（BV、NV、MV、CV、PV）按 VRI 的分册方式编排，与其他版本或译本的常见写法不同，详见表后中文译者的说明。下表 VRI 栏空缺的典籍（如《本生经》《譬喻经》等《小部》诸书、论藏、义注、复注，以及《清净道论》等藏外典籍），出处只标 PTS 版卷页号，不附链接。
 
-若干缩写与下表写法不同或未列入下表：Nd. I. = Nd1.，Nd. II. = Nd2.，NdA. = Nd1A./Nd2A.，Ps1.、Ps2. = Ps. I.、Ps. II.，VibA. = VbhA.，JatA. = JA.，BudA. = BvA.，Bu. = Bv.，VinT. = VinṬ.；另有 Mang. = Maṅgalatthadīpanī（《吉祥义灯》），Mhvs. = Mahāvaṁsa（《大史》）；BE.、CE. 分别指佛历、公元。下表中，三藏圣典的缩写以斜体表示。
+若干缩写与下表写法不同或未列入下表：Nd. I. = Nd1.，Nd. II. = Nd2.，NdA. = Nd1A./Nd2A.，Ps1.、Ps2. = Ps. I.、Ps. II.，VibA. = VbhA.，JatA. = JA.，BudA. = BvA.，Bu. = Bv.，VinT. = VinṬ.；另有 Mang. = 《吉祥义灯》（Maṅgalatthadīpanī），Mhvs. = 《大史》（Mahāvaṁsa）；BE.、CE. 分别指佛历、公元。下表中，三藏圣典的缩写以斜体表示。
 
 | VRI | PTS | 典籍 |
 |---|---|---|

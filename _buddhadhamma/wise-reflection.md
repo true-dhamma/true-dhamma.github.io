@@ -340,13 +340,13 @@ title: 第十五章：如理作意 | 佛法 | Buddhadhamma
 
 ## 如理作意的定义
 
-复合词 yoniso-manasikāra 由两个词组成：yoniso 和 manasikāra。
+复合词“如理作意”（yoniso-manasikāra）由两个词组成：yoniso 和 manasikāra。
 
-yoniso 源自 yoni（“起源”“出生地”“子宫”），被译为“因”“根”“源”“智慧”“方法”“途径”或“道路”（参见附注 15.1“Yoniso：一种途径和一条道路”）。
+yoniso 源自意为“起源”“出生地”或“子宫”的 yoni，被译为“因”“根”“源”“智慧”“方法”“途径”或“道路”（参见附注 15.1“‘如理’：一种途径和一条道路”）。
 
-manasikāra 被译为“心的活动”“思惟”“考量”“反思”“导向注意力”或“沉思”（参见附注 15.2“Manasikāra 的同义词”）。
+manasikāra 被译为“心的活动”“思惟”“考量”“反思”“导向注意力”或“沉思”（参见附注 15.2“‘作意’的同义词”）。
 
-作为一个复合词，yoniso-manasikāra 传统上定义为“善巧地导向注意力”。义注和复注对这个定义作进一步阐述，并用各种同义词来解释这个词的细微差别，如下所示：[\[5\]](#fn-fn5){:id="fr-fn5"}
+作为一个复合词，如理作意（yoniso-manasikāra）传统上定义为“善巧地导向注意力”。义注和复注对这个定义作进一步阐述，并用各种同义词来解释这个词的细微差别，如下所示：[\[5\]](#fn-fn5){:id="fr-fn5"}
 
 1.  善巧方法的作意（upāya-manasikāra）：运用适当的手段或方法来思惟或反省；系统性思惟。这指的是一种有条理的思惟，使人能够了悟真相、与之相应而行，并洞察一切现象的本质和特征。
     
@@ -357,35 +357,35 @@ manasikāra 被译为“心的活动”“思惟”“考量”“反思”“�
 4.  激发善法的作意（uppādaka-manasikāra）：有目的地运用思惟，以期产生预期的结果。这指的是产生善法的思惟和反省，例如：激发精进的思虑，能够消除恐惧和愤怒的思惟，以及扶持正念或使心坚强、稳定的沉思。
     
 
-> **附注 15.1　Yoniso：一种途径和一条道路**
+> **附注 15.1　“如理”：一种途径和一条道路**
 > {: id="note-15-1"}
 >
-> yoniso 在义注中通常仅定义为 upāya（“手段”“方法”）：MA. V. 81；SA. I. 88；AA. I. 51；AA. II. 38；AA. IV. 1；KhA. 229；NdA. II. 343；DhsA. 402；VismṬ.: Sīlaniddesavaṇṇanā, Paccayasannissitasīlavaṇṇanā；VismṬ.: Anussatikammaṭṭhānaniddesavaṇṇanā, Maraṇassatikathāvaṇṇanā。
+> “如理”（yoniso）在义注中通常仅定义为“手段”“方法”（upāya）：MA. V. 81；SA. I. 88；AA. I. 51；AA. II. 38；AA. IV. 1；KhA. 229；NdA. II. 343；DhsA. 402；VismṬ.: Sīlaniddesavaṇṇanā, Paccayasannissitasīlavaṇṇanā；VismṬ.: Anussatikammaṭṭhānaniddesavaṇṇanā, Maraṇassatikathāvaṇṇanā。
 >
-> 它在以下文献中定义为 upāya 和 patha（“道路”）：\[AA. 2/157\]；AA. III. 394；ItA. I. 62；NdA. II. 463；Vism. 30。它在以下文献中定义为 upāya、patha 和 kāraṇa（“手段”“作为”）：DA. II. 643。它在 SA. II. 268, 321；\[SA. 3/390\]中定义为 kāraṇa。它在《导论》（Nettipakaraṇa）中定义为 paññā（智慧）（参见《导论》；另参见后期典籍《名义灯》〔Abhidhānappadīpikā〕第 153 颂）。
+> 它在以下文献中定义为“方法”（upāya）和“道路”（patha）：\[AA. 2/157\]；AA. III. 394；ItA. I. 62；NdA. II. 463；Vism. 30。它在以下文献中定义为 upāya、patha 和“手段”“作为”（kāraṇa）：DA. II. 643。它在 SA. II. 268, 321；\[SA. 3/390\] 中定义为 kāraṇa。它在《导论》（Nettipakaraṇa）中定义为智慧（paññā）（参见《导论》；另参见后期典籍《名义灯》〔Abhidhānappadīpikā〕第 153 颂）。
 
 <!-- quotation-boundary -->
 
-> **附注 15.2　Manasikāra 的同义词**
+> **附注 15.2　“作意”的同义词**
 > {: id="note-15-2"}
 >
-> manasikāra 值得注意的同义词包括：
+> “作意”（manasikāra）值得注意的同义词包括：
 >
-> *   āvajjanā：专注，心向；
-> *   ābhoga：思虑，想法；
-> *   samannāhāra：考量，反省；
-> *   paccavekkhaṇa：考量，反省，审视。
+> *   专注、心向（āvajjanā）；
+> *   思虑、想法（ābhoga）；
+> *   考量、反省（samannāhāra）；
+> *   考量、反省、审视（paccavekkhaṇa）。
 >
 > 参见 DA. II. 643；MA. I. 64；ItA. I. 62；Vism. 274。
 >
 > 还有许多其他同义词，包括：
 >
-> *   upaparikkhā：审查，调查（[SN 22.43 / S iii 42](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target="_blank" rel="noopener"}；[SN 22.95 / S iii 140-141](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#3-sn-2295-聚沫喻经-pheṇapiṇḍūpamasutta){: target="_blank" rel="noopener"}）；
-> *   paṭisaṅkhā：反省，考量（[AN 4.37 / A ii 39-40](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#7-an-437-四不退堕-aparihāniyasutta){: target="_blank" rel="noopener"}）；
-> *   paṭisañcikkhaṇā：仔细思考，反省（[AN 10.92 / A v 184](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#2-an-1092-止息怖畏-bhayasutta){: target="_blank" rel="noopener"}）；此词与 yoniso-manasikāra 在 [SN 12.41 / S ii 70](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#1-sn-1241-五畏罪经-pañcaverabhayasutta){: target="_blank" rel="noopener"} 和 [SN 55.28 / S v 389](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#8-sn-5528-怖畏与怨仇息止经之一-paṭhamabhayaverūpasantasutta){: target="_blank" rel="noopener"} 中等同；
-> *   parivīmaṁsā：彻底考量，审查（[SN 12.51 / S ii 81](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}）。
+> *   审查、调查（upaparikkhā）：[SN 22.43 / S iii 42](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target="_blank" rel="noopener"}；[SN 22.95 / S iii 140-141](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#3-sn-2295-聚沫喻经-pheṇapiṇḍūpamasutta){: target="_blank" rel="noopener"}；
+> *   反省、考量（paṭisaṅkhā）：[AN 4.37 / A ii 39-40](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#7-an-437-四不退堕-aparihāniyasutta){: target="_blank" rel="noopener"}；
+> *   仔细思考、反省（paṭisañcikkhaṇā）：[AN 10.92 / A v 184](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#2-an-1092-止息怖畏-bhayasutta){: target="_blank" rel="noopener"}；此词与如理作意（yoniso-manasikāra）在 [SN 12.41 / S ii 70](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#1-sn-1241-五畏罪经-pañcaverabhayasutta){: target="_blank" rel="noopener"} 和 [SN 55.28 / S v 389](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#8-sn-5528-怖畏与怨仇息止经之一-paṭhamabhayaverūpasantasutta){: target="_blank" rel="noopener"} 中等同；
+> *   彻底考量、审查（parivīmaṁsā）：[SN 12.51 / S ii 81](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}。
 >
-> sammā-manasikāra（[DN 1 / D i 12-13](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}；[DN 24 / D iii 30](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-24-pathika/){: target="_blank" rel="noopener"}；DA. I. 104；DA. III. 888；MA. I. 197）的含义与 yoniso-manasikāra 非常接近，但它很少使用，其含义也没有严格的界定。
+> 正作意（sammā-manasikāra）的含义与如理作意（yoniso-manasikāra）非常接近（[DN 1 / D i 12-13](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}；[DN 24 / D iii 30](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-24-pathika/){: target="_blank" rel="noopener"}；DA. I. 104；DA. III. 888；MA. I. 197），但它很少使用，其含义也没有严格的界定。
 
 这四个定义描述了称为“如理作意”（yoniso-manasikāra）的作意的各种属性。在任何时候，如理作意都可能具备这些属性的全部或一部分。这四个定义可以简要概括为“方法性思惟”“系统性思惟”“分析性思惟”或“引发善法的思惟”。然而，要为 yoniso-manasikāra 找到单一的定义或译名并不容易。大多数译名只能捕捉这个词的部分意涵，并不全面；另一种做法是像上文那样给出冗长的定义。
 
@@ -394,7 +394,7 @@ manasikāra 被译为“心的活动”“思惟”“考量”“反思”“�
 > **附注 15.3　如理作意的英译**
 > {: id="note-15-3"}
 >
-> 如理作意（yoniso-manasikāra）有多种英文译法，其中一些偏重字面。若用中文说明其侧重点，包括：“适当的心的运作”（proper mind-work）、“恰当的注意”（proper attention）、“有条理的注意”（systematic attention）、“有理据的注意”（reasoned attention）、“专注的考量”（attentive consideration）、“有理据的考量”（reasoned consideration）、“经过考量的注意”（considered attention）、“审慎的考量”（careful consideration）、“审慎的注意”（careful attention）、“有序的思惟”（ordered thinking）、“有条理的推理”（orderly reasoning）、“追溯根源的思惟”（genetical reflection）、“审辨的思惟”（critical reflection）、“分析性的思惟”（analytical reflection）等。（译者注：本注出自英文译者。本书英文版中的 wise reflection〔明智的思惟〕和 systematic reflection〔系统的思惟〕，均用来表达 yoniso-manasikāra〔如理作意〕。）
+> 如理作意（yoniso-manasikāra）有多种英文译法，其中一些偏重字面。若用中文说明其侧重点，包括：“适当的心的运作”（proper mind-work）、“恰当的注意”（proper attention）、“有条理的注意”（systematic attention）、“有理据的注意”（reasoned attention）、“专注的考量”（attentive consideration）、“有理据的考量”（reasoned consideration）、“经过考量的注意”（considered attention）、“审慎的考量”（careful consideration）、“审慎的注意”（careful attention）、“有序的思惟”（ordered thinking）、“有条理的推理”（orderly reasoning）、“追溯根源的思惟”（genetical reflection）、“审辨的思惟”（critical reflection）、“分析性的思惟”（analytical reflection）等。（译者注：本注出自英文译者。本书英文版中的 wise reflection〔明智的思惟〕和 systematic reflection〔系统的思惟〕，均用来表达如理作意〔yoniso-manasikāra〕。）
 
 前文已提到如理作意这一内在因素与他人指导或善友这一外在因素之间的关系。此处更仔细地来看，善友如何凭借信心的原则，帮助那些不善于独立思考和运用如理作意的人。
 
@@ -445,7 +445,7 @@ manasikāra 被译为“心的活动”“思惟”“考量”“反思”“�
 > 行之止息……  
 > 苦之止息。
 
-yoniso-manasikāra 一词含义广泛，包括关注戒行问题的思惟，以及符合自己所学习和理解的德行与真理的思惟。不需要深奥智慧的初步沉思包括：友善的思虑、慈心的思虑、慷慨助人的思虑，以及培养内在力量、决心和勇气的思虑。然而，有些沉思需要精细入微的智慧，例如对构成要素的分析或对因缘的探究。
+“如理作意”（yoniso-manasikāra）一词含义广泛，包括关注戒行问题的思惟，以及符合自己所学习和理解的德行与真理的思惟。不需要深奥智慧的初步沉思包括：友善的思虑、慈心的思虑、慷慨助人的思虑，以及培养内在力量、决心和勇气的思虑。然而，有些沉思需要精细入微的智慧，例如对构成要素的分析或对因缘的探究。
 
 由于如理作意的意义如此宽广，人人都能运用，尤其是初级层次的思惟。只需将思惟导向善的方向，与他们所接受的教法和所培养的观念相符。这种基本的如理作意有助于生起世间的正见，并且深受信心（saddhā）的影响，信心是由他人教导（paratoghosa）而产生的，包括所受的教育、文化和善友。信心是心的锚，是内在的力量。认知所缘或遇到特定情况时，思维过程就会被信心的力量引导，仿佛信心已经为思惟挖好了一条通道。
 
@@ -556,7 +556,7 @@ yoniso-manasikāra 一词含义广泛，包括关注戒行问题的思惟，以�
 
 分析构成要素，或对特定主题的剖析，是另一种思惟，旨在产生对事物真实面貌的理解。
 
-这种思惟最常用于认识一切事物的无实性或无我性，以便放弃对世俗概念和名相（sammati-paññatti）的执着。具体而言，这是指思惟众生或人仅仅是各种蕴（khandha）的集合，每一蕴都依附于次要的条件因素而存在。这种思惟形式有助于看到事物的“无我”本性（anattā）。
+这种思惟最常用于认识一切事物的无实性或无我性，以便放弃对世俗概念和名相（sammati-paññatti）的执着。具体而言，这是指思惟众生或人仅仅是各种蕴（khandha）的集合，每一蕴都依附于次要的条件因素而存在。这种思惟形式有助于看到事物的无我（anattā）本性。
 
 然而，对事物无我本性的清晰辨识，通常需要同时运用前一种思惟（考察性思惟）或后一种思惟（依共相的思惟，见下文），或二者兼用。通过仔细分析，便会看到五蕴如何相互依存并受相关因缘支配；它们并非真正独立。此外，这些蕴和条件因素都依自然法则运作，也就是说，它们处于持续的生灭之中，是不稳定、不持久和无常的。
 
@@ -564,7 +564,7 @@ yoniso-manasikāra 一词含义广泛，包括关注戒行问题的思惟，以�
 
 然而，义注与后期阿毗达摩典籍一致，倾向于把这第二种思惟单独列出，归为详细分析法（vibhajja-vidhi）。[\[19\]](#fn-fn19){:id="fr-fn19"}此外，义注倾向于从名色（nāma-rūpa）的基本分析入手，而不是直接分析五蕴。
 
-这种思惟不限于分析和区分各种因素，还包括归类。然而，重点放在分析上，因此称为 vibhajja（“详细分析”）。
+这种思惟不限于分析和区分各种因素，还包括归类。然而，重点放在分析上，因此称为分别（vibhajja），即“详细分析”。
 
 在义注所述的传统修观（vipassanā）实践中，对名色的基本分析称为名色辨析（nāmarūpa-vavatthāna）或名色遍知（nāmarūpa-pariggaha）。[\[20\]](#fn-fn20){:id="fr-fn20"}在这里，行者不依世俗名称和称谓看待人，如“他们”“我们”“王先生”“李女士”，而是把人视为名法和色法的组合。如此逐一辨明每个组成要素：“这是色法，这是名法”“色法具有这些特定的特征，名法具有这些特定的特征”“这个因素具有这种属性，因此归为‘色’；那个因素具有另一种属性，因此归为‘名’”。
 
@@ -851,7 +851,7 @@ yoniso-manasikāra 一词含义广泛，包括关注戒行问题的思惟，以�
 > 智见清净是为了无取般涅槃。  
 > [MN 24 / M i 149-150](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-024-rathavinita/){: target="_blank" rel="noopener"}, Rathavinīta Sutta
 
-以下经文段落阐明了 attha 和 dhammānudhamma-paṭipatti 的含义：
+以下经文段落阐明了“利益”（attha）和法随法行（dhammānudhamma-paṭipatti）的含义：
 
 > 不识利益者谋求利益（attha），反无益于安乐；愚者毁坏利益，如猴守果园。[\[39\]](#fn-fn39){:id="fr-fn39"}  
 > J. I. 251
@@ -1239,7 +1239,7 @@ yoniso-manasikāra 一词含义广泛，包括关注戒行问题的思惟，以�
 
 不过，思考和言语密切相关。人说话之前必先思考，言语之前总有思想。有些佛法教导把寻（vitakka）和伺（vicāra）定为言语的造作者，即语行（vacī-saṅkhāra）。[\[63\]](#fn-fn63){:id="fr-fn63"}因此，在思想层面讨论分别说是可以的。
 
-巴利语 vāda（“言语”“讨论”）有更深层的含义，指的是作为整个思想体系来源的思维模式，即各种不同的学说、宗教或哲学传统。因此，vāda 一词是 diṭṭhi（“见解”）的同义词，例如，一切有论（sabbatthika-vāda）等同于 sabbatthika-diṭṭhi，虚无论（natthika-vāda）等同于 natthika-diṭṭhi，常见论（sassata-vāda）等同于 sassata-diṭṭhi，而断灭论（uccheda-vāda）等同于 uccheda-diṭṭhi。
+巴利语 vāda 意为“言语”“讨论”，它有更深层的含义，指的是作为整个思想体系来源的思维模式，即各种不同的学说、宗教或哲学传统。因此，vāda 一词是“见”（diṭṭhi）的同义词，例如，一切有论（sabbatthika-vāda）等同于一切有见（sabbatthika-diṭṭhi），虚无论（natthika-vāda）等同于虚无见（natthika-diṭṭhi），常见论（sassata-vāda）等同于常见（sassata-diṭṭhi），而断灭论（uccheda-vāda）等同于断见（uccheda-diṭṭhi）。
 
 分别说是佛教的称号，是代表佛教思维方式的重要术语。这种思维方式涵盖了本章前面讨论过的多种作意。对分别说的说明，除了引出如理作意的一些新方面外，还有助于更清楚地理解前面各种作意。
 
@@ -1270,7 +1270,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 
 在此，分析对象以彻底理解它，把它视为由各种组成因素聚合而成的存在，不执着于外在表象，也不被对象的整体形象所蒙蔽。例如，把一个人分解为色（rūpa）和名（nāma），或分解为五蕴，再进一步分析每个因素，直到看到无我相。这是完全理解有为法真相的途径。
 
-这种分析性思维（分别说，vibhajja-vāda）与本章前面描述的第二种思惟（分析构成要素的方法）相同，这里无需详述。分别说一词最初并非指构成要素的分析，但后期典籍的作者把它用于更广泛的意义上，[\[67\]](#fn-fn67){:id="fr-fn67"}因此这里也一并讨论。
+这种分析性思维，即分别说（vibhajja-vāda），与本章前面描述的第二种思惟（分析构成要素的方法）相同，这里无需详述。分别说一词最初并非指构成要素的分析，但后期典籍的作者把它用于更广泛的意义上，[\[67\]](#fn-fn67){:id="fr-fn67"}因此这里也一并讨论。
 
 ### 思惟刹那相续的顺序
 
@@ -1760,7 +1760,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 {:start="4"}
 4.  遵循道（magga）：此阶段可再分为三个子阶段。
     
-    1.  寻求验证（esanā 或 gavesanā，包括 vīmaṁsanā）：实验 = 实验与数据收集。
+    1.  寻求验证（esanā 或 gavesanā）：也包括探究（vīmaṁsanā）；实验 = 实验与数据收集。
     
     2.  检查（vīmaṁsā 或 pavicāra）：分辨，选出正确有效的因素 = 数据分析。
     
@@ -1791,11 +1791,11 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
     
 4.  遵循道：
     
-    1.  寻求验证（esanā，即“实验”）：佛陀亲身实践、实验了上述四种寻求苦止息的方法。他还观察了人们和社会在遵循这四种方法时是如何生活和存在的。
+    1.  寻求验证（esanā）：即“实验”。佛陀亲身实践、实验了上述四种寻求苦止息的方法。他还观察了人们和社会在遵循这四种方法时是如何生活和存在的。
     
-    2.  检查（vīmaṁsā，即“分析”）：分析自己观察和实验所得。佛陀（甚至在他大出离之前）就认识到，寻求欲乐并不能赋予生命真正的意义或导向根本，而且会导致侵害。他看到，瑜伽修行只能达到各种等至，而严苛的苦行只会徒劳地带来折磨和苦恼。然而，智慧之道，包括无明和渴爱的止息，能够根除苦的根源，并导向真正的解脱。
+    2.  检查（vīmaṁsā）：即“分析”。分析自己观察和实验所得。佛陀（甚至在他大出离之前）就认识到，寻求欲乐并不能赋予生命真正的意义或导向根本，而且会导致侵害。他看到，瑜伽修行只能达到各种等至，而严苛的苦行只会徒劳地带来折磨和苦恼。然而，智慧之道，包括无明和渴爱的止息，能够根除苦的根源，并导向真正的解脱。
     
-    3.  觉醒（anubodha，即“理解”）：认识到耽溺欲乐和严苛苦行是两个极端（anta），而瑜伽行者之道则停滞在中途，尚未达到“道”（magga）。正确而真实的道路是中道，即八正道，是始于正见的智慧之道。
+    3.  觉醒（anubodha）：即“理解”。认识到耽溺欲乐和严苛苦行是两个极端（anta），而瑜伽行者之道则停滞在中途，尚未达到“道”（magga）。正确而真实的道路是中道，即八正道，是始于正见的智慧之道。
     
 
 在泰国，沙洛·布阿西（Saroj Buasri）博士已经撰写了关于科学方法与依四圣谛之方法相比较的著作，例如在他的《泰国教育哲学：佛教与民主的融合》（Thai Philosophy of Education: The Synthesis of Buddhism and Democracy）一书中。[\[91\]](#fn-fn91){:id="fr-fn91"}这是一项值得称赞的工作。不过，由于此后对这一主题又作了进一步的考察和思考，本书提出了一些不同的观点。
@@ -1812,13 +1812,13 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[2\] 请注意，这里的“感受”指的是感官体验，而非情感。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 五盖（nīvaraṇa）：贪欲盖（kāma-chanda，或作贪婪 abhijjhā）、嗔恚盖（byāpāda）、昏沉睡眠盖（thīna-middha）、掉举恶作盖（uddhacca-kukkucca）和疑盖（vicikicchā）。七觉支（bojjhaṅga）：念觉支（sati）、择法觉支（dhamma-vicaya）、精进觉支（viriya）、喜觉支（pīti）、轻安觉支（passaddhi）、定觉支（samādhi）和舍觉支（upekkhā）。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 五盖（nīvaraṇa）：贪欲盖（kāma-chanda，或作贪婪〔abhijjhā〕）、嗔恚盖（byāpāda）、昏沉睡眠盖（thīna-middha）、掉举恶作盖（uddhacca-kukkucca）和疑盖（vicikicchā）。七觉支（bojjhaṅga）：念觉支（sati）、择法觉支（dhamma-vicaya）、精进觉支（viriya）、喜觉支（pīti）、轻安觉支（passaddhi）、定觉支（samādhi）和舍觉支（upekkhā）。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] 特别是，知道如何产生如理作意并防止不如理作意的方法。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 关于 yoniso-manasikāra 定义为 upāya-manasikāra（“有方法地作意”）、patha-manasikāra（“适当的作意”）和 uppādaka-manasikāra（“有效的作意”），参见 SA. III. 165；定义为 upāya-manasikāra 和 patha-manasikāra，参见 DA. II. 459, 643；DA. III. 777 = VbhA. 270 = MA. I. 64, 281；ItA. I. 62；SA. II. 21；仅定义为 upāya-manasikāra，参见 MA. II. 346；SA. I. 171；SA. III. 133；AA. I. 46；AA. II. 23；VinṬ.：Mahāvaggaṭīkā, Mahākhandhakaṁ, Aññatitthiyapubbavatthukathāvaṇṇanā, Dutiyamārakathāvaṇṇanā；定义为 uppādaka-manasikāra，参见 MA. I. 296；定义为 kāraṇa-manasikāra（即作为 patha-manasikāra 定义的阐述），请参见《长部》（Dīgha Nikāya）的复注。关于 yoniso-manasikāra 的值得注意的普遍定义，参见 Vism. 131-132；VinṬ.：Tatiya-pārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Dasavidha-appanākosallavaṇṇanā；对照 Pañcikā Abhidhammatthavibhāvinī-atthayojanā: \[1/432；2/115, 267\]。这些定义也包括我的一些解释。[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 关于如理作意（yoniso-manasikāra）定义为“有方法地作意”（upāya-manasikāra）、“适当的作意”（patha-manasikāra）和“有效的作意”（uppādaka-manasikāra），参见 SA. III. 165；定义为 upāya-manasikāra 和 patha-manasikāra，参见 DA. II. 459, 643；DA. III. 777 = VbhA. 270 = MA. I. 64, 281；ItA. I. 62；SA. II. 21；仅定义为 upāya-manasikāra，参见 MA. II. 346；SA. I. 171；SA. III. 133；AA. I. 46；AA. II. 23；VinṬ.：Mahāvaggaṭīkā, Mahākhandhakaṁ, Aññatitthiyapubbavatthukathāvaṇṇanā, Dutiyamārakathāvaṇṇanā；定义为 uppādaka-manasikāra，参见 MA. I. 296；定义为 kāraṇa-manasikāra，即作为 patha-manasikāra 定义的阐述，请参见《长部》（Dīgha Nikāya）的复注。关于 yoniso-manasikāra 的值得注意的普遍定义，参见 Vism. 131-132；VinṬ.：Tatiya-pārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Dasavidha-appanākosallavaṇṇanā；对照 Pañcikā Abhidhammatthavibhāvinī-atthayojanā: \[1/432；2/115, 267\]。这些定义也包括我的一些解释。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
 \[6\] 这是这句格言的真实含义：Attā hi attano nātho——“人确实是自己的依怙。”[&nbsp;↩&nbsp;](#fr-fn6)
@@ -1833,7 +1833,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[9\] Miln.：Manasikāralakkhaṇapañho aṭṭhamo。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
-\[10\] 以下包含 yoniso-manasikāra 和 ayoniso-manasikāra 术语的段落可以阐明这些术语的含义：当僧团中发生争吵时，使用如理作意的人会停止争吵，并寻求解决争议问题的方法（VinA. V. 1151；MA. IV. 205；JA. III. 489；DhA. I. 65）；报复心可以用如理作意来平息（DhA. I. 51）；以不如理作意领会经文含义会导致误解——例如，遇到 sambhavesī（“受制于再生之众生”）一词时，人们可能会错误地得出佛陀肯定了中间存在状态（antarābhava）的结论——参见 UdA. 93；如理作意帮助可调伏之人证得法（Dhamma）（SA. III. 6）；如理作意帮助人从听闻法（Dhamma）中获益（ItA. II. 25；NdA. I. 8，基于 [AN 5.151 / A iii 174-175](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-151-160-saddhamma/#1-an-5151-正性决定经之一-paṭhamasammattaniyāmasutta){: target="_blank" rel="noopener"}）；yoniso-manasikāra 一词指观（vipassanā），用来代指“修观”一语（见于许多段落，例如 MA. I. 72 = ItA. I. 62；AA. I. 214, 380，对照 \[AA. 1/215\]；UdA. 354）。除上述出处外，还可参见 MA. I. 195；SA. III. 111；AA. III. 266；KhA. 232；DhA. I. 157；ItA. II. 150；PsA. I. 302。[&nbsp;↩&nbsp;](#fr-fn10)
+\[10\] 以下包含“如理作意”（yoniso-manasikāra）和“不如理作意”（ayoniso-manasikāra）这两个术语的段落，可以阐明它们的含义：当僧团中发生争吵时，使用如理作意的人会停止争吵，并寻求解决争议问题的方法（VinA. V. 1151；MA. IV. 205；JA. III. 489；DhA. I. 65）；报复心可以用如理作意来平息（DhA. I. 51）；以不如理作意领会经文含义会导致误解——例如，遇到“受制于再生之众生”（sambhavesī）一词时，人们可能会错误地得出佛陀肯定了中间存在状态（antarābhava）的结论——参见 UdA. 93；如理作意帮助可调伏之人证得法（Dhamma）（SA. III. 6）；如理作意帮助人从听闻法（Dhamma）中获益（ItA. II. 25；NdA. I. 8，基于 [AN 5.151 / A iii 174-175](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-151-160-saddhamma/#1-an-5151-正性决定经之一-paṭhamasammattaniyāmasutta){: target="_blank" rel="noopener"}）；yoniso-manasikāra 一词指观（vipassanā），用来代指“修观”一语（见于许多段落，例如 MA. I. 72 = ItA. I. 62；AA. I. 214, 380，对照 \[AA. 1/215\]；UdA. 354）。除上述出处外，还可参见 MA. I. 195；SA. III. 111；AA. III. 266；KhA. 232；DhA. I. 157；ItA. II. 150；PsA. I. 302。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
 \[11\] MA. I. 65。[&nbsp;↩&nbsp;](#fr-fn11)
@@ -1845,7 +1845,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[13\] 关于如理作意作为信心的根本原因，例如：ItA. II. 79。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
-\[14\] 参见 [DN 16 / D ii 100-101](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；另参见注 27。成为自己的依怙，即以法（Dhamma）为依怙。这指的是以精进、正念、正知和智慧生活，依照四念住的教导，彻底了知身体、感受、心和心所法。yoniso-manasikāra 滋养正念并产生智慧（[AN 2.127 / A i 87-88](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-119-180-tatiyapannasaka/#19-an-2127-他声与如理作意){: target="_blank" rel="noopener"}；[AN 10.61 / A v 115](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"}；[AN 10.62 / A v 118](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#2-an-1062-有爱经-taṇhāsutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn14)
+\[14\] 参见 [DN 16 / D ii 100-101](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；另参见注 27。成为自己的依怙，即以法（Dhamma）为依怙。这指的是以精进、正念、正知和智慧生活，依照四念住的教导，彻底了知身体、感受、心和心所法。如理作意（yoniso-manasikāra）滋养正念并产生智慧（[AN 2.127 / A i 87-88](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-119-180-tatiyapannasaka/#19-an-2127-他声与如理作意){: target="_blank" rel="noopener"}；[AN 10.61 / A v 115](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"}；[AN 10.62 / A v 118](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#2-an-1062-有爱经-taṇhāsutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
 \[15\] 例如：[SN 46.2 / S v 65](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#2-sn-462-身经-kāyasutta){: target="_blank" rel="noopener"}；[SN 46.35 / S v 94](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-31-40-nivarana/#5-sn-4635-如理作意经之一-ayonisomanasikārasutta){: target="_blank" rel="noopener"}；[SN 46.51 / S v 103-104](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#1-sn-4651-食经-āhārasutta){: target="_blank" rel="noopener"}；[AN 10.61 / A v 115](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"}；[AN 10.62 / A v 118](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#2-an-1062-有爱经-taṇhāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn15)
@@ -1866,7 +1866,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[20\] 参见 Vism. 587；Comp.：Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo。它有时也称为“名色界定”（nāmarūpa-pariccheda）或“行界定”（saṅkhāra-pariccheda）。[&nbsp;↩&nbsp;](#fr-fn20)
 {: id="fn-fn20"}
 
-\[21\] 在经中，术语 yoniso-upaparikkhā（“仔细考察”）被用作 yoniso-manasikāra 的替代词。[&nbsp;↩&nbsp;](#fr-fn21)
+\[21\] 在经中，术语“仔细考察”（yoniso-upaparikkhā）被用作如理作意（yoniso-manasikāra）的替代词。[&nbsp;↩&nbsp;](#fr-fn21)
 {: id="fn-fn21"}
 
 \[22\] 佛陀以类似方式继续描述了其他四个蕴，然后以以下偈颂作结。[&nbsp;↩&nbsp;](#fr-fn22)
@@ -1884,7 +1884,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[26\] 这种如理作意的方法几乎贯穿了《相应部》（Saṁyutta Nikāya）的整个《蕴相应》（Khandha Saṁyutta），也散见于《巴利三藏》的其他卷中。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
-\[27\] “在那方面得到寂灭” = tadaṅga-nibbāna（“以对治取代的涅槃”或“暂时性涅槃”）。[&nbsp;↩&nbsp;](#fr-fn27)
+\[27\] “在那方面得到寂灭”即 tadaṅga-nibbāna，意为“以对治取代的涅槃”或“暂时性涅槃”。[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
 \[28\] 见《小鬘童子经》（Cūḷamāluṅkayovāda Sutta）：[MN 63 / M i 426-432](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-063-culamalukya/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn28)
@@ -1893,16 +1893,16 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[29\] 渴爱（taṇhā）作为苦的起源：例如参见 [MV 1 / Vin i 10](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[DN 22 / D ii 308](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[SN 56.11 / S v 421-422](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#1-sn-5611-转法轮经-dhammacakkappavattanasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn29)
 {: id="fn-fn29"}
 
-\[30\] 缘起过程，始于无明，作为苦的起源：例如参见 [AN 3.62 / A i 177](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#1-an-362-三所依处经-titthāyatanasutta){: target="_blank" rel="noopener"}，并参见佛陀论述缘起时所说的、以短语 evametassa dukkhakkhandhassa samudayo hoti 结尾的段落。[&nbsp;↩&nbsp;](#fr-fn30)
+\[30\] 缘起过程，始于无明，作为苦的起源：例如参见 [AN 3.62 / A i 177](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#1-an-362-三所依处经-titthāyatanasutta){: target="_blank" rel="noopener"}，并参见佛陀论述缘起时所说的、以短语“如此，这是苦蕴的生起”（evametassa dukkhakkhandhassa samudayo hoti）结尾的段落。[&nbsp;↩&nbsp;](#fr-fn30)
 {: id="fn-fn30"}
 
 \[31\] “关于目标和原则之间关系的如理作意方法”这一表达并非这种如理作意方式的原始名称。严格来说，这两个术语的顺序应该是“原则和目标”（dhamma attha），但作为复合词，attha-dhamma 一词在经典中很常见（例如：[DN 30 / D iii 155](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target="_blank" rel="noopener"}；J. VI. 222；JA. VI. 223；Ps. II. 194）。[&nbsp;↩&nbsp;](#fr-fn31)
 {: id="fn-fn31"}
 
-\[32\] 关于 dhammānudhamma-paṭipatti 术语的定义，参见附录二。[&nbsp;↩&nbsp;](#fr-fn32)
+\[32\] 关于“法随法行”（dhammānudhamma-paṭipatti）这一术语的定义，参见附录二。[&nbsp;↩&nbsp;](#fr-fn32)
 {: id="fn-fn32"}
 
-\[33\] 对帝王或大王而言，在 dhammaññū 中，dhamma 一词指的是治理原则：例如，根据王室传统的统治习俗（参见 [AN 5.132 / A iii 148-149](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-131-140-raja/#2-an-5132-转轮王之二-dutiyacakkānuvattanasutta){: target="_blank" rel="noopener"}；AA. III. 283）。[&nbsp;↩&nbsp;](#fr-fn33)
+\[33\] 对帝王或大王而言，在知法者（dhammaññū）中，“法”（dhamma）一词指的是治理原则：例如，根据王室传统的统治习俗（参见 [AN 5.132 / A iii 148-149](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-131-140-raja/#2-an-5132-转轮王之二-dutiyacakkānuvattanasutta){: target="_blank" rel="noopener"}；AA. III. 283）。[&nbsp;↩&nbsp;](#fr-fn33)
 {: id="fn-fn33"}
 
 \[34\] “恭敬地”（sakkaccaṁ）一词意为真诚地、认真地对待某事，例如在短语中：vacchakaṁ sakkaccaṁ upanijjhāyati = “认真细心地照看小牛”（[MV 5 / Vin i 193](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn34)
@@ -1914,19 +1914,19 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[36\] 这项教导出现在许多地方；参见前文所引出处。[&nbsp;↩&nbsp;](#fr-fn36)
 {: id="fn-fn36"}
 
-\[37\] [AN 10.113–116 / A v 222-232](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-113-122-paccorohani/#1-an-10113-非法经之一-paṭhamaadhammasutta){: target="_blank" rel="noopener"} 的节略译文。在 [AN 10.171–173 / A v 254-261](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#5-an-10171-非法之一-paṭhamaadhammasutta){: target="_blank" rel="noopener"} 和 [AN 10.182 / A v 275](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-178-188-sadhu/#5-an-10182-法与非法经-dhammasutta){: target="_blank" rel="noopener"} 中，十种不善业道（akusala-kammapatha）定义为 adhamma，十种善业道（kusala-kammapatha）定义为 dhamma。[&nbsp;↩&nbsp;](#fr-fn37)
+\[37\] [AN 10.113–116 / A v 222-232](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-113-122-paccorohani/#1-an-10113-非法经之一-paṭhamaadhammasutta){: target="_blank" rel="noopener"} 的节略译文。在 [AN 10.171–173 / A v 254-261](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#5-an-10171-非法之一-paṭhamaadhammasutta){: target="_blank" rel="noopener"} 和 [AN 10.182 / A v 275](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-178-188-sadhu/#5-an-10182-法与非法经-dhammasutta){: target="_blank" rel="noopener"} 中，十种不善业道（akusala-kammapatha）定义为非法（adhamma），十种善业道（kusala-kammapatha）定义为法（dhamma）。[&nbsp;↩&nbsp;](#fr-fn37)
 {: id="fn-fn37"}
 
 \[38\] 见 [AN 10.1–2 / A v 1-3](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}；[AN 11.1 / A v 311-312](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#1-an-111-何义经-kimatthiyasutta){: target="_blank" rel="noopener"} 中相似的段落。[&nbsp;↩&nbsp;](#fr-fn38)
 {: id="fn-fn38"}
 
-\[39\] “不识善者”是对 anattha-kusala 的翻译，这个词字面意思是“抓不住要点的聪明人”。《名义灯》（Abhidhānappadīpikā）提供了 attha 一词的九种不同定义。请注意，在《巴利三藏》的次要文献和义注中，attha 一词通常用作“意为”或“在……意义上”，例如：“因‘不散乱’之义，故称正定”（Ps. I. 21；与 Ps. II. 96 相似）；“因‘善安立’之义，故称定”（Vism. 84-85）。不过，在原始巴利典籍中，这个词表示“利益”或“目标”，例如：“定的利益〔或目的〕是如实知见”（例如：[AN 10.1 / A v 1-2](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn39)
+\[39\] “不识善者”是对 anattha-kusala 的翻译，这个词字面意思是“抓不住要点的聪明人”。《名义灯》（Abhidhānappadīpikā）提供了“义”（attha）一词的九种不同定义。请注意，在《巴利三藏》的次要文献和义注中，attha 一词通常用作“意为”或“在……意义上”，例如：“因‘不散乱’之义，故称正定”（Ps. I. 21；与 Ps. II. 96 相似）；“因‘善安立’之义，故称定”（Vism. 84-85）。不过，在原始巴利典籍中，这个词表示“利益”或“目标”，例如：“定的利益〔或目的〕是如实知见”（例如：[AN 10.1 / A v 1-2](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
 \[40\] “事物的根源”是 yoniso 的翻译。义注以崇高、理想化的角度解释《巴利三藏》中的这段话，指出此处的“考察事物”指的是对四圣谛的如理作意，以道智（magga-paññā）和观（vipassanā）证悟真相（AA. IV. 1）。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
-\[41\] 警惕对 kāma 一词的过度限制性解释（它可特指性欲）。以一位比丘为例，他与一些居士会面并询问他们及其亲属的安康。如果他不是出于慈爱，而是希望他们喜欢他并给予供养，这称为带有“欲”（kāma）的言语（DhA. II. 156）。[&nbsp;↩&nbsp;](#fr-fn41)
+\[41\] 警惕对“欲”（kāma）一词的过度限制性解释（它可特指性欲）。以一位比丘为例，他与一些居士会面并询问他们及其亲属的安康。如果他不是出于慈爱，而是希望他们喜欢他并给予供养，这称为带有“欲”（kāma）的言语（DhA. II. 156）。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
 \[42\] 此处，出离（nissaraṇa）是指独立于欲的喜悦和安乐（见以下引文）。[&nbsp;↩&nbsp;](#fr-fn42)
@@ -1944,19 +1944,19 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[46\] Ps. II. 8-10。[&nbsp;↩&nbsp;](#fr-fn46)
 {: id="fn-fn46"}
 
-\[47\] 对照 [DN 29 / D iii 130](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}。在这些对四资具的省察中，最常提及的是对饮食的省察；这一修持称为食知节量（bhojane-mattaññutā），例如[MN 39 / M i 273](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target="_blank" rel="noopener"}；[MN 107 / M iii 2-3](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}；[SN 35.120 / S iv 104](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#7-sn-35120-舍利弗与共住弟子-sāriputtasaddhivihārikasutta){: target="_blank" rel="noopener"}；[SN 35.239 / S iv 176-177](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#2-sn-35239-战车经-rathopamasutta){: target="_blank" rel="noopener"}；[AN 4.37 / A ii 39-40](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#7-an-437-四不退堕-aparihāniyasutta){: target="_blank" rel="noopener"}；[AN 8.9 / A iv 167-168](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-001-010-metta/#9-an-89-难陀-nandasutta){: target="_blank" rel="noopener"}。食知节量是减少味贪（rasa-taṇhā）的一种方法：Nd. I. 240-241。请注意，这里使用 yoniso paṭisaṅkhā 一词表示“如理省察”，但根据 [MN 2 / M i 7](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"} 所表达的原则，此词的含义包含在 yoniso-manasikāra 一词的范围内。这两个词在 [MN 2 / M i 11](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"} 和 [SN 46.13 / S v 79](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-11-20-gilana/#3-sn-4613-日轮喻经之二-dutiyasūriyūpamasutta){: target="_blank" rel="noopener"} 中明显互换使用。《一切漏经》（Sabbāsavasaṁvara Sutta）为展示 yoniso-manasikāra 一词的含义范围给出了一个很好的例子（[MN 2 / M i 6-12](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}）；[AN 6.58 / A iii 387-388](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#4-an-658-诸漏经-āsavasutta){: target="_blank" rel="noopener"} 中也有类似的经文。[&nbsp;↩&nbsp;](#fr-fn47)
+\[47\] 对照 [DN 29 / D iii 130](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}。在这些对四资具的省察中，最常提及的是对饮食的省察；这一修持称为食知节量（bhojane-mattaññutā），例如[MN 39 / M i 273](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target="_blank" rel="noopener"}；[MN 107 / M iii 2-3](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}；[SN 35.120 / S iv 104](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#7-sn-35120-舍利弗与共住弟子-sāriputtasaddhivihārikasutta){: target="_blank" rel="noopener"}；[SN 35.239 / S iv 176-177](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#2-sn-35239-战车经-rathopamasutta){: target="_blank" rel="noopener"}；[AN 4.37 / A ii 39-40](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#7-an-437-四不退堕-aparihāniyasutta){: target="_blank" rel="noopener"}；[AN 8.9 / A iv 167-168](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-001-010-metta/#9-an-89-难陀-nandasutta){: target="_blank" rel="noopener"}。食知节量是减少味贪（rasa-taṇhā）的一种方法：Nd. I. 240-241。请注意，这里使用 yoniso paṭisaṅkhā 一词表示“如理省察”，但根据 [MN 2 / M i 7](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"} 所表达的原则，此词的含义包含在“如理作意”（yoniso-manasikāra）一词的范围内。这两个词在 [MN 2 / M i 11](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"} 和 [SN 46.13 / S v 79](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-11-20-gilana/#3-sn-4613-日轮喻经之二-dutiyasūriyūpamasutta){: target="_blank" rel="noopener"} 中明显互换使用。《一切漏经》（Sabbāsavasaṁvara Sutta）为展示 yoniso-manasikāra 一词的含义范围给出了一个很好的例子（[MN 2 / M i 6-12](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}）；[AN 6.58 / A iii 387-388](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#4-an-658-诸漏经-āsavasutta){: target="_blank" rel="noopener"} 中也有类似的经文。[&nbsp;↩&nbsp;](#fr-fn47)
 {: id="fn-fn47"}
 
 \[48\] 参见 Vism. 229-239。[&nbsp;↩&nbsp;](#fr-fn48)
 {: id="fn-fn48"}
 
-\[49\] kusīta-vatthu 和 ārabbha-vatthu 的描述出现在：[DN 33 / D iii 255-258](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 287](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 8.80 / A iv 332-335](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#10-an-880-懈怠与精进-kusītārambhavatthusutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn49)
+\[49\] 懈怠事（kusīta-vatthu）和精进事（ārabbha-vatthu）的描述出现在：[DN 33 / D iii 255-258](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 287](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 8.80 / A iv 332-335](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#10-an-880-懈怠与精进-kusītārambhavatthusutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn49)
 {: id="fn-fn49"}
 
 \[50\] [MN 20 / M i 118-122](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-020-vitakkasanthana/){: target="_blank" rel="noopener"}。下面的摘要包含了义注分析和《佛法》作者的解释。[&nbsp;↩&nbsp;](#fr-fn50)
 {: id="fn-fn50"}
 
-\[51\] chanda；这里，这个词指的是 taṇhā-chanda，即贪欲（rāga）或贪婪（lobha）。[&nbsp;↩&nbsp;](#fr-fn51)
+\[51\] 欲（chanda）；这里，这个词指的是渴爱欲（taṇhā-chanda），即贪欲（rāga）或贪婪（lobha）。[&nbsp;↩&nbsp;](#fr-fn51)
 {: id="fn-fn51"}
 
 \[52\] [AN 5.161 / A iii 185-186](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-161-170-aghata/#1-an-5161-调伏嫌恨之一-paṭhamaāghātapaṭivinayasutta){: target="_blank" rel="noopener"}, Paṭhamaāghātapaṭivinaya Sutta。[&nbsp;↩&nbsp;](#fr-fn52)
@@ -1974,7 +1974,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[56\] 关于如理作意的这一章，我写过两遍，因为原始手稿遗失，不得不重写。原稿中特别着重清楚说明如何纠正上述误解；重写时已记不清原先具体写了什么，因此只给出主要内容的概要。[&nbsp;↩&nbsp;](#fr-fn56)
 {: id="fn-fn56"}
 
-\[57\] 泰语中“情感”一词是 ahrom（อารมณ์），源自巴利语 ārammaṇa（字面意思是“所缘”）。这里的意思虽是“受情感支配”，但更深一层说，人普遍受感官印象支配。[&nbsp;↩&nbsp;](#fr-fn57)
+\[57\] 泰语中“情感”一词是 ahrom（อารมณ์），源自巴利语 ārammaṇa，字面意思是“所缘”。这里的意思虽是“受情感支配”，但更深一层说，人普遍受感官印象支配。[&nbsp;↩&nbsp;](#fr-fn57)
 {: id="fn-fn57"}
 
 \[58\] 另参见 [MN 132–134 / M iii 189-202](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-132-anandabhaddekaratta/){: target="_blank" rel="noopener"} 中紧随其后的经文。“一夜贤者”是对 bhaddekaratta 的翻译，字面意思是“一夜吉祥之人”，也可译为“每夜都带来好运之人”。[&nbsp;↩&nbsp;](#fr-fn58)
@@ -1986,7 +1986,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[60\] 译者注：作为导师。[&nbsp;↩&nbsp;](#fr-fn60)
 {: id="fn-fn60"}
 
-\[61\] 译者注：菩提比丘解释此段落：“使用储存的食物被波逸提（Pācittiya）第 38 条所禁止。关于‘发出粗显的暗示’，《增支部义注》（Mp）说：‘此处，掘地并命人“掘！”称为对地发出粗显的暗示；砍伐并命人“砍！”称为对草木发出粗显的暗示。’指《波逸提》第 10 条和第 11 条。”《佛陀的数字论述：〈增支部〉英译》（The Numerical Discourses of the Buddha: A Translation of the Aṅguttara Nikāya），菩提比丘译；智慧出版社；© 2012，尾注 1090。[&nbsp;↩&nbsp;](#fr-fn61)
+\[61\] 译者注：菩提比丘解释此段落：“使用储存的食物被波逸提（pācittiya）第 38 条所禁止。关于‘发出粗显的暗示’，《增支部义注》（Mp）说：‘此处，掘地并命人“掘！”称为对地发出粗显的暗示；砍伐并命人“砍！”称为对草木发出粗显的暗示。’指《波逸提》第 10 条和第 11 条。”《佛陀的数字论述：〈增支部〉英译》（The Numerical Discourses of the Buddha: A Translation of the Aṅguttara Nikāya），菩提比丘译；智慧出版社；© 2012，尾注 1090。[&nbsp;↩&nbsp;](#fr-fn61)
 {: id="fn-fn61"}
 
 \[62\] 三藏中的《众集经》（Saṅgīti Sutta），缘于佛陀既顾及过去（即尼乾陀派在其导师死后分裂），也顾及未来（即结集法与律〔Dhammavinaya〕，以防日后僧团分裂）。对这些原则的一个有用概括，是佛陀对念（sati）的定义：“能忆念、随念久远以前所做之事、所说之语”（例如[DN 33 / D iii 268](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；Vbh. 227）。[&nbsp;↩&nbsp;](#fr-fn62)
@@ -2004,7 +2004,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[66\] 见下文圣典段落。[&nbsp;↩&nbsp;](#fr-fn66)
 {: id="fn-fn66"}
 
-\[67\] 例如：VismṬ.：Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Saṅkhārapaccayāviññāṇapadavitthārakathāvaṇṇanā；VismṬ.：Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā。这里所用的原始术语是 vibhaṅga，如 dhātu-vibhaṅga、khandha-vibhaṅga 等。[&nbsp;↩&nbsp;](#fr-fn67)
+\[67\] 例如：VismṬ.：Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Saṅkhārapaccayāviññāṇapadavitthārakathāvaṇṇanā；VismṬ.：Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā。这里所用的原始术语是“分别”（vibhaṅga），如界分别（dhātu-vibhaṅga）、蕴分别（khandha-vibhaṅga）等。[&nbsp;↩&nbsp;](#fr-fn67)
 {: id="fn-fn67"}
 
 \[68\] 参见 [MN 114 / M iii 45-61](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-114-sevitabbasevitabba/){: target="_blank" rel="noopener"}；[AN 9.6 / A iv 365-366](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#6-an-96-亲近经-sevanāsutta){: target="_blank" rel="noopener"}；[AN 10.54 / A v 100](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#4-an-1054-内心寂止经-samathasutta){: target="_blank" rel="noopener"}。《巴利三藏》中的例子见下文。[&nbsp;↩&nbsp;](#fr-fn68)

@@ -252,7 +252,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 如果事物真正拥有一个独立不变的“自我”，它们就应当恒定不变。倘若事物能片刻恒定不变，它们就不可能相互依存、互为条件，也就无法形成因缘相续的过程。但是，如果没有相互依存的现象之流，自然就不会是现在这个样子。现象中如果有“自我”或固定实体，真正的因果互动就不可能发生。正因为一切事物都无常、变动、会衰败、无自性、相互关联，才有因缘之流，显现为种种独特的自然现象。
 
-巴利语用 aniccatā 表示无常和不稳定，用 dukkhatā 表示生灭所带来的逼迫、固有的压力、冲突和不完善，用 anattatā 表示“无我”或无自性，即没有任何内在或外在的本质或主宰者能随意支配事物。缘起法揭示了三法印，也描述了现象前后相关的序列。
+巴利语用“无常性”（aniccatā）一词表示无常和不稳定，用“苦性”（dukkhatā）表示生灭所带来的逼迫、固有的压力、冲突和不完善，用“无我性”（anattatā）表示“无我”或无自性，即没有任何内在或外在的本质或主宰者能随意支配事物。缘起法揭示了三法印，也描述了现象前后相关的序列。
 
 缘起的过程适用于色法（rūpa-dhamma）和名法（nāma-dhamma），适用于物质世界和包含身心属性的人的生命。这个过程表现为几种特定的自然法则：（1）法的法则（dhamma-niyāma），因果相互关联的一般规律；（2）时节法则（utu-niyāma），物质现象变化的规律；（3）种子法则（bīja-niyāma），生命繁衍的规律，包括遗传；（4）心的法则（citta-niyāma），心运作的规律；（5）业的法则（kamma-niyāma），有意造作的规律[\[21\]](#fn-fn21){:id="fr-fn21"}，它决定人的福祉，并与伦理道德直接相关。
 
@@ -278,7 +278,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 如前所述，人的生命由五蕴构成。无论在五蕴之内还是之外，都找不到另一个独立实有、能拥有或支配五蕴的“我”。五蕴依照缘起运作，是相互关联的因缘流转的一部分。这个过程中的一切组成部分都不稳定，都在生灭，又制约着后续的生起和衰败。正因为各部分相互依存，因果过程和诸行，也就是各种有为法，才能前后相续、不断变化。
 
-五蕴具有无常、苦、无我这三种共同特征，即三法印（tilakkhaṇa）：（1）它们是无常和不稳定的，不断地生灭（= aniccatā）；（2）它们持续受到生灭的逼迫（= dukkhatā），对以无明与执取对待五蕴的人，它们还会引生苦恼；（3）其中不存在任何能按照欲望支配事物的固定实体或自我（= anattatā）。
+五蕴具有无常、苦、无我这三种共同特征，即三法印（tilakkhaṇa）：（1）它们是无常和不稳定的，不断地生灭，这就是无常性（aniccatā）；（2）它们持续受到生灭的逼迫，这就是苦性（dukkhatā），而且对以无明与执取对待五蕴的人，它们还会引生苦恼；（3）其中不存在任何能按照欲望支配事物的固定实体或自我，这就是无我性（anattatā）。
 
 这五蕴持续变动，无自性，依各自的性质及相互关联的因缘流转。然而，凡夫犯了错误：他们认同某些现象，以此抗拒这种流转，接着又希望这个想象出来的“固定实体”能够持久，或按自己期望的方式运作。同时，因缘相续中的变化又与人的欲求相抵触，形成逼迫，反而激起更强的渴爱与执取。欲望一受挫，人就更拼命地建立、控制、稳固自己的身份，结果带来更大的失望、苦恼和绝望。
 
@@ -286,7 +286,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 前面的段落揭示了两种不同过程之间的冲突：
 
-1.  生命进程受三法印（anicca、dukkha、anattā）支配，这是自然的固定法则。无论从一般意义还是更深的意义上说，它都表现为生、老、死。[\[22\]](#fn-fn22){:id="fr-fn22"}
+1.  生命进程受三法印支配，即无常（anicca）、苦（dukkha）、无我（anattā），这是自然的固定法则。无论从一般意义还是更深的意义上说，它都表现为生、老、死。[\[22\]](#fn-fn22){:id="fr-fn22"}
     
 2.  人对此生命进程有无明，即错信有一个稳定、持久的“自我”，由此生起执着，并伴随着恐惧和焦虑。
     
@@ -408,7 +408,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
     
 9.  取（upādāna）：四取，即欲取（kāmupādāna）是执取色、声、香、味、触等欲乐；见取（diṭṭhupādāna）是执取各种见解、理想、理论和信仰；戒禁取（sīlabbatupādāna）是执取戒行和禁行仪轨，相信它们本身就能导向清净；我语取（attavādupādāna）是执取“我”，也就是先塑造一个虚假的自我观念，再执取这个观念。
     
-10.  有（bhava）：三种存在的领域，即欲界（kāma-bhava）、色界（rūpa-bhava）和无色界（arūpa-bhava）。另一种解释是：（1）业有（kamma-bhava），也就是造作业的过程，等同于福行、非福行和不动行（参见上文的 saṅkhāra）；（2）生有（uppatti-bhava）[\[39\]](#fn-fn39){:id="fr-fn39"}，也就是果报的生起，等同于欲界、色界、无色界、想有（saññā-bhava）、无想有（asaññā-bhava）、非想非非想有（nevasaññānāsaññā-bhava）、一蕴有（ekavokāra-bhava）、四蕴有（catuvokāra-bhava）以及五蕴有（pañcavokāra-bhava）。[\[40\]](#fn-fn40){:id="fr-fn40"}
+10.  有（bhava）：三种存在的领域，即欲界（kāma-bhava）、色界（rūpa-bhava）和无色界（arūpa-bhava）。另一种解释是：（1）业有（kamma-bhava），也就是造作业的过程，等同于福行、非福行和不动行（参见上文的行〔saṅkhāra〕）；（2）生有（uppatti-bhava）[\[39\]](#fn-fn39){:id="fr-fn39"}，也就是果报的生起，等同于欲界、色界、无色界、想有（saññā-bhava）、无想有（asaññā-bhava）、非想非非想有（nevasaññānāsaññā-bhava）、一蕴有（ekavokāra-bhava）、四蕴有（catuvokāra-bhava）以及五蕴有（pañcavokāra-bhava）。[\[40\]](#fn-fn40){:id="fr-fn40"}
     
 11.  生（jāti）：五蕴的生起；六处（āyatana）的生起。另一种解释是：“这些各种现象的生起。”[\[41\]](#fn-fn41){:id="fr-fn41"}
     
@@ -425,7 +425,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
     
 *   → 行：
     
-    按照上述信念来思考，形成倾向；基于这些想法和意图构思行为并造作，也就是造业；这些行为可以是善的（puñña）、恶的（apuñña 或 pāpa），或“不动”的（āneñja，参见上文 āneñjābhisaṅkhāra）。于是：
+    按照上述信念来思考，形成倾向；基于这些想法和意图构思行为并造作，也就是造业；这些行为可以是善的（puñña）、恶的（apuñña 或 pāpa），或“不动”的（āneñja，参见上文的不动行〔āneñjābhisaṅkhāra〕）。于是：
     
 *   → 识：
     
@@ -437,7 +437,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
     
 *   → 六处：
     
-    生命要回应外部世界、认知对象、满足自身需求，就必须有与外部世界联系的渠道。在“名色”（nāma-rūpa）的支持下，生命依业力，也就是“业的动能”，持续运作，直到六根生起：眼、耳、鼻、舌、身，以及能认知内在现象的意。
+    生命要回应外部世界、认知对象、满足自身需求，就必须有与外部世界联系的渠道。在名色（nāma-rūpa）的支持下，生命依业力，也就是“业的动能”，持续运作，直到六根生起：眼、耳、鼻、舌、身，以及能认知内在现象的意。
     
 *   → 触：
     
@@ -900,12 +900,12 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 普通人所认同的一切，都在这四种倾向的框架之内，也都是五蕴的一部分。这些事物中并没有真实的“实体”或“我”，却不断对人施加力量，使人在它们的影响下毫无独立性。
 
-这四种倾向称为 āsava，通常译作“漏”或“流出”，指渗漏出来的东西；或译作“染污”，指在心中“溃烂”“发酵”的东西（参见附注 4.3“四种漏”）。遇到所缘时，这些烦恼就会渗漏出来，染污心：每当经由感官接触某物、思考某事，这些 āsava 就渗透、染污心。人对所缘的体验，不是由智慧引导，而是经由这些染污的过滤。[\[59\]](#fn-fn59){:id="fr-fn59"}这种状况妨碍客观的认知，带来持续不断的问题。
+这四种倾向称为 āsava，通常译作“漏”或“流出”，指渗漏出来的东西；或译作“染污”，指在心中“溃烂”“发酵”的东西（参见附注 4.3“四种漏”）。遇到所缘时，这些烦恼就会渗漏出来，染污心：每当经由感官接触某物、思考某事，这些漏就渗透、染污心。人对所缘的体验，不是由智慧引导，而是经由这些染污的过滤。[\[59\]](#fn-fn59){:id="fr-fn59"}这种状况妨碍客观的认知，带来持续不断的问题。
 
 > **附注 4.3　四种漏**
 > {: id="note-4-3"}
 >
-> 这四种漏分别称为欲漏（kāmāsava）、有漏（bhavāsava）、见漏（diṭṭhāsava）和无明漏（avijjāsava）。四漏的分类见于阿毗达摩；《经藏》（Suttanta Piṭaka）只提到三种，没有见漏（diṭṭhāsava）。见漏（diṭṭhāsava）是无明漏（avijjāsava）和有漏（bhavāsava）之间的中间因素：它依无明而确立，经由有漏表现出来。三种 āsava：例如，[DN 16 / D ii 81](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[SN 38.8 / S iv 256](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-38-jambukhadaka/sn-38-jambukhadaka/#18-sn-388-漏烦恼经-āsavapañhāsutta){: target="_blank" rel="noopener"}。四种 āsava：例如，Vbh. 373-374。āsava 的其他英译词分别借用“流入的冲动”（inflowing impulses）、“流入”（influxes）、“偏向”（biases）和“腐蚀性病害”（cankers）等意象来表达其含义。这四种漏有时也分别称为欲乐之漏、有之漏（“有”也可解作“以自我为中心的追求”）、见解之漏和无明之漏。MA. I. 67 说，见漏（diṭṭhāsava）摄于有漏（bhavāsava），因为对存在的渴望或对禅那的执着，与常见或断见等相关联。更多材料请参见 Nd. II. 7；DA. III. 999；VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā。
+> 这四种漏分别称为欲漏（kāmāsava）、有漏（bhavāsava）、见漏（diṭṭhāsava）和无明漏（avijjāsava）。四漏的分类见于阿毗达摩；《经藏》（Suttanta Piṭaka）只提到三种，没有见漏（diṭṭhāsava）。见漏（diṭṭhāsava）是无明漏（avijjāsava）和有漏（bhavāsava）之间的中间因素：它依无明而确立，经由有漏表现出来。三漏：例如，[DN 16 / D ii 81](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[SN 38.8 / S iv 256](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-38-jambukhadaka/sn-38-jambukhadaka/#18-sn-388-漏烦恼经-āsavapañhāsutta){: target="_blank" rel="noopener"}。四漏：例如，Vbh. 373-374。“漏”（āsava）一词的其他英译词分别借用“流入的冲动”（inflowing impulses）、“流入”（influxes）、“偏向”（biases）和“腐蚀性病害”（cankers）等意象来表达其含义。这四种漏有时也分别称为欲乐之漏、有之漏（“有”也可解作“以自我为中心的追求”）、见解之漏和无明之漏。MA. I. 67 说，见漏（diṭṭhāsava）摄于有漏（bhavāsava），因为对存在的渴望或对禅那的执着，与常见或断见等相关联。更多材料请参见 Nd. II. 7；DA. III. 999；VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā。
 
 这些漏支配着未觉悟者的思想和行动，人却毫不知情。人把事物看作“我”或“我所”，也就是认作“我的”或“归我所有”，这一基本错误背后的推手就是漏，这是最根本的无明。漏是缘起的起点：漏一生起，无明也随之生起。无明于是成为行的条件，人便带着虚幻的“自我”感行事。所以也可以说，人并不自由，因为他们的行为受着自己没有察觉的意志冲动支配。
 
@@ -1251,7 +1251,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 苦是人最关心的问题。讲述生起过程，是为了找出苦的来源，第一步是概述苦所依的那些因素。
 
-至于止息过程，中道法义中的 nirodha 一词含义广泛。除了指通向苦灭的过程，它也指涅槃，即从苦中解脱。中道法义既包含了止息过程，也包含了涅槃。
+至于止息过程，中道法义中的灭（nirodha）一词含义广泛。除了指通向苦灭的过程，它也指涅槃，即从苦中解脱。中道法义既包含了止息过程，也包含了涅槃。
 
 中道法义描述了苦、苦的起因、止息过程以及从苦中解脱，人们可能会以为佛法的全部精髓都已包括在内，但事实并非如此，因为中道法义纯粹描述自然发生的现象，并不包括人所采用的修行方法。
 
@@ -1325,7 +1325,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > 无明（avijjā） → 行（saṅkhāra） → 识（viññāṇa） → 名色（nāma-rūpa） → 六处（saḷāyatana） → 触（phassa） → 受（vedanā） → 爱（taṇhā） → 取（upādāna） → 有（bhava） → 生（jāti） → 苦（dukkha） → 信心（saddhā） → 悦（pāmojja） → 喜（pīti） → 轻安（passaddhi，“放松”） → 乐（sukha） → 定（samādhi） → 如实知见（yathābhūta-ñāṇadassana） → 厌离（nibbidā） → 离贪（virāga） → 解脱（vimutti） → 漏尽智（khaya-ñāṇa）。[\[93\]](#fn-fn93){:id="fr-fn93"}  
 > [SN 12.23 / S ii 31](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#3-sn-1223-漏尽之缘经-upanisasutta){: target="_blank" rel="noopener"}, Upanisa Sutta
 
-这个过程从无明开始，直到苦，这里的 dukkha 代替了 jarāmaraṇa 和 soka-parideva-dukkha-domanassa-upāyāsā。但从这里开始，它没有回到无明、重新开始苦的生起过程，而是转向善的、积极的方向：苦之后不再接续无明，而是生起信心。它最终达到漏尽智，不再回到无明。如果以苦为关键要素，那么苦之前和之后的要素数量相同。
+这个过程从无明开始，直到苦，这里的苦（dukkha）代替了老死（jarāmaraṇa）和愁、悲、苦、忧、恼（soka-parideva-dukkha-domanassa-upāyāsā）。但从这里开始，它没有回到无明、重新开始苦的生起过程，而是转向善的、积极的方向：苦之后不再接续无明，而是生起信心。它最终达到漏尽智，不再回到无明。如果以苦为关键要素，那么苦之前和之后的要素数量相同。
 
 这个新纲要可以分为两部分：第一部分，从无明到苦；第二部分，从信心到漏尽智。在第二部分，信心代替无明，成为起始要素。回顾本书前面的章节，可以认识到，这里的信心相当于“有纪律的”或已经减弱的无明。在这个阶段，无明不再完全“盲目”，而是透进了一丝理解；这一丝理解萌发为达到德行目标的愿望，最终绽放为真知和彻底解脱。
 
@@ -1425,11 +1425,11 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 **戒行：**
 
-遇见佛陀（= 亲近善士） → 听闻正法 → 信心 → （“出家”为比丘） → 高尚的戒行（无过之乐，anavajja-sukha） +
+遇见佛陀（= 亲近善士） → 听闻正法 → 信心 → （“出家”为比丘） → 高尚的戒行（即无过之乐〔anavajja-sukha〕） +
 
 **禅定：**
 
-守护诸根（无染之乐，avyāseka-sukha） + 正念与正知 + 知足（santosa） → （在僻静处修习定） → 消除五盖（pāmojja，即悦） → 四禅（jhāna-sukha，即禅那之乐） →
+守护诸根（即无染之乐〔avyāseka-sukha〕） + 正念与正知 + 知足（santosa） → （在僻静处修习定） → 消除五盖（即悦〔pāmojja〕） → 四禅（即禅那之乐〔jhāna-sukha〕） →
 
 **智慧：**
 
@@ -1466,9 +1466,9 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 十五行（= 戒行与禅定）：[\[103\]](#fn-fn103){:id="fr-fn103"}
 
-> 有学行（sekha-paṭipadā）：（1）戒行圆满（sīla-sampadā） + （2）根律仪 + （3）食知节量（bhojane-mattaññutā） + （4）警寤精勤（jāgariyānuyoga） +
+> 有学行（sekha-paṭipadā）：（1）戒行圆满（sīla-sampadā） + （2）根律仪（indriya-saṁvara） + （3）食知节量（bhojane-mattaññutā） + （4）警寤精勤（jāgariyānuyoga） +
 >
-> 七正法（saddhamma）：（5）信心（saddhā）、（6）惭（hiri）、（7）愧（ottappa）、（8）多闻（bāhusacca）、（9）精进（viriya）、（10）念（sati）、（11）智慧（paññā） + （12-15）四禅 →
+> 七正法（saddhamma）：（5）信心（saddhā）、（6）惭（hiri）、（7）愧（ottappa）、（8）多闻（bāhusacca）、（9）精进（viriya）、（10）念（sati）、（11）智慧（paññā） + （12-15）四禅（jhāna） →
 
 三明（= 智慧）。三明（vijjā）：宿命智（pubbenivāsānussati-ñāṇa）、死生智（cutūpapāta-ñāṇa）、漏尽智（āsavakkhaya-ñāṇa）。
 
@@ -1478,7 +1478,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 >
 > 对老师的信心 → 他寻求〔老师〕 → 他亲近〔老师〕 → 他渴望聆听〔老师〕 → 他听闻正法 → 他忆持正法 → 他考察教法的含义 → 他凭反思获得对教法的理解 → 热情 → 精进 → 他考察真理并获得清晰的理解 → 坚定的努力 → 他以智慧洞察真理。
 
-有一项适用于日常生活的著名教导，讲的是十种“法行”（dhamma-cariyā），[\[105\]](#fn-fn105){:id="fr-fn105"}它们也称为十种“善业道”（kusala-kammapatha）。[\[106\]](#fn-fn106){:id="fr-fn106"}在《巴利三藏》（Tipiṭaka）中，这些品质有时称为“圣法”（ariya-dhamma）。[\[107\]](#fn-fn107){:id="fr-fn107"}义注中称它们为“人法”（manussa-dhamma）[\[108\]](#fn-fn108){:id="fr-fn108"}。这项教导是将道支应用于佛法修行的例子：
+有一项适用于日常生活的著名教导，讲的是十种法行（dhamma-cariyā），[\[105\]](#fn-fn105){:id="fr-fn105"}它们也称为十种善业道（kusala-kammapatha）。[\[106\]](#fn-fn106){:id="fr-fn106"}在《巴利三藏》（Tipiṭaka）中，这些品质有时称为圣法（ariya-dhamma）。[\[107\]](#fn-fn107){:id="fr-fn107"}义注中称它们为人法（manussa-dhamma）[\[108\]](#fn-fn108){:id="fr-fn108"}。这项教导是将道支应用于佛法修行的例子：
 
 #### 法行
 
@@ -1548,10 +1548,10 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 1.  此缘性（idappaccayatā）：包含十二缘起支的缘起法。[\[118\]](#fn-fn118){:id="fr-fn118"}
     
-2.  无常（aniccatā）、苦（dukkhatā）和无我（anattatā）的法则。从义注开始，这三个要素称为“三法印”（tilakkhaṇa）。[\[119\]](#fn-fn119){:id="fr-fn119"}
+2.  无常性（aniccatā）、苦性（dukkhatā）和无我性（anattatā）的法则。从义注开始，这三个要素称为“三法印”（tilakkhaṇa）。[\[119\]](#fn-fn119){:id="fr-fn119"}
     
 
-这两项原理有一对专门术语：dhammaṭṭhitatā 和 dhammaniyāmatā。[\[120\]](#fn-fn120){:id="fr-fn120"}
+这两项原理有一对专门术语：法住性（dhammaṭṭhitatā）和法定性（dhammaniyāmatā）。[\[120\]](#fn-fn120){:id="fr-fn120"}
 
 这两种分类虽已在第三章“三法印”和本章中详细阐述，但在这里作个总结仍然有益。
 
@@ -1561,24 +1561,24 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 1.  “无论如来出现与否，这个真理都恒常不变地存在，即此缘性。”
     
-    (Uppādā vā tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā.)
+    （Uppādā vā tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā.）
     
 2.  “比丘们，无论如来出现与否，这个真理都恒常不变地存在，即一切有为法无常。”
     
-    (Uppādā vā bhikkhave tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā sabbe saṅkhārā aniccāti.)
+    （Uppādā vā bhikkhave tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā sabbe saṅkhārā aniccāti.）
     
 3.  “比丘们，无论如来出现与否，这个真理都恒常不变地存在，即一切有为法是苦。”
     
-    (Uppādā vā bhikkhave tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā sabbe saṅkhārā dukkhāti.)
+    （Uppādā vā bhikkhave tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā sabbe saṅkhārā dukkhāti.）
     
 4.  “比丘们，无论如来出现与否，这个真理都恒常不变地存在，即一切法无我。”
     
-    (Uppādā vā bhikkhave tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā sabbe dhammā anattāti.)
+    （Uppādā vā bhikkhave tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā sabbe dhammā anattāti.）
     
 
 简言之，要素如下：
 
-1.  此缘性法则（idappaccayatā = paṭiccasamuppāda，缘起法）。
+1.  此缘性法则（idappaccayatā），即缘起法（paṭiccasamuppāda）。
     
 2.  无常性法则（aniccatā）。
     
@@ -1620,13 +1620,13 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 ### 如是性
 
-在介绍此缘性和三法印时，佛陀都使用了“法住性”（dhammaṭṭhitatā）和“法定性”（dhammaniyāmatā）这两个词。然而，在这些段落的结尾，讲到此缘性时，在 idappaccayatā 之前还多了三个词（tathatā、avitathatā、anaññathatā），而描述三法印的段落中没有这些词：
+在介绍此缘性和三法印时，佛陀都使用了“法住性”（dhammaṭṭhitatā）和“法定性”（dhammaniyāmatā）这两个词。然而，在这些段落的结尾，讲到此缘性时，前面还多了三个词，即如是性（tathatā）、不虚妄性（avitathatā）和不变异性（anaññathatā），而描述三法印的段落中没有这些词：
 
 > Iti kho bhikkhave yā tatra tathatā avitathatā anaññathatā idappaccayatā ayaṁ vuccati bhikkhave paṭiccasamuppādo.
 >
 > “比丘们，在此处，如是性（tathatā，‘如是’存在的状态）、不虚妄性（avitathatā，不偏离如是存在的状态）和不变异性（anaññathatā，不异于此的状态）即是此缘性；确实，所有这些在此引述的，即是缘起。”
 
-这三个附加的词用于特别强调，引起特别注意。它们简洁醒目，所以常被提及，以至广为人知、深受欢迎。尤其是 tathatā 一词，在佛教界常被提到；又因为这个词只与此缘性，也就是缘起，相关联，人们可能以为它只指这个主题。
+这三个附加的词用于特别强调，引起特别注意。它们简洁醒目，所以常被提及，以至广为人知、深受欢迎。尤其是“如是性”（tathatā）一词，在佛教界常被提到；又因为这个词只与此缘性，也就是缘起，相关联，人们可能以为它只指这个主题。
 
 佛陀下面这段话，为此提供了广阔的视角：
 
@@ -1659,17 +1659,17 @@ tathatā 这个词指的是“如”（tatha）的状态，就像 aniccatā 指�
 
 原始文本所用的巴利语，本身就足以清楚地区分各个术语的含义。然而，后来有些含义混淆了，可能引起困惑。
 
-这里要注意的重要一点是：讲这些不同的法则时，常用后缀 -tā。例如，佛陀谈论自然法则时，用的是 dhamma-niyāmatā 一词，这里的后缀 -tā 表示状态或性质，说明诸法依自然规律而有的状态、特征与运作方式。
+这里要注意的重要一点是：讲这些不同的法则时，常用表示状态的后缀 -tā。例如，佛陀谈论自然法则时，用的是法定性（dhamma-niyāmatā）一词，这里的后缀 -tā 表示状态或性质，相当于中文的“性”，说明诸法依自然规律而有的状态、特征与运作方式。
 
-较短的 dhamma-niyāma 一词从义注开始使用，意义也更宽泛：有时与上面定义的 dhamma-niyāmatā 同义，有时则指在缘起过程中作为条件的具体现象。
+去掉 -tā 的较短形式“法的法则”（dhamma-niyāma）从义注开始使用，意义也更宽泛：有时与上面定义的法定性同义，有时则指在缘起过程中作为条件的具体现象。
 
-同样，dhammaṭṭhitatā 一词指符合因缘的现象所具有的状态、特性或存在。较短的 dhammaṭṭhiti 也可以表达同样的意思，但通常指作为条件或受因缘制约的具体现象。
+同样，法住性（dhammaṭṭhitatā）一词指符合因缘的现象所具有的状态、特性或存在。较短的法住（dhammaṭṭhiti）也可以表达同样的意思，但通常指作为条件或受因缘制约的具体现象。
 
-aniccatā、dukkhatā 和 anattatā 这些词指的是现象的无常、苦和无我的状态、特性或存在，如前所述。
+无常性（aniccatā）、苦性（dukkhatā）和无我性（anattatā）这些词指的是现象的无常、苦和无我的状态、特性或存在，如前所述。
 
-在《佛法》这本书中，dhamma-niyāma 一词通常与 dhamma-niyāmatā 同义，指事物的属性和品质，而不是事物本身。
+在《佛法》这本书中，法的法则（dhamma-niyāma）一词通常与法定性（dhamma-niyāmatā）同义，指事物的属性和品质，而不是事物本身。
 
-因此，dhammaniyāmatā、idappaccayatā、tathatā、aniccatā、anattatā 等词不能与“五蕴”“涅槃”“有为法”“有造作之物”和“无为法”等词互换使用。
+因此，法定性、此缘性、如是性、无常性、无我性等词（dhammaniyāmatā、idappaccayatā、tathatā、aniccatā、anattatā）不能与“五蕴”“涅槃”“有为法”“有造作之物”和“无为法”等词互换使用。
 
 ### 关于三法印的术语
 
@@ -1678,47 +1678,47 @@ aniccatā、dukkhatā 和 anattatā 这些词指的是现象的无常、苦和�
 > “比丘们，色是无常的，受是无常的，想是无常的，行是无常的，识是无常的……色是苦的，受是苦的，想是苦的，行是苦的，识是苦的……色是无我的，受是无我的，想是无我的，行是无我的，识是无我的。”  
 > [SN 22.12–14 / S iii 21](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-12-21-anicca/#1-sn-2212-无常经-aniccasutta){: target="_blank" rel="noopener"}
 
-巴利语中虽有一个可译为“三相”的词，即 tīṇi lakkhaṇāni，但它指的是另外几组特征。与这里所说最接近的一组，是有为法（saṅkhata-dhamma）的三个特征：生起相（uppāda-lakkhaṇa）、坏灭相（vaya-lakkhaṇa）和住异相（ṭhitaññathatta-lakkhaṇa），但这一组有自己的总称，即 saṅkhata-lakkhaṇa。[\[121\]](#fn-fn121){:id="fr-fn121"}
+巴利语中虽有一个可译为“三相”的词，即 tīṇi lakkhaṇāni，但它指的是另外几组特征。与这里所说最接近的一组，是有为法（saṅkhata-dhamma）的三个特征：生起相（uppāda-lakkhaṇa）、坏灭相（vaya-lakkhaṇa）和住异相（ṭhitaññathatta-lakkhaṇa），但这一组有自己的总称，即有为法的特征（saṅkhata-lakkhaṇa）。[\[121\]](#fn-fn121){:id="fr-fn121"}
 
 共相（sāmañña-lakkhaṇa）一词同样不是三藏中的原始术语，但义注中常用。它用于比较，说明一切事物都有两种相：自相（paccatta-lakkhaṇa）和共相（sāmañña-lakkhaṇa）。例如，色（rūpa）的自相是受逼迫变坏，受（vedanā）的自相是感受感官印象，但色和受都具有无常、苦、无我的共相。
 
-别相（visesa-lakkhaṇa）一词偶尔用来代替 paccatta-lakkhaṇa，这时所作的区分相同，即自相与共相的区分。
+别相（visesa-lakkhaṇa）一词偶尔用来代替自相（paccatta-lakkhaṇa），这时所作的区分相同，即自相与共相的区分。
 
 经文中还有其他类似的区分。例如，胜义法（paramattha-dhamma）具有两种相：特相（sabhāva-lakkhaṇa）和共相（sāmañña-lakkhaṇa）。特相有时简称为“自相”（salakkhaṇa）。
 
-证智（abhiññā）是一种独特的智慧，作用是理解事物的特相（sabhāva-lakkhaṇa），也可译为“洞察智”。它等同于 abhijāna。请注意，这与指五种或六种神通的 abhiññā 含义不同。
+证智（abhiññā）是一种独特的智慧，作用是理解事物的特相（sabhāva-lakkhaṇa），也可译为“洞察智”。它等同于同源的另一名词形式 abhijāna。请注意，abhiññā 一词指五种或六种神通时，含义与此不同。
 
 以证智清楚地理解，便达到遍知（pariññā）的初始阶段，称为知遍知（ñāta-pariññā）。对共相的理解，则是审察遍知（tīraṇa-pariññā）这种智慧的作用。
 
 另请注意，共相（sāmañña-lakkhaṇa）一词并非固定指无常、苦、无我的原则。例如，经文中有时指出，所有有为法（saṅkhāra）都具有依因缘而存在的共相。
 
-aniccatā、dukkhatā 和 anattatā 这三个词，以这种特定的语法形式，从来没有作为一组出现在三藏中，而是根据不同的情况分别使用。
+无常性（aniccatā）、苦性（dukkhatā）和无我性（anattatā）这三个词，以这种特定的语法形式，从来没有作为一组出现在三藏中，而是根据不同的情况分别使用。
 
-aniccatā 一词在三藏中虽然相当常见，但最常用于说明物质事物（rūpa-dhamma）的坏灭，包括讲肉体的死亡（maraṇa）。佛陀本人从未明确用过这个词，用它的是尊者舍利弗和其他弟子，阿毗达摩的解释中也出现过。佛陀用过 dukkhatā 一词，但只用在三种苦这一组中，即苦苦、行苦和坏苦（dukkha-dukkhatā、saṅkhāra-dukkhatā、vipariṇāma-dukkhatā）。anattatā 这个词在三藏中没有出现。
+“无常性”（aniccatā）一词在三藏中虽然相当常见，但最常用于说明物质事物（rūpa-dhamma）的坏灭，包括讲肉体的死亡（maraṇa）。佛陀本人从未明确用过这个词，用它的是尊者舍利弗和其他弟子，阿毗达摩的解释中也出现过。佛陀用过“苦性”（dukkhatā）一词，但只用在三种苦这一组中，即苦苦、行苦和坏苦（dukkha-dukkhatā、saṅkhāra-dukkhatā、vipariṇāma-dukkhatā）。“无我性”（anattatā）这个词在三藏中没有出现。
 
-义注师们经常提及、解释这一组三个因素，于是想出了一种方便的简称，不必把三者一一列出，只在 aniccatā 后面加上 ādi（“始于……”）即可，例如：aniccatādi-paṭisaṁyuttaṁ、aniccatādi-lakkhaṇattayaṁ、aniccatādi-vasena、aniccatādi-sāmaññalakkhaṇaṁ 和 aniccatādinaṁ。直到复注，才见到这三个词完整地并列在一起，不过这种情形也不多见。
+义注师们经常提及、解释这一组三个因素，于是想出了一种方便的简称，不必把三者一一列出，只在无常性（aniccatā）后面加上“始于”（ādi）即可，例如：aniccatādi-paṭisaṁyuttaṁ、aniccatādi-lakkhaṇattayaṁ、aniccatādi-vasena、aniccatādi-sāmaññalakkhaṇaṁ 和 aniccatādinaṁ。直到复注，才见到这三个词完整地并列在一起，不过这种情形也不多见。
 
 ### 关于此缘性的术语
 
-此缘性（idappaccayatā），可以称为涵盖一切的“第一性真理”和“第一性自然法则”，向来被认为深刻而极难理解。据初步、不全面的考察，这个原则在传统的泰语文献和文学作品中几乎没有提及。直到上个世纪，它才被纳入正规的佛法教育体系，而在那个时期的初期，这个原则最通行的名称是 paṭiccasamuppāda。
+此缘性（idappaccayatā），可以称为涵盖一切的“第一性真理”和“第一性自然法则”，向来被认为深刻而极难理解。据初步、不全面的考察，这个原则在传统的泰语文献和文学作品中几乎没有提及。直到上个世纪，它才被纳入正规的佛法教育体系，而在那个时期的初期，这个原则最通行的名称是缘起（paṭiccasamuppāda）。
 
-据我所知，学术界之所以特别将这一原则称为 paṭiccasamuppāda，是因为颂德·帕·摩诃萨摩纳·昭·功·帕耶·瓦吉拉那那瓦洛罗沙（Somdet Phra Mahāsamaṇa Chao Krom Phraya Vajirañāṇavarorasa）建立了名为“nak tham”的佛法学习体系。他在《法分别·第二册》（Dhammavibhāga Pariccheda Vol. II）一书中解释了 paṭiccasamuppāda，这本书被指定为佛法学习（pariyatti-dhamma）中第二级 nak tham 学生的教材。
+据我所知，学术界之所以特别将这一原则称为缘起（paṭiccasamuppāda），是因为颂德·帕·摩诃萨摩纳·昭·功·帕耶·瓦吉拉那那瓦洛罗沙（Somdet Phra Mahāsamaṇa Chao Krom Phraya Vajirañāṇavarorasa）建立了名为佛学考试（nak tham）的佛法学习体系。他在《法分别·第二册》（Dhammavibhāga Pariccheda Vol. II）一书中解释了缘起，这本书被指定为佛法学习（pariyatti-dhamma）中第二级佛学考试学生的教材。
 
-paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛教学生熟悉它是理所当然的。然而值得注意的是，idappaccayatā 虽然通常与 paṭiccasamuppāda 一起出现、排在它前面，作为这里的关键术语，却似乎一直没有受到注意。这似乎表明，参加近代佛法学习体系的学生，并没有把研究扩展到指定的课程之外。直到最近五十年，这个术语才变得更加突出。据我所知，这一复苏源于佛使比丘对这一原则的坚定教导，以及他对 idappaccayatā 一词的一再强调。
+缘起（paṭiccasamuppāda）一词在三藏、义注和复注中常常出现，所以佛教学生熟悉它是理所当然的。然而值得注意的是，此缘性（idappaccayatā）虽然通常与缘起一起出现、排在它前面，作为这里的关键术语，却似乎一直没有受到注意。这似乎表明，参加近代佛法学习体系的学生，并没有把研究扩展到指定的课程之外。直到最近五十年，这个术语才变得更加突出。据我所知，这一复苏源于佛使比丘对这一原则的坚定教导，以及他对“此缘性”一词的一再强调。
 
-佛陀曾两次提到 idappaccayatā 一词。第一次是在觉悟后不久，他表示，普通人会觉得他所证悟的真理极难理解，所以尝试教导他们，会给他带来困难。第二次是在他常常阐释这第一条自然法则的时候。除此之外，这个词只以 idappaccayā 和 idappaccayatā-paṭiccasamuppannesu 两种形式出现。
+佛陀曾两次提到“此缘性”（idappaccayatā）一词。第一次是在觉悟后不久，他表示，普通人会觉得他所证悟的真理极难理解，所以尝试教导他们，会给他带来困难。第二次是在他常常阐释这第一条自然法则的时候。除此之外，这个词只以 idappaccayā 和 idappaccayatā-paṭiccasamuppannesu 两种形式出现。
 
-因缘过程（paccayākāra）一词是 paṭiccasamuppāda 的另一个同义词，也编入了第二级 nak tham 教科书，但它是后来才造出的。这个词不见于《经藏》的主体部分，最早出现在《譬喻经》（Apadāna）中，而《譬喻经》是后来补入经集的。谶摩长老尼（Khemā Therī）是佛陀的上首比丘尼弟子，坐于佛陀右侧，智慧第一；在讲述她生平的同一部分里，这个词出现了两次，一次在标题中，一次在正文中。[\[122\]](#fn-fn122){:id="fr-fn122"}
+因缘过程（paccayākāra）一词是缘起（paṭiccasamuppāda）的另一个同义词，也编入了第二级佛学考试的教科书，但它是后来才造出的。这个词不见于《经藏》的主体部分，最早出现在《譬喻经》（Apadāna）中，而《譬喻经》是后来补入经集的。谶摩长老尼（Khemā Therī）是佛陀的上首比丘尼弟子，坐于佛陀右侧，智慧第一；在讲述她生平的同一部分里，这个词出现了两次，一次在标题中，一次在正文中。[\[122\]](#fn-fn122){:id="fr-fn122"}
 
-《律藏》（Vinaya Piṭaka）虽然载有佛陀的长篇传记，从他觉悟后体验解脱之乐、思惟缘起法的时期开始，但整部《律藏》都没有用到 paccayākāra 一词。
+《律藏》（Vinaya Piṭaka）虽然载有佛陀的长篇传记，从他觉悟后体验解脱之乐、思惟缘起法的时期开始，但整部《律藏》都没有用到“因缘过程”（paccayākāra）一词。
 
-论藏的《分别论》中，有一个约 75 页的长章节专门讨论缘起，但其中从未出现 paccayākāra 一词，也没有出现 paṭiccasamuppāda 一词，只提到现象是“有条件地生起”（paṭiccasamuppanna）或“依具体因缘而生起”（idappaccayatā-paṭiccasamuppanna）。这两个名称在这里只出现在标题中，而标题是后来的编纂者加上的，不同版本也各不相同：泰国的暹罗版标题是 Paccayākāra Vibhaṅgo，缅甸的 Chaṭṭhasaṅgīti 版标题是 Paṭiccasamuppāda Vibhaṅgo。
+论藏的《分别论》中，有一个约 75 页的长章节专门讨论缘起，但其中从未出现“因缘过程”（paccayākāra）一词，也没有出现“缘起”（paṭiccasamuppāda）一词，只提到现象是“有条件地生起”（paṭiccasamuppanna）或“依具体因缘而生起”（idappaccayatā-paṭiccasamuppanna）。这两个名称在这里只出现在标题中，而标题是后来的编纂者加上的，不同版本也各不相同：泰国的暹罗版标题是《因缘过程分别》（Paccayākāra Vibhaṅgo），缅甸的第六结集（Chaṭṭhasaṅgīti）版标题是《缘起分别》（Paṭiccasamuppāda Vibhaṅgo）。
 
-总之，在三藏中，指称这一自然法则最常用的词是 paṭiccasamuppāda，可以单独出现，也可以与 idappaccayatā 连用，大多见于《经藏》，在《律藏》中很少用；在论藏中，明确只出现在《论事》（Kathāvatthu）中。此外，《法集论》（Dhammasaṅgaṇī）有 paṭiccasamuppāda-kusalatā 一词；《界论》表格摘要（mātikā）的末尾，还有一段有趣的特质序列：五蕴（pañcakkhandhā）、十二处（dvādasāyatanāni）、十八界（aṭṭhārasa dhātuyo）、四圣谛（cattāri saccāni）、二十二根（bāvīsatindriyāni）、缘起（paṭiccasamuppādo）、四念住（cattāro satipaṭṭhānā）、四正勤（cattāro sammappadhānā）、四神足（cattāro iddhipādā）。[\[123\]](#fn-fn123){:id="fr-fn123"}
+总之，在三藏中，指称这一自然法则最常用的词是“缘起”（paṭiccasamuppāda），可以单独出现，也可以与“此缘性”（idappaccayatā）连用，大多见于《经藏》，在《律藏》中很少用；在论藏中，明确只出现在《论事》（Kathāvatthu）中。此外，《法集论》（Dhammasaṅgaṇī）有“缘起善巧”（paṭiccasamuppāda-kusalatā）一词；《界论》表格摘要（mātikā）的末尾，还有一段有趣的特质序列：五蕴（pañcakkhandhā）、十二处（dvādasāyatanāni）、十八界（aṭṭhārasa dhātuyo）、四圣谛（cattāri saccāni）、二十二根（bāvīsatindriyāni）、缘起（paṭiccasamuppādo）、四念住（cattāro satipaṭṭhānā）、四正勤（cattāro sammappadhānā）、四神足（cattāro iddhipādā）。[\[123\]](#fn-fn123){:id="fr-fn123"}
 
-从义注开始，paṭiccasamuppāda 和 paccayākāra 两个术语就常被使用；idappaccayatā 也有人用，但较少。
+从义注开始，缘起（paṭiccasamuppāda）和因缘过程（paccayākāra）两个术语就常被使用；此缘性（idappaccayatā）也有人用，但较少。
 
-另一个有趣的现象是，从 dhammaṭṭhitatā 和 dhammaniyāmatā 这两个组合词，又派生出一个重要术语 dhammaṭṭhiti-ñāṇa，见于佛陀的这句话：dhammaṭṭhitiñāṇaṁ pubbe pacchā nibbāne ñāṇaṁ，意思是“先有法住智，后有涅槃智”，或“先具法住智，继而生起涅槃智”。[\[124\]](#fn-fn124){:id="fr-fn124"}
+另一个有趣的现象是，从法住性（dhammaṭṭhitatā）和法定性（dhammaniyāmatā）这两个组合词，又派生出一个重要术语法住智（dhammaṭṭhiti-ñāṇa），见于佛陀的这句话：dhammaṭṭhitiñāṇaṁ pubbe pacchā nibbāne ñāṇaṁ，意思是“先有法住智，后有涅槃智”，或“先具法住智，继而生起涅槃智”。[\[124\]](#fn-fn124){:id="fr-fn124"}
 
 佛陀这番话是对尊者须深（Susima）说的。须深原是游方者（paribbājaka），曾请求受戒，进入此法与律。他一直误以为阿罗汉都必须具有神通，例如天耳通和天眼通。佛陀说这段话，是为了让他摆脱这种误解，并向他解释：慧解脱（paññā-vimutta）的阿罗汉，先生起法住智（dhammaṭṭhiti-ñāṇa），随后获得涅槃智，由此证得圆满的觉悟，不需要任何神通。
 
@@ -1726,23 +1726,23 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 
 根据佛陀上述的话，法住智（dhammaṭṭhiti-ñāṇa）虽然包含对三法印和缘起的洞察，最终完成止息过程，但在较简短的解释中，例如同一卷所载七十七种智（ñāṇa）的描述，佛陀只提到或强调了缘起的生起过程。[\[125\]](#fn-fn125){:id="fr-fn125"}
 
-在三藏较晚的典籍中，法住智（dhammaṭṭhiti-ñāṇa）被更多地提及，它的含义或侧重点与缘起特别相关。例如，《无碍解道》（Paṭisambhidāmagga）把它定义为理解缘起诸缘的智慧（paccaya-pariggaha），这种智后来称为缘摄受智（paccayapariggaha-ñāṇa）。[\[126\]](#fn-fn126){:id="fr-fn126"}法住智，也称 paccayapariggaha-ñāṇa 或 paccayākāra-ñāṇa，在义注和复注中也常被提及和解释。例如，这些文献把它等同于度疑清净（kaṅkhāvitaraṇa-visuddhi），有时又称它为如实知见（yathābhūta-ñāṇa）、正见（sammā-dassana）或观智（vipassanā-ñāṇa），偶尔还把它描述为达到此缘性（idappaccayatā）洞察顶点的智。涅槃智（nibbāna-ñāṇa）则等同于道智（magga-ñāṇa）。[\[127\]](#fn-fn127){:id="fr-fn127"}
+在三藏较晚的典籍中，法住智（dhammaṭṭhiti-ñāṇa）被更多地提及，它的含义或侧重点与缘起特别相关。例如，《无碍解道》（Paṭisambhidāmagga）把它定义为理解缘起诸缘的智慧（paccaya-pariggaha），这种智后来称为缘摄受智（paccayapariggaha-ñāṇa）。[\[126\]](#fn-fn126){:id="fr-fn126"}法住智，也称缘摄受智或因缘过程智（paccayākāra-ñāṇa），在义注和复注中也常被提及和解释。例如，这些文献把它等同于度疑清净（kaṅkhāvitaraṇa-visuddhi），有时又称它为如实知见（yathābhūta-ñāṇa）、正见（sammā-dassana）或观智（vipassanā-ñāṇa），偶尔还把它描述为达到此缘性（idappaccayatā）洞察顶点的智。涅槃智（nibbāna-ñāṇa）则等同于道智（magga-ñāṇa）。[\[127\]](#fn-fn127){:id="fr-fn127"}
 
 ### 包罗万象的真理原则
 
-佛陀亲口描述自己的觉悟时，概述了他所证悟的两个真理。这在他觉悟后几周的思惟中表现得非常清楚：当时他表示，自己已证悟 idappaccayatā-paṭiccasamuppāda 和涅槃，这些真理逆流而行，普通人难以理解，所以他不愿传授佛法。[\[128\]](#fn-fn128){:id="fr-fn128"}
+佛陀亲口描述自己的觉悟时，概述了他所证悟的两个真理。这在他觉悟后几周的思惟中表现得非常清楚：当时他表示，自己已证悟此缘性缘起（idappaccayatā-paṭiccasamuppāda）和涅槃，这些真理逆流而行，普通人难以理解，所以他不愿传授佛法。[\[128\]](#fn-fn128){:id="fr-fn128"}
 
 在《律藏》中，佛陀描述了他觉悟后的种种事件：他在菩提树下体验解脱之乐，初转法轮，收了首批弟子，举行各种授戒，从而建立僧团（saṅgha），最后制定了僧团的律制。
 
 据义注记载，佛陀上述的思惟，发生在他享受七周解脱之乐之后、离开觉悟之地前往波罗奈城附近仙人住处（Isipatana）的鹿野苑教授佛法之前。
 
-回到这段时期的开头。在体验解脱之乐的第一夜，佛陀在夜间三更分别说了三次感悟语，其间他思惟缘起，包括顺观和逆观（paṭiccasamuppādaṁ anuloma-paṭilomaṁ manasākāsi）。请注意，这里 paṭiccasamuppāda 一词单独出现，没有伴随 idappaccayatā 一词。
+回到这段时期的开头。在体验解脱之乐的第一夜，佛陀在夜间三更分别说了三次感悟语，其间他思惟缘起，包括顺观和逆观（paṭiccasamuppādaṁ anuloma-paṭilomaṁ manasākāsi）。请注意，这里“缘起”（paṭiccasamuppāda）一词单独出现，没有伴随“此缘性”（idappaccayatā）一词。
 
 与后来的教导不同，佛陀在这里并没有明确说出他所见的法的名称，但不难看出，他用的是缘起和涅槃的同义词：
 
-> 第一偈：“真理向清净者[\[129\]](#fn-fn129){:id="fr-fn129"}、精进而禅修的人显现时，所有疑惑便消失无踪，因为他已知晓真理及其原因”（sahetu-dhamma = 苦及其生起）。
+> 第一偈：“真理向清净者[\[129\]](#fn-fn129){:id="fr-fn129"}、精进而禅修的人显现时，所有疑惑便消失无踪，因为他已知晓真理及其原因”——即苦及其生起（sahetu-dhamma）。
 >
-> 第二偈：“真理向清净、精进而禅修的人显现时，所有疑惑便消失无踪，因为他已证悟了诸缘的灭尽”（khayaṁ paccayānaṁ = 涅槃）。
+> 第二偈：“真理向清净、精进而禅修的人显现时，所有疑惑便消失无踪，因为他已证悟了诸缘的灭尽”——即涅槃（khayaṁ paccayānaṁ）。
 >
 > 第三偈：“真理向清净、精进而禅修的人显现时，他便驱散了魔罗及其魔军，如日照耀虚空般安住。”
 
@@ -1767,7 +1767,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 
 在缘起的顺观，也就是生起过程中，渴爱（taṇhā）是导致苦的关键因素，所以第一圣谛和第二圣谛成对存在。缘起的逆观，也就是止息过程，是引生苦的一系列因缘条件的止息，使生苦的过程不再继续，这对应于第三圣谛灭（nirodha）。第四圣谛道（magga），是为人们安排的修行方法，使人依此修习而实现苦的止息，所以道包含在缘起的逆观中。以上非常简要地总结了这些原则如何相互关联。
 
-义注对自然法则另有一种分类，可以称为自然法则的细分。这些法则统称 niyāma，共分五类：
+义注对自然法则另有一种分类，可以称为自然法则的细分。这些统称为法则（niyāma）的规律共分五类：
 
 1.  时节法则（utu-niyāma）：与物质世界相关的法则，特别是自然环境中的温度变化。
     
@@ -1802,13 +1802,13 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 
 第一组：这是与对自我的执着关系最密切的一组术语，最常出现在两类教法中，一类鼓励把人分析为五蕴或其他要素，如六根或六触；另一类提倡考察三法印，使人不再以“这是我的”“我就是这个”或“这是我的自我”这样的执着去理解事物。[\[133\]](#fn-fn133){:id="fr-fn133"}
 
-第二组：此组是上述第一组的缩写，即 ahanti（“对‘我’的执念”）= eso me attā；mamanti（“对‘我所’的执念”）= etaṁ mama；asmīti（诸如“我就是这个”或“我依然存在”的执念）= esohamasmi。[\[134\]](#fn-fn134){:id="fr-fn134"}
+第二组：此组是上述第一组的缩写，即对“我”的执念（ahanti）=“这是我的自我”（eso me attā）；对“我所”的执念（mamanti）=“这是我的”（etaṁ mama）；“我是”的执念（asmīti，诸如“我就是这个”或“我依然存在”）=“我就是这个”（esohamasmi）。[\[134\]](#fn-fn134){:id="fr-fn134"}
 
-第三组：这是第一组的另一个缩写，即 ahaṅkāra = eso me attā；mamaṅkāra = etaṁ mama；mānānusaya = esohamasmi。这些术语最常出现在以下短语中：“对这个有其识身和一切外相的身体，没有〔或‘解脱于’，或‘根除’〕‘我作’‘我所作’以及慢随眠。”[\[135\]](#fn-fn135){:id="fr-fn135"}
+第三组：这是第一组的另一个缩写，即“我作”（ahaṅkāra）=“这是我的自我”（eso me attā）；“我所作”（mamaṅkāra）=“这是我的”（etaṁ mama）；慢随眠（mānānusaya）=“我就是这个”（esohamasmi）。这些术语最常出现在以下短语中：“对这个有其识身和一切外相的身体，没有〔或‘解脱于’，或‘根除’〕‘我作’‘我所作’以及慢随眠。”[\[135\]](#fn-fn135){:id="fr-fn135"}
 
-第四组：mamāyita 一词最常用来表示“对‘我所’的执着”或“被执着为‘我所’的对象”，因此等同于 etaṁ mama。[\[136\]](#fn-fn136){:id="fr-fn136"}偶尔它也定义为对“我所”的执念和对“我”的执念，等同于 etaṁ mama 和 eso me attā，或等同于爱和见。[\[137\]](#fn-fn137){:id="fr-fn137"}mamatta（或 mamattā）与 mamāyita 含义相同，但倾向于在偈颂中与 mamāyita 成对出现，或取代 mamāyita，[\[138\]](#fn-fn138){:id="fr-fn138"}或作为 mamāyita 的定义。[\[139\]](#fn-fn139){:id="fr-fn139"}asmimāna 定义为“我是”之慢，即一种“我”的感觉或“我存在”的念头。在巴利文中，它通常被简单地描述为慢（māna），但阿毗达摩将其归类为七种不同的慢之一。asmimāna 是一种精微的慢，[\[140\]](#fn-fn140){:id="fr-fn140"}只有阿罗汉才能舍弃；阿那含尚未舍弃。[\[141\]](#fn-fn141){:id="fr-fn141"}阿毗达摩把 asmimāna 与其他较粗的慢，如蔑视和傲慢，区分开来，后者由较低层次的觉悟者舍弃。asmimāna 通常被提及为佛法（Dhamma）修行者应该根除的品质。[\[142\]](#fn-fn142){:id="fr-fn142"}本质上，asmimāna 一词与 esohamasmi 相同，可以简称为慢（māna），即最精微的慢。
+第四组：mamāyita 一词最常用来表示“对‘我所’的执着”或“被执着为‘我所’的对象”，因此等同于“这是我的”（etaṁ mama）。[\[136\]](#fn-fn136){:id="fr-fn136"}偶尔它也定义为对“我所”的执念和对“我”的执念，等同于“这是我的”（etaṁ mama）和“这是我的自我”（eso me attā），或等同于爱和见。[\[137\]](#fn-fn137){:id="fr-fn137"}mamatta（或 mamattā）与 mamāyita 含义相同，但倾向于在偈颂中与 mamāyita 成对出现，或取代 mamāyita，[\[138\]](#fn-fn138){:id="fr-fn138"}或作为 mamāyita 的定义。[\[139\]](#fn-fn139){:id="fr-fn139"}asmimāna 定义为“我是”之慢，即一种“我”的感觉或“我存在”的念头。在巴利文中，它通常被简单地描述为慢（māna），但阿毗达摩将其归类为七种不同的慢之一。“我是”之慢是一种精微的慢，[\[140\]](#fn-fn140){:id="fr-fn140"}只有阿罗汉才能舍弃；阿那含尚未舍弃。[\[141\]](#fn-fn141){:id="fr-fn141"}阿毗达摩把“我是”之慢与其他较粗的慢，如蔑视和傲慢，区分开来，后者由较低层次的觉悟者舍弃。“我是”之慢通常被提及为佛法（Dhamma）修行者应该根除的品质。[\[142\]](#fn-fn142){:id="fr-fn142"}本质上，asmimāna 一词与“我就是这个”（esohamasmi）相同，可以简称为慢（māna），即最精微的慢。
 
-第五组：此组中的术语并非指执着本身，而是指被执着的事物，或因执着而产生的状况。若与第一组作大致比较，attā 等同于 eso me attā 和 esohamasmi，而 attaniya 等同于 etaṁ mama。然而，严格来说，attā 一词仅限于拥有“自我”或作为“自我”存在的见解，也就是属于“见”（diṭṭhi）。因此，它仅指 eso me attā，而不指 esohamasmi。要涵盖第一组的全部含义，需要将 asmīti 一词添加到这第五组中。可以把 attā 译为“我”[\[143\]](#fn-fn143){:id="fr-fn143"}，把 attaniya 译为“我所”，即属于我的事物，但“我”这个说法含义不够精确、固定，有时会转而指第一组两种执念（esohamasmi、eso me attā）中的任何一种。[\[144\]](#fn-fn144){:id="fr-fn144"}
+第五组：此组中的术语并非指执着本身，而是指被执着的事物，或因执着而产生的状况。若与第一组作大致比较，自我（attā）等同于“这是我的自我”（eso me attā）和“我就是这个”（esohamasmi），而我所（attaniya）等同于“这是我的”（etaṁ mama）。然而，严格来说，attā 一词仅限于拥有“自我”或作为“自我”存在的见解，也就是属于“见”（diṭṭhi）。因此，它仅指 eso me attā，而不指 esohamasmi。要涵盖第一组的全部含义，需要将“我存在”的执念（asmīti）添加到这第五组中。可以把 attā 译为“我”[\[143\]](#fn-fn143){:id="fr-fn143"}，把 attaniya 译为“我所”，即属于我的事物，但“我”这个说法含义不够精确、固定，有时会转而指第一组两种执念（esohamasmi、eso me attā）中的任何一种。[\[144\]](#fn-fn144){:id="fr-fn144"}
 
 第六组：渴爱、我慢、见解这三种不善法，有时统称为戏论（papañca）或戏论法（papañca-dhammā），意思是“障碍”“心的戏论”“导致过度的事物”。[\[145\]](#fn-fn145){:id="fr-fn145"}正如第二章“六处”所描述的，这些品质会产生无数复杂的戏论想（papañca-saññā）。
 
@@ -1944,7 +1944,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 
 在某些情况下，把 nirodha 译为“止息”是准确的，例如指称有为现象的性质时，以及作为坏灭（bhaṅga）、无常（anicca）、灭尽（khaya）和衰败（vaya）的同义词时。例如：“比丘们，这三种受是无常的、有为的、缘起的、坏灭法、衰败法、消失法、止息法。”[\[154\]](#fn-fn154){:id="fr-fn154"}缘起的每一支都具有这段引文所说的这些属性。有为现象一旦生起，依因缘的性质，必然自动衰落，不必费力使它们衰落，它们自会衰落。将这一教法落实于修行，就是如实看见凡生起者必将止息。
 
-第三圣谛中的 nirodha 教法（= 缘起的止息过程，paṭiccasamuppāda-nirodhavāra）虽然描述的是自然、客观的过程，却侧重实际修行。在这里，对 nirodha 有两种解释：[\[155\]](#fn-fn155){:id="fr-fn155"}第一种源自前缀 ni-（“不存在”或“无”）加 rodha（同 cāraka，意为“监狱”“囚禁”“限制”“障碍”“阻碍”），译为“无限制”“无拘束”“无束缚”，即脱离轮回（saṁsāra）。第二种解释把 nirodha 等同于不生（anuppāda），即“不生起”。[\[156\]](#fn-fn156){:id="fr-fn156"}这里所说的灭，重在不再生起，而非单指现象的坏灭（bhaṅga）。
+第三圣谛讲灭（nirodha），亦即缘起的止息过程（paṭiccasamuppāda-nirodhavāra）；这一教法虽然描述的是自然、客观的过程，却侧重实际修行。在这里，对 nirodha 有两种解释：[\[155\]](#fn-fn155){:id="fr-fn155"}第一种源自前缀 ni-（“不存在”或“无”）加词素 rodha（同 cāraka，意为“监狱”“囚禁”“限制”“障碍”“阻碍”），译为“无限制”“无拘束”“无束缚”，即脱离轮回（saṁsāra）。第二种解释把 nirodha 等同于不生（anuppāda），即“不生起”。[\[156\]](#fn-fn156){:id="fr-fn156"}这里所说的灭，重在不再生起，而非单指现象的坏灭（bhaṅga）。
 
 把 nirodha 译为“止息”虽然并不总是准确，但我至今没有找到简洁的替代词，所以沿用习惯的译法。不过，重要的是理解这个词在不同语境中的含义。因此，缘起灭次第也可以这样译：“无无明，则无行”；“脱离无明，则脱离行”；“无明不再结果，行也不再结果”；“无明不再造成问题，行也不再造成问题”。
 
@@ -2044,7 +2044,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 > 理解真理、独立自主〔无渴爱和见解〕、不依靠任何事物〔其心已解脱〕的人，对有或无有不抱爱。这样的人，我称他为寂静者。[\[161\]](#fn-fn161){:id="fr-fn161"}  
 > [Snp 48 / Sn 167-168](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#48-snp-48-死前经-purābhedasutta){: target="_blank" rel="noopener"}, Purābheda Sutta
 
-这段经文中的重要短语是：Bhavāya vibhavāya vā taṇhā，可以分为有爱（bhavāya taṇhā）和无有爱（vibhavāya taṇhā）。
+这段经文中的重要短语是“对有或无有的爱”（Bhavāya vibhavāya vā taṇhā），可以分为有爱（bhavāya taṇhā）和无有爱（vibhavāya taṇhā）。
 
 这两个术语是有爱（bhava-taṇhā）和无有爱（vibhava-taṇhā）的扩展。《大义释》解释《经集》的这一段时，把爱（taṇhā）定义为对色、声、香、味、触和法的渴爱，并从几方面解释 bhavāya 和 vibhavāya：（1）bhavāya 等同于有见（bhava-diṭṭhi），vibhavāya 等同于无有见（vibhava-diṭṭhi）；（2）bhavāya 等于常见（sassata-diṭṭhi），vibhavāya 等于断见（uccheda-diṭṭhi），这种解释本质上与前一种相同；（3）bhavāya 定义为对再次存在、再次趣生（gati）、再次生起、再次投生、再次出生的渴爱。在这第三种解释中没有提及 vibhavāya，但基于 bhavāya 的三种定义，可以将 vibhavāya 定义为对不存在或对灭尽的渴爱。[\[162\]](#fn-fn162){:id="fr-fn162"}
 
@@ -2060,7 +2060,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 > 〔或者〕，在这三种爱中，什么是欲爱？即伴随着欲界（kāma-dhātu）的欲求、迷恋……心意沉溺。这称为欲爱。伴随着色界与无色界（dhātu）的欲求、迷恋……心意沉溺，这称为有爱。伴随着断见的欲求、迷恋……心意沉溺，这称为无有爱。  
 > Vbh. 365
 
-前文提及的《如是语》第一部经的义注将“bhavābhave”解释为“陷入微小和巨大存在状态的心”，又给“bhava”另一种定义，即常见，给“abhava”的定义则是断见。[\[163\]](#fn-fn163){:id="fr-fn163"}心执着于存在与非存在，执着于常见和断见，因此这里的“bhava”和“vibhava”指的是有爱（bhava-taṇhā）和无有爱（vibhava-taṇhā）。前文提及的《如是语》第二部经的义注将“bhavābhave”解释为“微小和巨大的存在状态”，或者说，例如，执着于断见。[\[164\]](#fn-fn164){:id="fr-fn164"}同一部义注的另一部分这样解释“bhavābhavo”：bhava = sampatti（“繁荣”“增长”）和 abhava = vipatti（“减少”“衰退”）。[\[165\]](#fn-fn165){:id="fr-fn165"}
+前文提及的《如是语》第一部经的义注将“bhavābhave”解释为“陷入微小和巨大存在状态的心”，又给“bhava”另一种定义，即常见，给“abhava”的定义则是断见。[\[163\]](#fn-fn163){:id="fr-fn163"}心执着于存在与非存在，执着于常见和断见，因此这里的“bhava”和“vibhava”指的是有爱（bhava-taṇhā）和无有爱（vibhava-taṇhā）。前文提及的《如是语》第二部经的义注将“bhavābhave”解释为“微小和巨大的存在状态”，或者说，例如，执着于断见。[\[164\]](#fn-fn164){:id="fr-fn164"}同一部义注的另一部分这样解释“bhavābhavo”：bhava = 繁荣、增长（sampatti），abhava = 减少、衰退（vipatti）。[\[165\]](#fn-fn165){:id="fr-fn165"}
 
 《经集》和《大义释》的义注中对《破裂前经》（见上文）的解释是：“Bhavāya vibhavāya vāti sassatāya ucchedāya vā”。这个解释可以译为：“〔对〕存在或非存在的〔爱〕，即对常住或断灭的〔爱〕。”[\[166\]](#fn-fn166){:id="fr-fn166"}有些译者在这里加上“对常见或断见的”一语，以与其他文本对应。
 
@@ -2224,7 +2224,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 \[39\] 译者注：也称为“再生过程之有”。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
-\[40\] uppatti-bhava 是阿毗达摩中的一个术语（例如 Vbh. 137）；在后来的经文中使用的术语是 paṭisandhipuna-bhava（参见 Nd. II. 17, 50）。[&nbsp;↩&nbsp;](#fr-fn40)
+\[40\] 生有（uppatti-bhava）是阿毗达摩中的一个术语（例如 Vbh. 137）；在后来的经文中使用的术语是 paṭisandhipuna-bhava（参见 Nd. II. 17, 50）。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
 \[41\] 这些定义中的最后一个，即“这些各种现象的生起”，是依照 Vbh. 145, 159, 191 的教导，用于在单一心识刹那的背景下解释缘起。[&nbsp;↩&nbsp;](#fr-fn41)
@@ -2281,7 +2281,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 \[58\] 在《佛法》第二部中讨论。[&nbsp;↩&nbsp;](#fr-fn58)
 {: id="fn-fn58"}
 
-\[59\] 译者注：本注出自英文译者，说明英文版从此处起为 āsava 改用另一个英译词；中译本全书统一作“漏”。[&nbsp;↩&nbsp;](#fr-fn59)
+\[59\] 译者注：本注出自英文译者，说明英文版从此处起为“漏”（āsava）一词改用另一个英译词；中译本全书统一作“漏”。[&nbsp;↩&nbsp;](#fr-fn59)
 {: id="fn-fn59"}
 
 \[60\] “常见”（sassata-diṭṭhi）。[&nbsp;↩&nbsp;](#fr-fn60)
@@ -2308,7 +2308,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 \[67\] 译者注：它们也可以称为“两极化的”或“二元论的”。[&nbsp;↩&nbsp;](#fr-fn67)
 {: id="fn-fn67"}
 
-\[68\] 指教义或信仰体系时，vāda（“教义”“理论”“信条”）一词可以换成 diṭṭhi（“见解”）。因此，这些信仰可以称为 atthika-diṭṭhi、natthika-diṭṭhi、sassata-diṭṭhi 等。atthika-vāda 也称为 sabbatthika-vāda。[&nbsp;↩&nbsp;](#fr-fn68)
+\[68\] 指教义或信仰体系时，“教义”（vāda，亦作理论、信条）一词可以换成“见解”（diṭṭhi）。因此，这些信仰可以称为极端实在见（atthika-diṭṭhi）、虚无见（natthika-diṭṭhi）、常见（sassata-diṭṭhi）等。极端实在论（atthika-vāda）也称为一切有论（sabbatthika-vāda）。[&nbsp;↩&nbsp;](#fr-fn68)
 {: id="fn-fn68"}
 
 \[69\] 也称为 sayaṅkāra-vāda。[&nbsp;↩&nbsp;](#fr-fn69)
@@ -2323,7 +2323,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 \[72\] 这两个术语都是新确立的。这些见解分别是常见论和断灭论的一种形式。[&nbsp;↩&nbsp;](#fr-fn72)
 {: id="fn-fn72"}
 
-\[73\] 这里“众生”（satta）一词的用法遵循义注的解释（MA. III. 142）；原始巴利语中使用的术语是 tathāgato。根据 SA. III. 113，这个术语特指佛陀，而在 UdA. 339 中，它指“自我”或“灵魂”（attā）。[&nbsp;↩&nbsp;](#fr-fn73)
+\[73\] 这里“众生”（satta）一词的用法遵循义注的解释（MA. III. 142）；原始巴利语中使用的术语是“如来”（tathāgato）。根据 SA. III. 113，这个术语特指佛陀，而在 UdA. 339 中，它指“自我”或“灵魂”（attā）。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
 \[74\] 更多关于这些形而上学问题的信息请参见附录十。[&nbsp;↩&nbsp;](#fr-fn74)
@@ -2464,7 +2464,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 \[119\] 参见三藏第 20 卷《增支部·三集》（Aṅguttara Nikāya, Tikanipāta）。[&nbsp;↩&nbsp;](#fr-fn119)
 {: id="fn-fn119"}
 
-\[120\] 在泰语中，dhammaṭṭhitatā 缩写为 dhammaṭṭhiti，dhammaniyāmatā 缩写为 dhamma-niyāma；此外，这对术语通常合称为 dhamma-niyāma。[&nbsp;↩&nbsp;](#fr-fn120)
+\[120\] 在泰语中，法住性（dhammaṭṭhitatā）缩写为法住（dhammaṭṭhiti），法定性（dhammaniyāmatā）缩写为法的法则（dhamma-niyāma）；此外，这对术语通常合称为 dhamma-niyāma。[&nbsp;↩&nbsp;](#fr-fn120)
 {: id="fn-fn120"}
 
 \[121\] Ps. II. 179。[&nbsp;↩&nbsp;](#fr-fn121)
@@ -2581,7 +2581,7 @@ paṭiccasamuppāda 一词在三藏、义注和复注中常常出现，所以佛
 \[158\] [DN 33 / D iii 215-216](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}, [DN 34 / D iii 275](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn158)
 {: id="fn-fn158"}
 
-\[159\] Vibhavaṁ abhinandanti；\[ItA. 233\] 将 vibhava 解释为 uccheda——“断灭”。[&nbsp;↩&nbsp;](#fr-fn159)
+\[159\] Vibhavaṁ abhinandanti；\[ItA. 233\] 将无有（vibhava）解释为断灭（uccheda）。[&nbsp;↩&nbsp;](#fr-fn159)
 {: id="fn-fn159"}
 
 \[160\] “存在状态” = bhūta；义注说这指的是五蕴。“见存在状态就是存在状态” = “如实见事物”。[&nbsp;↩&nbsp;](#fr-fn160)

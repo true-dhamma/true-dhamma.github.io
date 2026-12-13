@@ -32,7 +32,7 @@ title: 导论 | 佛法 | Buddhadhamma
 
 与此同时，有一群婆罗门怀疑这些宗教仪式能否真的带来永生，于是转而专心思索不朽以及达到不朽的方法。为了寻求真理，他们当中有许多人离开社会，隐居森林。这类舍弃家庭生活、出家寻求生命真谛的修行者，统称为沙门（samaṇa）。
 
-当时正值奥义书时代，婆罗门教的教义充满矛盾：有的派别肯定既有仪式的功效，有的派别则谴责这些仪式；关于不朽和灵魂（ātman）的问题，看法也相互冲突。一些婆罗门主张，灵魂（ātman）与梵（Brahman，意为神性、神圣本质）同一，并认为梵创造万物、遍在万物，不可言说，正如“非此非彼”（neti neti）这句话所表达的那样。他们相信，灵魂（ātman）与梵合一是修行的最高目标。他们就这一主题展开宗教辩论，却又在自己的圈子里严守这方面的知识。
+当时正值奥义书时代，婆罗门教的教义充满矛盾：有的派别肯定既有仪式的功效，有的派别则谴责这些仪式；关于不朽和灵魂（ātman）的问题，看法也相互冲突。一些婆罗门主张，灵魂（ātman）与梵（Brahman，意为神性、神圣本质）同一，并认为梵创造万物、遍在万物，不可言说，正如“非此非彼”（neti neti）这句话所表达的那样。他们相信，灵魂与梵合一是修行的最高目标。他们就这一主题展开宗教辩论，却又在自己的圈子里严守这方面的知识。
 
 同时，另有一群沙门因生命看似毫无意义而感到幻灭，便努力修行，希望达到非凡的心境或证得不死。他们有的极端地折磨自己，如断食，或修种种常人难以置信的奇特苦行；有的修习禅那（jhāna），达到色界定（rūpa-samāpatti）和无色界定（arūpa-samāpatti）；还有的精通禅那，能展现令人惊叹的神变（iddhi-pāṭihāriya）。
 
@@ -171,7 +171,7 @@ title: 导论 | 佛法 | Buddhadhamma
 \[8\] 译者注：“比丘尼”的巴利语为 bhikkhunī，指出家的女性修行者。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
-\[9\] 参见 [DN 29 / D iii 122-125](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}, Pāsādika Sutta。请注意，brahmacariya（“梵行”“崇高生活”）一词在这里也涵盖在家居士。[&nbsp;↩&nbsp;](#fr-fn9)
+\[9\] 参见 [DN 29 / D iii 122-125](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}, Pāsādika Sutta。请注意，“梵行”（brahmacariya，意为“崇高生活”）一词在这里也涵盖在家居士。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
 \[10\] 例如：[AN 3.138 / A i 286-287](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-134-146-yodhajiva/#5-an-3138-发毯经-kesakambalasutta){: target="_blank" rel="noopener"}, Kesakambala Sutta。[&nbsp;↩&nbsp;](#fr-fn10)
@@ -195,7 +195,7 @@ title: 导论 | 佛法 | Buddhadhamma
 \[16\] 参见 [AN 7.47 / A iv 41](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#4-an-747-火之二经-dutiyaaggisutta){: target="_blank" rel="noopener"}, Dutiyaaggi Sutta；[AN 10.94 / A v 190-191](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#4-an-1094-跋耆居士-vajjiyamāhitasutta){: target="_blank" rel="noopener"}, Vajjiyamāhita Sutta；[Snp 19 / Sn 51-53](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#19-snp-19-婆罗门法经-brāhmaṇadhammikasutta){: target="_blank" rel="noopener"}, Brāhmaṇadhammika Sutta；另参见下文相关主题的论述。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
-\[17\] 泰国人对其他概念和术语也发展出类似的独特含义，例如：ārammaṇa（“所缘”）、viññāṇa（“识”）、pāramī（“波罗蜜”）、santosa（“知足”）、upekkhā（“舍”）、adhiṭṭhāna（“决意”）、parikamma（“预备禅修”）、bhāvanā（“修习”）、vipassanā（“观”）、kāma（“欲”）、lokiya（“世间”）、lokuttara（“出世间”）、puñña（“福德”）、icchā（“渴望”）等。这些术语如今的意思，有的与本义完全不同，有的意义范围已经改变。学习佛法时，必须辨别这些新含义，才能理解这些术语的真正定义。[&nbsp;↩&nbsp;](#fr-fn17)
+\[17\] 泰国人对其他概念和术语也发展出类似的独特含义，例如：所缘（ārammaṇa）、识（viññāṇa）、波罗蜜（pāramī）、知足（santosa）、舍（upekkhā）、决意（adhiṭṭhāna）、预备禅修（parikamma）、修习（bhāvanā）、观（vipassanā）、欲（kāma）、世间（lokiya）、出世间（lokuttara）、福德（puñña）、渴望（icchā）等。这些术语如今的意思，有的与本义完全不同，有的意义范围已经改变。学习佛法时，必须辨别这些新含义，才能理解这些术语的真正定义。[&nbsp;↩&nbsp;](#fr-fn17)
 {: id="fn-fn17"}
 
 \[18\] 译者注：泰文原著中，作者从不用第一人称代词自称，以期尽可能客观地呈现佛陀的教法，让读者忘掉作者本人的存在（参见“作者后记”）。英译本偶有加入第一人称，中文版已按原著体例改回无人称表述。[&nbsp;↩&nbsp;](#fr-fn18)
