@@ -440,7 +440,7 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
 
 真正的爱公正无私、保持客观，使人利他而公平，不起害心，友善待人，愿意平等地帮助每个人，并以一切众生的真正福祉为目标，合理地判断和行动，不会出于个人偏好或为了有所得而行动。真正的爱有以下特点：
 
-> 世尊平等无私，对弓箭手〔被雇佣秘密刺杀佛陀的人〕、提婆达多（Devadatta）〔下令刺杀的人〕、盗匪鸯掘摩罗（Aṅgulimāla）、象王护财（Dhanapāla）〔被释放以杀害佛陀的象〕，以及罗睺罗（Rāhula）〔佛陀的儿子〕，一视同仁。[\[24\]](#fn-fn24){:id="fr-fn24"}  
+> 世尊平等无私，对弓箭手（被雇佣秘密刺杀佛陀的人）、提婆达多（Devadatta，下令刺杀的人）、盗匪鸯掘摩罗（Aṅgulimāla）、象王护财（Dhanapāla，被释放以杀害佛陀的象），以及罗睺罗（Rāhula，佛陀的儿子），一视同仁。[\[24\]](#fn-fn24){:id="fr-fn24"}  
 > Ap. 47-48；DhA. I. 145
 
 在争议和辩论时，慈心的益处显而易见：双方都能考虑对方的合理论点，甚至承认其中的道理。
@@ -489,7 +489,7 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
 
 泰国孔敬府孔敬国家博物馆，加拉信府（Kalasin Province）卡马拉塞（Kamalasai）芒法达颂阳（Mueang Fa Daet Song Yang）的 Phimpha Philap 结界石（sīmā，寺院界标）
 
-\[1\] 类似段落参见 [DN 18 / D ii 216-217](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-18-janavasabha/){: target="_blank" rel="noopener"}；[AN 10.121 / A v 236-237](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-113-122-paccorohani/#9-an-10121-正见先驱经-pubbaṅgamasutta){: target="_blank" rel="noopener"}。“生起”（英译 comes into being）译自巴利语 pahoti，也可译为“足以适用”或“可行”。[SN 45.1 / S v 1-2](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#1-sn-451-无明经-avijjāsutta){: target="_blank" rel="noopener"} 和 [AN 10.105 / A v 214](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#5-an-10105-以明为先经-vijjāsutta){: target="_blank" rel="noopener"} 的段落作了更深入的分析，指出正见虽是一切道支的先导，明（vijjā）却是一切善法的先导，也是正见的来源。同样，无明（avijjā）是一切不善法的先导，也是邪见的来源。[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 类似段落参见 [DN 18 / D ii 216-217](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-18-janavasabha/){: target="_blank" rel="noopener"}；[AN 10.121 / A v 236-237](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-113-122-paccorohani/#9-an-10121-正见先驱经-pubbaṅgamasutta){: target="_blank" rel="noopener"}。“生起”译自巴利语 pahoti，也可译为“足以适用”或“可行”。[SN 45.1 / S v 1-2](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#1-sn-451-无明经-avijjāsutta){: target="_blank" rel="noopener"} 和 [AN 10.105 / A v 214](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#5-an-10105-以明为先经-vijjāsutta){: target="_blank" rel="noopener"} 的段落作了更深入的分析，指出正见虽是一切道支的先导，明（vijjā）却是一切善法的先导，也是正见的来源。同样，无明（avijjā）是一切不善法的先导，也是邪见的来源。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
 \[2\] 三不善根：贪、嗔、痴；三善根：无贪、无嗔、无痴。[&nbsp;↩&nbsp;](#fr-fn2)
@@ -498,7 +498,7 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
 \[3\] 例如 [SN 12.15 / S ii 17](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#5-sn-1215-迦旃延经-kaccānagottasutta){: target="_blank" rel="noopener"}；[MN 9 / M i 47-55](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-009-sammaditthi/){: target="_blank" rel="noopener"}。这样的定义还有很多。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
-\[4\] 在《巴利三藏》（Tipiṭaka）中，有两个近义词常与见并列成组：见（diṭṭhi）、忍（khanti，符合个人理解的事物）和欲（ruci，偏好或喜爱的观念），例如 [MV 1 / Vin i 69-70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；Nd. I. 40；Ps. I. 176；Vbh. 245, 324-325。另参见第二章“六处”中关于各种“知”及其层次的部分。英语 attitude（态度）一词虽可对应见（diṭṭhi），但在某种程度上也对应第二个道支思惟（saṅkappa，意图）。[&nbsp;↩&nbsp;](#fr-fn4)
+\[4\] 在《巴利三藏》（Tipiṭaka）中，有两个近义词常与见并列成组：见（diṭṭhi）、忍（khanti，符合个人理解的事物）和欲（ruci，偏好或喜爱的观念），例如 [MV 1 / Vin i 69-70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；Nd. I. 40；Ps. I. 176；Vbh. 245, 324-325。另参见第二章“六处”中关于各种“知”及其层次的部分。“态度”一词虽可对应见（diṭṭhi），但在某种程度上已跨入第二个道支思惟（saṅkappa，意图）的范围。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
 \[5\] 见（diṭṭhi）在业道（kamma-patha）教法中属于意业，例如 [AN 10.176 / A v 264-268](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；[AN 10.217 / A v 292](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#7-an-10217-故思业之一经-paṭhamasañcetanikasutta){: target="_blank" rel="noopener"}。关于见极为重要这一点，参见 [MN 56 / M i 373](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}；[AN 10.104 / A v 212](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#4-an-10104-种子经-bījasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn5)
@@ -534,7 +534,7 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
 \[15\] 节译。佛陀还教导，善听、探究和考察是智慧的滋养（[AN 10.73 / A v 136](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-071-080-akankha/#3-an-1073-可爱十法经-iṭṭhadhammasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] 译者注：正思惟（sammā-saṅkappa）的英语译词，有的侧重“正确的意向”（right intention）、“正确的态度”（right attitude）、“正确的动机”（right motive）或“正确的志向”（right aspiration）。[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] 译者注：正思惟（sammā-saṅkappa）也可理解为“正确的意向”“正确的态度”“正确的动机”或“正确的志向”。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] 这种视角发展到更高程度，就成为舍（upekkhā），这是有效推理的关键因素，与通常所理解的自满或冷漠不同。下文将详细解释这一点。[&nbsp;↩&nbsp;](#fr-fn17)

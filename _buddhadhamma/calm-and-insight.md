@@ -23,7 +23,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.1　证智**
 > {: id="note-8-1"}
 >
-> 译者注：本注出自英文译者。“证智”（abhiññā）这个术语在不同语境中使用，共有六种：前五种即上文所列，属于世间；第六种漏尽智（āsavakkhaya-ñāṇa）则属于出世间。中文版把这六种总称为“证智”；单指前五种世间能力时，称为“神通”。
+> 译者注：“证智”（abhiññā）这个术语在不同语境中使用，共有六种：前五种即上文所列，属于世间；第六种漏尽智（āsavakkhaya-ñāṇa）则属于出世间。本书把这六种总称为“证智”；单指前五种世间能力时，称为“神通”。
 
 止的目标是禅那；观的目标是观智。[\[5\]](#fn-fn5){:id="fr-fn5"}人们可以单独修习止，希望能享受这种修行的成果：禅那和神通（abhiññā）。他们可能就此止步，不关心观和智慧的培育。但是修观的人必须依赖某种程度的定力。他们可以先证得禅那，再以禅那为基础修观；也可以先修观，再修止；或者止观同时修习。那些被称为纯观乘者（suddhavipassanā-yānika）的人，并不直接或专门修习止，在培育智慧之前不先证得禅那，但从广义上说，他们仍然依赖止，也就是依赖定力。修观者最初的定力可能是刹那定（khaṇika-samādhi）。但在证得道果（magga-phala）之时，定已稳固建立，成为安止定（appanā-samādhi），至少达到初禅。
 
@@ -93,7 +93,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > 修观有何益处？智慧得到培育。智慧培育后，有何益处？无明被断除。
 >
-> 被贪欲染污的心未得解脱，被无明染污的智慧未得培育。因此，比丘们，因离贪而有心解脱，因离无明而有慧解脱〔参见附注 8.4“心解脱与慧解脱”〕。  
+> 被贪欲染污的心未得解脱，被无明染污的智慧未得培育。因此，比丘们，因离贪而有心解脱，因离无明而有慧解脱（参见附注 8.4“心解脱与慧解脱”）。  
 > [AN 2.32 / A i 61](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-001-052-pathamapannasaka/#311-an-232-离贪无明){: target="_blank" rel="noopener"}
 
 <!-- quotation-boundary -->
@@ -585,13 +585,13 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 当我如实证知这五取蕴的乐味（assāda）、过患（ādīnava）和出离（nissaraṇa）时，我宣称已于此世间证得无上正等正觉……“不再有后有。”  
 > [SN 22.26 / S iii 28](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#5-sn-2226-味经一-assādasuttaṃ){: target="_blank" rel="noopener"}, Assāda Sutta
 >
-> 当我如实证知这六内处〔即六内感官〕的乐味、过患和出离时，我宣称已于此世间证得无上正等正觉……“不再有后有。”  
+> 当我如实证知这六内处（即六内感官）的乐味、过患和出离时，我宣称已于此世间证得无上正等正觉……“不再有后有。”  
 > [SN 35.13 / S iv 7-8](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-13-22-yamaka/#1-sn-3513-正觉以前之一-paṭhamapubbesambodhasutta){: target="_blank" rel="noopener"}, Paṭhamapubbesambodha Sutta
 >
-> 当我如实证知这五根〔即信、精进、念、定、慧〕的生起和坏灭、乐味、过患和出离时，我宣称已于此世间证得无上正等正觉……“不再有后有。”  
+> 当我如实证知这五根（即信、精进、念、定、慧）的生起和坏灭、乐味、过患和出离时，我宣称已于此世间证得无上正等正觉……“不再有后有。”  
 > [SN 48.21 / S v 204](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-21-30-chalindriya/#1-sn-4821-后有-punabbhavasutta){: target="_blank" rel="noopener"}, Punabbhava Sutta
 >
-> 当我如实证知这六根〔眼、耳、鼻、舌、身、意〕的生起和坏灭、乐味、过患和出离时，我宣称已于此世间证得无上正等正觉……“不再有后有。”  
+> 当我如实证知这六根（眼、耳、鼻、舌、身、意）的生起和坏灭、乐味、过患和出离时，我宣称已于此世间证得无上正等正觉……“不再有后有。”  
 > [SN 48.28 / S v 206](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-21-30-chalindriya/#8-sn-4828-等觉-sambuddhasutta){: target="_blank" rel="noopener"}, Sambuddha Sutta
 >
 > 比丘们，安般念之定，若经修习、多修，会带来大果报、大利益……比丘们，我在正觉之前，还是未成正觉的菩萨时，经常安住于这种住处。当我经常安住于这种住处时，我的身体和眼睛都没有疲倦，我的心不执着，从而从诸漏中解脱。  
@@ -726,7 +726,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > 眼是无我的。眼生起的因和缘也是无我的。既然眼由无我的因缘而生，怎么会是我呢？
 >
-> 如是见时，多闻圣弟子生起厌离。〔其余五根和六境也同理。〕  
+> 如是见时，多闻圣弟子生起厌离。（其余五根和六境也同理。）  
 > [SN 35.140–145 / S iv 129-132](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-134-145-devadaha/#7-sn-35140-内因无常经-ajjhattāniccahetusutta){: target="_blank" rel="noopener"}
 >
 > 比丘们，比丘将实际上无常的眼……耳……鼻……意……色……声……法看作无常：这就是他的正见。正确地见时，他离贪。喜灭尽，贪就灭尽……心就解脱，称为善解脱。  
@@ -742,14 +742,14 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 〔佛陀回答说：〕“当比丘了知并看见眼……色……耳……声……意……法……意识……意触……因意触为缘而生起的受，无论是乐受、苦受还是不苦不乐受，都是无常的，这时他的无明就被舍弃，明就生起了。”[\[116\]](#fn-fn116){:id="fr-fn116"}  
 > [SN 35.79 / S iv 49-50](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#6-sn-3579-舍离无明之一-paṭhamaavijjāpahānasutta){: target="_blank" rel="noopener"}, Paṭhamaavijjāpahāna Sutta
 >
-> 某位比丘走近世尊……〔佛陀回答说：〕比丘，这里，比丘听闻过[\[117\]](#fn-fn117){:id="fr-fn117"}：“没有什么值得执着。”[\[118\]](#fn-fn118){:id="fr-fn118"}“没有什么值得执着”这一说法，对他而言〔还只〕是听闻所得的认识。他证知（abhiññā）一切；证知一切之后，他遍知（pariññā）一切。遍知一切之后，他以不同的方式看待所有相。[\[119\]](#fn-fn119){:id="fr-fn119"}他以不同的方式看待眼，他以不同的方式看待色……无论因眼触为缘而生起的受……他也以不同的方式看待。当比丘如是了知并看见时，他的无明就被舍弃，明就生起了。〔其余诸处、六识、六触和三受也同理。〕[\[120\]](#fn-fn120){:id="fr-fn120"}  
+> 某位比丘走近世尊……〔佛陀回答说：〕比丘，这里，比丘听闻过[\[117\]](#fn-fn117){:id="fr-fn117"}：“没有什么值得执着。”[\[118\]](#fn-fn118){:id="fr-fn118"}“没有什么值得执着”这一说法，对他而言〔还只〕是听闻所得的认识。他证知（abhiññā）一切；证知一切之后，他遍知（pariññā）一切。遍知一切之后，他以不同的方式看待所有相。[\[119\]](#fn-fn119){:id="fr-fn119"}他以不同的方式看待眼，他以不同的方式看待色……无论因眼触为缘而生起的受……他也以不同的方式看待。当比丘如是了知并看见时，他的无明就被舍弃，明就生起了。（其余诸处、六识、六触和三受也同理。）[\[120\]](#fn-fn120){:id="fr-fn120"}  
 > [SN 35.80 / S iv 50](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#7-sn-3580-舍离无明之二-dutiyaavijjāpahānasutta){: target="_blank" rel="noopener"}, Dutiyaavijjāpahāna Sutta
 
 ### 一般审察
 
 > “比丘们，当有什么存在时，因执取什么，乐和苦才会于内生起？……比丘们，当有色蕴时，因执取色蕴，乐和苦就会于内生起。当有受蕴……想蕴……行蕴……识蕴时，因执取识蕴，乐和苦就会于内生起。”
 >
-> “比丘们，你们认为色蕴〔受蕴等〕是常还是无常？”
+> “比丘们，你们认为色蕴（受蕴等）是常还是无常？”
 >
 > “无常，尊者。”……
 >
@@ -768,7 +768,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 > 比丘们，我已分别教导了此法：我已分别教导了四念住，四正勤……四神足……五根……五力……七觉支……八正道，我已分别教导了。比丘们，对我如此分别教导的法，有一位比丘心中生起这样的念头：“应当如何知、如何见，才能立即断尽诸漏？”……
 >
-> 比丘们，这里，无闻凡夫……将色蕴〔受蕴、想蕴等〕看作自我。比丘们，那种看法是一种造作。那一造作以什么为因，以什么为集，由什么而生，由什么而起？无闻凡夫被无明触所生的受触及时，渴爱生起，那一造作就由此而生。
+> 比丘们，这里，无闻凡夫……将色蕴（受蕴、想蕴等）看作自我。比丘们，那种看法是一种造作。那一造作以什么为因，以什么为集，由什么而生，由什么而起？无闻凡夫被无明触所生的受触及时，渴爱生起，那一造作就由此而生。
 >
 > 因此，比丘们，那一造作是无常、有为、缘起而生的；那个渴爱……受……触……那个无明是无常、有为、缘起而生的。比丘们，如是知、如是见，诸漏就立即断尽。[\[122\]](#fn-fn122){:id="fr-fn122"}  
 > [SN 22.81 / S iii 96-97](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}, Pālileyya Sutta
@@ -1025,7 +1025,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 > （行舍智〔saṅkhārupekkhā-ñāṇa〕 → 有分〔bhavaṅga〕 →）意门转向（mano-dvārāvajjana） → （1）近行（upacāra） → （2）随顺（anuloma） → （3）种姓（gotrabhū） → （4）道心（magga-citta） → （5-6-7）果心（phala-citta） → 有分（bhavaṅga）。
 
-从预备（或近行）直至种姓，这几个刹那称为欲界速行心（kāmāvacara-javana）〔译者注：英文版作“从第一个有分心开始”；依阿毗达摩心路，有分与意门转向不属于速行，据此订正〕。道心和果心作为一个组合，称为出世间安止速行心（lokuttara-appanājavana）。
+从预备（或近行）直至种姓，这几个刹那称为欲界速行心（kāmāvacara-javana）。道心和果心作为一个组合，称为出世间安止速行心（lokuttara-appanājavana）。
 
 以下是以止为乘者（samatha-yānika）的心路过程概要：
 

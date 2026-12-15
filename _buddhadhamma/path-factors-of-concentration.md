@@ -186,7 +186,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 ### 作为“不放逸”的念
 
-〔译者注：英文版中，sati 的译法包括念（mindfulness）、持续留意（attentiveness）和超然观察（detached watching）；appamāda 的译法包括不放逸（heedfulness）、警惕（watchfulness）、认真（earnestness）、精勤（diligence）、热忱（zeal）、谨慎（carefulness）、不忽视正念（non-neglect of mindfulness）和不懈怠（non-negligence）。〕
+（sati 的含义，可理解为“念”“持续留意”或“超然观照”；appamāda 的含义则包括“不放逸”“警醒”“认真”“精勤”“热忱”“谨慎”，从反面说，即“不失念”“不懈怠”。）
 
 念（sati）通常简译为“忆念”。这能表达它的一个方面，但若只理解为回忆过去，就不足以覆盖这里的主要含义。从否定一面说，除了“不遗忘”，sati 也指“不粗心”“不懈怠”“不散乱”“不迷惑”。心既不迷失，也不懈怠，而是留意眼前的事，保持警觉。这些否定的说法，指向谨慎、明辨自己的责任、留意自己的行为，以及随时准备应对事物、知道如何与它们互动等积极品质，由此生起警觉与关怀。
 
@@ -273,7 +273,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 >
 > 学徒听了答道：“师父，这样不行。您保护您自己，我保护我自己。这样各自守护自己，我们就能把技艺演好，拿到报酬，再安全地从竹竿上下来。”
 >
-> 这样才对，正如学徒对老师所说。心想“我要保护自己”，就应修习念住；〔同样〕，心想“我要保护他人”，也应修习念住。比丘们，保护自己，就是保护他人；保护他人，就是保护自己。
+> 这样才对，正如学徒对老师所说。心想“我要保护自己”，就应修习念住；〔同样，〕心想“我要保护他人”，也应修习念住。比丘们，保护自己，就是保护他人；保护他人，就是保护自己。
 >
 > 那么，怎样保护自己就是保护他人呢？通过持续的修习、培育和提升。正是这样，保护自己也就是在保护他人。
 >
@@ -364,7 +364,7 @@ satipaṭṭhāna 可译为“念住”或“念的建立”（也就是对念�
 
 在《大念住经》中，以上每一句的末尾都有一段相同的叠句：
 
-> 比丘住于内身随观身〔即自己的身体〕，或住于外身随观身〔即他人的身体〕，或住于内外身随观身。他或住于身中随观生起之法，或住于身中随观灭去之法，或住于身中随观生起与灭去之法。他确实把“有此身”的念住立在眼前，只为智与忆念所需。他独立而住，无所依赖，不执取世间任何事物。[\[17\]](#fn-fn17){:id="fr-fn17"}
+> 比丘住于内身随观身（即自己的身体），或住于外身随观身（即他人的身体），或住于内外身随观身。他或住于身中随观生起之法，或住于身中随观灭去之法，或住于身中随观生起与灭去之法。他确实把“有此身”的念住立在眼前，只为智与忆念所需。他独立而住，无所依赖，不执取世间任何事物。[\[17\]](#fn-fn17){:id="fr-fn17"}
 
 ### 念住的要旨
 
@@ -808,7 +808,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 > 定的目标与果报，就是如实知见事物的本来面目。  
 > [AN 10.1 / A v 1-2](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}, Kimatthiya Sutta
 >
-> 心清净是为了达到见清净。〔发展定以净化心是为了获得知和辨别的净化。〕  
+> 心清净是为了达到见清净。（发展定以净化心是为了获得知和辨别的净化。）  
 > [MN 24 / M i 149](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-024-rathavinita/){: target="_blank" rel="noopener"}, Rathavinīta Sutta
 >
 > 具足戒行的定，有巨大的果报和利益。具足定的智慧，有巨大的果报和利益。具足智慧的心，完全从诸漏中解脱，也就是从欲漏、有漏和无明漏中解脱。  
@@ -1335,7 +1335,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 >
 > 当他修习此八正道时，四念住也得以圆满完成；四正勤……四神足……五根……五力……七觉支也得以圆满完成。
 >
-> 止与观这两种事物，在他身上平等结合地出现。他以证智〔参见附注 18.7“甚深智慧”〕完全理解那些应当以证智完全理解的事物。他以证智舍弃那些应当以证智舍弃的事物。他以证智培养那些应当以证智培养的事物。他以证智证悟那些应当以证智证悟的事物。
+> 止与观这两种事物，在他身上平等结合地出现。他以证智（参见附注 18.7“甚深智慧”）完全理解那些应当以证智完全理解的事物。他以证智舍弃那些应当以证智舍弃的事物。他以证智培养那些应当以证智培养的事物。他以证智证悟那些应当以证智证悟的事物。
 >
 > 而哪些事物应当以证智完全理解？答案是：五取蕴，也就是：为取所系缚的色蕴，为取所系缚的受蕴，为取所系缚的想蕴，为取所系缚的行蕴，为取所系缚的识蕴……
 >
@@ -1529,7 +1529,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 > 那么，通往神足修习之道是什么？就是这八圣道；也就是正见……正定。这称为通往神足修习之道。  
 > [SN 51.19 / S v 276](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-11-20-pasadakampana/#9-sn-5119-说示经-iddhādidesanāsutta){: target="_blank" rel="noopener"}, Iddhādidesanā Sutta
 >
-> 比丘们，这四神足，当得到修习和培育时，能引导人从此岸〔即非彼岸〕渡到彼岸。  
+> 比丘们，这四神足，当得到修习和培育时，能引导人从此岸（即非彼岸）渡到彼岸。  
 > [SN 51.1 / S v 254](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-01-10-capala/#1-sn-511-此岸-apārasutta){: target="_blank" rel="noopener"}, Apāra Sutta
 
 ### 定的标准修习：由正念引导的禅修
@@ -1840,7 +1840,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
     
 *   从一开始就能从这种练习中获得益处；无需等到达到特定的定的层次。身体变得放松、得到休息，心体验到逐渐更深的平静。不善的心所被消除，善的心所得到增强。
     
-*   这种禅修对身体健康无害，佛陀自身的经验证实了这一点：“当我频繁地安住于此定〔安般念之定〕时，我的身体没有疲劳，我的眼睛没有疲倦。”[\[170\]](#fn-fn170){:id="fr-fn170"}这与需要站立、行走或凝视所缘的其他业处不同。相反，呼吸禅修通过给予身体休息的机会，以及平衡、调节和微调整个呼吸系统，从而改善人的身体健康。
+*   这种禅修对身体健康无害，佛陀自身的经验证实了这一点：“当我频繁地安住于此定（安般念之定）时，我的身体没有疲劳，我的眼睛没有疲倦。”[\[170\]](#fn-fn170){:id="fr-fn170"}这与需要站立、行走或凝视所缘的其他业处不同。相反，呼吸禅修通过给予身体休息的机会，以及平衡、调节和微调整个呼吸系统，从而改善人的身体健康。
     
     想想一个正在跑步或爬山的人，或者一个受惊或生气的人，他的呼吸会比平时更急促。有时只用鼻子呼吸不够，这个人还需要用嘴呼吸。另一方面，身体放松、心情舒畅的人，呼吸则更加微细。
     
@@ -1865,7 +1865,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 > 比丘们，正确地说，应当说安般念之定是圣者之住（ariya-vihāra），是梵住（brahma-vihāra），是如来之住（tathāgata-vihāra）。对于尚未证得阿罗汉果、志求无上离轭安稳（yogakkhema）的有学比丘，安般念之定得到培育时，导向诸漏的灭尽；对于诸漏已尽的阿罗汉比丘……，安般念之定得到培育时，导向现法乐住以及正念和正知。[\[173\]](#fn-fn173){:id="fr-fn173"}  
 > [SN 54.11 / S v 326](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#21-sn-5411-一奢能伽罗经-icchānaṅgalasutta){: target="_blank" rel="noopener"}, Icchānaṅgala Sutta
 >
-> 比丘们，在我觉悟之前，当我还是菩萨、尚未完全开悟时，我经常安住于此定〔安般念之定〕。当我经常安住于此定时，我的身体和眼睛都没有疲劳，我的心由于不执取，从诸漏中解脱。因此，比丘们，如果一位比丘希望：“愿我的身体和眼睛都不疲劳，愿我的心由于不执取，从诸漏中解脱”，那么他应密切专注此安般念之定。[\[174\]](#fn-fn174){:id="fr-fn174"}  
+> 比丘们，在我觉悟之前，当我还是菩萨、尚未完全开悟时，我经常安住于此定（安般念之定）。当我经常安住于此定时，我的身体和眼睛都没有疲劳，我的心由于不执取，从诸漏中解脱。因此，比丘们，如果一位比丘希望：“愿我的身体和眼睛都不疲劳，愿我的心由于不执取，从诸漏中解脱”，那么他应密切专注此安般念之定。[\[174\]](#fn-fn174){:id="fr-fn174"}  
 > [SN 54.8 / S v 317](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#18-sn-548-灯喻经-padīpopamasutta){: target="_blank" rel="noopener"}, Padīpopama Sutta
 >
 > 有一次，世尊安住于伊车那伽罗（Icchānaṅgala）城附近的伊车那伽罗林中。在那里，世尊对比丘们说：“比丘们，我希望独处静坐三个月。除了送食的比丘，任何人都不要靠近我……”然后，当三个月过去后，世尊从独处静坐中出来，对比丘们说：“比丘们，如果其他教派的游方者问你们：‘沙门乔达摩在雨安居期间主要以何为安住？’被如此问时，你们应这样回答那些游方者：‘诸位贤友，世尊在雨安居期间主要安住于安般念之定。’”  
@@ -1978,7 +1978,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 > 16.  他这样修学：  
 >      “观舍弃，我将呼气。”  
 >      他这样修学：  
->      “观舍弃，我将吸气。”〔参见附注 18.11“安般念的进一步说明”〕  
+>      “观舍弃，我将吸气。”（参见附注 18.11“安般念的进一步说明”）  
 >
 > [MN 118 / M iii 82-83](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-118-anapanassati/){: target="_blank" rel="noopener"}；[SN 54.1 / S v 311-312](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#11-sn-541-一法经-ekadhammasutta){: target="_blank" rel="noopener"}
 
@@ -2210,13 +2210,13 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[4\] 参见 [AN 4.14 / A ii 16](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-011-020-cara/#4-an-414-律仪勤经--四勤经-saṃvarasutta){: target="_blank" rel="noopener"}, Saṁvara Sutta。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 译者注：六种想：白骨想、虫食尸想、青瘀尸想、脓烂尸想、断裂尸想、膨胀尸想。〔译者注：英译本此处仅列五项，此据巴利缅甸版《增支部》补入“脓烂尸想”，与正文及泰文原书“六种想”一致。〕[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 译者注：六种想：白骨想、虫食尸想、青瘀尸想、脓烂尸想、断裂尸想、膨胀尸想。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
 \[6\] 参见 [MN 117 / M iii 72-75](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}, Mahācattārīsaka Sutta。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
-\[7\] 译者注：巴利语中，表示精进的常用词之一是 viriya，它也是 vāyāma 的同义词。英文版视语境交替使用 energy（精力）和 effort（努力）来表达这一含义。[&nbsp;↩&nbsp;](#fr-fn7)
+\[7\] 译者注：巴利语中，表示精进的常用词之一是 viriya，它也是 vāyāma 的同义词。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
 \[8\] 五根：信、精进、念、定、慧。[&nbsp;↩&nbsp;](#fr-fn8)
@@ -2231,7 +2231,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[11\] 译者注：当作者被要求说明不放逸（appamāda）和念（sati）之间的区别，特别是它们与定（samādhi）和智慧（paññā）的关系时，他陈述如下：（1）不放逸按教法分类属于定的一个因素；（2）正念是不放逸的核心；（3）不放逸支持智慧的建立。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
-\[12\] sati 的含义与“记忆”不同，但“回忆”或“忆念”作为记忆的一种表现，是经典中经常使用的 sati 的一个方面或定义，例如在“佛随念”（buddhānussati）一词中。然而，sati 的真正含义如上所述，译为英文的“mindfulness”（正念）也相当恰当。[&nbsp;↩&nbsp;](#fr-fn12)
+\[12\] sati 的含义与“记忆”不同，但“回忆”或“忆念”作为记忆的一种表现，是经典中经常使用的 sati 的一个方面或定义，例如在“佛随念”（buddhānussati）一词中。然而，sati 的真正含义如上所述，以“正念”，即持续留意、警觉来理解，也相当恰当。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
 \[13\] 参见 Vism. 130, 162-163, 464；VbhA. 311；DA. III. 787 = MA. I. 291。[&nbsp;↩&nbsp;](#fr-fn13)
@@ -2414,7 +2414,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[72\] 这种分类称为五禅分法（jhāna-pañcakanaya），以区别于最初的四禅，后者称为四禅分法（jhāna-catukkanaya）。这些五禅的原始记载见于 Dhs. 42-43, 236；在后期经典中，四禅或五禅的分类见于：Vism. 89；Comp.: Cittaparicchedo, Rūpāvacaracittaṁ。[&nbsp;↩&nbsp;](#fr-fn72)
 {: id="fn-fn72"}
 
-\[73\] 译者注：作者使用的英文翻译是：“cessation of ideation and feeling”（想受灭）。[&nbsp;↩&nbsp;](#fr-fn73)
+\[73\] \[本条脚注待删除\]译者注：作者使用的英文翻译是：“cessation of ideation and feeling”（想受灭）。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
 \[74\] 即它不稳定、易变和易坏：Ps. II 40-41。[&nbsp;↩&nbsp;](#fr-fn74)
@@ -2579,7 +2579,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[127\] [DN 16 / D ii 78-79](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[AN 7.26 / A iv 23](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-021-031-vajjisattaka/#6-an-726-七觉支经-bojjhaṅgasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn127)
 {: id="fn-fn127"}
 
-\[128\] 类似的段落见于 [MN 117 / M iii 72](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"} 和 [AN 7.45 / A iv 40](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#2-an-745-七定资粮经-samādhiparikkhārasutta){: target="_blank" rel="noopener"}。关于定的资具的特定提及见于 [DN 33 / D iii 252](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。在 [MN 44 / M i 301](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"} 中提到了定最直接的资具，即正精进。《导论》（Nettipakaraṇa）将身体的放松和安乐，或不激动，归类为定的资具 \[Nett. 125\]。正文“得以确立”（英译 suitable for action）一词来自巴利语 pahoti，也可译为“于是才合宜”。[&nbsp;↩&nbsp;](#fr-fn128)
+\[128\] 类似的段落见于 [MN 117 / M iii 72](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"} 和 [AN 7.45 / A iv 40](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#2-an-745-七定资粮经-samādhiparikkhārasutta){: target="_blank" rel="noopener"}。关于定的资具的特定提及见于 [DN 33 / D iii 252](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。在 [MN 44 / M i 301](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"} 中提到了定最直接的资具，即正精进。《导论》（Nettipakaraṇa）将身体的放松和安乐，或不激动，归类为定的资具 \[Nett. 125\]。正文“得以确立”一词来自巴利语 pahoti，也可译为“于是才合宜”。[&nbsp;↩&nbsp;](#fr-fn128)
 {: id="fn-fn128"}
 
 \[129\] “四道”（catumagga）这个集合术语指明了阶段的数量，首次出现在义注中，通常以复合词的形式出现。参见 SA. I. 206；SA. II. 384；SnA. I. 6；PsA. I. 171；Vism. 688-689。它与术语“四果”（catuphala）配对。[&nbsp;↩&nbsp;](#fr-fn129)

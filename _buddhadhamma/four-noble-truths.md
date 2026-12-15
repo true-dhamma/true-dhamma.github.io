@@ -67,7 +67,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 > 比丘们，这四圣谛是真实的，无误的，不变的。因此它们称为圣谛……  
 > [SN 56.27 / S v 435](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-21-30-kotigama/#7-sn-5627-真如经-tathasutta){: target="_blank" rel="noopener"}, Tatha Sutta
 >
-> 比丘们，在这有天、魔、梵的世间，在这有沙门、婆罗门、天、人的众生中，如来是圣者。因此它们称为圣谛〔因为它们是由圣者佛陀所证悟和揭示的〕。[\[3\]](#fn-fn3){:id="fr-fn3"}  
+> 比丘们，在这有天、魔、梵的世间，在这有沙门、婆罗门、天、人的众生中，如来是圣者。因此它们称为圣谛（因为它们是由圣者佛陀所证悟和揭示的）。[\[3\]](#fn-fn3){:id="fr-fn3"}  
 > [SN 56.28 / S v 435](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-21-30-kotigama/#8-sn-5628-世间经-lokasutta){: target="_blank" rel="noopener"}, Loka Sutta
 >
 > 比丘们，正因为如来（Tathāgata）、阿罗汉（Arahant）、正等正觉者如实地彻悟了这四圣谛，他才被称为圣者。[\[4\]](#fn-fn4){:id="fr-fn4"}  
@@ -78,7 +78,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 > **附注 19.1　圣谛**
 > {: id="note-19-1"}
 >
-> Vism. 495. 对第一个定义，《清净道论》（Visuddhimagga）引用了以下段落：“比丘们，因为‘圣者’（也就是觉悟者）通达这些真理，所以它们称为圣谛”，但这段经文未见于现存的三藏（Tipiṭaka）。至于第四个定义，英译通常把 ariya 这个词译为“高贵的”或“崇高的”，ariya-sacca 也就随之译作“高贵的真理”，但这里的义注师根据上述引用的段落，把 ariya 解释为“真实的”或“确定的”。
+> Vism. 495. 对第一个定义，《清净道论》（Visuddhimagga）引用了以下段落：“比丘们，因为‘圣者’（也就是觉悟者）通达这些真理，所以它们称为圣谛”，但这段经文未见于现存的三藏（Tipiṭaka）。至于第四个定义，人们通常把 ariya 理解为“圣”或“崇高的”，ariya-sacca 也就随之译作“圣谛”或“崇高的真理”；但这里的义注师依上述引文，把 ariya 解释为“真实的”或“确凿的”，即“真实之谛”。
 
 1.  由“圣者”（参见附注 19.1）所证悟的真理。
     
@@ -890,7 +890,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 \[2\] 译者注：作者把申恕树林拼作 Sīsapā。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 六角括号〔〕内的文字来自义注的解释：SA. III. 299。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 圆括号（）内的文字来自义注的解释：SA. III. 299。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] 这个译文与《清净道论》Vism. 495 的引文一致。在泰文字母版巴利三藏中没有“圣者”（ariya）一词；若省略此词，该段落译为：“正是因为他如实地完全觉悟了这四圣谛，如来才被称为阿罗汉、正等正觉者。” 〔译者注：这是菩提比丘（Bhikkhu Bodhi）在《相应部》（Saṁyutta Nikāya）新译本（Connected Discourses of the Buddha: A New Translation of the Saṁyutta Nikāya；Wisdom Publications；© 2000）中的译法。〕[&nbsp;↩&nbsp;](#fr-fn4)
@@ -941,29 +941,29 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 \[19\] 译者注：作者在罗宾·摩尔（Robin Moore）于 2015 年翻译的《佛教戒律与比丘尼》（The Buddhist Discipline in Relation to Bhikkhunis）一书中，对这一“圣律”（ariya-vinaya）进行了详尽的概述和分析。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
-\[20\] 此内容包含在英文版的第六章中。[&nbsp;↩&nbsp;](#fr-fn20)
+\[20\] 译者注：此内容见本书第六章“涅槃”。[&nbsp;↩&nbsp;](#fr-fn20)
 {: id="fn-fn20"}
 
-\[21\] 此内容包含在英文版的第六章和第七章中。[&nbsp;↩&nbsp;](#fr-fn21)
+\[21\] 译者注：此内容见本书第六章“涅槃”和第七章“觉悟者”。[&nbsp;↩&nbsp;](#fr-fn21)
 {: id="fn-fn21"}
 
-\[22\] 此内容包含在英文版的第八章中。[&nbsp;↩&nbsp;](#fr-fn22)
+\[22\] 译者注：此内容见本书第八章“止与观”。[&nbsp;↩&nbsp;](#fr-fn22)
 {: id="fn-fn22"}
 
-\[23\] 此内容包含在英文版的第七章和第八章中。[&nbsp;↩&nbsp;](#fr-fn23)
+\[23\] 译者注：此内容见本书第七章“觉悟者”和第八章“止与观”。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
-\[24\] 此内容包含在英文版的第六章中。[&nbsp;↩&nbsp;](#fr-fn24)
+\[24\] 译者注：此内容见本书第六章“涅槃”。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
-\[25\] 请注意，英文版中关于信心的第十四章是从本章摘录的。[&nbsp;↩&nbsp;](#fr-fn25)
+\[25\] 译者注：请注意，本书第十四章“信心”在泰文原书中属于这一章（即本书第十三章“善友”）。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
-\[26\] 此内容包含在英文版的第七章中。[&nbsp;↩&nbsp;](#fr-fn26)
+\[26\] 译者注：此内容见本书第七章“觉悟者”。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
-\[27\] 此内容包含在英文版的第十七章中。[&nbsp;↩&nbsp;](#fr-fn27)
+\[27\] 译者注：此内容见本书第十七章“戒行道支”。[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
-\[28\] 请注意，中文版沿用英文版的章节安排，将泰文原版中有关乐的两章合并为一章。[&nbsp;↩&nbsp;](#fr-fn28)
+\[28\] 译者注：请注意，本书把泰文原书中有关乐的两章合并为第十一章“乐”。[&nbsp;↩&nbsp;](#fr-fn28)
 {: id="fn-fn28"}

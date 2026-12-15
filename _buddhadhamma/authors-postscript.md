@@ -151,7 +151,7 @@ title: 作者后记 | 佛法 | Buddhadhamma
 > Passa dhammasudhammataṁ
 >
 > “请来见证法的殊胜”，或“来看吧！法（Dhamma）确实是殊胜的教导。”  
-> [Thag 1.24 / Thag 第 24 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-01-ekaka/#thag-124-苏犍陀长老偈-sugandhattheragāthā){: target="_blank" rel="noopener"}, [Thag 3.1 / Thag 第 220 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-31-安迦尼迦婆罗堕阇婆阇长老偈-aṅgaṇikabhāradvājattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.1 / Thag 第 270 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-41-龙垢长老偈-nāgasamālattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.5 / Thag 第 286 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-45-阎浮迦长老偈-jambukattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.9 / Thag 第 302 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-49-旃檀长老偈-candanattheragāthā){: target="_blank" rel="noopener"}, [Thag 5.1 / Thag 第 319 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-51-王授长老偈-rājadattattheragāthā){: target="_blank" rel="noopener"}, [Thag 6.6 / Thag 第 410 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-66-萨帕达萨长老偈-sappadāsattheragāthā){: target="_blank" rel="noopener"}, [Thag 17.3 / Thag 第 1039 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-173-阿难长老偈-ānandattheragāthā){: target="_blank" rel="noopener"}
+> [Thag 1.24 / Thag 第 24 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-01-ekaka/#thag-124-苏犍陀长老偈-sugandhattheragāthā){: target="_blank" rel="noopener"}, [Thag 3.1 / Thag 第 220 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-31-安迦尼迦婆罗堕阇长老偈-aṅgaṇikabhāradvājattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.1 / Thag 第 270 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-41-龙垢长老偈-nāgasamālattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.5 / Thag 第 286 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-45-阎浮迦长老偈-jambukattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.9 / Thag 第 302 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-49-旃檀长老偈-candanattheragāthā){: target="_blank" rel="noopener"}, [Thag 5.1 / Thag 第 319 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-51-王授长老偈-rājadattattheragāthā){: target="_blank" rel="noopener"}, [Thag 6.6 / Thag 第 410 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-66-萨帕达萨长老偈-sappadāsattheragāthā){: target="_blank" rel="noopener"}, [Thag 17.3 / Thag 第 1039 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-173-阿难长老偈-ānandattheragāthā){: target="_blank" rel="noopener"}
 
 这种热情和启发是撰写本书的重要催化剂。作为佛法学子撰写本书，写作也促进了我个人的学习。因此，我很乐意回应建议和异议，并在得知错误时，本着相互的善意和对法（Dhamma）的共同热爱加以修改，以使本书得以完成。
 
@@ -216,7 +216,7 @@ title: 作者后记 | 佛法 | Buddhadhamma
 \[6\] “巴利”（Pali）一词的这种用法，可见于《清净道论》（Visuddhimagga）等，例如：Vism. 107, 450。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
-\[7\] 译者注：英文版所用的 Pali Canon（本书译作“巴利三藏”），指前一种含义，也就是三藏（Tipiṭaka）的原典内容。[&nbsp;↩&nbsp;](#fr-fn7)
+\[7\] 译者注：本书所说的“巴利三藏”，指前一种含义，即三藏（Tipiṭaka）的原典内容。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
 \[8\] 早在 1973-1975 年间论教育及教育哲学的著作中，我就开始讨论爱乐真理（dhamma-chanda）和善法欲（kusala-chanda）。[&nbsp;↩&nbsp;](#fr-fn8)

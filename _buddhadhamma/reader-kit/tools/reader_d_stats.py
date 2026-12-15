@@ -8,10 +8,11 @@ writes <dir>/stats.json. Atoms come from <dir>/atoms.json.
 Dedup (§14.3): a unit whose 重复于 is set AND whose verdict class equals 采纳 is the same edit as its main
 item -> leaves the denominator; same spot with a different outcome stays (counted separately).
 """
-import argparse, collections, json, re, subprocess
+import argparse, collections, json, os, re, subprocess
 from pathlib import Path
 
 BOOK = Path(__file__).resolve().parents[2]
+KIT = Path(__file__).resolve().parents[1]
 CLS = {"认同并改": "采纳", "认同不改": "采纳", "部分认同并改": "部分", "否决": "否决"}
 EST_PAT = {  # global-check cards: what to count in base vs now (regex)
     "《阿毗达摩》": "《阿毗达摩》",
@@ -61,6 +62,21 @@ EST_PAT = {  # global-check cards: what to count in base vs now (regex)
     "精神问题／精神事务": "精神问题|精神事务|精神品质|精神生活",
     "精神／实相／声称／训练": "精神|实相|声称|训练",
 }
+
+
+def topic(c):
+    """卡的主题：取专家原文卡头下「问题现状」一句的开头，取不到就用位置"""
+    try:
+        f, n = c["来源行"].rsplit(":", 1)
+        src = (KIT / "sources" / os.environ.get("READER_EXPERTS_DIR", "reader-e-experts") / f).read_text(encoding="utf-8").split("\n")
+        for l in src[int(n):int(n) + 4]:
+            m = re.match(r"\*\s*\*\*问题现状\*\*[：:]\s*(.*)", l.strip())
+            if m:
+                t = re.sub(r"[`*]", "", m.group(1))
+                return t[:40] + ("…" if len(t) > 40 else "")
+    except Exception:
+        pass
+    return c["位置"]
 
 
 def tally(ids, disp):
@@ -114,6 +130,19 @@ def main():
         b, n = len(re.findall(p, base)), len(re.findall(p, cur))
         est.append({"card": cid, "对象": label, "约出现": c["专家估算出现"], "预计应改": c["专家估算应改"],
                     "预计应留": c["专家估算应留"], "实际出现": b, "实际改": b - n, "实际留": n})
+    # User 2026-12-15：全局核查卡的估算表在没给 --est 时是空的。凡卡上有专家估算、又没配检索式的，按子点自动补一行：
+    # 出现＝专家列出的子点数，改＝该卡及其子点的改动记录数，留＝处置为认同不改／否决的子点数（「法」列写明按子点计）。
+    done = {e["card"] for e in est}
+    recs = [json.loads(l) for l in (d / "applied.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    for cid, c in card.items():
+        if cid in done or not any(c[k] for k in ("专家估算出现", "专家估算应改", "专家估算应留")):
+            continue
+        kids = [x for x in atoms if x["父卡"] == cid]
+        ids = {cid} | {x["意见编号"] for x in kids}
+        nrec = len({r["rec"] for r in recs if ids & set(r["ids"])})
+        keep = sum(1 for x in kids if disp.get(x["意见编号"], [""] * 2)[1] in ("认同不改", "否决"))
+        est.append({"card": cid, "对象": topic(c), "约出现": c["专家估算出现"], "预计应改": c["专家估算应改"],
+                    "预计应留": c["专家估算应留"], "实际出现": len(kids), "实际改": nrec, "实际留": keep, "法": "按子点计"})
     out["estimates"] = est
     (d / "stats.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps({k: out[k] for k in ("units", "disposition_counts", "total_dedup_s14")}, ensure_ascii=False))

@@ -78,6 +78,25 @@ def linkify(h):
     return "".join(p if p.startswith("<") else IDRE.sub(r'<a class="idl" data-id="\1">\1</a>', p) for p in parts)
 
 
+LISTLINE = re.compile(r"\s*(?:[-*+]|\d+[.、）)])\s")
+
+
+def md_breaks(text):
+    """User 2026-12-15：待决全文挤成一团。kramdown 不认紧贴段落的列表，也会把段内单个换行并掉。
+    这里在列表前补空行，段内单个换行改成硬换行（行末两个空格），标题、列表、引用、表格行不动。"""
+    out, prev = [], ""
+    for l in text.split("\n"):
+        if LISTLINE.match(l) and prev.strip() and not LISTLINE.match(prev) and not prev.startswith((" ", "\t")):
+            out.append("")
+        elif (l.strip() and prev.strip() and not LISTLINE.match(l) and not LISTLINE.match(prev)
+              and not l.lstrip().startswith(("#", ">", "|")) and not prev.lstrip().startswith(("#", "|"))
+              and not prev.endswith("  ")):
+            out[-1] = out[-1] + "  "
+        out.append(l)
+        prev = l
+    return "\n".join(out)
+
+
 def render_md(texts):
     """render expert card markdown with kramdown (the site's renderer); one ruby process for all cards"""
     rb = ('require "kramdown"; require "json"; '
@@ -295,11 +314,13 @@ def main():
                    f'<td class="n pair">{E(c["专家估算应改"])}</td><td class="n pair2">{nrec}</td>'
                    f'<td>{"；".join(f"{k}{v}" for k, v in cnt.items())}</td></tr>'))
     ov.sort(key=lambda t: t[0])
-    est = "".join(f'<tr><td><a class="idl" data-id="{E(e["card"])}">{E(e["card"])}</a></td><td>{E(e["对象"])}</td>'
+    est = "".join(f'<tr><td><a class="idl" data-id="{E(e["card"])}">{E(e["card"])}</a></td><td>{E(e["对象"])}{"（按子点计）" if e.get("法") else ""}</td>'
                   f'<td class="n pair">{E(str(e["约出现"])) or "—"}</td><td class="n pair2">{e["实际出现"]}</td>'
                   f'<td class="n pair">{E(str(e["预计应改"])) or "—"}</td><td class="n pair2">{e["实际改"]}</td>'
                   f'<td class="n pair">{E(str(e["预计应留"])) or "—"}</td><td class="n pair2">{e["实际留"]}</td></tr>'
-                  for e in stats["estimates"])
+                  for e in stats["estimates"]) or '<tr><td colspan="8">本批没有带专家估算的全局核查卡。</td></tr>'
+    est_note = ("「按子点计」的卡没有配检索式：实际出现＝专家列出的子点数，实际改＝该卡及子点的改动记录数，实际留＝处置为认同不改或否决的子点数。"
+                if any(e.get("法") == "按子点计" for e in stats["estimates"]) else "")
     t14 = stats["total_dedup_s14"]
 
     def tr(name, v):
@@ -309,11 +330,16 @@ def main():
         + "".join(tr(t, v["dedup"]) for t, v in stats["by_type"].items())
     typs = sorted({x["typ"] for x in items})
     pxs = sorted({x["px"] for x in items})
+    exps = sorted({x["exp"] for x in items})  # E00 起：专家名取自条目本身；D 轮写死「专家2、专家4」，E 轮条目全被筛掉（分组展开后是空的）
+    rnd = "Reader-E" if a.batch.startswith("E") else "Reader-D"
     chk = lambda grp, vals: "".join(f'<label><input type="checkbox" data-f="{grp}" value="{E(v)}" checked>{E(v)}</label>' for v in vals)
     extra = (d / "review-notes.html").read_text(encoding="utf-8") if (d / "review-notes.html").exists() else ""
+    if (d / "pending.md").exists():  # User 2026-12-13：本批待决的背景、选项、利弊、推荐全文放进 review
+        extra = ('<details class="block pend" open><summary><h2>本批待决（全文）</h2></summary><div class="md">'
+                 + render_md([md_breaks((d / "pending.md").read_text(encoding="utf-8"))])[0] + '</div></details>') + extra
     page = f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Reader-D {a.batch} 审阅（{E(a.file)}）</title><style>
+<title>{rnd} {a.batch} 审阅（{E(a.file)}）</title><style>
 :root{{--bg:#16181c;--card:#1e2127;--card2:#23272e;--fg:#d6d9de;--mut:#8b929c;--line:#333842;--acc:#7aa2f7;
 --ins:#163d24;--insf:#8fe0a6;--del:#47201f;--delf:#f2a19a;--old:#1f1b1b;--new:#19211b}}
 html{{background:var(--bg)}} body{{font:15px/1.75 "PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;background:var(--bg);color:var(--fg);margin:0}}
@@ -353,18 +379,18 @@ a.idl{{cursor:pointer;text-decoration:none;border-bottom:1px dotted var(--acc)}}
 </style></head><body>
 <div class="bar"><fieldset><legend>处置</legend>{chk("cl", ["采纳", "部分", "否决"])}</fieldset>
 <fieldset><legend>卡片类型</legend>{chk("typ", typs)}</fieldset>
-<fieldset><legend>专家</legend>{chk("exp", ["专家2", "专家4"])}</fieldset>
+<fieldset><legend>专家</legend>{chk("exp", exps)}</fieldset>
 <fieldset><legend>优先级</legend>{chk("px", pxs)}</fieldset>
 <label><input type="checkbox" id="cmp" checked>显示 TH／EN 对勘</label>
 <button id="rawall">展开全部专家原文</button> <span class="count" id="cnt"></span></div>
 <div id="nav"><b id="navid"></b> <span id="navpos"></span> <button id="prev">◀ 上一条</button> <button id="next">下一条 ▶</button> <button id="back">↩ 返回</button> <button id="close">✕</button><span class="hint">浏览器后退键＝返回上一个位置；Esc 关闭</span></div>
-<main><h1>Reader-D {a.batch} 审阅：{E(a.file)}</h1>
+<main><h1>{rnd} {a.batch} 审阅：{E(a.file)}</h1>
 <p>底稿 {E(a.base)}。{"、".join(f"{k} {v['cards']} 张卡" for k, v in stats["by_expert"].items())}，共 {stats["cards"]} 张，原子化后 {stats["units"]} 个点；
 同改法跨专家重复 {t14["同改法重复(出分母)"]} 个（标「重复于」，不进分母），同位置不同改法 {t14["异改法同位置(留分母)"]} 个（分别计），去重后 {t14["n"]} 个。
 <b>有采纳率 {t14["有采纳率"]}%</b>，全认同率 {t14["全认同率"]}%（§14 触发线 80%：{"已触发，须回头核查" if t14["有采纳率"] < 80 else "未触发"}）。书稿改动记录 {len(recs)} 条。点击任一意见编号，会跳到它所在的卡，右上角出现「上一条／下一条／返回」浮动条，可在所有提到它的卡之间来回翻；浏览器后退键或「返回」回到跳转前的位置。</p>
 {extra}
 <h3>采纳率（去重后）</h3><table><tr><th>范围</th><th>点数</th><th>采纳</th><th>部分</th><th>否决</th><th>有采纳率</th><th>全认同率</th></tr>{rate_rows}</table>
-<h3>专家估算与实际（全局核查卡）</h3><p class="count">每组左列是专家估算，右列（深色）是实际。「实际改」是底稿与现稿该对象的出现数之差，含其他卡顺带改的（如分号）。估算仅供参考，不凑数。</p>
+<h3>专家估算与实际（全局核查卡）</h3><p class="count">每组左列是专家估算，右列（深色）是实际。「实际改」是底稿与现稿该对象的出现数之差，含其他卡顺带改的（如分号）。估算仅供参考，不凑数。{est_note}</p>
 <div class="tblwrap"><table><thead><tr><th rowspan="2">卡</th><th rowspan="2">对象</th><th colspan="2" class="grp">出现</th><th colspan="2" class="grp">应改</th><th colspan="2" class="grp">应留</th></tr>
 <tr><th class="pair">预计</th><th class="pair2">实际</th><th class="pair">预计</th><th class="pair2">实际</th><th class="pair">预计</th><th class="pair2">实际</th></tr></thead><tbody>{est}</tbody></table></div>
 <details><summary><h3 style="display:inline">专家意见总表（{len(cards)} 张卡，书稿顺序；表头固定）</h3></summary>

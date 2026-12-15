@@ -256,5 +256,5 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 附注：尽管许多大学和机构曾邀请尊者作者接受荣誉博士学位、勋章和奖项，但由于健康欠佳，又住在外府，自 2004 年获世界佛教大学授予“最杰出学者”荣誉起，尊者巴育陀便已请求不再亲自出席相关授予典礼。他转而向各方致谢，感谢他们的好意以及对求知事业的赞赏与支持。
 
-\[1\] 全称：Somdet Phra Buddhaghosacariya Ñāṇa-adulyasundaranāyaka Pāvacanatilaka Varānusāsana Arayangkoon Vilāsanāmānukkama Gambhīrañāṇa-uttamavisiṭṭha Tipiṭaka-paṇḍita Mahāgaṇissara Bowonsaṅghārāma Gāmavāsī Araññavāsī。〔译者注：本注出自英文译者。这是我自己的音译；泰语的读音与此大不相同，因为泰语常采用词的梵语形式，且常将巴利语和梵语词缩略。请注意，泰语僧衔พุทธโฆษาจารย์音译成罗马字母有多种写法，包括 Buddhaghosacariya、Buddhaghosacharya 和 Phutthakosajarn。引述 Somseen 博士在其近期译作《头陀行》（Dhutanga...）中的话：“表面上，这一僧衔的名称是仿照觉音长老……这位公元五世纪的印度佛教比丘是上座部佛教最伟大的义注师和学者。”〕[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 全称：Somdet Phra Buddhaghosacariya Ñāṇa-adulyasundaranāyaka Pāvacanatilaka Varānusāsana Arayangkoon Vilāsanāmānukkama Gambhīrañāṇa-uttamavisiṭṭha Tipiṭaka-paṇḍita Mahāgaṇissara Bowonsaṅghārāma Gāmavāsī Araññavāsī。〔译者注：以上依巴利语转写，泰语实际读音与此差别很大，因为泰语常采用词的梵语形式，且常将巴利语和梵语词缩略。僧衔中的“菩陀构萨迦利雅”意为“觉音阿阇梨”，名称仿照公元五世纪的大义注师觉音长老。〕[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}

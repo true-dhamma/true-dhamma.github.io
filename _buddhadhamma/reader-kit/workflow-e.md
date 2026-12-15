@@ -17,8 +17,8 @@ E 轮的输入是外部专家的审阅意见，不是自行通读找问题。
 ## 二、资料
 
 - 专家意见：`sources/reader-e-experts/专家N/`。先找与书稿同名的文件；没有时，到该专家的 `misc*.md` 里按文件开头的范围说明找该章；仍找不到，视为该专家对这一章没有意见，不补写、不推测。
-- EN：`BDCN/workspace/source/en/al_<章>.txt`（E 行英文，Z@ 行是 D 开始时 `f38670f` 的旧中文，按中文片段查时用旧文更稳；查询脚本 `workspace/tools/duet/en.py`）。
-- TH：`BDCN/workspace/source/thai/chapters/NN-*.txt`，由泰文原版 `Buddhadhamma-TH.pdf` 转出。txt 缺声调、拿不准时查 PDF（PDF 页码约等于泰文版页码加 31）。
+- EN：`projects/bdcn/workspace/source/en/al_<章>.txt`（E 行英文，Z@ 行是 D 开始时 `f38670f` 的旧中文，按中文片段查时用旧文更稳；查询脚本 `workspace/tools/duet/en.py`）。
+- TH：`projects/bdcn/workspace/source/thai/chapters/NN-*.txt`，由泰文原版 `Buddhadhamma-TH.pdf` 转出。txt 缺声调、拿不准时查 PDF（PDF 页码约等于泰文版页码加 31）。
 - 巴利：`tools/vri_pali.py` 按 PTS 卷页或巴利词查 VRI 原文；网络查不到时，打开书中 AIPali 链接（带锚点）看中文译文对照。
 - **对勘按需做**：改动影响意思、术语或法义时必须对勘；纯标点、体例、语序调整且意思不变的，记「无需对勘」。
 
@@ -76,7 +76,7 @@ E 轮的输入是外部专家的审阅意见，不是自行通读找问题。
 1. 去重后采纳率低于 80% 时，回头核查本批的否决与部分改（第八节）。
 2. 生成 review HTML（第十节），放在批次目录。
 3. 写 `notes.md`，更新台账、`queue-e.md`、`PROJECT-PLAN-E.md` 进度。
-4. `chatlog-E.md` 追加记录，提交并推 BDCN。
+4. `chatlog-E.md` 追加记录，提交并推 td-dev。
 5. 聊天里报一两行：本批改了多少、有无新待决。不发 review，不附文件包。
 6. 接着做下一批，不等 User 审完。
 
@@ -108,7 +108,7 @@ E 轮的输入是外部专家的审阅意见，不是自行通读找问题。
 1. **只许人工落笔。** 每处修改都是逐条手写的精确替换，锚点在全文唯一；改前改后读整句和前后各一两句。禁止任何「按清单 old→new 扫全书」的脚本落笔。脚本只用来生成清单、定位和核对。
 2. **每处落笔都登记**在批次目录的 `applied.jsonl`，一行一处：`rec`（如 E01-A-001）、`ids`（意见编号；非专家点名写「自发」）、`pass`（应用遍、N1……）、`old`、`new`（完整句）、`reason`、`th`、`en`、`norm`。工具链：`workspace/tools/duet/` 的 `lib.py`、`run.sh`、`anchor.py`、`ap.sh`，最终经 `tools/reader_d_apply.py` 落笔。
 3. 落笔前后各问一次：改后整句是否通顺、主谓是否还在；新文会不会是邻近另一句的片段；与 TH／EN 对应句是否仍同指一事。
-4. 改经文需全书看此经在全书的存在，如存在，需要入queue后续查翻译一致性；改带脚注的正文，或改脚注，需要查对应的脚注/正文 说法是否一致，是否连贯。
+4. 发现坏句（如「。，」、新文等于邻句）：立即整句修复，记「事故修复」，不在坏句上叠加润色。
 5. **冻结项**：URL 与 `#` 锚点、经号与 PTS／VRI 卷页及其标点、脚注总数与序号、配图与 `![alt]`、`Dhamma/dhamma` 原则 B 属绝对冻结。经号与链接以本书为准（VRI 编号、AIPali 链接），专家或 EN 建议改这些的一律否决并写明理由。要改冻结项必须 User 批准，并登记 `tools/frozen-allow-e.json`（kind：headings、refs、line_delete、line_insert、list_renumber、hard_breaks）。说话人标签〔X：〕已解冻（D 定案），可改称呼，不得删标签。
 6. **脚注数量绝对不增减。** 需要译者注时写进已有脚注，用「〔译者注：……〕」。
 7. **拉丁词**：仍冻结，但下列四类不必逐条请示，每处仍登记 `tools/latin-allow-e.json`（file、line、before、after、round、why；before 取自 `reader-d-final` 基线）：① 邻句冗余复注精简；② 同一套法数内部对称加注；③ 消除裸巴利、去掉误带的英文复数 -s、普通巴利转小写；④ 白名单内已核实的拼写错误。其他拉丁改动先核对或入待决。不预填没有对应改动的条目。
@@ -131,7 +131,7 @@ E 轮的输入是外部专家的审阅意见，不是自行通读找问题。
 | `frozen_check.py` | 见第五节第 3 步 |
 | `workspace/tools/duet/` | 落笔与对勘辅助，`ROUND=reader-e`、`EXPERTS=reader-e-experts` |
 
-冻结基线 `reader-d-final` 是 git 标签，指向 BDCN 提交 `ad67a3a` 中 `true-dhamma.github.io/` 的目录树，即 Reader-D 结束时的书稿。这个标签推不上远端，只在本地；新克隆或换了环境时，用 `git tag reader-d-final ad67a3a:true-dhamma.github.io` 重建；它指向目录树 `05c3405`。之所以指向目录树而不是提交，是因为 frozen_check 等脚本按「基线:_buddhadhamma/文件」取旧文，路径要从站点目录算起。
+冻结基线 `reader-d-final` 是 git 标签，指向原 BDCN 提交 `ad67a3a` 中 `true-dhamma.github.io/` 的目录树，即 Reader-D 结束时的书稿。这个标签推不上远端，只在本地；新克隆或换了环境时，在 td-dev 里用 `git tag reader-d-final ad67a3a:true-dhamma.github.io` 重建；它指向目录树 `05c3405`。BDCN 搬进 td-dev 时带上了全部历史（2026-12-14，td-dev 提交 2c38052），所以搬迁前的提交在 td-dev 里照样能取；搬迁前的提交路径从 `true-dhamma.github.io/` 算起，搬迁后的提交要写成 `<提交>:projects/bdcn/true-dhamma.github.io`。各批次基线见 `projects/bdcn/CLAUDE.md`。之所以指向目录树而不是提交，是因为 frozen_check 等脚本按「基线:_buddhadhamma/文件」取旧文，路径要从站点目录算起。
 
 ## 十、review HTML
 
@@ -144,6 +144,8 @@ E 轮的输入是外部专家的审阅意见，不是自行通读找问题。
 5. 专家意见总表：编号、类型、Px、预计出现、预计应改、预计应留、实际改动数、处置；表头固定，「预计应改」与「实际改动」并排。
 6. 已改、部分改、否决分三块，已改默认收起；词表／指南修订卡给入库前后 diff；存疑待核卡写核查过程与结论。
 7. 意见编号做成链接，可在提到同一编号的卡之间上一条／下一条跳转；跳转不被页头遮挡，写入浏览器历史，有返回按钮。
+8. 〔User 2026-12-13〕本批新开的待决，把背景、选项、利弊、推荐全文放进 review（单独一块），聊天消息里只简要列出。
+9. 〔User 2026-12-13，E00 发现〕E00 的标准 review 里，点左侧三角展不开「已改」「否决」等分组，点编号能显示细节。E01 开工前在云端装浏览器（Playwright）复现并修好 `reader_d_review.py`，再跑 `review_jump_test.py`。
 
 ## 十一、待决
 
@@ -156,5 +158,5 @@ E 轮的输入是外部专家的审阅意见，不是自行通读找问题。
 
 - **chatlog-E**（`reader-kit/chatlog-E.md`）：E 轮 User 与各会话的对话，按时间追加在文末（最新在最后），每轮回复后追加。说话人：**User**、**Agent Duet**（Claude Duet 里的会话）、**主Agent**、**辅Agent**（若有其他会话参与）。不删旧记录。
 - **提交**：作者 `Agent Duet <bd@local>`（其他会话用各自名字），每遍或每批一个提交；`__pycache__` 和 `.DS_Store` 不提交（提交前 `git checkout -- …/tools/__pycache__/`）。
-- **只推 BDCN**：`git push origin main`。公开仓库 true-dhamma.github.io 始终不动，上传由 User 自己做。
+- **只推 td-dev**：`git push origin main`（2026-12-14 起；旧仓库 BDCN 不再提交）。公开仓库 true-dhamma.github.io 始终不动，上传由 User 自己做。
 - 给 User 的消息一律用中文，短；每批一两行，有待决另列。

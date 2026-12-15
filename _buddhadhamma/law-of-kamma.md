@@ -474,7 +474,7 @@ title: 第五章：业的法则 | 佛法 | Buddhadhamma
 
 尽管一个决心杀人的人可能会受到社会的赞扬和奖励，但在杀戮时，他的思伴随着恶意和残忍，或是狂妄的野心。如果他经常这样杀戮，这些心境就可能塑造出他的整个人格，他的心性会变得粗糙，失去细腻、敏锐和温柔。
 
-这里需要更仔细地理解“思”（cetanā），即心的意向作用。英文版用 intention（意图）来表达这个词，但《巴利三藏》中“思”一词的含义比这个英语词通常所表达的更为细腻丰富。一般英语用 intention 将内在的考量与外在行为联系起来。例如，人们可能会说：“他一时失言；他不是故意要那样说的”，或者“她是有意而为的”。然而，依佛法中业的原理，有意的言语、身体行为和思想，乃至记忆、回忆以及对五根所接触之物的情绪反应，无论多么微细或短暂，都有思这一意向作用相伴。
+这里需要更仔细地理解“思”（cetanā），即心的意向作用。佛法中所说的“思”，含义比日常所说的“故意”“有意”更为细腻丰富。日常用语往往只在把内在念头与外在行为联系起来时才这么说，例如“他一时失言，不是故意那样说的”，或者“她是有意那样做的”。然而，依佛法中业的原理，有意的言语、身体行为和思想，乃至记忆、回忆以及对五根所接触之物的情绪反应，无论多么微细或短暂，都有思这一意向作用相伴。
 
 思（cetanā）因此指的是意志、目的和审虑，以及选择注意的对象。思是引导和激活心的主要因素，心由此倾向或远离事物，或追求特定方向。它是心的领导者、指导者和主宰者，决定了人如何与各种事物互动。它塑造了心的轨迹，最终制约着人的特定心境。
 
@@ -582,7 +582,7 @@ title: 第五章：业的法则 | 佛法 | Buddhadhamma
 >
 > 何谓显露的危险？狮子、老虎、豹子、熊、狼……强盗……眼疾、耳疾、鼻疾……寒冷、炎热、饥饿、口渴、大便、小便、接触风、阳光、牛虻和爬行的动物。
 >
-> 这些称为显露的危险。何谓隐蔽的危险？身恶行、语恶行和意恶行；贪欲盖、嗔恚盖、昏沉睡眠盖、掉举恶作盖和疑盖；以及贪、嗔、痴；愤怒、怨恨、轻蔑〔即贬低和掩盖他人的善德〕、傲慢、我慢、嫉妒、吝啬、欺骗、自夸、顽固、竞争、轻视、痴迷和放逸；所有烦恼、所有不诚实、所有掉举、所有渴爱、所有苦恼和所有不善思想。
+> 这些称为显露的危险。何谓隐蔽的危险？身恶行、语恶行和意恶行；贪欲盖、嗔恚盖、昏沉睡眠盖、掉举恶作盖和疑盖；以及贪、嗔、痴；愤怒、怨恨、轻蔑（即贬低和掩盖他人的善德）、傲慢、我慢、嫉妒、吝啬、欺骗、自夸、顽固、竞争、轻视、痴迷和放逸；所有烦恼、所有不诚实、所有掉举、所有渴爱、所有苦恼和所有不善思想。
 >
 > 这些称为隐蔽的危险。为何称它们为危险？因为它们具有支配性……因为它们导致衰退……因为它们以人为住处……
 >
@@ -1744,7 +1744,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 
 ### 基于理性信念的业
 
-> 巴乎迦（Bāhukā）河与阿提迦（Adhikakkā）[\[98\]](#fn-fn98){:id="fr-fn98"}渡口，伽耶（Gayā）与孙陀利迦（Sundarikā）河，波耶迦（Payāga）与舍罗舍提（Sarassatī）[\[99\]](#fn-fn99){:id="fr-fn99"}河，以及婆睺摩提（Bahumatī）河——愚人纵然长久沐浴其中，也无法洗净恶业。孙陀利迦河能带来什么？波耶迦河能带来什么？巴乎迦河又能带来什么？它们无法洗净作恶者，一个行为卑劣残忍的人。〔相反〕心纯洁者，时时圆满春祭（至高吉祥之日）与布萨（uposatha）之日；行为端正，内心纯洁者，恒久趋向圆满。
+> 巴乎迦（Bāhukā）河与阿提迦（Adhikakkā）[\[98\]](#fn-fn98){:id="fr-fn98"}渡口，伽耶（Gayā）与孙陀利迦（Sundarikā）河，波耶迦（Payāga）与舍罗舍提（Sarassatī）[\[99\]](#fn-fn99){:id="fr-fn99"}河，以及婆睺摩提（Bahumatī）河——愚人纵然长久沐浴其中，也无法洗净恶业。孙陀利迦河能带来什么？波耶迦河能带来什么？巴乎迦河又能带来什么？它们无法洗净作恶者，一个行为卑劣残忍的人。〔相反，〕心纯洁者，时时圆满春祭（至高吉祥之日）与布萨（uposatha）之日；行为端正，内心纯洁者，恒久趋向圆满。
 >
 > 婆罗门，在我的教法中，你应当沐浴，为一切众生带来安稳。如果你不妄语，不伤害众生，不与取，心怀信心，远离悭吝，你又何必前往伽耶？因为即使是你饮用的水，也将是你的伽耶。  
 > [MN 7 / M i 39](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-007-vattha/){: target="_blank" rel="noopener"}, Vattha Sutta
@@ -2021,13 +2021,13 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 
 ![image](./images/illustrations/head-spiral.jpg)
 
-\[1\] 译者注：英文译本慎用 karma（业）或 karmic（业的）这些词语，因为人们对佛教的“业”（kamma）概念存在诸多误解。举例来说，《柯林斯简明词典》（Collins Concise Dictionary，1999 年第四版）中“karma”的前两个定义是：1. 印度教、佛教。一种报应正义的原则，凭人过去的作为来决定其生命状态及其轮回状态；2. 命运或天意。读者可由本章的说明，考察这些定义与佛教原义之间的差距。[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 译者注：人们对佛教的“业”（kamma）常有诸多误解，往往把它等同于宿命、命运，或视为一种凭人过去的作为来决定其今生境遇及来世去向的报应原则。读者可由本章的说明，考察这些理解与佛教原义之间的差距。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
 \[2\] 佛陀描述了缘起与业的法则之间的密切联系：“智者如是如实见业：他们是缘起的见者，善知业及其果报……”（[MN 98 / M ii 196](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-098-vasettha/){: target="_blank" rel="noopener"}；[Snp 35 / Sn 123](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 例如：DA. II. 439；DhsA. 272。学者对“法则”（niyāma）一词的英译各有不同，例如“自然秩序”和“自然法则的五个方面”。另参见第三章“三法印”开头的脚注。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 例如：DA. II. 439；DhsA. 272。另参见第三章“三法印”开头的脚注。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] [MN 98 / M ii 196](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-098-vasettha/){: target="_blank" rel="noopener"}；[Snp 35 / Sn 123](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}。也可译为“世间因业而存在”。〔译者注：菩提比丘的译文是：“行动使世间运转。”〕[&nbsp;↩&nbsp;](#fr-fn4)
@@ -2138,10 +2138,10 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[39\] [Iti 1.22 / It 15](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#32-iti-122-慈心经){: target="_blank" rel="noopener"}。如前所述，如果福德（puñña）一词指出世间的福德，就会加上修饰语，如出世间福德（lokuttara-puñña）。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
-\[40\] 参见脚注 46。[&nbsp;↩&nbsp;](#fr-fn40)
+\[40\] \[本条脚注编号引用待Word更新\]参见脚注 46。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
-\[41\] 参见脚注 47。[&nbsp;↩&nbsp;](#fr-fn41)
+\[41\] \[本条脚注编号引用待Word更新\]参见脚注 47。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
 \[42\] 善（kusala）与福德（puñña）经常并列出现，在以下段落中具有相同含义：“福德润泽、善润泽”（puññābhisanda kusalābhisanda）一语（[AN 5.45 / A iii 51-52](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#5-an-545-五者生福-puññābhisandasutta){: target="_blank" rel="noopener"}；[AN 8.39 / A iv 245-246](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-031-040-dana/#9-an-839-等流果-abhisandasutta){: target="_blank" rel="noopener"}；对照 [SN 55.31–32 / S v 391](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#1-sn-5531-润泽之一-paṭhamapuññābhisandasutta){: target="_blank" rel="noopener"}）；“尽管他想：‘让我行福德之事’，他却行了非福之事。尽管他想：‘让我做善事’，他却做了不善事”（[AN 7.47 / A iv 42-43](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#4-an-747-火之二经-dutiyaaggisutta){: target="_blank" rel="noopener"}）。另请注意上文 [Iti 3.34 / It 77-78](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#44-iti-334-五前相经){: target="_blank" rel="noopener"} 中，无依善（nirūpadhi-kusala）与有依福德（opadhika-puñña）的配对。[&nbsp;↩&nbsp;](#fr-fn42)

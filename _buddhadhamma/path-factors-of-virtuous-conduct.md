@@ -1756,7 +1756,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 ## 附录二：戒、律与戒法
 
-〔译者注：本注出自英文译者。本附录结合了《佛法》泰文版第十九章附录二和第十一章附录三的材料。〕
+〔译者注：本附录结合了泰文原书第十九章附录二和第十一章附录三的材料。〕
 
 尚未明确列为律（vinaya）条文的戒（sīla），可以定义为“戒层面的法”。这不可与泰语词 sīla-dhamma（ศีลธรรม）混淆；该词另有泰国式的含义，只限于道德和美德，其中 sīla 指离恶或不犯禁条，dhamma 指良好的行为或劝人行善的教导。按照佛教的原理，法的整个修行就是三学（tisso sikkhā），分为戒（sīla）、定（samādhi）、慧（paññā）三个层次。戒、定、慧都是法，因此有戒层面的法、定层面的法和慧层面的法。
 
@@ -1770,7 +1770,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 ## 附录三：五戒和十善业道
 
-〔译者注：本注出自英文译者。本附录附于《佛法》泰文版第十六章，关于中道。〕
+〔译者注：本附录原附于泰文原书第十六章，关于中道。〕
 
 五戒（pañca-sīla）大体上是较晚出现的名称。《巴利三藏》中很少使用，即使用到，也不列出各条，只是作为提示用语，或用于特定的意义。它见于 [CV 6 / Vin ii 161-162](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}，但未列出各条；也见于 Ps. I 46-47，但那里解释各项时，所举的是十种法行，而不是戒条。到了义注和后期文献，这个名称才大量使用。
 
@@ -1784,7 +1784,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 ## 附录四：将十种法行归入三学
 
-〔译者注：本注出自英文译者。本附录附于《佛法》泰文版第十一章，关于中道。〕
+〔译者注：本附录原附于泰文原书第十一章，关于中道。〕
 
 请注意，在 [AN 3.118 / A i 269-270](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-114-123-apayika/#5-an-3118-缺损与圆满经-vipattisampadāsutta){: target="_blank" rel="noopener"} 中，佛陀把法行（dhamma-cariyā，即十善业道〔kusala-kammapatha〕）的第八、第九项，即不贪欲（anabhijjhā）和不嗔恚（abyāpāda），归入心圆满（citta-sampadā，即心的成就）；也就是说，这两项属于增上心学（adhicitta-sikkhā），属于定（samādhi）；法行的前七项则归入戒圆满（sīla-sampadā），第十项归入见圆满（diṭṭhi-sampadā）。这是因为第八、第九项远离了前两种盖（nīvaraṇa）：贪欲盖（abhijjhā）和嗔恚盖（byāpāda）。[\[143\]](#fn-fn143){:id="fr-fn143"}舍弃五盖，是证得安止定（appanā-samādhi）、进入禅那的第一步。[\[144\]](#fn-fn144){:id="fr-fn144"}不贪欲和不嗔恚，就是远离前两种盖的状态；没有盖，本身就是定。
 
@@ -1897,7 +1897,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[6\] 这与前面所举正业的简要定义相同，没有像十善业道（kusala-kammapatha）那样把这一道支展开。关于“佛教是悲观宗教”的看法，参见附录十。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
-\[7\] 译者注：《牛津词源词典》（The Oxford Dictionary of English Etymology）指出，英语 evil（恶）一词可能源于印欧语系词根 \*up-（与英语 up〔向上〕和 over〔超过〕相关；参见巴利语前缀 upa-），其主要意思是“超出适当界限”。[&nbsp;↩&nbsp;](#fr-fn7)
+\[7\] \[本条脚注待删除\]译者注：《牛津词源词典》（The Oxford Dictionary of English Etymology）指出，英语 evil（恶）一词可能源于印欧语系词根 \*up-（与英语 up〔向上〕和 over〔超过〕相关；参见巴利语前缀 upa-），其主要意思是“超出适当界限”。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
 \[8\] 对饮食的正确态度，包括接受这一点：人还走在道上、尚未到达目标时，有时不得不做不情愿的事，因为别无选择。佛陀教导，看待食物，要像父母在沙漠途中孩子死去、不得已吃孩子的肉那样（参见 [SN 12.63 / S ii 98-99](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#3-sn-1263-子肉经-puttamaṃsasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn8)
@@ -1921,7 +1921,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[14\] 译者注：字面意思是“不应前往之处”。[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
-\[15\] 译者注：英文译本此处作 karmically，即“从业的角度而言”。[&nbsp;↩&nbsp;](#fr-fn15)
+\[15\] \[本条脚注待删除\]译者注：英文译本此处作 karmically，即“从业的角度而言”。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
 \[16\] 有关此主题的更多信息，请参阅附录五。[&nbsp;↩&nbsp;](#fr-fn16)
@@ -2098,7 +2098,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[73\] “律”（vinaya）一词与整个社会的关系，参见第五章“业的法则”。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
-\[74\] 译者注：英文译者在此把“法”（Dhamma）译为“究竟真理”，中文正文作“法”。这里指胜义谛（paramattha-sacca），与世俗谛（sammati-sacca）形成对比。关于胜义谛的更多信息，请参阅第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn74)
+\[74\] 译者注：这里的“法”（Dhamma）指究竟真理，即胜义谛（paramattha-sacca），与世俗谛（sammati-sacca）相对。关于胜义谛，请参阅第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn74)
 {: id="fn-fn74"}
 
 \[75\] 关于开示真理（“宣说法”）和制定行为规范（“制定律”），参见附录一。[&nbsp;↩&nbsp;](#fr-fn75)
@@ -2317,7 +2317,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[146\] 参见 DA. III. 1048；MA. I. 201；SA. II. 148；DhsA. 101；NdA. I. 118。[&nbsp;↩&nbsp;](#fr-fn146)
 {: id="fn-fn146"}
 
-\[147\] 参见注 13 所引出处；另参见 VbhA. 383。[&nbsp;↩&nbsp;](#fr-fn147)
+\[147\] \[本条脚注编号引用待Word更新\]\[本条脚注引用编号因待删除脚注需更新为12\]参见注 13 所引出处；另参见 VbhA. 383。[&nbsp;↩&nbsp;](#fr-fn147)
 {: id="fn-fn147"}
 
 \[148\] DA. I. 236；MA. V. 107；AA. II. 353；AA. IV. 173。[&nbsp;↩&nbsp;](#fr-fn148)
@@ -2356,7 +2356,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[159\] 为尊重法而不依戒腊敬礼的例外，参见 [CV 6 / Vin ii 168-169](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；另参见 [SN 35.133 / S iv 122-123](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-124-133-gahapati/#10-sn-35133-鞞罗诃遮尼族婆罗门女经-verahaccānisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn159)
 {: id="fn-fn159"}
 
-\[160\] 译者注：本注出自英文译者。英文中我用小写“sangha”指僧团，大写“Sangha”指觉悟弟子众。参见前面“僧伽的双重自由”一节，其中讨论了世俗僧团（sammati-saṅgha）与声闻僧团（sāvaka-saṅgha）的对比，后者有时称为圣僧团（ariya-saṅgha）。[&nbsp;↩&nbsp;](#fr-fn160)
+\[160\] 译者注：“僧伽”有两层含义：世俗僧团（sammati-saṅgha）与声闻僧团（sāvaka-saṅgha），后者有时称为圣僧团（ariya-saṅgha）。这里的“僧伽九德”指后者。参见前面“僧伽的双重自由”一节。[&nbsp;↩&nbsp;](#fr-fn160)
 {: id="fn-fn160"}
 
 \[161\] [DN 33 / D iii 218](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。义注师把成为长老的条件（vuḍḍhi）分为三种：出身之长（jāti-vuḍḍhi）、年岁之长（vaya-vuḍḍhi）、功德之长（guṇa-vuḍḍhi），见 JA. I. 220；\[VinṬ. 4/399\] 和 SnA. I. 332 又加上“智慧之长”（paññā-vuḍḍhi），成为四种。[&nbsp;↩&nbsp;](#fr-fn161)

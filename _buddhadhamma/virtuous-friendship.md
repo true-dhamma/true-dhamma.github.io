@@ -411,7 +411,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 关于友谊的一般原则在“六方经”的教导中有所阐述：[\[25\]](#fn-fn25){:id="fr-fn25"}
 
-> 居士之子，一个人应以五种方式对待他的朋友和同伴，如同北方〔左手〕方向：
+> 居士之子，一个人应以五种方式对待他的朋友和同伴，如同北方（左手）方向：
 >
 > 1.  以布施和慷慨（dāna）。
 > 2.  以亲切、慈爱的言语（piyavācā）。
@@ -454,7 +454,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 这种不适当的关系，即比丘们像居士一样陷入世俗事务中，并且无法帮助居士走向内心自由，称为“被人缠缚”：
 
-> 比丘们，何为被人缠缚？在此，一位比丘与居士过度往来；他与他们同乐同悲，他们快乐时他快乐，他们悲伤时他悲伤，并且介入他们的事务和职责〔像个爱管闲事的人〕。这称为被人缠缚。[\[31\]](#fn-fn31){:id="fr-fn31"}  
+> 比丘们，何为被人缠缚？在此，一位比丘与居士过度往来；他与他们同乐同悲，他们快乐时他快乐，他们悲伤时他悲伤，并且介入他们的事务和职责（像个爱管闲事的人）。这称为被人缠缚。[\[31\]](#fn-fn31){:id="fr-fn31"}  
 > [SN 35.241 / S iv 180-181](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#4-sn-35241-木块经之一-pathamadārukkhandhopamasutta){: target="_blank" rel="noopener"}, Paṭhamadārukkhandhopama Sutta
 
 在直接教导他人时，善友应遵循强调纯净、仁慈和真诚的教导：
@@ -638,7 +638,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 > 〔摩犍提（Māgaṇḍiya）：〕我对乔达摩大师（Gotama）有如此信心。乔达摩大师能否为我宣说佛法，使我从这个座位上起身时，已摆脱盲目？
 >
-> 〔佛陀：〕那么，摩犍提，亲近善士。当你亲近善士时，你将听闻正法。当你听闻正法时，你将法随法行。当你法随法行时，你将亲自了知和见到：“这些是〔心的〕疾病、肿瘤和刺痛的毒箭；但在这里，这些疾病、肿瘤和毒箭毫无残余地止息。〔也就是说〕随着执取的止息，有（存在）止息。随着有的止息……愁、悲、苦、忧、恼止息。这就是整个苦蕴的止息。”  
+> 〔佛陀：〕那么，摩犍提，亲近善士。当你亲近善士时，你将听闻正法。当你听闻正法时，你将法随法行。当你法随法行时，你将亲自了知和见到：“这些是〔心的〕疾病、肿瘤和刺痛的毒箭；但在这里，这些疾病、肿瘤和毒箭毫无残余地止息。〔也就是说，〕随着执取的止息，有（存在）止息。随着有的止息……愁、悲、苦、忧、恼止息。这就是整个苦蕴的止息。”  
 > [MN 75 / M i 512](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-075-magandiya/){: target="_blank" rel="noopener"}, Māgaṇḍiya Sutta
 >
 > 〔婆罗门多达迦（Dhotaka）：〕我向您顶礼并致敬，大德，您具足慧眼，是遍观一切者。释迦族人啊，请将我从困惑中解脱出来！
@@ -811,13 +811,13 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[38\] 对照 [AN 4.36 / A ii 38-39](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#6-an-436-头那婆罗门经-doṇasutta){: target="_blank" rel="noopener"}, Doṇa Sutta。[&nbsp;↩&nbsp;](#fr-fn38)
 {: id="fn-fn38"}
 
-\[39\] “已般涅槃”“为了般涅槃”对应英译本中的“完全熄灭”（completely quenched）和“熄灭”（extinguishment）。[&nbsp;↩&nbsp;](#fr-fn39)
+\[39\] 译者注：“般涅槃”（parinibbāna）字面有“完全熄灭、彻底寂灭”之义。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
 \[40\] [MN 77 / M ii 9-10](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-077-mahasakuludayi/){: target="_blank" rel="noopener"}；[AN 3.126 / A i 276](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-124-133-kusinara/#3-an-3126-乔达摩支提经-gotamakacetiyasutta){: target="_blank" rel="noopener"}；Nd. I. 271-272。这段经文的翻译存在分歧，例如不同版本的泰文三藏译法不一。将这段经文与 [DN 9 / D i 193](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-09-potthapada/){: target="_blank" rel="noopener"}；[DN 9 / D i 198-199](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-09-potthapada/){: target="_blank" rel="noopener"}；[DN 13 / D i 239](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[MN 79 / M ii 33](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-079-culasakuludayi/){: target="_blank" rel="noopener"}；DA. II. 379, 555；MA. III. 273；SA. III. 254；UdA. 326；NdA. II. 355 中的教法进行比较会很有帮助。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
-\[41\] 参见 [Thag 17.3 / Thag 第 1024-1033 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-173-阿难长老偈-ānandattheragāthā){: target="_blank" rel="noopener"}（关于第一个类比，请参见上文脚注 34）。[&nbsp;↩&nbsp;](#fr-fn41)
+\[41\] \[本条脚注编号引用待Word更新\]参见 [Thag 17.3 / Thag 第 1024-1033 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-173-阿难长老偈-ānandattheragāthā){: target="_blank" rel="noopener"}（关于第一个类比，请参见上文脚注 34）。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
 \[42\] 例如，参见 SA. I. 273；SnA. II. 398 中的故事。[&nbsp;↩&nbsp;](#fr-fn42)
@@ -874,7 +874,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[59\] 参见 [AN 9.5 / A iv 363-364](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#5-an-95-力经四力与五怖-balasutta){: target="_blank" rel="noopener"}, Bala Sutta。[&nbsp;↩&nbsp;](#fr-fn59)
 {: id="fn-fn59"}
 
-\[60\] 译者注：本注出自英文译者。此附录包含《佛法》泰文版脚注 1203 的材料。[&nbsp;↩&nbsp;](#fr-fn60)
+\[60\] 译者注：此附录包含泰文原书脚注 1203 的材料。[&nbsp;↩&nbsp;](#fr-fn60)
 {: id="fn-fn60"}
 
 \[61\] 例如：AA. II. 24, 162；AA. III. 281。[&nbsp;↩&nbsp;](#fr-fn61)

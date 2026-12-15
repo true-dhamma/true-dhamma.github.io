@@ -176,7 +176,7 @@ chanda 有多种译法，包括意愿、欲求、欢喜、热情、热忱、满�
 
 作为渴爱的欲（taṇhā-chanda）[\[2\]](#fn-fn2){:id="fr-fn2"}：在这里，chanda 一词是渴爱（taṇhā）的同义词，与贪欲（rāga）和贪（lobha）一样。[\[3\]](#fn-fn3){:id="fr-fn3"}这种形式的 chanda 在《巴利三藏》（Tipiṭaka）中经常出现，包括欲贪（kāma-chanda），它是五盖（nīvaraṇa）中的第一盖，等同于对欲的渴爱（kāma-taṇhā）。[\[4\]](#fn-fn4){:id="fr-fn4"}这种用法中，chanda 通常单独使用，但有时也会与同义词一起使用，例如在佛陀的这段话中：
 
-> 以舍弃欲（chanda）、贪（rāga）、喜（nandi）、渴爱（taṇhā）和取（upādāna）……关于眼、色、眼识，以及由眼识所识知的事物，我已了知我的心已解脱。〔此段落指全部六处。〕〔参见附注 10.1“欲的同义词”〕  
+> 以舍弃欲（chanda）、贪（rāga）、喜（nandi）、渴爱（taṇhā）和取（upādāna）……关于眼、色、眼识，以及由眼识所识知的事物，我已了知我的心已解脱。（此段落指全部六处。）（参见附注 10.1“欲的同义词”）  
 > [MN 112 / M iii 32](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-112-chabbisodhana/){: target="_blank" rel="noopener"}, Chabbisodhana Sutta
 
 既然这里的欲（chanda）等同于渴爱（taṇhā），下列段落中的“欲”都可以换成渴爱：“对存在的欲”[\[5\]](#fn-fn5){:id="fr-fn5"}，“对感官享乐的欲”[\[6\]](#fn-fn6){:id="fr-fn6"}，“对身体的喜”[\[7\]](#fn-fn7){:id="fr-fn7"}，“对性交的爱”[\[8\]](#fn-fn8){:id="fr-fn8"}，“对无常、苦、无我的身体和感受的喜”[\[9\]](#fn-fn9){:id="fr-fn9"}，以及“对无常、苦、无我的声音、气味和味道的欲”。[\[10\]](#fn-fn10){:id="fr-fn10"}
@@ -907,7 +907,7 @@ dhamma-chanda 译为爱真理或对真理的欲求。dhamma 一词通常有广�
 
 > 〔婆罗门：〕阿难大师，在沙门乔达摩（Gotama）座下过梵行的目的是什么？
 >
-> 〔阿难：〕为了舍离欲（chanda）。〔参见附注 10.11“舍离欲”〕
+> 〔阿难：〕为了舍离欲（chanda）。（参见附注 10.11“舍离欲”）
 >
 > 〔婆罗门：〕是否有道，是否有修行方法来舍离此欲？
 >
@@ -1407,7 +1407,7 @@ dhamma-chanda 译为爱真理或对真理的欲求。dhamma 一词通常有广�
 \[75\] Natthi chandassa hāni。这是十八不共佛德中的第十项；参见，例如：DA. III. 994；MilnA. \[369\]；Dīgha Nikāya Pāṭikavagga Ṭīkā：Sampasādanīyasuttavaṇṇanā, Sāriputtasīhanādavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn75)
 {: id="fn-fn75"}
 
-\[76\] 慈、悲、喜、舍这四个因素，合称梵住（brahmavihāra），意为“神圣的住处”。义注说，这四者都以善法欲为起点（sabbesampi ca etesaṁ kattukamyatā-chando ādi）；例如参见 DhsA. 194。参见脚注 56。[&nbsp;↩&nbsp;](#fr-fn76)
+\[76\] \[本条脚注编号引用待Word更新\]慈、悲、喜、舍这四个因素，合称梵住（brahmavihāra），意为“神圣的住处”。义注说，这四者都以善法欲为起点（sabbesampi ca etesaṁ kattukamyatā-chando ādi）；例如参见 DhsA. 194。参见脚注 56。[&nbsp;↩&nbsp;](#fr-fn76)
 {: id="fn-fn76"}
 
 \[77\] 关于佛陀的主要德行特质，请参见附录三。[&nbsp;↩&nbsp;](#fr-fn77)

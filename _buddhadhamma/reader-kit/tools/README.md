@@ -58,4 +58,4 @@ python3 -m unittest -v test_md_fuzzy_locator.py
 - `reader_d_review.py`：生成批次 review HTML（§17.9）。
 - `frozen_check.py` 增补 `refs` 经号／页码检查；User 批准的标题解冻与经号改动登记在 `frozen-allow.json`。
 - `test_frozen_check.py`：冻结兜底反向测试（临时 worktree 注入破坏），每批收批跑一次，须全通过。
-- `vri_pali.py`：按 PTS 卷页（`pts "M i 149-150"`）或巴利词（`grep`）查 VRI 原文；数据在 `BDCN/workspace/source/vri-tipitaka-xml/romn`（不进仓库）。
+- `vri_pali.py`：按 PTS 卷页（`pts "M i 149-150"`）或巴利词（`grep`）查 VRI 原文；数据默认用 td-dev 共用的 `shared/vri/data/raw/tipitaka-xml/romn`（`shared/vri/tools/fetch_vri.sh` 下载，不进仓库）。

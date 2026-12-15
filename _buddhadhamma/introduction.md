@@ -198,7 +198,7 @@ title: 导论 | 佛法 | Buddhadhamma
 \[17\] 泰国人对其他概念和术语也发展出类似的独特含义，例如：所缘（ārammaṇa）、识（viññāṇa）、波罗蜜（pāramī）、知足（santosa）、舍（upekkhā）、决意（adhiṭṭhāna）、预备禅修（parikamma）、修习（bhāvanā）、观（vipassanā）、欲（kāma）、世间（lokiya）、出世间（lokuttara）、福德（puñña）、渴望（icchā）等。这些术语如今的意思，有的与本义完全不同，有的意义范围已经改变。学习佛法时，必须辨别这些新含义，才能理解这些术语的真正定义。[&nbsp;↩&nbsp;](#fr-fn17)
 {: id="fn-fn17"}
 
-\[18\] 译者注：泰文原著中，作者从不用第一人称代词自称，以期尽可能客观地呈现佛陀的教法，让读者忘掉作者本人的存在（参见“作者后记”）。英译本偶有加入第一人称，中文版已按原著体例改回无人称表述。[&nbsp;↩&nbsp;](#fr-fn18)
+\[18\] 译者注：泰文原著中，作者从不用第一人称代词自称，以期尽可能客观地呈现佛陀的教法，让读者忘掉作者本人的存在（参见“作者后记”）。中文版依原著体例，正文不用第一人称。[&nbsp;↩&nbsp;](#fr-fn18)
 {: id="fn-fn18"}
 
 \[19\] 关于“教法次第”（desanānukkama），参见 MA II 219, Mahāhatthipadopama Sutta Vaṇṇanā（所释经文为 [MN 28 / M i 184-191](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-028-mahahatthipadopama/){: target="_blank" rel="noopener"}）。〔译者注：最后这句话，即阐述方式与四圣谛一致，尤其值得注意。关于这个主题，可以看看目录中是如何涵盖苦（dukkha）、集（samudaya）、灭（nirodha）、道（magga）这四个要素的。另参见第十九章“四圣谛”。〕[&nbsp;↩&nbsp;](#fr-fn19)

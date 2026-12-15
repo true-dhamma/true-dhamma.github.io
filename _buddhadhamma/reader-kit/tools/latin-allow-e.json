@@ -1,1 +1,4826 @@
-[]
+[
+ {
+  "file": "appendix-citta-vinnana-mano.md",
+  "line": 39,
+  "before": [
+   "cetasika",
+   "citta",
+   "citta",
+   "nāma-khandha",
+   "saññā",
+   "saṅkhāra",
+   "vedanā",
+   "viññāṇa"
+  ],
+  "after": [
+   "cetasika",
+   "citta",
+   "nāma-khandha",
+   "saññā",
+   "saṅkhāra",
+   "vedanā",
+   "viññāṇa"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "appendix-citta-vinnana-mano.md",
+  "line": 41,
+  "before": [
+   "citta",
+   "citta",
+   "citta",
+   "citta"
+  ],
+  "after": [
+   "citta"
+  ],
+  "round": "reader-e-stage1+reader-e-e00",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词） ＋ reader-e-e00：T40-18（sp7-p7e4-004）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 140,
+  "before": [
+   "anupādisesa-nibbāna",
+   "anupādisesa-puggala",
+   "dakkhiṇeyya-puggala",
+   "iddhi-pāda",
+   "indriya",
+   "kilesa",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-puggala",
+   "sati-paṭṭhāna",
+   "upādi",
+   "upādi",
+   "upādi",
+   "upādi",
+   "upādāna",
+   "upādāna",
+   "upādāna",
+   "upādāna"
+  ],
+  "after": [
+   "anupādisesa-nibbāna",
+   "anupādisesa-puggala",
+   "dakkhiṇeyya-puggala",
+   "iddhi-pāda",
+   "indriya",
+   "kilesa",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-puggala",
+   "sati-paṭṭhāna",
+   "upādi",
+   "upādi",
+   "upādāna",
+   "upādāna"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 168,
+  "before": [
+   "Aṅguttara-Nikāya",
+   "Visuddhimagga",
+   "ariya-saṅgha",
+   "sammati-saṅgha",
+   "sammati-saṅgha"
+  ],
+  "after": [
+   "Aṅguttara-Nikāya",
+   "Visuddhimagga",
+   "ariya-saṅgha",
+   "sammati-saṅgha"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 909,
+  "before": [
+   "attattha",
+   "magga",
+   "parattha",
+   "phala",
+   "vijjā",
+   "vimutti",
+   "vimutti"
+  ],
+  "after": [
+   "attattha",
+   "magga",
+   "parattha",
+   "phala",
+   "vijjā",
+   "vimutti"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 908,
+  "before": [
+   "Bhāgo",
+   "D",
+   "DA",
+   "DN",
+   "I",
+   "II",
+   "III",
+   "MA",
+   "Nd",
+   "Paṭhamo",
+   "Piṭaka",
+   "S",
+   "SN",
+   "Suttanta",
+   "Vbh",
+   "Verañjakaṇḍavaṇṇanā",
+   "VinṬ",
+   "avijjāsava",
+   "avijjāsava",
+   "bhavāsava",
+   "bhavāsava",
+   "bhavāsava",
+   "biases",
+   "cankers",
+   "diṭṭhāsava",
+   "diṭṭhāsava",
+   "diṭṭhāsava",
+   "diṭṭhāsava",
+   "ii",
+   "impulses",
+   "inflowing",
+   "influxes",
+   "iv",
+   "kāmāsava",
+   "āsava",
+   "āsava",
+   "āsava"
+  ],
+  "after": [
+   "Bhāgo",
+   "D",
+   "DA",
+   "DN",
+   "I",
+   "II",
+   "III",
+   "MA",
+   "Nd",
+   "Paṭhamo",
+   "Piṭaka",
+   "S",
+   "SN",
+   "Suttanta",
+   "Vbh",
+   "Verañjakaṇḍavaṇṇanā",
+   "VinṬ",
+   "avijjāsava",
+   "avijjāsava",
+   "bhavāsava",
+   "bhavāsava",
+   "bhavāsava",
+   "diṭṭhāsava",
+   "diṭṭhāsava",
+   "diṭṭhāsava",
+   "diṭṭhāsava",
+   "ii",
+   "iv",
+   "kāmāsava",
+   "āsava"
+  ],
+  "round": "reader-e-stage1；reader-e（P-077 英文专项）",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）；英文专项 EN-A：删英文讨论/加脚注标记"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1623,
+  "before": [
+   "anaññathatā",
+   "avitathatā",
+   "dhammaniyāmatā",
+   "dhammaṭṭhitatā",
+   "idappaccayatā",
+   "tathatā"
+  ],
+  "after": [
+   "anaññathatā",
+   "avitathatā",
+   "dhammaniyāmatā",
+   "dhammaṭṭhitatā",
+   "tathatā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1664,
+  "before": [
+   "dhamma-niyāma",
+   "dhamma-niyāmatā"
+  ],
+  "after": [
+   "dhamma-niyāma",
+   "tā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（补构词说明中的后缀 -tā）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1705,
+  "before": [
+   "Chao",
+   "Dhammavibhāga",
+   "II",
+   "Krom",
+   "Mahāsamaṇa",
+   "Pariccheda",
+   "Phra",
+   "Phraya",
+   "Somdet",
+   "Vajirañāṇavarorasa",
+   "Vol",
+   "nak",
+   "nak",
+   "pariyatti-dhamma",
+   "paṭiccasamuppāda",
+   "paṭiccasamuppāda",
+   "tham",
+   "tham"
+  ],
+  "after": [
+   "Chao",
+   "Dhammavibhāga",
+   "II",
+   "Krom",
+   "Mahāsamaṇa",
+   "Pariccheda",
+   "Phra",
+   "Phraya",
+   "Somdet",
+   "Vajirañāṇavarorasa",
+   "Vol",
+   "nak",
+   "pariyatti-dhamma",
+   "paṭiccasamuppāda",
+   "tham"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1707,
+  "before": [
+   "idappaccayatā",
+   "idappaccayatā",
+   "paṭiccasamuppāda",
+   "paṭiccasamuppāda"
+  ],
+  "after": [
+   "idappaccayatā",
+   "paṭiccasamuppāda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1711,
+  "before": [
+   "Apadāna",
+   "Khemā",
+   "Therī",
+   "nak",
+   "paccayākāra",
+   "paṭiccasamuppāda",
+   "tham"
+  ],
+  "after": [
+   "Apadāna",
+   "Khemā",
+   "Therī",
+   "paccayākāra",
+   "paṭiccasamuppāda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1729,
+  "before": [
+   "Paṭisambhidāmagga",
+   "dhammaṭṭhiti-ñāṇa",
+   "idappaccayatā",
+   "kaṅkhāvitaraṇa-visuddhi",
+   "magga-ñāṇa",
+   "nibbāna-ñāṇa",
+   "paccaya-pariggaha",
+   "paccayapariggaha-ñāṇa",
+   "paccayapariggaha-ñāṇa",
+   "paccayākāra-ñāṇa",
+   "sammā-dassana",
+   "vipassanā-ñāṇa",
+   "yathābhūta-ñāṇa"
+  ],
+  "after": [
+   "Paṭisambhidāmagga",
+   "dhammaṭṭhiti-ñāṇa",
+   "idappaccayatā",
+   "kaṅkhāvitaraṇa-visuddhi",
+   "magga-ñāṇa",
+   "nibbāna-ñāṇa",
+   "paccaya-pariggaha",
+   "paccayapariggaha-ñāṇa",
+   "paccayākāra-ñāṇa",
+   "sammā-dassana",
+   "vipassanā-ñāṇa",
+   "yathābhūta-ñāṇa"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 87,
+  "before": [
+   "cetanā",
+   "cetanā",
+   "kamma",
+   "saṅkhāra",
+   "saṅkhāra"
+  ],
+  "after": [
+   "cetanā",
+   "kamma",
+   "saṅkhāra"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 95,
+  "before": [
+   "sati",
+   "sati",
+   "sati",
+   "saññā",
+   "Ānanda"
+  ],
+  "after": [
+   "sati",
+   "sati",
+   "saññā",
+   "Ānanda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 105,
+  "before": [
+   "sammosa",
+   "sati",
+   "sati",
+   "saññā",
+   "saṅkhāra"
+  ],
+  "after": [
+   "sammosa",
+   "sati",
+   "saṅkhāra"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 170,
+  "before": [
+   "cetanā",
+   "kamma",
+   "kamma",
+   "saṅkhāra",
+   "saṅkhāra"
+  ],
+  "after": [
+   "cetanā",
+   "kamma",
+   "saṅkhāra"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 203,
+  "before": [
+   "chanda",
+   "chanda",
+   "kāma-chanda",
+   "taṇhā"
+  ],
+  "after": [
+   "chanda",
+   "kāma-chanda",
+   "taṇhā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 297,
+  "before": [
+   "chanda",
+   "chanda",
+   "kattukamyatā-chanda"
+  ],
+  "after": [
+   "chanda",
+   "kattukamyatā-chanda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 313,
+  "before": [
+   "chanda",
+   "chanda",
+   "chanda",
+   "chandoti",
+   "kattukamyatā-chando"
+  ],
+  "after": [
+   "chanda",
+   "chandoti",
+   "kattukamyatā-chando"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 327,
+  "before": [
+   "chanda",
+   "chanda"
+  ],
+  "after": [
+   "chanda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 515,
+  "before": [
+   "kāma",
+   "kāma",
+   "kāma-guṇa",
+   "kāma-sukha",
+   "sāmisa-sukha",
+   "āmisa-sukha"
+  ],
+  "after": [
+   "kāma",
+   "kāma-guṇa",
+   "kāma-sukha",
+   "sāmisa-sukha",
+   "āmisa-sukha"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 519,
+  "before": [
+   "kāma",
+   "kāma"
+  ],
+  "after": [
+   "kāma"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 1456,
+  "before": [
+   "sammati",
+   "sammati"
+  ],
+  "after": [
+   "sammati"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 1531,
+  "before": [
+   "chanda"
+  ],
+  "after": [],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 1533,
+  "before": [
+   "chanda"
+  ],
+  "after": [],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 188,
+  "before": [
+   "Apica",
+   "Cūḷaniddesa",
+   "DA",
+   "I",
+   "I",
+   "I",
+   "II",
+   "II",
+   "ItA",
+   "KhA",
+   "MA",
+   "Nd",
+   "SnA",
+   "ariyo",
+   "asaddhamma",
+   "aṭṭhaṅgiko",
+   "brahmacariya",
+   "brahmacariya",
+   "brahmacariyaṁ",
+   "brahmavihāra",
+   "dhamma-desanā",
+   "dāna",
+   "maggo",
+   "nippariyāyena",
+   "vuccati"
+  ],
+  "after": [
+   "Apica",
+   "Cūḷaniddesa",
+   "DA",
+   "I",
+   "I",
+   "I",
+   "II",
+   "II",
+   "ItA",
+   "KhA",
+   "MA",
+   "Nd",
+   "SnA",
+   "ariyo",
+   "asaddhamma",
+   "aṭṭhaṅgiko",
+   "brahmacariya",
+   "brahmacariyaṁ",
+   "brahmavihāra",
+   "dhamma-desanā",
+   "dāna",
+   "maggo",
+   "nippariyāyena",
+   "vuccati"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 220,
+  "before": [
+   "brahmacariya",
+   "cariya-dhamma",
+   "cariya-dhamma"
+  ],
+  "after": [
+   "brahmacariya",
+   "cariya-dhamma"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 224,
+  "before": [
+   "brahmacariya",
+   "sīla-dhamma",
+   "sīla-dhamma",
+   "sīla-dhamma"
+  ],
+  "after": [
+   "brahmacariya",
+   "sīla-dhamma"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 226,
+  "before": [
+   "brahmavihāra",
+   "sīla",
+   "sīla-dhamma"
+  ],
+  "after": [
+   "brahmavihāra",
+   "sīla"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 238,
+  "before": [
+   "cariya-dhamma",
+   "cariya-dhamma",
+   "samaṇa-dhamma"
+  ],
+  "after": [
+   "cariya-dhamma",
+   "samaṇa-dhamma"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 240,
+  "before": [
+   "brahmacariya",
+   "brahmacariya",
+   "cariya",
+   "sīla-dhamma",
+   "ñāṇa-dassana"
+  ],
+  "after": [
+   "brahmacariya",
+   "cariya",
+   "sīla-dhamma",
+   "ñāṇa-dassana"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 318,
+  "before": [
+   "appamāda",
+   "appamāda"
+  ],
+  "after": [
+   "appamāda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 501,
+  "before": [
+   "sīla",
+   "sīla",
+   "vinaya"
+  ],
+  "after": [
+   "sīla",
+   "vinaya"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 503,
+  "before": [
+   "sīla",
+   "sīla",
+   "vinaya",
+   "vinaya"
+  ],
+  "after": [
+   "sīla",
+   "vinaya"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 556,
+  "before": [
+   "puñña",
+   "puññameva",
+   "sikkheyya",
+   "sikkhā",
+   "so"
+  ],
+  "after": [
+   "puñña",
+   "puñña",
+   "puññameva",
+   "sikkheyya",
+   "sikkhā",
+   "sikkhā",
+   "so"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18 第 11 款（补巴利）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 344,
+  "before": [
+   "aniṭṭha",
+   "duggati",
+   "dukkha",
+   "pāpa",
+   "pāpa",
+   "pāpa",
+   "vaṭṭa-dukkha",
+   "vipāka"
+  ],
+  "after": [
+   "aniṭṭha",
+   "duggati",
+   "dukkha",
+   "pāpa",
+   "vaṭṭa-dukkha",
+   "vipāka"
+  ],
+  "round": "reader-e-stage1+reader-e-e00",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词） ＋ reader-e-e00：T40-18（sp7-ch05-002）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 477,
+  "before": [
+   "cetanā",
+   "cetanā",
+   "intention",
+   "intention"
+  ],
+  "after": [
+   "cetanā"
+  ],
+  "round": "reader-e-stage1；reader-e（P-077 英文专项）",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）；英文专项 EN-A：删英文讨论/加脚注标记"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 1985,
+  "before": [
+   "Apadāna",
+   "āsanna-kamma",
+   "āsanna-kamma"
+  ],
+  "after": [
+   "Apadāna",
+   "āsanna-kamma"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 914,
+  "before": [
+   "anattā",
+   "anattā"
+  ],
+  "after": [
+   "anattā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 951,
+  "before": [
+   "attano",
+   "attā",
+   "attā",
+   "attā",
+   "hi",
+   "nātho"
+  ],
+  "after": [
+   "attano",
+   "attā",
+   "attā",
+   "hi",
+   "nātho"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1169,
+  "before": [
+   "anupādisesa-nibbāna",
+   "anupādisesa-nibbāna",
+   "khandha-parinibbāna",
+   "kilesa-parinibbāna",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-nibbāna"
+  ],
+  "after": [
+   "anupādisesa-nibbāna",
+   "khandha-parinibbāna",
+   "kilesa-parinibbāna",
+   "sa-upādisesa-nibbāna"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1180,
+  "before": [
+   "attha",
+   "diṭṭhadhamma",
+   "diṭṭhadhammika",
+   "diṭṭhadhammikattha",
+   "diṭṭhadhammikattha",
+   "diṭṭhadhammikattha",
+   "paramattha",
+   "paramattha",
+   "paramattha",
+   "samparāya",
+   "samparāyika",
+   "samparāyikattha",
+   "samparāyikattha",
+   "samparāyikattha",
+   "samparāyikattha"
+  ],
+  "after": [
+   "attha",
+   "diṭṭhadhamma",
+   "diṭṭhadhammika",
+   "diṭṭhadhammikattha",
+   "diṭṭhadhammikattha",
+   "paramattha",
+   "samparāya",
+   "samparāyika",
+   "samparāyikattha",
+   "samparāyikattha",
+   "samparāyikattha"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1204,
+  "before": [
+   "diṭṭhadhammika",
+   "diṭṭhadhammika",
+   "samparāyika",
+   "samparāyika"
+  ],
+  "after": [
+   "diṭṭhadhammika",
+   "samparāyika"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1225,
+  "before": [
+   "BvA",
+   "DhA",
+   "I",
+   "I",
+   "II",
+   "ItA",
+   "MA",
+   "Majjhima",
+   "Nikāya",
+   "anupādisesa-parinibbāna",
+   "anupādisesa-parinibbāna",
+   "anupādisesa-parinibbāna",
+   "anupādā-parinibbāna",
+   "anupādā-parinibbāna",
+   "anupādā-parinibbāna",
+   "appaccaya-parinibbāna",
+   "appaccaya-parinibbāna",
+   "appaccaya-parinibbāna",
+   "Ṭīkā"
+  ],
+  "after": [
+   "BvA",
+   "DhA",
+   "I",
+   "I",
+   "II",
+   "ItA",
+   "MA",
+   "Majjhima",
+   "Nikāya",
+   "anupādisesa-parinibbāna",
+   "anupādā-parinibbāna",
+   "appaccaya-parinibbāna",
+   "Ṭīkā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1231,
+  "before": [
+   "anupādā-parinibbāna",
+   "anupādā-parinibbāna",
+   "appaccaya-parinibbāna",
+   "upādāna"
+  ],
+  "after": [
+   "anupādā-parinibbāna",
+   "appaccaya-parinibbāna",
+   "upādāna"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1426,
+  "before": [
+   "Bhāgo",
+   "Cha-anussatiniddesavaṇṇanā",
+   "Dhammānussatikathāvaṇṇanā",
+   "I",
+   "I",
+   "Paṭhamo",
+   "SA",
+   "SnA",
+   "UdA",
+   "VismṬ",
+   "anupādinnaka-khandha",
+   "anupādisesa-nibbāna",
+   "anupādisesa-nibbāna",
+   "arahatta-phala",
+   "bhava",
+   "nandi",
+   "nbsp",
+   "nbsp",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-nibbāna",
+   "taṇhā",
+   "upādinnaka-khandha"
+  ],
+  "after": [
+   "Bhāgo",
+   "Cha-anussatiniddesavaṇṇanā",
+   "Dhammānussatikathāvaṇṇanā",
+   "I",
+   "I",
+   "Paṭhamo",
+   "SA",
+   "SnA",
+   "UdA",
+   "VismṬ",
+   "anupādinnaka-khandha",
+   "anupādisesa-nibbāna",
+   "anupādisesa-nibbāna",
+   "arahatta-phala",
+   "bhava",
+   "nandi",
+   "nbsp",
+   "nbsp",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-nibbāna",
+   "upādinnaka-khandha"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 295,
+  "before": [
+   "sati"
+  ],
+  "after": [],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 297,
+  "before": [
+   "padaṭṭhāna",
+   "sati",
+   "satipaṭṭhāna",
+   "saññā"
+  ],
+  "after": [
+   "padaṭṭhāna",
+   "satipaṭṭhāna",
+   "saññā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 384,
+  "before": [
+   "sampajañña",
+   "sampajañña",
+   "sati"
+  ],
+  "after": [
+   "sampajañña",
+   "sati"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 599,
+  "before": [
+   "dhamma-vicaya",
+   "yoniso-manasikāra",
+   "yoniso-manasikāra",
+   "yoniso-manasikāra"
+  ],
+  "after": [
+   "dhamma-vicaya",
+   "yoniso-manasikāra"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 859,
+  "before": [
+   "divā-saññā",
+   "ñāṇa-dassana",
+   "ñāṇa-dassana",
+   "āloka-saññā"
+  ],
+  "after": [
+   "divā-saññā",
+   "ñāṇa-dassana",
+   "āloka-saññā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 1048,
+  "before": [
+   "upekkhā",
+   "upekkhā"
+  ],
+  "after": [
+   "upekkhā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 1174,
+  "before": [
+   "sati",
+   "sati"
+  ],
+  "after": [
+   "sati"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2141,
+  "before": [
+   "nirodha",
+   "nirodha"
+  ],
+  "after": [
+   "nirodha"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 835,
+  "before": [
+   "mayhaka",
+   "mayhaka",
+   "mayhaṁ",
+   "mayhaṁ"
+  ],
+  "after": [
+   "mayhaka",
+   "mayhaṁ",
+   "mayhaṁ"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1225,
+  "before": [
+   "Dhammavinaya",
+   "dhamma",
+   "sikkhāpada",
+   "sīla",
+   "vinai",
+   "vinaya",
+   "vinaya",
+   "vinaya"
+  ],
+  "after": [
+   "Dhammavinaya",
+   "dhamma",
+   "vinai",
+   "vinaya",
+   "vinaya"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1231,
+  "before": [
+   "sikkhāpada",
+   "sīla",
+   "sīla",
+   "sīla",
+   "vinaya"
+  ],
+  "after": [
+   "sīla"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1763,
+  "before": [
+   "Dhammavinaya",
+   "dhamma",
+   "sīla",
+   "sīla",
+   "sīla-dhamma",
+   "sīla-dhamma",
+   "sīla-dhamma",
+   "vinaya"
+  ],
+  "after": [
+   "Dhammavinaya",
+   "dhamma",
+   "sīla",
+   "sīla",
+   "sīla-dhamma",
+   "sīla-dhamma",
+   "vinaya"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1767,
+  "before": [
+   "sīla",
+   "sīla",
+   "sīla",
+   "sīla",
+   "vinaya"
+  ],
+  "after": [
+   "sīla",
+   "vinaya"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 2101,
+  "before": [
+   "Dhamma",
+   "nbsp",
+   "nbsp",
+   "paramattha-sacca",
+   "paramattha-sacca",
+   "sammati-sacca"
+  ],
+  "after": [
+   "Dhamma",
+   "nbsp",
+   "nbsp",
+   "paramattha-sacca",
+   "sammati-sacca"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 2251,
+  "before": [
+   "A",
+   "A",
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "AN",
+   "AN",
+   "MV",
+   "Vin",
+   "i",
+   "iii",
+   "iii",
+   "kiṅkaraṇīyesu-dakkhatā",
+   "nbsp",
+   "nbsp",
+   "nāthakaraṇa-dhamma",
+   "sārāṇīya-dhamma",
+   "sārāṇīya-dhamma",
+   "v",
+   "v",
+   "v"
+  ],
+  "after": [
+   "A",
+   "A",
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "AN",
+   "AN",
+   "MV",
+   "Vin",
+   "i",
+   "iii",
+   "iii",
+   "kiṅkaraṇīyesu-dakkhatā",
+   "nbsp",
+   "nbsp",
+   "nāthakaraṇa-dhamma",
+   "sārāṇīya-dhamma",
+   "v",
+   "v",
+   "v"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 182,
+  "before": [
+   "chanda",
+   "chanda",
+   "taṇhā"
+  ],
+  "after": [
+   "chanda",
+   "taṇhā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 198,
+  "before": [
+   "chanda",
+   "iddhi-pāda",
+   "kattukamyatā-chanda",
+   "kattukamyatā-chanda",
+   "sammappadhāna",
+   "ussāha",
+   "viriya",
+   "vāyāma"
+  ],
+  "after": [
+   "chanda",
+   "iddhi-pāda",
+   "kattukamyatā-chanda",
+   "sammappadhāna",
+   "ussāha",
+   "viriya",
+   "vāyāma"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 200,
+  "before": [
+   "kattukamyatā-chanda",
+   "kusaladhamma-chanda",
+   "kusaladhamma-chanda"
+  ],
+  "after": [
+   "kusaladhamma-chanda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 225,
+  "before": [
+   "chanda",
+   "chanda",
+   "chanda"
+  ],
+  "after": [
+   "chanda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 229,
+  "before": [
+   "chanda",
+   "chanda-iddhipāda",
+   "lokuttara-jhāna"
+  ],
+  "after": [
+   "chanda-iddhipāda",
+   "lokuttara-jhāna"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 296,
+  "before": [
+   "chanda",
+   "taṇhā",
+   "taṇhā"
+  ],
+  "after": [
+   "chanda",
+   "taṇhā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 298,
+  "before": [
+   "chanda",
+   "chanda",
+   "dhamma-chanda",
+   "kusala-chanda",
+   "kusaladhamma-chanda",
+   "taṇhā"
+  ],
+  "after": [
+   "chanda",
+   "dhamma-chanda",
+   "kusala-chanda",
+   "kusaladhamma-chanda",
+   "taṇhā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 412,
+  "before": [
+   "chanda"
+  ],
+  "after": [],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 452,
+  "before": [
+   "chanda",
+   "chanda",
+   "dhamma-chanda",
+   "kattukamyatā",
+   "kattukamyatā-chanda",
+   "kusala-chanda"
+  ],
+  "after": [
+   "chanda",
+   "dhamma-chanda",
+   "kattukamyatā",
+   "kattukamyatā-chanda",
+   "kusala-chanda"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 454,
+  "before": [
+   "chanda",
+   "chanda",
+   "chanda",
+   "paccayākāra",
+   "taṇhā",
+   "ussāha",
+   "viriya",
+   "vāyāma"
+  ],
+  "after": [
+   "chanda",
+   "paccayākāra",
+   "taṇhā",
+   "ussāha",
+   "viriya",
+   "vāyāma"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 951,
+  "before": [
+   "diṭṭhi",
+   "diṭṭhi",
+   "diṭṭhi",
+   "māna",
+   "māna"
+  ],
+  "after": [
+   "diṭṭhi",
+   "diṭṭhi",
+   "māna",
+   "māna"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 732,
+  "before": [
+   "mettā",
+   "mettā"
+  ],
+  "after": [
+   "mettā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 772,
+  "before": [
+   "brahmavihāra",
+   "chanda",
+   "kattukamyatā-chanda",
+   "mettā",
+   "mettā",
+   "mettā",
+   "ārammaṇa"
+  ],
+  "after": [
+   "brahmavihāra",
+   "chanda",
+   "kattukamyatā-chanda",
+   "mettā",
+   "ārammaṇa"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1159,
+  "before": [
+   "arūpa-rāga",
+   "attavādupādāna",
+   "kāma-rāga",
+   "kāmupādāna",
+   "kāmupādāna",
+   "rūpa-rāga",
+   "sakkāya-diṭṭhi",
+   "saṁyojana"
+  ],
+  "after": [
+   "arūpa-rāga",
+   "attavādupādāna",
+   "kāma-rāga",
+   "kāmupādāna",
+   "rūpa-rāga",
+   "sakkāya-diṭṭhi",
+   "saṁyojana"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1263,
+  "before": [
+   "I",
+   "II",
+   "Ps",
+   "Ps",
+   "S",
+   "S",
+   "SN",
+   "SN",
+   "Thag",
+   "Thag",
+   "abhisamaya",
+   "chanda",
+   "chanda",
+   "i",
+   "magga",
+   "nbsp",
+   "nbsp",
+   "phala",
+   "v",
+   "vimutti",
+   "virāga"
+  ],
+  "after": [
+   "I",
+   "II",
+   "Ps",
+   "Ps",
+   "S",
+   "S",
+   "SN",
+   "SN",
+   "Thag",
+   "Thag",
+   "abhisamaya",
+   "chanda",
+   "i",
+   "magga",
+   "nbsp",
+   "nbsp",
+   "phala",
+   "v",
+   "vimutti",
+   "virāga"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1314,
+  "before": [
+   "I",
+   "Ps",
+   "Tatiyapārājikaṁ",
+   "VinṬ",
+   "chanda",
+   "chanda",
+   "nbsp",
+   "nbsp",
+   "Ānāpānassatisamādhikathāvaṇṇanā"
+  ],
+  "after": [
+   "I",
+   "Ps",
+   "Tatiyapārājikaṁ",
+   "VinṬ",
+   "chanda",
+   "nbsp",
+   "nbsp",
+   "Ānāpānassatisamādhikathāvaṇṇanā"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1320,
+  "before": [
+   "bhava-taṇhā",
+   "chanda",
+   "chanda",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "bhava-taṇhā",
+   "chanda",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-stage1",
+  "why": "T40-18（同段已有中文锚，删去裸巴利或改为“中文”一词）"
+ },
+ {
+  "file": "authors-postscript.md",
+  "line": 61,
+  "before": [
+   "kāranuttariya"
+  ],
+  "after": [
+   "kāraṇuttariya"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-post-006）"
+ },
+ {
+  "file": "authors-postscript.md",
+  "line": 168,
+  "before": [
+   "Magadhi",
+   "Pali",
+   "Pali",
+   "Prakrit",
+   "Tipiṭaka"
+  ],
+  "after": [
+   "Magadhi",
+   "Pali",
+   "Prakrit",
+   "Tipiṭaka"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-post-005）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 1138,
+  "before": [
+   "cetovimutta",
+   "cetovimutta"
+  ],
+  "after": [
+   "cetovimutta"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch07-010）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 1506,
+  "before": [
+   "Dhs",
+   "I",
+   "I",
+   "I",
+   "II",
+   "II",
+   "M",
+   "MN",
+   "Nd",
+   "Nd",
+   "Ps",
+   "Ps",
+   "Ps",
+   "S",
+   "SN",
+   "Thag",
+   "Thag",
+   "Vbh",
+   "andhabāla-puthujjana",
+   "andhabāla-puthujjana",
+   "ariyasāvaka",
+   "assutavā",
+   "i",
+   "iii",
+   "kalyāṇa-puthujjana",
+   "puthujjana",
+   "puthujjana-kalyāṇaka",
+   "sekha",
+   "sutavā"
+  ],
+  "after": [
+   "Dhs",
+   "I",
+   "I",
+   "I",
+   "II",
+   "II",
+   "M",
+   "MN",
+   "Nd",
+   "Nd",
+   "Ps",
+   "Ps",
+   "Ps",
+   "S",
+   "SN",
+   "Thag",
+   "Thag",
+   "Vbh",
+   "andhabāla-puthujjana",
+   "andhabāla-puthujjana",
+   "ariyasāvaka",
+   "assutavā",
+   "i",
+   "iii",
+   "kalyāṇa-puthujjana",
+   "kalyāṇa-puthujjana",
+   "puthujjana",
+   "puthujjana-kalyāṇaka",
+   "sekha",
+   "sutavā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch07-011#1）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 2292,
+  "before": [
+   "dakkhiṇeyya",
+   "dakkhiṇā",
+   "dakkhiṇā",
+   "dakshiṇā",
+   "nbsp",
+   "nbsp",
+   "neyya",
+   "taddhita"
+  ],
+  "after": [
+   "dakkhiṇeyya",
+   "dakkhiṇā",
+   "dakkhiṇā",
+   "dakṣiṇā",
+   "nbsp",
+   "nbsp",
+   "neyya",
+   "taddhita"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch07-032）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 2892,
+  "before": [
+   "Ariyā",
+   "ariyā",
+   "ariyā",
+   "nbsp",
+   "nbsp",
+   "vaḍḍhanā",
+   "vaḍḍhi",
+   "vuḍḍhi"
+  ],
+  "after": [
+   "ariyā",
+   "ariyā",
+   "ariyā",
+   "nbsp",
+   "nbsp",
+   "vaḍḍhanā",
+   "vaḍḍhi",
+   "vuḍḍhi"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch07-027）"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 1273,
+  "before": [
+   "AA",
+   "Aṭṭhakathā",
+   "III",
+   "Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā",
+   "NdA",
+   "Paṭisambhidāmagga",
+   "Tatiyapārājikaṁ",
+   "VinṬ",
+   "Vipassanupakkilesakathāvaṇṇanā",
+   "Vism",
+   "VismṬ",
+   "nbsp",
+   "nbsp",
+   "yuganaddha-gathā",
+   "Ānāpānassatisamādhikathāvaṇṇanā"
+  ],
+  "after": [
+   "AA",
+   "Aṭṭhakathā",
+   "III",
+   "Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā",
+   "NdA",
+   "Paṭisambhidāmagga",
+   "Tatiyapārājikaṁ",
+   "VinṬ",
+   "Vipassanupakkilesakathāvaṇṇanā",
+   "Vism",
+   "VismṬ",
+   "nbsp",
+   "nbsp",
+   "yuganaddha-kathā",
+   "Ānāpānassatisamādhikathāvaṇṇanā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch08-004）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 903,
+  "before": [
+   "āsava",
+   "āsava"
+  ],
+  "after": [
+   "āsava"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch04-003）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1469,
+  "before": [
+   "bhojane-mattaññutā",
+   "jāgariyānuyoga",
+   "sekha-paṭipadā",
+   "sīla-sampadā"
+  ],
+  "after": [
+   "bhojane-mattaññutā",
+   "indriya-saṁvara",
+   "jāgariyānuyoga",
+   "sekha-paṭipadā",
+   "sīla-sampadā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch04-006）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1471,
+  "before": [
+   "bāhusacca",
+   "hiri",
+   "ottappa",
+   "paññā",
+   "saddhamma",
+   "saddhā",
+   "sati",
+   "viriya"
+  ],
+  "after": [
+   "bāhusacca",
+   "hiri",
+   "jhāna",
+   "ottappa",
+   "paññā",
+   "saddhamma",
+   "saddhā",
+   "sati",
+   "viriya"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch04-006）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1809,
+  "before": [
+   "Dhamma",
+   "asmimāna",
+   "asmimāna",
+   "asmimāna",
+   "asmimāna",
+   "asmimāna",
+   "attā",
+   "eso",
+   "esohamasmi",
+   "etaṁ",
+   "etaṁ",
+   "mama",
+   "mama",
+   "mamatta",
+   "mamattā",
+   "mamāyita",
+   "mamāyita",
+   "mamāyita",
+   "mamāyita",
+   "mamāyita",
+   "me",
+   "māna",
+   "māna"
+  ],
+  "after": [
+   "Dhamma",
+   "asmimāna",
+   "asmimāna",
+   "attā",
+   "eso",
+   "esohamasmi",
+   "etaṁ",
+   "etaṁ",
+   "mama",
+   "mama",
+   "mamatta",
+   "mamattā",
+   "mamāyita",
+   "mamāyita",
+   "mamāyita",
+   "mamāyita",
+   "mamāyita",
+   "me",
+   "māna",
+   "māna"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch04-013#1、sp7-ch04-013#2）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 65,
+  "before": [
+   "Dhajagga",
+   "S",
+   "S",
+   "S",
+   "SN",
+   "SN",
+   "SN",
+   "Sutta",
+   "i",
+   "ii",
+   "pīti",
+   "v",
+   "viriya",
+   "viriya"
+  ],
+  "after": [
+   "Dhajagga",
+   "S",
+   "S",
+   "S",
+   "SN",
+   "SN",
+   "SN",
+   "Sutta",
+   "i",
+   "ii",
+   "pīti",
+   "v",
+   "viriya"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch14-001）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 110,
+  "before": [
+   "Anussava’",
+   "anussava"
+  ],
+  "after": [
+   "anussava"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch14-002）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 138,
+  "before": [
+   "Anussava"
+  ],
+  "after": [],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch14-002）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 210,
+  "before": [
+   "Dhamma",
+   "Dhamma",
+   "Sangha",
+   "Sangha"
+  ],
+  "after": [
+   "Dhamma",
+   "Dhamma",
+   "Saṅgha",
+   "Saṅgha"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-009）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 214,
+  "before": [
+   "Dhamma",
+   "Sangha"
+  ],
+  "after": [
+   "Dhamma",
+   "Saṅgha"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-009）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 216,
+  "before": [
+   "Dhamma",
+   "Dhamma",
+   "Sangha",
+   "Sangha"
+  ],
+  "after": [
+   "Dhamma",
+   "Dhamma",
+   "Saṅgha",
+   "Saṅgha"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-009）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 633,
+  "before": [
+   "cardiac",
+   "dhā",
+   "heart",
+   "hṛid",
+   "nbsp",
+   "nbsp",
+   "saddahati",
+   "saddhā",
+   "śrad",
+   "śrad"
+  ],
+  "after": [
+   "dhā",
+   "hṛd",
+   "nbsp",
+   "nbsp",
+   "saddahati",
+   "saddhā",
+   "śrad"
+  ],
+  "round": "reader-e-e00；reader-e（P-077 英文专项）",
+  "why": "T40-18（sp7-ch14-008、sp7-ch14-009）；英文专项 EN-A：删英文讨论/加脚注标记"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 654,
+  "before": [
+   "Devā",
+   "arūpino",
+   "nbsp",
+   "nbsp",
+   "saññāmayā"
+  ],
+  "after": [
+   "arūpino",
+   "devā",
+   "nbsp",
+   "nbsp",
+   "saññāmayā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch14-010）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 462,
+  "before": [
+   "Sāla"
+  ],
+  "after": [
+   "sāla"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch01-004）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 471,
+  "before": [
+   "cetasika",
+   "cetasika",
+   "citta",
+   "citta",
+   "nbsp",
+   "nbsp",
+   "nāma",
+   "rūpa",
+   "rūpa",
+   "rūpa",
+   "rūpa-khandha",
+   "saññā-khandha",
+   "saṅkhāra-khandha",
+   "vedanā-khandha",
+   "viññāṇa-khandha"
+  ],
+  "after": [
+   "cetasika",
+   "citta",
+   "nbsp",
+   "nbsp",
+   "nāma",
+   "rūpa",
+   "rūpa",
+   "rūpa-khandha",
+   "saññā-khandha",
+   "saṅkhāra-khandha",
+   "vedanā-khandha",
+   "viññāṇa-khandha"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch01-005）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 841,
+  "before": [
+   "Dhamma",
+   "Dhamma",
+   "Vinaya",
+   "vinaya",
+   "vinaya",
+   "vinaya"
+  ],
+  "after": [
+   "Dhamma",
+   "Dhamma",
+   "Vinaya",
+   "vinaya",
+   "vinaya"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch19-005）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 738,
+  "before": [
+   "avijjā",
+   "sammā-ñāṇa",
+   "vijjā",
+   "vijjā"
+  ],
+  "after": [
+   "avijjā",
+   "sammā-ñāṇa",
+   "vijjā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch12-007）"
+ },
+ {
+  "file": "introduction.md",
+  "line": 35,
+  "before": [
+   "Brahman",
+   "neti",
+   "neti",
+   "ātman",
+   "ātman",
+   "ātman"
+  ],
+  "after": [
+   "Brahman",
+   "neti",
+   "neti",
+   "ātman",
+   "ātman"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-intr-001）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 24,
+  "before": [
+   "kamma",
+   "kamma",
+   "kilesa",
+   "vaṭṭa",
+   "vipāka",
+   "vipāka"
+  ],
+  "after": [
+   "kamma",
+   "kilesa",
+   "vaṭṭa",
+   "vipāka"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch05-001）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 363,
+  "before": [
+   "kusala",
+   "kusala",
+   "kusala",
+   "lokiya-kusala",
+   "opadhika",
+   "opadhika-puñña",
+   "puñña",
+   "puñña",
+   "puñña"
+  ],
+  "after": [
+   "kusala",
+   "kusala",
+   "lokiya-kusala",
+   "opadhika",
+   "opadhika-puñña",
+   "puñña",
+   "puñña",
+   "puñña"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch05-003）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 380,
+  "before": [
+   "apuñña",
+   "arūpa-dhātu",
+   "dhātu",
+   "kusalābhisaṅkhāra",
+   "kāma-dhātu",
+   "puñña",
+   "pāpa",
+   "rūpa-dhātu"
+  ],
+  "after": [
+   "apuñña",
+   "arūpa-dhātu",
+   "kusalābhisaṅkhāra",
+   "kāma-dhātu",
+   "puñña",
+   "pāpa",
+   "rūpa-dhātu"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch05-004）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 1185,
+  "before": [
+   "karma-kshaya",
+   "pubbekata-vāda",
+   "tapa",
+   "tapo-kamma"
+  ],
+  "after": [
+   "karma-kṣaya",
+   "pubbekata-vāda",
+   "tapa",
+   "tapo-kamma"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch05-008、sp7-ch07-032）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 2057,
+  "before": [
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "D",
+   "DN",
+   "Dhs",
+   "Dhs",
+   "It",
+   "It",
+   "Iti",
+   "Iti",
+   "Majjhimanikāya",
+   "adosa",
+   "cāga",
+   "i",
+   "i",
+   "i",
+   "iii",
+   "lobha",
+   "mettā",
+   "nbsp",
+   "nbsp",
+   "paññā",
+   "Ṭīkā"
+  ],
+  "after": [
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "D",
+   "DN",
+   "Dhs",
+   "Dhs",
+   "It",
+   "It",
+   "Iti",
+   "Iti",
+   "Majjhimanikāya",
+   "adosa",
+   "alobha",
+   "amoha",
+   "cāga",
+   "dosa",
+   "i",
+   "i",
+   "i",
+   "iii",
+   "lobha",
+   "mettā",
+   "moha",
+   "nbsp",
+   "nbsp",
+   "paññā",
+   "Ṭīkā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch05-014）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 72,
+  "before": [
+   "dukkha-nirodha",
+   "paṭiccasamuppāda"
+  ],
+  "after": [
+   "dukkha-nirodha"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch06-004#1）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 76,
+  "before": [
+   "paṭiccasamuppāda"
+  ],
+  "after": [],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch06-004#2）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 86,
+  "before": [
+   "avijjā",
+   "nirodhavāra",
+   "nirodhavāra"
+  ],
+  "after": [
+   "avijjā",
+   "nirodhavāra"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch06-017）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 955,
+  "before": [
+   "upādāna",
+   "upādāna"
+  ],
+  "after": [
+   "upādāna"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch06-012）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 957,
+  "before": [
+   "Paramātman",
+   "saṅkhata-dhammā",
+   "visaṅkhāra"
+  ],
+  "after": [
+   "paramātman",
+   "saṅkhata-dhammā",
+   "visaṅkhāra"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch06-013）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1540,
+  "before": [
+   "Na",
+   "na",
+   "nbsp",
+   "nbsp",
+   "upeti",
+   "yujjati"
+  ],
+  "after": [
+   "na",
+   "na",
+   "nbsp",
+   "nbsp",
+   "upeti",
+   "yujjati"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch06-030）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 173,
+  "before": [
+   "Dhammānupassanā",
+   "dhammānupassanā"
+  ],
+  "after": [
+   "dhammānupassanā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch18-004）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 176,
+  "before": [
+   "Dhammānupassanā"
+  ],
+  "after": [],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch18-023）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 195,
+  "before": [
+   "appamāda",
+   "appamāda"
+  ],
+  "after": [
+   "appamāda"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch18-005）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 1317,
+  "before": [
+   "abhiññā",
+   "dandhābhiññā",
+   "dukkhā",
+   "paṭipadā"
+  ],
+  "after": [
+   "dandhābhiññā",
+   "dukkhā",
+   "paṭipadā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch18-002#5）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2201,
+  "before": [
+   "nbsp",
+   "nbsp",
+   "samādhi",
+   "samādhi",
+   "samādhi",
+   "sati",
+   "vāyāma"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp",
+   "samādhi"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch18-028#1、sp7-ch18-028#2）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2588,
+  "before": [
+   "I",
+   "I",
+   "M",
+   "MN",
+   "Nd",
+   "NdA",
+   "Pug",
+   "VbhA",
+   "dhamma-sāmaggī",
+   "dhamma-sāmaggī",
+   "iii",
+   "magga-samaṅgī",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "I",
+   "I",
+   "M",
+   "MN",
+   "Nd",
+   "NdA",
+   "Pug",
+   "VbhA",
+   "dhamma-sāmaggī",
+   "dhamma-sāmaggī",
+   "dhamma-sāmaggī",
+   "iii",
+   "magga-samaṅgī",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch18-036#1、sp7-ch18-036#2）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2642,
+  "before": [
+   "II",
+   "Paṭisambhidāmagga",
+   "Ps",
+   "Vism",
+   "Vism",
+   "Visuddhimagga",
+   "iddhi",
+   "iddhi",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "II",
+   "Paṭisambhidāmagga",
+   "Ps",
+   "Vism",
+   "Vism",
+   "Visuddhimagga",
+   "iddhi",
+   "iddhi",
+   "iddhi",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch18-038）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 31,
+  "before": [
+   "pharusā",
+   "veramaṇī",
+   "vācāya"
+  ],
+  "after": [
+   "pharusāya",
+   "veramaṇī",
+   "vācāya"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-002）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1131,
+  "before": [
+   "pāṭimokkhasaṁvara-sīla"
+  ],
+  "after": [
+   "pāṭimokkhasaṁvara-sīla",
+   "saddhā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-004）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1318,
+  "before": [
+   "pāṇātipāta",
+   "veramaṇī"
+  ],
+  "after": [
+   "pāṇātipātā",
+   "veramaṇī"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-008）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1320,
+  "before": [
+   "adinnādāna",
+   "veramaṇī"
+  ],
+  "after": [
+   "adinnādānā",
+   "veramaṇī"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-008）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1322,
+  "before": [
+   "kāmesumicchācāra",
+   "veramaṇī"
+  ],
+  "after": [
+   "kāmesumicchācārā",
+   "veramaṇī"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-008）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1324,
+  "before": [
+   "musāvāda",
+   "veramaṇī"
+  ],
+  "after": [
+   "musāvādā",
+   "veramaṇī"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-008）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1328,
+  "before": [
+   "pharusā",
+   "veramaṇī",
+   "vācāya"
+  ],
+  "after": [
+   "pharusāya",
+   "veramaṇī",
+   "vācāya"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-002）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1490,
+  "before": [
+   "sangha"
+  ],
+  "after": [
+   "saṅgha"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-009）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 2026,
+  "before": [
+   "nbsp",
+   "nbsp",
+   "silapa-vitayah",
+   "ṡilpa-vidyā"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp",
+   "silapa-vitayah",
+   "śilpa-vidyā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch17-017）"
+ },
+ {
+  "file": "path-factors-of-wisdom.md",
+  "line": 327,
+  "before": [
+   "appanā",
+   "byappanā",
+   "saṅkappa",
+   "takka",
+   "vacī-saṅkhāra",
+   "vitakka"
+  ],
+  "after": [
+   "abhiniropanā",
+   "appanā",
+   "byappanā",
+   "cetaso",
+   "saṅkappa",
+   "takka",
+   "vacī-saṅkhāra",
+   "vitakka"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch16-001）"
+ },
+ {
+  "file": "path-factors-of-wisdom.md",
+  "line": 435,
+  "before": [
+   "byāpādupasamo",
+   "etissā",
+   "sampatti",
+   "sinehasambhavo",
+   "vipatti"
+  ],
+  "after": [
+   "byāpādūpasamo",
+   "etissā",
+   "sampatti",
+   "sinehasambhavo",
+   "vipatti"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch16-003）"
+ },
+ {
+  "file": "path-factors-of-wisdom.md",
+  "line": 501,
+  "before": [
+   "I",
+   "I",
+   "MV",
+   "Nd",
+   "Ps",
+   "Tipiṭaka",
+   "Vbh",
+   "Vin",
+   "attitude",
+   "diṭṭhi",
+   "diṭṭhi",
+   "diṭṭhi",
+   "i",
+   "khanti",
+   "nbsp",
+   "nbsp",
+   "ruci",
+   "saṅkappa"
+  ],
+  "after": [
+   "I",
+   "I",
+   "MV",
+   "Nd",
+   "Ps",
+   "Tipiṭaka",
+   "Vbh",
+   "Vin",
+   "diṭṭhi",
+   "diṭṭhi",
+   "i",
+   "khanti",
+   "nbsp",
+   "nbsp",
+   "ruci",
+   "saṅkappa"
+  ],
+  "round": "reader-e-e00；reader-e（P-077 英文专项）",
+  "why": "T40-18（sp7-ch16-004）；英文专项 EN-A：删英文讨论/加脚注标记"
+ },
+ {
+  "file": "path-factors-of-wisdom.md",
+  "line": 504,
+  "before": [
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "M",
+   "MN",
+   "diṭṭhi",
+   "diṭṭhi",
+   "i",
+   "kamma-patha",
+   "nbsp",
+   "nbsp",
+   "v",
+   "v",
+   "v"
+  ],
+  "after": [
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "M",
+   "MN",
+   "diṭṭhi",
+   "i",
+   "kamma-patha",
+   "nbsp",
+   "nbsp",
+   "v",
+   "v",
+   "v"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch16-005）"
+ },
+ {
+  "file": "path-factors-of-wisdom.md",
+  "line": 507,
+  "before": [
+   "AA",
+   "DA",
+   "I",
+   "I",
+   "II",
+   "II",
+   "ItA",
+   "MA",
+   "Saddhāmūlikā",
+   "ca",
+   "nbsp",
+   "nbsp",
+   "sammādiṭṭhi"
+  ],
+  "after": [
+   "AA",
+   "DA",
+   "I",
+   "I",
+   "II",
+   "II",
+   "ItA",
+   "MA",
+   "ca",
+   "nbsp",
+   "nbsp",
+   "saddhāmūlikā",
+   "sammādiṭṭhi"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch16-006）"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 182,
+  "before": [
+   "saṁsāra-vaṭṭa",
+   "vedanā",
+   "vedanā",
+   "vivaṭṭa"
+  ],
+  "after": [
+   "saṁsāra-vaṭṭa",
+   "vedanā",
+   "vivaṭṭa"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch02-003）"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 296,
+  "before": [],
+  "after": [
+   "nibbāna"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch02-004）"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 448,
+  "before": [
+   "H",
+   "NaCl",
+   "O",
+   "cetanā",
+   "cetasika",
+   "citta",
+   "ekaggatā",
+   "jīvitindriya",
+   "nāma-dhamma",
+   "phassa",
+   "rūpa",
+   "rūpa-dhamma",
+   "saññā",
+   "saṅkhāra",
+   "vedanā",
+   "viññāṇa"
+  ],
+  "after": [
+   "H",
+   "NaCl",
+   "O",
+   "cetanā",
+   "cetasika",
+   "citta",
+   "ekaggatā",
+   "jīvitindriya",
+   "nibbāna",
+   "nāma-dhamma",
+   "phassa",
+   "rūpa",
+   "rūpa-dhamma",
+   "saññā",
+   "saṅkhāra",
+   "vedanā",
+   "viññāṇa"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch02-009）"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 543,
+  "before": [
+   "dukkha",
+   "dukkha",
+   "sukha"
+  ],
+  "after": [
+   "anattā",
+   "anicca",
+   "attā",
+   "dukkha",
+   "nicca",
+   "sukha"
+  ],
+  "round": "reader-e-e00, reader-e-e02",
+  "why": "T40-18（sp7-ch02-011）；E02 按 P-075/T40-11（Q-E-016）删同一段经文后文同组复现的补注"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 545,
+  "before": [
+   "dukkha",
+   "dukkha",
+   "sukha"
+  ],
+  "after": [],
+  "round": "reader-e-e00, reader-e-e02",
+  "why": "T40-18（sp7-ch02-011）；E02 按 P-075/T40-11（Q-E-016）删同一段经文后文同组复现的补注"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 648,
+  "before": [
+   "samādhi",
+   "samādhi",
+   "sati",
+   "sīla"
+  ],
+  "after": [
+   "samādhi",
+   "sati",
+   "sīla"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch02-012）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1242,
+  "before": [
+   "A",
+   "A",
+   "A",
+   "A",
+   "A",
+   "AA",
+   "AA",
+   "AA",
+   "AA",
+   "AN",
+   "AN",
+   "AN",
+   "AN",
+   "AN",
+   "D",
+   "DA",
+   "DN",
+   "II",
+   "II",
+   "III",
+   "III",
+   "III",
+   "III",
+   "III",
+   "III",
+   "III",
+   "M",
+   "M",
+   "M",
+   "MA",
+   "MA",
+   "MA",
+   "MN",
+   "MN",
+   "MN",
+   "S",
+   "SA",
+   "SN",
+   "Tatiyapārājikaṁ",
+   "Vbh",
+   "VbhA",
+   "VinṬ",
+   "chanda",
+   "chanda",
+   "chanda",
+   "dhamma-chanda",
+   "dhamma-chanda",
+   "diṭṭhi-chanda",
+   "i",
+   "i",
+   "i",
+   "ii",
+   "ii",
+   "iii",
+   "iii",
+   "iii",
+   "iv",
+   "kattukamyatā-chanda",
+   "kusala-chanda",
+   "nbsp",
+   "nbsp",
+   "taṇhā-chanda",
+   "v",
+   "viriya-chanda",
+   "Ānāpānassatisamādhikathāvaṇṇanā"
+  ],
+  "after": [
+   "A",
+   "A",
+   "A",
+   "A",
+   "A",
+   "AA",
+   "AA",
+   "AA",
+   "AA",
+   "AN",
+   "AN",
+   "AN",
+   "AN",
+   "AN",
+   "D",
+   "DA",
+   "DN",
+   "II",
+   "II",
+   "III",
+   "III",
+   "III",
+   "III",
+   "III",
+   "III",
+   "III",
+   "M",
+   "M",
+   "M",
+   "MA",
+   "MA",
+   "MA",
+   "MN",
+   "MN",
+   "MN",
+   "S",
+   "SA",
+   "SN",
+   "Tatiyapārājikaṁ",
+   "Vbh",
+   "VbhA",
+   "VinṬ",
+   "chanda",
+   "dhamma-chanda",
+   "dhamma-chanda",
+   "diṭṭhi-chanda",
+   "i",
+   "i",
+   "i",
+   "ii",
+   "ii",
+   "iii",
+   "iii",
+   "iii",
+   "iv",
+   "kattukamyatā-chanda",
+   "kusala-chanda",
+   "nbsp",
+   "nbsp",
+   "taṇhā-chanda",
+   "v",
+   "viriya-chanda",
+   "Ānāpānassatisamādhikathāvaṇṇanā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch10-009#1、sp7-ch10-009#2、sp7-ch10-009#3）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1266,
+  "before": [
+   "Kattukamyatā",
+   "Vbh",
+   "chando",
+   "dhammacchando",
+   "dhammacchando",
+   "dhamme",
+   "kusala-dhammacchando",
+   "kusale",
+   "kusalo",
+   "kusalo",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Vbh",
+   "chando",
+   "dhammacchando",
+   "dhammacchando",
+   "dhamme",
+   "kattukamyatā",
+   "kusala-dhammacchando",
+   "kusale",
+   "kusalo",
+   "kusalo",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch10-010）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 209,
+  "before": [
+   "devatā",
+   "devatā"
+  ],
+  "after": [
+   "devatā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch09-002）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 211,
+  "before": [
+   "devatā"
+  ],
+  "after": [],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch09-003）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 588,
+  "before": [
+   "Candakumara",
+   "JA",
+   "Jātaka",
+   "VI"
+  ],
+  "after": [
+   "Candakumāra",
+   "JA",
+   "Jātaka",
+   "VI"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch09-010）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 665,
+  "before": [
+   "adhideva-ñāṇadassana",
+   "adhideva-ñāṇadassana",
+   "tathāgata-balañāṇa"
+  ],
+  "after": [
+   "adhideva-ñāṇadassana",
+   "tathāgata-balañāṇa"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch09-004）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 669,
+  "before": [
+   "Ratana",
+   "Sutta",
+   "atithi-bali",
+   "bali",
+   "bali",
+   "bali",
+   "bali",
+   "devatā-bali",
+   "patti-dāna",
+   "pubbapeta-bali",
+   "rāja-bali",
+   "tapa",
+   "yañña",
+   "ñāti-bali"
+  ],
+  "after": [
+   "Ratana",
+   "Sutta",
+   "atithi-bali",
+   "bali",
+   "bali",
+   "bali",
+   "devatā-bali",
+   "patti-dāna",
+   "pubbapeta-bali",
+   "rāja-bali",
+   "tapa",
+   "yañña",
+   "ñāti-bali"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch09-005）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 812,
+  "before": [
+   "Inda",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Inda",
+   "Indra",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch09-007）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 21,
+  "before": [
+   "saṅkhāra"
+  ],
+  "after": [
+   "anicca",
+   "saṅkhāra"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-004#1）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 25,
+  "before": [
+   "dhamma"
+  ],
+  "after": [
+   "anattā",
+   "dhamma"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-004#1）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 91,
+  "before": [
+   "adhamma",
+   "attha",
+   "dhamma",
+   "dhamma",
+   "dhamma",
+   "dhamma",
+   "puñña"
+  ],
+  "after": [
+   "adhamma",
+   "attha",
+   "dhamma",
+   "dhamma",
+   "puñña"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-006）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 359,
+  "before": [],
+  "after": [
+   "anicca"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-004#2）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 363,
+  "before": [
+   "dukkha"
+  ],
+  "after": [
+   "anattā",
+   "dukkha"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-004#2）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 886,
+  "before": [
+   "attā",
+   "nirattā",
+   "nirattā"
+  ],
+  "after": [
+   "attā",
+   "nirattā"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-011）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1364,
+  "before": [
+   "dukkha"
+  ],
+  "after": [
+   "anattā",
+   "anicca",
+   "dukkha"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-004#3）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1369,
+  "before": [
+   "dukkha"
+  ],
+  "after": [
+   "anattā",
+   "anicca",
+   "dukkha",
+   "saṅkhata",
+   "vadhaka"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-004#4）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 2147,
+  "before": [
+   "Na",
+   "Vism",
+   "Vism",
+   "attani",
+   "attano",
+   "attavatī",
+   "attā",
+   "na",
+   "na",
+   "na",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Vism",
+   "Vism",
+   "attani",
+   "attano",
+   "attavatī",
+   "attā",
+   "na",
+   "na",
+   "na",
+   "na",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch03-019）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 345,
+  "before": [
+   "Yoniso",
+   "yoni",
+   "yoniso"
+  ],
+  "after": [
+   "yoni",
+   "yoniso"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch15-002）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 347,
+  "before": [
+   "Manasikāra",
+   "manasikāra"
+  ],
+  "after": [
+   "manasikāra"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch15-003）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 360,
+  "before": [
+   "Yoniso"
+  ],
+  "after": [],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch15-007#1）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 369,
+  "before": [
+   "Manasikāra"
+  ],
+  "after": [],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch15-008#1）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 1989,
+  "before": [
+   "A",
+   "Aṅguttara",
+   "Buddha",
+   "Discourses",
+   "Mp",
+   "Nikāya",
+   "Numerical",
+   "Pācittiya",
+   "The",
+   "Translation",
+   "nbsp",
+   "nbsp",
+   "of",
+   "of",
+   "the",
+   "the"
+  ],
+  "after": [
+   "A",
+   "Aṅguttara",
+   "Buddha",
+   "Discourses",
+   "Mp",
+   "Nikāya",
+   "Numerical",
+   "The",
+   "Translation",
+   "nbsp",
+   "nbsp",
+   "of",
+   "of",
+   "pācittiya",
+   "the",
+   "the"
+  ],
+  "round": "reader-e-e00",
+  "why": "T40-18（sp7-ch15-025）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 89,
+  "before": [
+   "cetanā",
+   "cetanā",
+   "saṅkhāra",
+   "saṅkhāra"
+  ],
+  "after": [
+   "cetanā",
+   "saṅkhāra",
+   "saṅkhāra"
+  ],
+  "round": "reader-e-e01",
+  "why": "T40-18 第 9 款相邻句机械复注删除（sp3-ch01-002#1）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 99,
+  "before": [
+   "sati",
+   "sati",
+   "saññā",
+   "saññā"
+  ],
+  "after": [],
+  "round": "reader-e-e01",
+  "why": "T40-18 第 9 款同句、相邻句机械复注删除（sp3-ch01-002#3）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 101,
+  "before": [
+   "sati",
+   "saññā"
+  ],
+  "after": [],
+  "round": "reader-e-e01",
+  "why": "T40-18 第 9 款相邻句机械复注删除（sp3-ch01-002#4）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 115,
+  "before": [
+   "dhammārammaṇa",
+   "sati",
+   "sati",
+   "saññā"
+  ],
+  "after": [
+   "dhammārammaṇa",
+   "sati",
+   "saññā"
+  ],
+  "round": "reader-e-e01",
+  "why": "T40-18 第 9 款相邻句机械复注删除（sp3-ch01-002#5）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 121,
+  "before": [
+   "paññā",
+   "paññā"
+  ],
+  "after": [
+   "paññā"
+  ],
+  "round": "reader-e-e01",
+  "why": "T40-18 第 9 款；转讲词本身写「“慧”这个术语」（P-068，sp3-ch01-002#6）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 131,
+  "before": [
+   "Visuddhimagga",
+   "paññā",
+   "saññā",
+   "saññā",
+   "viññāṇa",
+   "viññāṇa"
+  ],
+  "after": [
+   "Visuddhimagga",
+   "paññā",
+   "saññā",
+   "viññāṇa"
+  ],
+  "round": "reader-e-e01",
+  "why": "T40-18 第 9 款同句机械复注删除（sp3-ch01-002#8）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 133,
+  "before": [
+   "saññā",
+   "viññāṇa"
+  ],
+  "after": [
+   "paññā",
+   "saññā",
+   "viññāṇa"
+  ],
+  "round": "reader-e-e01",
+  "why": "T40-11/T40-18 第 11 款三项对举补巴利 paññā（sp3-ch01-011#1）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 160,
+  "before": [
+   "vedanā"
+  ],
+  "after": [],
+  "round": "reader-e-e01",
+  "why": "T40-18 第 9 款相邻句机械复注删除（sp0-ch01-001#4）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 222,
+  "before": [
+   "cetanā",
+   "kamma",
+   "karma",
+   "saṅkhāra"
+  ],
+  "after": [
+   "cetanā",
+   "kamma",
+   "saṅkhāra"
+  ],
+  "round": "reader-e-e01",
+  "why": "删梵语对照 karma，本书业只注 kamma（sp0-ch01-046）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 274,
+  "before": [
+   "viriya"
+  ],
+  "after": [
+   "lobha",
+   "paññā",
+   "viriya"
+  ],
+  "round": "reader-e-e01",
+  "why": "T40-11/T40-18 第 11 款三项对举补巴利 lobha、paññā（sp3-ch01-011#2）"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 190,
+  "before": [
+   "dhamma",
+   "dhammārammaṇa",
+   "gandha",
+   "nāma",
+   "phoṭṭhabba",
+   "rasa",
+   "rūpa",
+   "rūpa",
+   "sadda",
+   "thoughts",
+   "ālambaṇa",
+   "ārammaṇa"
+  ],
+  "after": [
+   "dhamma",
+   "dhammārammaṇa",
+   "gandha",
+   "nāma",
+   "phoṭṭhabba",
+   "rasa",
+   "rūpa",
+   "rūpa",
+   "sadda",
+   "ālambaṇa",
+   "ārammaṇa"
+  ],
+  "round": "reader-e-e01",
+  "why": "P-077 User 2026-12-14：删去英文译法说明“（thoughts）”；E00/E01 已改括注写法（sp1-ch01-032）"
+ },
+ {
+  "file": "appendix-citta-vinnana-mano.md",
+  "line": 9,
+  "before": [
+   "Brahmagunbhorn",
+   "Chao",
+   "Khun",
+   "Tahn",
+   "citta",
+   "mano",
+   "viññāṇa",
+   "viññāṇa-dhātu"
+  ],
+  "after": [
+   "citta",
+   "mano",
+   "viññāṇa",
+   "viññāṇa-dhātu"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "authors-postscript.md",
+  "line": 219,
+  "before": [
+   "Canon",
+   "Pali",
+   "Tipiṭaka",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Tipiṭaka",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1941,
+  "before": [
+   "Buddhadhamma",
+   "cessation",
+   "nirodha",
+   "nirodha"
+  ],
+  "after": [
+   "nirodha"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1943,
+  "before": [
+   "avijjā-nirodhā",
+   "cessation",
+   "dukkhanirodha-ariyasacca",
+   "nirodha",
+   "nirodha",
+   "saṅkhāra-nirodho"
+  ],
+  "after": [
+   "avijjā-nirodhā",
+   "dukkhanirodha-ariyasacca",
+   "nirodha",
+   "nirodha",
+   "saṅkhāra-nirodho"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2170,
+  "before": [
+   "Collins",
+   "Concise",
+   "Dictionary",
+   "kamma",
+   "kamma",
+   "karma",
+   "karma",
+   "karma",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "kamma",
+   "karma",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2536,
+  "before": [
+   "I",
+   "am",
+   "dtua",
+   "goo",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "dtua",
+   "goo",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2566,
+  "before": [
+   "cessation",
+   "dap",
+   "nbsp",
+   "nbsp",
+   "nirodha"
+  ],
+  "after": [
+   "dap",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "five-aggregates.md",
+  "line": 278,
+  "before": [
+   "happiness",
+   "of",
+   "pursuit"
+  ],
+  "after": [],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "happiness.md",
+  "line": 2469,
+  "before": [
+   "happiness",
+   "nbsp",
+   "nbsp",
+   "pleasure",
+   "sukha"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp",
+   "sukha"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 2024,
+  "before": [
+   "Collins",
+   "Concise",
+   "Dictionary",
+   "kamma",
+   "karma",
+   "karma",
+   "karmic",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "kamma",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 2030,
+  "before": [
+   "DA",
+   "DhsA",
+   "II",
+   "nbsp",
+   "nbsp",
+   "niyāma"
+  ],
+  "after": [
+   "DA",
+   "DhsA",
+   "II",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 2141,
+  "before": [
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Word",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；加脚注标记（含 Word）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 2144,
+  "before": [
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Word",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；加脚注标记（含 Word）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 20,
+  "before": [
+   "dukkha",
+   "misery",
+   "pain",
+   "stress",
+   "suffering",
+   "unsatisfactoriness"
+  ],
+  "after": [
+   "dukkha"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 164,
+  "before": [
+   "p"
+  ],
+  "after": [],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1603,
+  "before": [
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "No",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；改写"
+ },
+ {
+  "file": "p-a-payutto.md",
+  "line": 259,
+  "before": [
+   "Arayangkoon",
+   "Araññavāsī",
+   "Bowonsaṅghārāma",
+   "Buddhaghosacariya",
+   "Buddhaghosacariya",
+   "Buddhaghosacharya",
+   "Dhutanga",
+   "Gambhīrañāṇa-uttamavisiṭṭha",
+   "Gāmavāsī",
+   "Mahāgaṇissara",
+   "Phra",
+   "Phutthakosajarn",
+   "Pāvacanatilaka",
+   "Somdet",
+   "Somseen",
+   "Tipiṭaka-paṇḍita",
+   "Varānusāsana",
+   "Vilāsanāmānukkama",
+   "nbsp",
+   "nbsp",
+   "Ñāṇa-adulyasundaranāyaka"
+  ],
+  "after": [
+   "Arayangkoon",
+   "Araññavāsī",
+   "Bowonsaṅghārāma",
+   "Buddhaghosacariya",
+   "Gambhīrañāṇa-uttamavisiṭṭha",
+   "Gāmavāsī",
+   "Mahāgaṇissara",
+   "Phra",
+   "Pāvacanatilaka",
+   "Somdet",
+   "Tipiṭaka-paṇḍita",
+   "Varānusāsana",
+   "Vilāsanāmānukkama",
+   "nbsp",
+   "nbsp",
+   "Ñāṇa-adulyasundaranāyaka"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 189,
+  "before": [
+   "appamāda",
+   "attentiveness",
+   "carefulness",
+   "detached",
+   "diligence",
+   "earnestness",
+   "heedfulness",
+   "mindfulness",
+   "mindfulness",
+   "non-neglect",
+   "non-negligence",
+   "of",
+   "sati",
+   "watchfulness",
+   "watching",
+   "zeal"
+  ],
+  "after": [
+   "appamāda",
+   "sati"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2219,
+  "before": [
+   "effort",
+   "energy",
+   "nbsp",
+   "nbsp",
+   "viriya",
+   "vāyāma"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp",
+   "viriya",
+   "vāyāma"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2234,
+  "before": [
+   "buddhānussati",
+   "mindfulness",
+   "nbsp",
+   "nbsp",
+   "sati",
+   "sati",
+   "sati"
+  ],
+  "after": [
+   "buddhānussati",
+   "nbsp",
+   "nbsp",
+   "sati",
+   "sati",
+   "sati"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2582,
+  "before": [
+   "A",
+   "AN",
+   "D",
+   "DN",
+   "M",
+   "M",
+   "MN",
+   "MN",
+   "Nett",
+   "Nettipakaraṇa",
+   "action",
+   "for",
+   "i",
+   "iii",
+   "iii",
+   "iv",
+   "nbsp",
+   "nbsp",
+   "pahoti",
+   "suitable"
+  ],
+  "after": [
+   "A",
+   "AN",
+   "D",
+   "DN",
+   "M",
+   "M",
+   "MN",
+   "MN",
+   "Nett",
+   "Nettipakaraṇa",
+   "i",
+   "iii",
+   "iii",
+   "iv",
+   "nbsp",
+   "nbsp",
+   "pahoti"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 2320,
+  "before": [
+   "VbhA",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "VbhA",
+   "Word",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；加脚注标记（含 Word）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 2359,
+  "before": [
+   "Sangha",
+   "ariya-saṅgha",
+   "nbsp",
+   "nbsp",
+   "sammati-saṅgha",
+   "sangha",
+   "sāvaka-saṅgha"
+  ],
+  "after": [
+   "ariya-saṅgha",
+   "nbsp",
+   "nbsp",
+   "sammati-saṅgha",
+   "sāvaka-saṅgha"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "path-factors-of-wisdom.md",
+  "line": 492,
+  "before": [
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "D",
+   "DN",
+   "S",
+   "SN",
+   "avijjā",
+   "being",
+   "comes",
+   "ii",
+   "into",
+   "nbsp",
+   "nbsp",
+   "pahoti",
+   "v",
+   "v",
+   "v",
+   "vijjā"
+  ],
+  "after": [
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "D",
+   "DN",
+   "S",
+   "SN",
+   "avijjā",
+   "ii",
+   "nbsp",
+   "nbsp",
+   "pahoti",
+   "v",
+   "v",
+   "v",
+   "vijjā"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "path-factors-of-wisdom.md",
+  "line": 537,
+  "before": [
+   "aspiration",
+   "attitude",
+   "intention",
+   "motive",
+   "nbsp",
+   "nbsp",
+   "right",
+   "right",
+   "right",
+   "right",
+   "sammā-saṅkappa"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp",
+   "sammā-saṅkappa"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 457,
+  "before": [
+   "A",
+   "Buddhist",
+   "Dictionary",
+   "Dictionary",
+   "Dictionary",
+   "Monier",
+   "Monier-Williams",
+   "Pali-English",
+   "Sanskrit-English",
+   "Sir",
+   "Terminology",
+   "of",
+   "sammata",
+   "sammati",
+   "sammati",
+   "sammati",
+   "sammati",
+   "sammati",
+   "sammati",
+   "sammati-desanā",
+   "sammati-sacca",
+   "sammuti",
+   "sammuti",
+   "sammuti",
+   "vimutti"
+  ],
+  "after": [
+   "sammati",
+   "sammati",
+   "sammuti",
+   "sammuti",
+   "vimutti"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 757,
+  "before": [
+   "cognizable",
+   "mind-objects",
+   "nbsp",
+   "nbsp",
+   "objects"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1410,
+  "before": [
+   "DhsA",
+   "brahmavihāra",
+   "ca",
+   "etesaṁ",
+   "kattukamyatā-chando",
+   "nbsp",
+   "nbsp",
+   "sabbesampi",
+   "ādi"
+  ],
+  "after": [
+   "DhsA",
+   "Word",
+   "brahmavihāra",
+   "ca",
+   "etesaṁ",
+   "kattukamyatā-chando",
+   "nbsp",
+   "nbsp",
+   "sabbesampi",
+   "ādi"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；加脚注标记（含 Word）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 18,
+  "before": [
+   "abhiññā",
+   "iddhi",
+   "lokiya",
+   "lokuttara",
+   "pāṭihāriya",
+   "supermundane",
+   "supernatural"
+  ],
+  "after": [
+   "abhiññā",
+   "iddhi",
+   "lokiya",
+   "lokuttara",
+   "pāṭihāriya"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 44,
+  "before": [
+   "Characteristics",
+   "Three",
+   "characteristics",
+   "three"
+  ],
+  "after": [],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1851,
+  "before": [
+   "God",
+   "Jao",
+   "Jao",
+   "Jao",
+   "Pen",
+   "Phra",
+   "Phra",
+   "Phra",
+   "Phu"
+  ],
+  "after": [
+   "Jao",
+   "Jao",
+   "Jao",
+   "Pen",
+   "Phra",
+   "Phra",
+   "Phra",
+   "Phu"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1853,
+  "before": [
+   "God"
+  ],
+  "after": [
+   "Jao",
+   "Phra"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；改写"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1874,
+  "before": [
+   "anattā",
+   "attā",
+   "nbsp",
+   "nbsp",
+   "nonself",
+   "not-self",
+   "self",
+   "selfless",
+   "selfless",
+   "selflessness",
+   "soul",
+   "soullessness",
+   "ātman"
+  ],
+  "after": [
+   "attā",
+   "nbsp",
+   "nbsp",
+   "ātman"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1943,
+  "before": [
+   "Cattārīsākāra-anupassanakathāvaṇṇanā",
+   "Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā",
+   "VismṬ",
+   "dukkha",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Cattārīsākāra-anupassanakathāvaṇṇanā",
+   "Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā",
+   "VismṬ",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 2093,
+  "before": [
+   "He",
+   "a",
+   "big",
+   "ego",
+   "ego",
+   "has",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 2114,
+  "before": [
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "appamāda",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；改写"
+ },
+ {
+  "file": "virtuous-friendship.md",
+  "line": 814,
+  "before": [
+   "completely",
+   "extinguishment",
+   "nbsp",
+   "nbsp",
+   "quenched"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp",
+   "parinibbāna"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；改写"
+ },
+ {
+  "file": "virtuous-friendship.md",
+  "line": 820,
+  "before": [
+   "Thag",
+   "Thag",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Thag",
+   "Thag",
+   "Word",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；加脚注标记（含 Word）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 397,
+  "before": [
+   "analytical",
+   "attention",
+   "attention",
+   "attention",
+   "attention",
+   "attention",
+   "attentive",
+   "careful",
+   "careful",
+   "consideration",
+   "consideration",
+   "consideration",
+   "considered",
+   "critical",
+   "genetical",
+   "mind-work",
+   "ordered",
+   "orderly",
+   "proper",
+   "proper",
+   "reasoned",
+   "reasoned",
+   "reasoning",
+   "reflection",
+   "reflection",
+   "reflection",
+   "reflection",
+   "reflection",
+   "systematic",
+   "systematic",
+   "thinking",
+   "wise",
+   "yoniso-manasikāra",
+   "yoniso-manasikāra"
+  ],
+  "after": [
+   "yoniso-manasikāra"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 1848,
+  "before": [
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "D",
+   "DN",
+   "Dhamma",
+   "i",
+   "ii",
+   "nbsp",
+   "nbsp",
+   "v",
+   "v",
+   "yoniso-manasikāra"
+  ],
+  "after": [
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "D",
+   "DN",
+   "Dhamma",
+   "Word",
+   "i",
+   "ii",
+   "nbsp",
+   "nbsp",
+   "v",
+   "v",
+   "yoniso-manasikāra"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论；加脚注标记（含 Word）"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 392,
+  "before": [
+   "Khandhaniddesavaṇṇanā",
+   "Paññāpabhedakathāvaṇṇanā",
+   "VbhA",
+   "VismṬ",
+   "diṭṭhi",
+   "kammassakatā-ñāṇa",
+   "saccānulomika-ñāṇa",
+   "samādhi",
+   "samāpannassa-paññā",
+   "samāpatti",
+   "saññā",
+   "vipassanā-ñāṇa",
+   "ñāṇa"
+  ],
+  "after": [
+   "Khandhaniddesavaṇṇanā",
+   "Paññāpabhedakathāvaṇṇanā",
+   "VbhA",
+   "VismṬ",
+   "kammassakatā-ñāṇa",
+   "saccānulomika-ñāṇa",
+   "samādhi",
+   "samāpannassa-paññā",
+   "samāpatti",
+   "vipassanā-ñāṇa"
+  ],
+  "round": "reader-e-e02",
+  "why": "E02（sp0-ch02-036）：删去与附录一重复的译者注括号说明，saññā、diṭṭhi、ñāṇa 不再在此列出；巴利字符串本身未改"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 310,
+  "before": [
+   "anindriyabaddha",
+   "dukkha",
+   "dukkha",
+   "dukkha",
+   "dukkhaṁ",
+   "dukkhā",
+   "indriyabaddha",
+   "sabbe",
+   "saṅkhārā",
+   "taṁ",
+   "yad’aniccaṁ"
+  ],
+  "after": [
+   "anindriyabaddha",
+   "dukkha",
+   "dukkha",
+   "dukkhaṁ",
+   "dukkhā",
+   "indriyabaddha",
+   "sabbe",
+   "saṅkhārā",
+   "taṁ",
+   "yad’aniccaṁ"
+  ],
+  "round": "reader-e-e03",
+  "why": "E03（sp0-ch03-001#3）：句末“三法印之苦”已足以指称，删重复的（dukkha）；首注保留"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 422,
+  "before": [
+   "dukkha"
+  ],
+  "after": [],
+  "round": "reader-e-e03",
+  "why": "E03（sp0-ch03-001#6）：苦相已带 dukkha-lakkhaṇa 括注，删多余的（dukkha）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 428,
+  "before": [
+   "dukkha",
+   "dukkha",
+   "dukkha"
+  ],
+  "after": [
+   "dukkha",
+   "dukkha"
+  ],
+  "round": "reader-e-e03",
+  "why": "E03（sp0-ch03-001#2）：同句第二个（dukkha）机械重复，删；隔句一处保留"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 947,
+  "before": [
+   "attā",
+   "attā",
+   "nirattā",
+   "nirattā",
+   "nirattā"
+  ],
+  "after": [
+   "attā",
+   "attā",
+   "nirattā",
+   "nirattā"
+  ],
+  "round": "reader-e-e03",
+  "why": "E03（sp0-ch03-019）：重写“与它成对的 nirattā”一句，删去重复的巴利词；巴利字符串本身未改"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1528,
+  "before": [],
+  "after": [
+   "paccayākāra"
+  ],
+  "round": "reader-e-e04",
+  "why": "E04（sp2-ch04-011）：引文“缘起性”依 TH ปัจจยาการ 改“因缘过程”，首现补巴利 paccayākāra"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1689,
+  "before": [
+   "abhijāna",
+   "abhiññā",
+   "abhiññā",
+   "sabhāva-lakkhaṇa"
+  ],
+  "after": [
+   "abhijānana",
+   "abhiññā",
+   "abhiññā",
+   "sabhāva-lakkhaṇa"
+  ],
+  "round": "reader-e-e04",
+  "why": "E04（sp2-ch04-015）：TH อภิชานน，订正英译漏拼 abhijāna → abhijānana"
+ }
+]

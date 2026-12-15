@@ -1,3 +1,102 @@
 [
-  {"kind": "speaker_unfreeze", "file": "*", "round": "reader-e（承 reader-d-d16）", "approved_by": "User 2026-12-12", "why": "经文 blockquote 中的说话人标签〔X：〕解冻：可改称呼（如「尊者」前置），不得删去标签。D 轮定案，E 轮继续有效。"}
+ {
+  "kind": "speaker_unfreeze",
+  "file": "*",
+  "round": "reader-e（承 reader-d-d16）",
+  "approved_by": "User 2026-12-12",
+  "why": "经文 blockquote 中的说话人标签〔X：〕解冻：可改称呼（如「尊者」前置），不得删去标签。D 轮定案，E 轮继续有效。"
+ },
+ {
+  "kind": "url_change",
+  "file": "authors-postscript.md",
+  "line": 154,
+  "before": "https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-31-安迦尼迦婆罗堕阇婆阇长老偈-aṅgaṇikabhāradvājattheragāthā",
+  "after": "https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-31-安迦尼迦婆罗堕阇长老偈-aṅgaṇikabhāradvājattheragāthā",
+  "round": "reader-e（AIPali 锚点更新）",
+  "approved_by": "User 2026-12-15",
+  "why": "AIPali 2026-12-14/15 改标题后锚点随之改变，按 projects/aipali/reports/heading_changes.tsv 换新锚点；链接文字与正文经名不改"
+ },
+ {
+  "kind": "url_change",
+  "file": "awakened-beings.md",
+  "line": 994,
+  "before": "https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-161-阿提木得长老偈-adhimuttattheragāthā",
+  "after": "https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-161-阿地目多长老偈-adhimuttattheragāthā",
+  "round": "reader-e（AIPali 锚点更新）",
+  "approved_by": "User 2026-12-15",
+  "why": "AIPali 2026-12-14/15 改标题后锚点随之改变，按 projects/aipali/reports/heading_changes.tsv 换新锚点；链接文字与正文经名不改"
+ },
+ {
+  "kind": "url_change",
+  "file": "awakened-beings.md",
+  "line": 2499,
+  "before": "https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-03-nanda/#3-ud-33-亚输迦-yasojasutta",
+  "after": "https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-03-nanda/#3-ud-33-耶输阇-yasojasutta",
+  "round": "reader-e（AIPali 锚点更新）",
+  "approved_by": "User 2026-12-15",
+  "why": "AIPali 2026-12-14/15 改标题后锚点随之改变，按 projects/aipali/reports/heading_changes.tsv 换新锚点；链接文字与正文经名不改"
+ },
+ {
+  "kind": "url_change",
+  "file": "dependent-origination.md",
+  "line": 2521,
+  "before": "https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-161-阿提木得长老偈-adhimuttattheragāthā",
+  "after": "https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-161-阿地目多长老偈-adhimuttattheragāthā",
+  "round": "reader-e（AIPali 锚点更新）",
+  "approved_by": "User 2026-12-15",
+  "why": "AIPali 2026-12-14/15 改标题后锚点随之改变，按 projects/aipali/reports/heading_changes.tsv 换新锚点；链接文字与正文经名不改"
+ },
+ {
+  "kind": "url_change",
+  "file": "happiness.md",
+  "line": 2691,
+  "before": "https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#6-an-660-尊者象舍利子经-hatthisāriputtasutta",
+  "after": "https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#6-an-660-尊者象舍利弗经-hatthisāriputtasutta",
+  "round": "reader-e（AIPali 锚点更新）",
+  "approved_by": "User 2026-12-15",
+  "why": "AIPali 2026-12-14/15 改标题后锚点随之改变，按 projects/aipali/reports/heading_changes.tsv 换新锚点；链接文字与正文经名不改"
+ },
+ {
+  "kind": "url_change",
+  "file": "three-characteristics.md",
+  "line": 1525,
+  "before": "https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-613-悉利曼德长老偈-sirimaṇḍattheragāthā",
+  "after": "https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-613-尸利曼陀长老偈-sirimaṇḍattheragāthā",
+  "round": "reader-e（AIPali 锚点更新）",
+  "approved_by": "User 2026-12-15",
+  "why": "AIPali 2026-12-14/15 改标题后锚点随之改变，按 projects/aipali/reports/heading_changes.tsv 换新锚点；链接文字与正文经名不改"
+ },
+ {
+  "kind": "headings",
+  "file": "dependent-origination.md",
+  "before": "## 附录六：止息",
+  "after": "## 附录六：灭",
+  "round": "reader-e（P-077 英文专项）",
+  "approved_by": "User 2026-12-15",
+  "why": "A-DO：nirodha 依中文通行译法作“灭”，删英文 cessation 讨论"
+ },
+ {
+  "kind": "refs",
+  "file": "nibbana-supreme-peace.md",
+  "line": 164,
+  "before": [
+   "p. 385"
+  ],
+  "after": [],
+  "round": "reader-e（P-077 英文专项）",
+  "approved_by": "User 2026-12-15",
+  "why": "英文专项：删英文版页码/改出处写法"
+ },
+ {
+  "kind": "refs",
+  "file": "nibbana-supreme-peace.md",
+  "line": 1603,
+  "before": [],
+  "after": [
+   "No. 1648"
+  ],
+  "round": "reader-e（P-077 英文专项）",
+  "approved_by": "User 2026-12-15",
+  "why": "英文专项：删英文版页码/改出处写法"
+ }
 ]

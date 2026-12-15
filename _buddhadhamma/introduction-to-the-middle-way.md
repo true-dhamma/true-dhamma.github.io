@@ -919,10 +919,10 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[21\] 有关三学的法义解释，请参阅附录一。[&nbsp;↩&nbsp;](#fr-fn21)
 {: id="fn-fn21"}
 
-\[22\] 译者注：作者在此所附英译意为“更高层次的德行训练”（training in higher morality）。[&nbsp;↩&nbsp;](#fr-fn22)
+\[22\] \[本条脚注待删除\]译者注：作者在此所附英译意为“更高层次的德行训练”（training in higher morality）。[&nbsp;↩&nbsp;](#fr-fn22)
 {: id="fn-fn22"}
 
-\[23\] 译者注：作者在此所附的两种英译，分别意为“更高层次的心智训练”（training in higher mentality）和“更高层次的心智调御训练”（training in higher mental discipline）。[&nbsp;↩&nbsp;](#fr-fn23)
+\[23\] \[本条脚注待删除\]译者注：作者在此所附的两种英译，分别意为“更高层次的心智训练”（training in higher mentality）和“更高层次的心智调御训练”（training in higher mental discipline）。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
 \[24\] “律”（vinaya）一词常被佛教学者狭义地解释，仅指处理个人行为的规章制度。[&nbsp;↩&nbsp;](#fr-fn24)

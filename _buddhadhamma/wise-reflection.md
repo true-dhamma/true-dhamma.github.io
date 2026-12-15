@@ -389,12 +389,12 @@ manasikāra 被译为“心的活动”“思惟”“考量”“反思”“�
 
 这四个定义描述了称为“如理作意”（yoniso-manasikāra）的作意的各种属性。在任何时候，如理作意都可能具备这些属性的全部或一部分。这四个定义可以简要概括为“方法性思惟”“系统性思惟”“分析性思惟”或“引发善法的思惟”。然而，要为 yoniso-manasikāra 找到单一的定义或译名并不容易。大多数译名只能捕捉这个词的部分意涵，并不全面；另一种做法是像上文那样给出冗长的定义。
 
-这个词虽然难译，但这种作意方式有一些突出的属性足以代表其余属性，也可以简要译出，例如“方法性思惟”“善巧思惟”“分析性思惟”和“探究性思惟”。对这个巴利语术语有了透彻的理解之后，采用“如理作意”“系统的作意”或“审慎的作意”等简洁译法就很方便（参见附注 15.3“如理作意的英译”）。
+这个词虽然难译，但这种作意方式有一些突出的属性足以代表其余属性，也可以简要译出，例如“方法性思惟”“善巧思惟”“分析性思惟”和“探究性思惟”。对这个巴利语术语有了透彻的理解之后，采用“如理作意”“系统的作意”或“审慎的作意”等简洁译法就很方便（参见附注 15.3“如理作意的几种理解”）。
 
-> **附注 15.3　如理作意的英译**
+> **附注 15.3　如理作意的几种理解**
 > {: id="note-15-3"}
 >
-> 如理作意（yoniso-manasikāra）有多种英文译法，其中一些偏重字面。若用中文说明其侧重点，包括：“适当的心的运作”（proper mind-work）、“恰当的注意”（proper attention）、“有条理的注意”（systematic attention）、“有理据的注意”（reasoned attention）、“专注的考量”（attentive consideration）、“有理据的考量”（reasoned consideration）、“经过考量的注意”（considered attention）、“审慎的考量”（careful consideration）、“审慎的注意”（careful attention）、“有序的思惟”（ordered thinking）、“有条理的推理”（orderly reasoning）、“追溯根源的思惟”（genetical reflection）、“审辨的思惟”（critical reflection）、“分析性的思惟”（analytical reflection）等。（译者注：本注出自英文译者。本书英文版中的 wise reflection〔明智的思惟〕和 systematic reflection〔系统的思惟〕，均用来表达如理作意〔yoniso-manasikāra〕。）
+> 如理作意（yoniso-manasikāra）一词有多种译解，有些偏重字面，有助于从不同侧面把握其义，例如：“恰当的心念运作”“恰当的注意”“有条理的注意”“有理据的注意”“专注的考量”“有理据的考量”“经过考量的注意”“审慎的考量”“审慎的注意”“有序的思惟”“有条理的推理”“追溯根源的思惟”“审辨的思惟”“分析性的思惟”等。
 
 前文已提到如理作意这一内在因素与他人指导或善友这一外在因素之间的关系。此处更仔细地来看，善友如何凭借信心的原则，帮助那些不善于独立思考和运用如理作意的人。
 
@@ -928,7 +928,7 @@ manasikāra 被译为“心的活动”“思惟”“考量”“反思”“�
 
 不应仓促地试图摆脱问题，也不应该在修行中过于急躁。例如，佛陀虽然清楚了解欲的许多害处和过失，但在看到摆脱欲的出路之前，并未断言自己不会再沉溺其中：[\[42\]](#fn-fn42){:id="fr-fn42"}
 
-> 比丘们，在我觉悟之前，当我还是一个菩萨尚未开悟时，我心中曾生起这样的想法：“世间的乐味（assāda）是什么，世间的过患（ādīnava）是什么，世间的出离（nissaraṇa）是什么？”于是我想到：“凡是依世间而生的乐与喜，就是世间的乐味；世间无常、是苦、会变易，这就是世间的过患；消除并舍弃对世间的欲求和贪爱〔即涅槃〕，这就是世间的出离之道。”
+> 比丘们，在我觉悟之前，当我还是一个菩萨尚未开悟时，我心中曾生起这样的想法：“世间的乐味（assāda）是什么，世间的过患（ādīnava）是什么，世间的出离（nissaraṇa）是什么？”于是我想到：“凡是依世间而生的乐与喜，就是世间的乐味；世间无常、是苦、会变易，这就是世间的过患；消除并舍弃对世间的欲求和贪爱（即涅槃），这就是世间的出离之道。”
 >
 > 比丘们，我曾寻求世间的乐味（assāda）。凡世间有的乐味，我都已找到；世间乐味的程度如何，我都已凭智慧清楚看到。我曾寻求世间的过患（ādīnava）。凡世间有的过患，我都已找到；世间过患的程度如何，我都已凭智慧清楚看到。我曾寻找世间的出离之道。世间的出离之道我已找到；世间出离之道的程度如何，我都已凭智慧清楚看到。
 >
@@ -949,7 +949,7 @@ manasikāra 被译为“心的活动”“思惟”“考量”“反思”“�
 > 比丘们，那些沙门婆罗门若不能如实了知欲乐的乐味是乐味，过患是过患，出离是出离，而能自己遍知（pariññā）欲乐，或教导他人使其遍知欲乐，这是不可能的。那些沙门婆罗门若能如实了知欲乐的乐味是乐味，过患是过患，出离是出离，而能自己遍知欲乐，或教导他人使其遍知欲乐，这是可能的。  
 > [MN 13 / M i 87-88](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}, Mahādukkhakkhandha Sutta
 >
-> 比丘们，欲乐的乐味是什么？……依这五欲而生起的乐与喜，就是欲乐的乐味。欲乐的过患是什么？……此世可见的苦聚……来世的苦聚……欲乐的出离是什么？它是除去欲求和贪爱，舍弃对欲乐的欲求和贪爱〔即涅槃〕。这就是欲乐的出离。  
+> 比丘们，欲乐的乐味是什么？……依这五欲而生起的乐与喜，就是欲乐的乐味。欲乐的过患是什么？……此世可见的苦聚……来世的苦聚……欲乐的出离是什么？它是除去欲求和贪爱，舍弃对欲乐的欲求和贪爱（即涅槃）。这就是欲乐的出离。  
 > [MN 13 / M i 85-87](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}, [MN 14 / M i 92](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}
 
 <!-- quotation-boundary -->
@@ -1019,7 +1019,7 @@ manasikāra 被译为“心的活动”“思惟”“考量”“反思”“�
 > **附注 15.5　作者注**
 > {: id="note-15-5"}
 >
-> 最初，我对最后三种思惟（第 8-10 种）写得很详尽，篇幅超过其他几种，但原稿已经遗失。本章收录的只是原稿的核心内容，是重新撰写的替代稿。这份新稿与原稿的写作时间相隔约十个月，将近一年，并且是在偏远的住处写成的，手边没有完整的典籍。此外，这一部分当初也没有写下大纲。因此，这份材料的次第和内容与原稿相比，可能有所缺漏、多出或出入。〔译者注：此句依泰文原版译出；英文版作“新稿的写作时间比原稿少了十个月”。〕特别是，当时我试图使这份材料保持简短，以赶上已被拖延很久的出版截止日期。
+> 最后三种思惟（第 8-10 种）原本写得很详尽，篇幅超过其他几种，但原稿已经遗失。本章收录的只是原稿的核心内容，是重新撰写的替代稿。这份新稿与原稿的写作时间相隔约十个月，将近一年，并且是在偏远的住处写成的，手边没有完整的典籍。此外，这一部分当初也没有写下大纲。因此，这份材料的次第和内容与原稿相比，可能有所缺漏、多出或出入。特别是，当时力求使这份材料保持简短，以赶上已被拖延很久的出版截止日期。
 
 这种思惟方式作用重大：它在思惟当下产生善念和善行，帮助纠正长期以来的消极习惯和倾向，同时养成新的善习惯取而代之。
 
@@ -1183,7 +1183,7 @@ manasikāra 被译为“心的活动”“思惟”“考量”“反思”“�
 >
 > 例如：J. I. 267；J. IV. 269；J. VI. 43
 >
-> 你们当以不放逸成就一切。[\[59\]](#fn-fn59){:id="fr-fn59"}〔佛陀的遗言〕  
+> 你们当以不放逸成就一切。[\[59\]](#fn-fn59){:id="fr-fn59"}（佛陀的遗言）  
 > [DN 16 / D ii 156](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}, Mahāparinibbāna Sutta
 
 以下例子说明比丘在履行职责时应如何考虑未来：
@@ -1845,7 +1845,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[13\] 关于如理作意作为信心的根本原因，例如：ItA. II. 79。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
-\[14\] 参见 [DN 16 / D ii 100-101](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；另参见注 27。成为自己的依怙，即以法（Dhamma）为依怙。这指的是以精进、正念、正知和智慧生活，依照四念住的教导，彻底了知身体、感受、心和心所法。如理作意（yoniso-manasikāra）滋养正念并产生智慧（[AN 2.127 / A i 87-88](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-119-180-tatiyapannasaka/#19-an-2127-他声与如理作意){: target="_blank" rel="noopener"}；[AN 10.61 / A v 115](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"}；[AN 10.62 / A v 118](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#2-an-1062-有爱经-taṇhāsutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn14)
+\[14\] \[本条脚注编号引用待Word更新\]参见 [DN 16 / D ii 100-101](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；另参见注 27。成为自己的依怙，即以法（Dhamma）为依怙。这指的是以精进、正念、正知和智慧生活，依照四念住的教导，彻底了知身体、感受、心和心所法。如理作意（yoniso-manasikāra）滋养正念并产生智慧（[AN 2.127 / A i 87-88](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-119-180-tatiyapannasaka/#19-an-2127-他声与如理作意){: target="_blank" rel="noopener"}；[AN 10.61 / A v 115](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"}；[AN 10.62 / A v 118](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#2-an-1062-有爱经-taṇhāsutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
 \[15\] 例如：[SN 46.2 / S v 65](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#2-sn-462-身经-kāyasutta){: target="_blank" rel="noopener"}；[SN 46.35 / S v 94](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-31-40-nivarana/#5-sn-4635-如理作意经之一-ayonisomanasikārasutta){: target="_blank" rel="noopener"}；[SN 46.51 / S v 103-104](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#1-sn-4651-食经-āhārasutta){: target="_blank" rel="noopener"}；[AN 10.61 / A v 115](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"}；[AN 10.62 / A v 118](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#2-an-1062-有爱经-taṇhāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn15)
@@ -1920,7 +1920,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[38\] 见 [AN 10.1–2 / A v 1-3](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}；[AN 11.1 / A v 311-312](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#1-an-111-何义经-kimatthiyasutta){: target="_blank" rel="noopener"} 中相似的段落。[&nbsp;↩&nbsp;](#fr-fn38)
 {: id="fn-fn38"}
 
-\[39\] “不识善者”是对 anattha-kusala 的翻译，这个词字面意思是“抓不住要点的聪明人”。《名义灯》（Abhidhānappadīpikā）提供了“义”（attha）一词的九种不同定义。请注意，在《巴利三藏》的次要文献和义注中，attha 一词通常用作“意为”或“在……意义上”，例如：“因‘不散乱’之义，故称正定”（Ps. I. 21；与 Ps. II. 96 相似）；“因‘善安立’之义，故称定”（Vism. 84-85）。不过，在原始巴利典籍中，这个词表示“利益”或“目标”，例如：“定的利益〔或目的〕是如实知见”（例如：[AN 10.1 / A v 1-2](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn39)
+\[39\] “不识善者”是对 anattha-kusala 的翻译，这个词字面意思是“抓不住要点的聪明人”。《名义灯》（Abhidhānappadīpikā）提供了“义”（attha）一词的九种不同定义。请注意，在《巴利三藏》的次要文献和义注中，attha 一词通常用作“意为”或“在……意义上”，例如：“因‘不散乱’之义，故称正定”（Ps. I. 21；与 Ps. II. 96 相似）；“因‘善安立’之义，故称定”（Vism. 84-85）。不过，在原始巴利典籍中，这个词表示“利益”或“目标”，例如：“定的利益（或目的）是如实知见”（例如：[AN 10.1 / A v 1-2](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
 \[40\] “事物的根源”是 yoniso 的翻译。义注以崇高、理想化的角度解释《巴利三藏》中的这段话，指出此处的“考察事物”指的是对四圣谛的如理作意，以道智（magga-paññā）和观（vipassanā）证悟真相（AA. IV. 1）。[&nbsp;↩&nbsp;](#fr-fn40)

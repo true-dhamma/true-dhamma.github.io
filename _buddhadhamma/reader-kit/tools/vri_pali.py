@@ -2,7 +2,7 @@
 """Look up VRI (Chaṭṭha Saṅgāyana) Pali text for collation. Read-only.
 
 Data: VRI romanized XML from github.com/VipassanaTech/tipitaka-xml (folder romn, UTF-16), cloned to
-BDCN/workspace/source/vri-tipitaka-xml/romn (override with --root or env VRI_ROMN).
+td-dev shared/vri/data/raw/tipitaka-xml/romn (override with --root or env VRI_ROMN).
 First use builds a plain-text cache next to it (vri-text/), one line per paragraph:
   <para-no>\t<PTS pages in this para, e.g. P1.0149 P1.0150>\t<text>
 
@@ -15,7 +15,11 @@ The book writes ṁ, VRI writes ṃ; both are accepted and output keeps VRI spel
 """
 import argparse, glob, os, re, sys
 
-DEF_ROOT = os.environ.get("VRI_ROMN", "/Users/Crossday/Documents/Claude/BDCN/workspace/source/vri-tipitaka-xml/romn")
+# 2026-12-14 起默认用 td-dev 共用的 VRI 下载（shared/vri/tools/fetch_vri.sh 生成，UTF-16 原文）；旧的 BDCN 本地路径作后备。
+_TD = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), *[".."] * 6))
+_SHARED = os.path.join(_TD, "shared", "vri", "data", "raw", "tipitaka-xml", "romn")
+_OLD = os.path.join(_TD, "projects", "bdcn", "workspace", "source", "vri-tipitaka-xml", "romn")
+DEF_ROOT = os.environ.get("VRI_ROMN", _SHARED if os.path.isdir(_SHARED) or not os.path.isdir(_OLD) else _OLD)
 NIKAYA = {"D": "s01", "M": "s02", "S": "s03", "A": "s04", "Vin": "vin"}
 ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6}
 

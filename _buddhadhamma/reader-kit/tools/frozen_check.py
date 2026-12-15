@@ -95,6 +95,15 @@ for f in files:
                     if ok: f_allowed.append((f,'headings',y))
                     else: d.append(f'{x} -> {y}')
                 if d: bad.append((f,k,d[:10]))
+            elif k=='urls' and len(mb[k])==len(mw[k]):
+                # User 特批改链接目标（frozen-allow kind=url_change，按 file+before+after 逐条核对；如 2026-12-14 AIPali 标题改动后的新锚点）
+                gone=collections.Counter(mb[k])-collections.Counter(mw[k]); new=collections.Counter(mw[k])-collections.Counter(mb[k])
+                d=[]
+                for x in gone.elements():
+                    a=[a for a in FALLOW if a.get('kind')=='url_change' and a['file']==f and a['before']==x and new[a['after']]>0]
+                    if a: new[a[0]['after']]-=1; f_allowed.append((f,'url_change',a[0]['after'][-60:]))
+                    else: d.append(x[-60:])
+                if d or +new: bad.append((f,k,d[:10] or 'unmatched new url'))
             elif k=='list_markers' and len(mb[k])==len(mw[k]):
                 # 有序列表重新编号（User 特批，frozen-allow kind=list_renumber）：只许数字变，前缀与总宽度不变
                 d=[]

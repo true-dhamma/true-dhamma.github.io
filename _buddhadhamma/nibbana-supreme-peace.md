@@ -10,14 +10,14 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 ## 导论
 
-人遭遇诸多磨难。这种情况可以一言以蔽之：苦（dukkha）（参见附注 6.1“‘苦’的译文”）。大多数人都坦承，无论是在个人层面还是社会层面，生活都要面对问题。这些问题影响着人的安乐，并带来道德困境。仔细审视就会发现，所有这些问题都源于同一个根源：人的生命本质上就带有问题，或者说容易滋生问题。
+人遭遇诸多磨难。这种情况可以一言以蔽之：苦（dukkha）（参见附注 6.1“‘苦’的含义”）。大多数人都坦承，无论是在个人层面还是社会层面，生活都要面对问题。这些问题影响着人的安乐，并带来道德困境。仔细审视就会发现，所有这些问题都源于同一个根源：人的生命本质上就带有问题，或者说容易滋生问题。
 
 说生命的目的是追求快乐，这本身就暗示着苦，因为正是对快乐的追求显露出内在的不足，驱使人们寻求满足。这种苦有许多后果。对快乐的追求导致利益冲突和社会问题，始于个人层面的问题被放大并向外扩散。
 
-> **附注 6.1　“苦”的译文**
+> **附注 6.1　“苦”的含义**
 > {: id="note-6-1"}
 >
-> 译者注：“苦”（dukkha）有多种英文译法，分别侧重“痛苦”（suffering）、“不圆满、不令人满意”（unsatisfactoriness）、“压力”（stress）、“疼痛”（pain）和“悲苦”（misery）等含义。佛陀在不同语境中使用此词，最主要是在：
+> 译者注：“苦”（dukkha）含义很广，可分别侧重“痛苦”“不圆满、不令人满意”“逼迫与张力”“疼痛”和“悲苦”等不同侧面。佛陀在不同语境中使用此词，最主要是在：
 >
 > 1.  三法印中，指有为法（因缘和合之法）中固有的逼迫性（参见第三章“三法印”）；
 > 2.  四圣谛中，指由无明和渴爱引起的苦（参见第十九章“四圣谛”）；
@@ -103,7 +103,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 <!-- quotation-boundary -->
 
-> 比丘们，苦从何生起？依眼和色，眼识生起。三者和合为触。以触为缘，有受。以受为缘，有爱。这就是苦的生起。〔耳、鼻、舌、身、意亦同。〕  
+> 比丘们，苦从何生起？依眼和色，眼识生起。三者和合为触。以触为缘，有受。以受为缘，有爱。这就是苦的生起。（耳、鼻、舌、身、意亦同。）  
 > [SN 12.43 / S ii 72-73](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#3-sn-1243-苦经-dukkhasutta){: target="_blank" rel="noopener"}；[SN 35.106 / S iv 87](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-104-113-yogakkhemi/#3-sn-35106-苦经-dukkhasamudayasutta){: target="_blank" rel="noopener"}
 
 从上述经文中选取主要环节，生起过程可以表示如下：
@@ -121,7 +121,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 >     [MN 38 / M i 270](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}, Mahātaṇhāsaṅkhaya Sutta
 >
-> 2.  比丘们，苦的息灭是什么？依眼和色，眼识生起。三者和合为触。以触为缘，有受。以受为缘，有爱。那爱无余离贪而灭尽，取便止息。随着取的止息，有便止息。随着有的止息，生止息。随着生的止息，老、死、愁、悲、苦、忧、恼止息。如此，整个苦聚止息。这就是苦的息灭。〔耳、鼻、舌、身、意亦同。〕
+> 2.  比丘们，苦的息灭是什么？依眼和色，眼识生起。三者和合为触。以触为缘，有受。以受为缘，有爱。那爱无余离贪而灭尽，取便止息。随着取的止息，有便止息。随着有的止息，生止息。随着生的止息，老、死、愁、悲、苦、忧、恼止息。如此，整个苦聚止息。这就是苦的息灭。（耳、鼻、舌、身、意亦同。）
 >
 >     [SN 12.43 / S ii 72-73](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#3-sn-1243-苦经-dukkhasutta){: target="_blank" rel="noopener"}；[SN 35.106 / S iv 87](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-104-113-yogakkhemi/#3-sn-35106-苦经-dukkhasamudayasutta){: target="_blank" rel="noopener"}
 
@@ -161,7 +161,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 > *   “苦的三种终结”，即苦苦（dukkha-dukkha）、坏苦（vipariṇāma-dukkha）和行苦（saṅkhāra-dukkha）的终结：VismṬ.: Paṭhamo Bhāgo, Samādhiniddesavaṇṇanā, Samādhi-ānisaṁsakathāvaṇṇanā。
 > *   脱离“穿透之箭”：载于颂德·帕·摩诃萨摩纳·昭·功·帕耶·瓦吉拉那那瓦洛罗沙（Somdet Phra Mahāsamaṇa Chao Krom Phraya Vajirañāṇavarorasa；Mahāmakuta University Press, 1958, p. 55）所著的 Dhammavicāraṇa 中。
 >
-> 〔译者注：本注出自英文译者。此导言段落载于泰文版 p. 385。〕
+> 〔译者注：此导言段落见泰文原书第 385 页。〕
 
 轮回流转（saṁsāravaṭṭa）一经终止，轮回止息（vivaṭṭa）的状态便当下显现。[\[6\]](#fn-fn6){:id="fr-fn6"}并不是从轮回流转之处去到轮回止息之处，除非是打比方或作比较的说法。无明、渴爱和执取止息，涅槃同时在其位置显现。可以说，无明、渴爱和执取的止息就是涅槃。
 
@@ -192,7 +192,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 > 我所证得的法[\[9\]](#fn-fn9){:id="fr-fn9"}，深奥、难见、难证、寂静、殊胜、非逻辑思辨所能通达[\[10\]](#fn-fn10){:id="fr-fn10"}，微妙，唯智者能知。
 >
-> 这时，佛陀心中浮现这首偈颂：我如此辛苦才证得的法，现在不应教导；被贪嗔所困的人，难以觉悟此法。沉溺于贪欲、被黑暗〔无明〕笼罩的众生，将无法分辨那逆流而上、微妙、深奥、难见、精微的法。  
+> 这时，佛陀心中浮现这首偈颂：我如此辛苦才证得的法，现在不应教导；被贪嗔所困的人，难以觉悟此法。沉溺于贪欲、被黑暗（无明）笼罩的众生，将无法分辨那逆流而上、微妙、深奥、难见、精微的法。  
 > [MV 1 / Vin i 5](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MN 26 / M i 168](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}
 
 尽管法如此深奥难解，佛陀仍旧竭尽心力地教导和解释法。然而，涅槃无法仅凭思考来洞彻。没有词语或感知可以准确地描述或定义它。概念化和争论涅槃的主题只会导致误解。正确的方法是应用教法，以便亲证涅槃并为自己清晰地见到它。明白了这一点，与其说涅槃“不可思议”或“不可言喻”，不如依上引佛语，说它只是“难见、难证”。
@@ -423,7 +423,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 > 能被了知的境界（viññāṇa），非眼所见（anidassana）[\[31\]](#fn-fn31){:id="fr-fn31"}，无边（ananta），以及遍光（sabbato-pabhā）[\[32\]](#fn-fn32){:id="fr-fn32"}，它是大地之坚实所不能及的，水的湿性……火的热性……风的动性所不能及的，众生的存在……天神的威严……波阇波提（Pajāpati）的统治……梵天的宏伟……光音天梵天（Ābhassara）的光辉……遍净天梵天（Subhakiṇha）的美丽……广果天梵天（Vehapphala）的丰盛所不能及的，主宰者的主宰所不能及的，万物的全体性也不能及。
 >
-> 婆迦梵天对此回应说他要隐身不见，却没能做到。佛陀于是表示自己要隐身，随即隐没不见。梵天和他的随从只能听到佛陀的声音说：我见有之怖畏，也见寻求无有（vibhava）者仍在有中，我不称许任何有，也不执取于喜〔即有爱〕（bhava-taṇhā）。  
+> 婆迦梵天对此回应说他要隐身不见，却没能做到。佛陀于是表示自己要隐身，随即隐没不见。梵天和他的随从只能听到佛陀的声音说：我见有之怖畏，也见寻求无有（vibhava）者仍在有中，我不称许任何有，也不执取于喜（即有爱，bhava-taṇhā）。  
 > [MN 49 / M i 327-328](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-049-brahmanimantanika/){: target="_blank" rel="noopener"}, Brahmanimantanika Sutta
 
 另一个故事讲述了一位比丘穿越所有领域，直到到达梵天界，寻求一个问题的答案：
@@ -569,7 +569,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 > 一、当一位比丘舍弃无明并生起明时，随着无明的舍弃和明的生起，他不会生起福行、非福行或不动行。既然他不生起或造作诸行，他就不执着于世间任何事物。不执着，他就不躁动。[\[56\]](#fn-fn56){:id="fr-fn56"}不躁动，他亲自证得涅槃。他了知：“生已尽，梵行已立，所作已办，不受后有。”
 >
-> 二、如果他感受到乐受，他了知：“它是无常的”；他了知：“它不被执著”；他了知：“它不被贪恋（anabhinandita）”。如果他感受到苦受，他了知：“它是无常的”；他了知：“它不被执著”；他了知：“它不被贪恋”。如果他感受到不苦不乐受，他了知：“它是无常的”；他了知：“它不被执著”；他了知：“它不被贪恋”。如果他感受到乐受，他以离系心感受；如果他感受到苦受，他以离系心感受；如果他感受到不苦不乐受，他以离系心感受。如果他感受到受限于身体〔由五种生理感官之门〕的感受，他了知：“我感受到受限于身体的感受。”如果他感受到受限于生命〔由意门〕的感受，他了知：“我感受到受限于生命的感受。”他了知：“随着身体的崩坏，生命力的耗尽，一切所受（vedayitāni）不被贪恋（anabhinandita），将在此处〔十二处〕彻底清凉，只剩下遗骸。”
+> 二、如果他感受到乐受，他了知：“它是无常的”；他了知：“它不被执著”；他了知：“它不被贪恋（anabhinandita）”。如果他感受到苦受，他了知：“它是无常的”；他了知：“它不被执著”；他了知：“它不被贪恋”。如果他感受到不苦不乐受，他了知：“它是无常的”；他了知：“它不被执著”；他了知：“它不被贪恋”。如果他感受到乐受，他以离系心感受；如果他感受到苦受，他以离系心感受；如果他感受到不苦不乐受，他以离系心感受。如果他感受到受限于身体（由五种生理感官之门）的感受，他了知：“我感受到受限于身体的感受。”如果他感受到受限于生命（由意门）的感受，他了知：“我感受到受限于生命的感受。”他了知：“随着身体的崩坏，生命力的耗尽，一切所受（vedayitāni）不被贪恋（anabhinandita），将在此处（十二处）彻底清凉，只剩下遗骸。”
 >
 > 三、比丘们，譬如有人从陶工的窑中取出炽热的陶罐，放在平滑的地面上：它的热量将在那里散尽，只剩下烧好的陶罐。同样地，当他感受到受限于身体的感受……受限于生命的感受……他了知：“随着身体的崩坏，生命力的耗尽，一切所受不被贪恋，将在此处彻底清凉，只剩下遗骸。”  
 > 第一至第三段的出处：[SN 12.51 / S ii 82-83](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}, Parivīmaṁsana Sutta
@@ -1309,10 +1309,10 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[25\] 意为“纯粹”“圆满”的 kevala（梵语：kaivalya）是一个表达耆那教最终目标的词。在佛教《巴利三藏》中，这个词不直接指代涅槃，而是指已亲证涅槃者，例如 kevalī 或 kebalī，见于许多地方，例如：[MN 91 / M ii 144](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[SN 7.8 / S i 167](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-07-brahmana/sn-07-brahmana/#18-sn-78-拜火经-aggikasutta){: target="_blank" rel="noopener"}；[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 10.12 / A v 16](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#2-an-1012-五分-pañcaṅgasutta){: target="_blank" rel="noopener"}；[Snp 31 / Sn 88](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#31-snp-31-摩伽经-māghasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
-\[26\] 此事在《弥兰王问经》（Milindapañhā）中讨论：Book IV, Sattamo vaggo, no. 8: Nibbānassa Atthibhāvapañho（困境 65）。〔译者注：本注出自英文译者。此段落从原文第 341-342 页提前。〕[&nbsp;↩&nbsp;](#fr-fn26)
+\[26\] 此事在《弥兰王问经》（Milindapañhā）中讨论：Book IV, Sattamo vaggo, no. 8: Nibbānassa Atthibhāvapañho（困境 65）。〔译者注：此段落从泰文原书第 341-342 页移至此处。〕[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
-\[27\] 译者注：本注出自英文译者。此段落从原文第 382 页提前。[&nbsp;↩&nbsp;](#fr-fn27)
+\[27\] 译者注：此段落从泰文原书第 382 页移至此处。[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
 \[28\] 出处同正文前引《自说经》第八品第一至四经。[&nbsp;↩&nbsp;](#fr-fn28)
@@ -1339,7 +1339,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[35\] DA. II. 393；MA. II. 412。[&nbsp;↩&nbsp;](#fr-fn35)
 {: id="fn-fn35"}
 
-\[36\] 译者注：菩提比丘（Bhikkhu Bodhi）使用的拼写是“Upamañña clan”。[&nbsp;↩&nbsp;](#fr-fn36)
+\[36\] \[本条脚注待删除\]译者注：菩提比丘（Bhikkhu Bodhi）使用的拼写是“Upamañña clan”。[&nbsp;↩&nbsp;](#fr-fn36)
 {: id="fn-fn36"}
 
 \[37\] ItA. I. 164 指出，究竟上涅槃是不可分的；此划分仅是比喻性的。[&nbsp;↩&nbsp;](#fr-fn37)
@@ -1585,7 +1585,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[117\] 见于 Maṅgal.2, Rathavinītasuttavaṇṇanā, Sattavisuddhipañhavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn117)
 {: id="fn-fn117"}
 
-\[118\] 译者注：本注出自英文译者。本附录内容是《佛法》泰文版第 390 页的一个脚注。[&nbsp;↩&nbsp;](#fr-fn118)
+\[118\] 译者注：本附录内容原是泰文原书第 390 页的一个脚注。[&nbsp;↩&nbsp;](#fr-fn118)
 {: id="fn-fn118"}
 
 \[119\] [SN 35.75 / S iv 48](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#2-sn-3575-为病比丘说法之二-dutiyagilānasutta){: target="_blank" rel="noopener"}, Dutiyagilāna Sutta。[&nbsp;↩&nbsp;](#fr-fn119)
@@ -1600,5 +1600,5 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[122\] 讨论见 MA. II. 156。[&nbsp;↩&nbsp;](#fr-fn122)
 {: id="fn-fn122"}
 
-\[123\] 《解脱道论》英译本（译自汉译本），第 2 页。[&nbsp;↩&nbsp;](#fr-fn123)
+\[123\] 《解脱道论》卷一〈因缘品〉（大正藏第 32 册，No. 1648）。[&nbsp;↩&nbsp;](#fr-fn123)
 {: id="fn-fn123"}
