@@ -98,5 +98,49 @@
   "round": "reader-e（P-077 英文专项）",
   "approved_by": "User 2026-12-15",
   "why": "英文专项：删英文版页码/改出处写法"
+ },
+ {
+  "kind": "refs",
+  "file": "nibbana-supreme-peace.md",
+  "line": 1480,
+  "before": [
+   "A iii 34",
+   "AA. III. 244",
+   "AN 5.31",
+   "SA. III. 292",
+   "dilemma 54",
+   "dilemma 62",
+   "no. 3",
+   "no. 9"
+  ],
+  "after": [
+   "A iii 34",
+   "AA. III. 244",
+   "AN 5.31",
+   "SA. III. 292",
+   "no. 3",
+   "no. 9"
+  ],
+  "round": "reader-e-pre-e08",
+  "approved_by": "User 2026-12-16",
+  "why": "P-087（User 2026-12-16 按推荐 B）：脚注〔82〕英译本编号 dilemma 62／54 改「第 62 难题」「第 54 难题」"
+ },
+ {
+  "kind": "headings",
+  "file": "law-of-kamma.md",
+  "before": "#### 善与恶，以及善法与不善法",
+  "after": "#### 福德与恶，以及善法与不善法",
+  "round": "reader-e-pre-e08",
+  "approved_by": "User 2026-12-16",
+  "why": "P-082②：标题对应 TH บุญและบาป กับ กุศลและอกุศล 与本节正文的两对术语；对举译法经调研仍用福德与恶（恶行、善行、福行、恶业各有专指）"
+ },
+ {
+  "kind": "headings",
+  "file": "nibbana-supreme-peace.md",
+  "before": "### 涅槃一切皆可证得",
+  "after": "### 人人皆可证得涅槃",
+  "round": "reader-e-pre-e08",
+  "approved_by": "User 2026-12-16",
+  "why": "P-084 按推荐 B：原标题读似「涅槃的一切皆可证得」，改为与正文一致"
  }
 ]

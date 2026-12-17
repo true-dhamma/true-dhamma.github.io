@@ -1489,7 +1489,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[143\] DhsA. 213 说这指的是刹那的安止定。[&nbsp;↩&nbsp;](#fr-fn143)
 {: id="fn-fn143"}
 
-\[144\] Dhs. 60；VinṬ.：Tatiyapārājikaṁ, Paṭhamapaññatinidānavaṇṇanā；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Tividhakalyāṇavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn144)
+\[144\] Dhs. 60；VinṬ.：Tatiyapārājikaṁ, Paṭhamapaññattinidānavaṇṇanā；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Tividhakalyāṇavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn144)
 {: id="fn-fn144"}
 
 \[145\] 同上。[&nbsp;↩&nbsp;](#fr-fn145)

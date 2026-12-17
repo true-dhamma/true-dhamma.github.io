@@ -332,7 +332,7 @@
 2. T40-11 对称加注（仅同一套法数）。
 3. #19／R12-6 消除裸巴利与拼写规范化（含删英文复数 -s；普通巴利转小写）。
 4. 英文版原有明确巴利／梵语拼写错误，两级制：
-   - **第一级封闭白名单**（阶段二免批直接改，仍写入 latin-allow；**不含** sambuddhaṁ）：vimaṁsā→vīmaṁsā；avitthatā→avitathatā；diṭṭhave dhamme→diṭṭhe va dhamme；dṛishṭi→dṛṣṭi；Anāthapiṇḍaka→Anāthapiṇḍika；gahaṭṭa-vatta→gahaṭṭha-vatta；kuti→kuṭī；vanṇṇanā→vaṇṇanā；Majjhimā Nikāya→Majjhima Nikāya；ṡruti/ṡilpa→śruti/śilpa；Aṭṭhasālinī→Atthasālinī；upekkha→upekkhā；ākāraparivitaka→ākāraparivitakka；bhāvitabojjaṅgo→bhāvitabojjhaṅgo；Paramatthamañjusā→Paramatthamañjūsā。
+   - **第一级封闭白名单**（阶段二免批直接改，仍写入 latin-allow；**不含** sambuddhaṁ）：vimaṁsā→vīmaṁsā；avitthatā→avitathatā；diṭṭhave dhamme→diṭṭhe va dhamme；dṛishṭi→dṛṣṭi；Anāthapiṇḍaka→Anāthapiṇḍika；gahaṭṭa-vatta→gahaṭṭha-vatta；kuti→kuṭī；vanṇṇanā→vaṇṇanā；Majjhimā Nikāya→Majjhima Nikāya；ṡruti/ṡilpa→śruti/śilpa；Aṭṭhasālinī→Atthasālinī；upekkha→upekkhā；ākāraparivitaka→ākāraparivitakka；bhāvitabojjaṅgo→bhāvitabojjhaṅgo；Paramatthamañjusā→Paramatthamañjūsā；anantariya-kamma→ānantariya-kamma；dakshiṇā→dakṣiṇā〔Reader-E E07，sp3-ch07-005〕。
    - **已核合法、保留不改**：sampaṭicchanna；pittivisaya。
    - **第二级**（含 D-A：Namassamāno sambuddho→sambuddhaṁ 为偈颂格位，非字母笔误）：白名单外疑似错拼，先对勘原偈／VRI／DPD／SuttaCentral，确认后再改，或入待决。本阶段不改该偈。
 5. 〔Reader-E P-066 新增〕按 T40-18 调整巴利与中文的先后（「巴利（中文）」改「中文（巴利）」）、把「（= 巴利）」改为句内写法、给悬空裸巴利补中文：巴利字符串本身不变，免请示，仍逐处登记，why 写「T40-18」。按 T40-18 第 11 款补注巴利（拉丁词会增加）同样免请示、逐处登记，why 写「T40-18-补」。

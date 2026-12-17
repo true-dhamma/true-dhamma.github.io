@@ -4822,5 +4822,613 @@
   ],
   "round": "reader-e-e04",
   "why": "E04（sp2-ch04-015）：TH อภิชานน，订正英译漏拼 abhijāna → abhijānana"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 48,
+  "before": [
+   "bhavaṅga-citta",
+   "cetasika",
+   "citta-niyāma",
+   "sampaṭicchanna",
+   "santīraṇa",
+   "āvajjana"
+  ],
+  "after": [
+   "bhavaṅga-citta",
+   "cetasika",
+   "citta-niyāma",
+   "sampaṭicchana",
+   "santīraṇa",
+   "āvajjana"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp0-ch05-009）：领受心 sampaṭicchana（VRI），订正英译误拼 sampaṭicchanna"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 174,
+  "before": [
+   "adinnādāna",
+   "kāmesu-micchācāra",
+   "kāya-saṅkhāra",
+   "mano-saṅkhāra",
+   "musāvādā",
+   "pāṇātipāta",
+   "vacī-saṅkhāra"
+  ],
+  "after": [
+   "adinnādāna",
+   "kāmesu-micchācāra",
+   "kāya-saṅkhāra",
+   "mano-saṅkhāra",
+   "musāvāda",
+   "pāṇātipāta",
+   "vacī-saṅkhāra"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp0-ch05-020）：词干 musāvāda（musāvādā 为从格）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 274,
+  "before": [
+   "kamañña",
+   "lahu",
+   "mudu",
+   "paguṇa",
+   "passaddha",
+   "uju"
+  ],
+  "after": [
+   "kammañña",
+   "lahu",
+   "mudu",
+   "paguṇa",
+   "passaddha",
+   "uju"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp0-ch05-026#1）：订正 kamañña → kammañña（适业性）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 284,
+  "before": [
+   "anajjhosita",
+   "anallīna",
+   "anissita",
+   "anūpalitta",
+   "vimariyādikata-citta",
+   "vippamutta",
+   "visaññuta"
+  ],
+  "after": [
+   "anajjhosita",
+   "anallīna",
+   "anissita",
+   "anūpalitta",
+   "vimariyādikata-citta",
+   "vippamutta",
+   "visaññutta"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp0-ch05-026#2）：订正 visaññuta → visaññutta"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 348,
+  "before": [
+   "akusala",
+   "akusala",
+   "kusala",
+   "kusala",
+   "puñña",
+   "puñña",
+   "pāpa",
+   "pāpa"
+  ],
+  "after": [
+   "akusala",
+   "kusala",
+   "puñña",
+   "pāpa"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp5-ch05-002#3）：T40-18 第9款，同段紧接复注的巴利删去"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 363,
+  "before": [
+   "kusala",
+   "kusala",
+   "kusala",
+   "lokiya-kusala",
+   "opadhika",
+   "opadhika-puñña",
+   "puñña",
+   "puñña",
+   "puñña"
+  ],
+  "after": [
+   "kusala",
+   "lokiya-kusala",
+   "opadhika",
+   "opadhika-puñña",
+   "puñña",
+   "puñña"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp5-ch05-002#5）：T40-18 第9款，同段复注的巴利删去"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 389,
+  "before": [
+   "kusala",
+   "kusala",
+   "puñña",
+   "puñña"
+  ],
+  "after": [
+   "kusala",
+   "puñña"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp5-ch05-002#6）：T40-18 第9款，同句紧接复注的巴利删去"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 1130,
+  "before": [
+   "Pavāraṇā",
+   "pavāraṇā-kamma",
+   "saṅgha-kamma",
+   "vassa"
+  ],
+  "after": [
+   "pavāraṇā",
+   "pavāraṇā-kamma",
+   "saṅgha-kamma",
+   "vassa"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp3-ch05-041#3）：巴利普通名词小写，与同条首现一致"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 1368,
+  "before": [
+   "Brahma",
+   "brāhmaṇa",
+   "khattiya",
+   "sudda",
+   "vessa"
+  ],
+  "after": [
+   "Brahmā",
+   "brāhmaṇa",
+   "khattiya",
+   "sudda",
+   "vessa"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp0-ch05-062）：梵天 Brahmā"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 1378,
+  "before": [
+   "kamma"
+  ],
+  "after": [
+   "kamma",
+   "kamma"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp1-ch05-039#3、sp2-ch05-005）：与 L133 同一偈统一，补 kamma"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 1858,
+  "before": [
+   "ahosi-kamma",
+   "javana-citta",
+   "javana-vīthi"
+  ],
+  "after": [
+   "ahosi-kamma",
+   "javana-citta"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp5-ch05-002#7）：T40-18 第9款，前条已注，删 javana-vīthi"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 2279,
+  "before": [
+   "Ahaṁ",
+   "MV",
+   "Vin",
+   "bhavissāmi",
+   "i",
+   "itthannāmāya",
+   "nbsp",
+   "nbsp",
+   "nibbematiko",
+   "paṭikamma",
+   "paṭikara",
+   "paṭikarissāmi",
+   "tadā",
+   "taṁ",
+   "vematiko",
+   "yadā",
+   "āpattiyā",
+   "āpattiṁ",
+   "āvuso"
+  ],
+  "after": [
+   "Ahaṁ",
+   "MV",
+   "Vin",
+   "bhavissāmi",
+   "i",
+   "itthannāmāya",
+   "nbsp",
+   "nbsp",
+   "nibbematiko",
+   "paṭikamma",
+   "paṭikara",
+   "paṭikarissāmi",
+   "paṭikarissāmi",
+   "tadā",
+   "taṁ",
+   "vematiko",
+   "yadā",
+   "āpattiyā",
+   "āpattiṁ",
+   "āvuso"
+  ],
+  "round": "reader-e-e05",
+  "why": "E05（sp2-ch05-025）：动词形式 paṭikarissāmi（paṭikara 为词干）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 208,
+  "before": [
+   "amatamahānagara-nirvāna",
+   "dīpa",
+   "leṇa",
+   "nibbāna-nagara",
+   "puramuttamaṁ",
+   "ārogya"
+  ],
+  "after": [
+   "amatamahānagara-nirvāṇa",
+   "dīpa",
+   "leṇa",
+   "nibbāna-nagara",
+   "puramuttamaṁ",
+   "ārogya"
+  ],
+  "round": "reader-e-e06",
+  "why": "E06（sp0-ch06-032）：梵语形 nirvāṇa 补下点，依泰文 นฤพาน"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 448,
+  "before": [
+   "viññāṇa",
+   "viññāṇa",
+   "āyatana",
+   "āyatana"
+  ],
+  "after": [
+   "viññāṇa",
+   "āyatana"
+  ],
+  "round": "reader-e-e06",
+  "why": "E06（sp0-ch06-001#3、sp3-ch06-037）：合并短句，重复的 āyatana 只留一次；viññāṇa 改中文名相“识”加括注"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 450,
+  "before": [
+   "viññāṇa",
+   "viññāṇa"
+  ],
+  "after": [
+   "viññāṇa"
+  ],
+  "round": "reader-e-e06",
+  "why": "E06（sp0-ch06-001#5）：同段已出注，裸巴利 viññāṇa 改作中文“识”"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 513,
+  "before": [],
+  "after": [
+   "samparāyika"
+  ],
+  "round": "reader-e-e06",
+  "why": "E06（sp2-ch06-013）：补后世的（samparāyika），与上句现法的（diṭṭhadhammika）对称，依巴利与泰文"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 682,
+  "before": [],
+  "after": [
+   "ñāṇadassana"
+  ],
+  "round": "reader-e-e06",
+  "why": "E06（sp0-ch06-055）：DN 2 套语“智见（ñāṇadassana）”与四圣谛章统一"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 866,
+  "before": [
+   "atta-diṭṭhi",
+   "atta-saññā",
+   "atta-vādupādāna"
+  ],
+  "after": [
+   "atta-diṭṭhi",
+   "atta-saññā",
+   "attavādupādāna"
+  ],
+  "round": "reader-e-e06",
+  "why": "E06（sp0-ch06-068）：attavādupādāna 连写，与第 969 行统一"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1167,
+  "before": [
+   "anupādisesa-nibbāna",
+   "anupādisesa-puggala",
+   "bhava",
+   "puggala",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-puggala",
+   "sa-upādisesa-puggala",
+   "upādi"
+  ],
+  "after": [
+   "anupādisesa-nibbāna",
+   "anupādisesa-puggala",
+   "bhāva",
+   "puggala",
+   "sa-upādisesa-nibbāna",
+   "sa-upādisesa-puggala",
+   "upādi"
+  ],
+  "round": "reader-e-e06",
+  "why": "E06（sp0-ch06-077、sp0-ch06-001#14）：“状态”应为 bhāva（英译误作 bhava）；同段已出注的复合词改中文名相"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 197,
+  "before": [
+   "parikkhīṇa-bhava-saṁyojana",
+   "saṁyojana"
+  ],
+  "after": [
+   "bhava",
+   "parikkhīṇa-bhava-saṁyojana",
+   "saṁyojana"
+  ],
+  "round": "reader-e-e07",
+  "why": "E07（sp1-ch07-006、sp1-ch07-019、sp5-ch07-016）：已尽有结释义补出「有」（bhava），不回译 existence（TH ภพ）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 894,
+  "before": [
+   "abhicitta"
+  ],
+  "after": [
+   "ābhicetasika"
+  ],
+  "round": "reader-e-e07",
+  "why": "E07（sp0-ch07-019）：AN 4.35 巴利 catunnaṃ jhānānaṃ ābhicetasikānaṃ，abhicitta 误，订正为 ābhicetasika"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 1032,
+  "before": [
+   "citta"
+  ],
+  "after": [],
+  "round": "reader-e-e07",
+  "why": "E07（sp3-ch07-036）：「在关于心（citta）的特质一节中」改为指向「心的修习圆满」一节，括注随之去掉"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 1148,
+  "before": [
+   "ariya-puggala",
+   "asekha",
+   "bhāvita",
+   "dakkhiṇeyya-puggala"
+  ],
+  "after": [
+   "ariya-puggala",
+   "asekha",
+   "bhāvita",
+   "dakkhiṇeyya-puggala",
+   "lokānukampā"
+  ],
+  "round": "reader-e-e07",
+  "why": "E07（sp1-ch07-001#7）：「出于对世间的悲悯」补出巴利 lokānukampā（anukampā 作悲悯）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 2730,
+  "before": [
+   "nbsp",
+   "nbsp",
+   "yogakkhema"
+  ],
+  "after": [
+   "bhava",
+   "nbsp",
+   "nbsp",
+   "yogakkhema"
+  ],
+  "round": "reader-e-e07",
+  "why": "E07（sp1-ch07-071#1）：脚注 161 补出「有」（bhava），词表 bhava 作有"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 1492,
+  "before": [
+   "Dhs",
+   "Pathavīkasiṇaniddesavaṇṇanā",
+   "Paṭhamapaññatinidānavaṇṇanā",
+   "Tatiyapārājikaṁ",
+   "Tividhakalyāṇavaṇṇanā",
+   "VinṬ",
+   "VismṬ",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Dhs",
+   "Pathavīkasiṇaniddesavaṇṇanā",
+   "Paṭhamapaññattinidānavaṇṇanā",
+   "Tatiyapārājikaṁ",
+   "Tividhakalyāṇavaṇṇanā",
+   "VinṬ",
+   "VismṬ",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-pre-e08",
+  "why": "P-082③（User 2026-12-16 按推荐）：VinṬ. 复注篇名 Paṭhamapaññatti 补 t，与业的法则章脚注〔29〕同一拼写错一并改"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 2108,
+  "before": [
+   "AA",
+   "Avijjāpaccayāsaṅkhārapadakathāvaṇṇanā",
+   "I",
+   "II",
+   "II",
+   "ItA",
+   "Khandhaniddesavaṇṇanā",
+   "Paññābhūminiddesavaṇṇanā",
+   "Paṭhamapaññatinidānavaṇṇanā",
+   "Tatiyapārājikaṁ",
+   "UdA",
+   "VbhA",
+   "VinA",
+   "VinT",
+   "VinṬ",
+   "VismṬ",
+   "VismṬ",
+   "Viññāṇakkhandhakathāvaṇṇanā",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "AA",
+   "Avijjāpaccayāsaṅkhārapadakathāvaṇṇanā",
+   "I",
+   "II",
+   "II",
+   "ItA",
+   "Khandhaniddesavaṇṇanā",
+   "Paññābhūminiddesavaṇṇanā",
+   "Paṭhamapaññattinidānavaṇṇanā",
+   "Tatiyapārājikaṁ",
+   "UdA",
+   "VbhA",
+   "VinA",
+   "VinT",
+   "VinṬ",
+   "VismṬ",
+   "VismṬ",
+   "Viññāṇakkhandhakathāvaṇṇanā",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-pre-e08",
+  "why": "P-082③（User 2026-12-16 按推荐）：脚注〔29〕VinṬ. 复注篇名 Paṭhamapaññatti 补 t"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1480,
+  "before": [
+   "A",
+   "AA",
+   "AN",
+   "Book",
+   "Book",
+   "Chaṭṭhavaggo",
+   "Chaṭṭhavaggo",
+   "Gihipabbajitasammāpaṭipattipañho",
+   "Gihī-arahattapañho",
+   "III",
+   "III",
+   "IV",
+   "IV",
+   "Milindapañhā",
+   "Miln",
+   "Miln",
+   "SA",
+   "arahattaphala-vimutti",
+   "dilemma",
+   "dilemma",
+   "iii",
+   "nbsp",
+   "nbsp",
+   "no",
+   "no",
+   "upasampadā",
+   "vimuttanti",
+   "vimutti",
+   "vimuttinti",
+   "vimuttiyā",
+   "vimuttiyā",
+   "yadidaṁ",
+   "yadidaṁ"
+  ],
+  "after": [
+   "A",
+   "AA",
+   "AN",
+   "Book",
+   "Book",
+   "Chaṭṭhavaggo",
+   "Chaṭṭhavaggo",
+   "Gihipabbajitasammāpaṭipattipañho",
+   "Gihī-arahattapañho",
+   "III",
+   "III",
+   "IV",
+   "IV",
+   "Milindapañhā",
+   "Miln",
+   "Miln",
+   "SA",
+   "arahattaphala-vimutti",
+   "iii",
+   "nbsp",
+   "nbsp",
+   "no",
+   "no",
+   "upasampadā",
+   "vimuttanti",
+   "vimutti",
+   "vimuttinti",
+   "vimuttiyā",
+   "vimuttiyā",
+   "yadidaṁ",
+   "yadidaṁ"
+  ],
+  "round": "reader-e-pre-e08",
+  "why": "P-087（User 2026-12-16 按推荐 B）：脚注〔82〕英译本编号 dilemma 62／54 改「第 62 难题」「第 54 难题」"
  }
 ]
