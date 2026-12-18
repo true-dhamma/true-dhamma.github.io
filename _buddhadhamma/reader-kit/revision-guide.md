@@ -1663,7 +1663,7 @@
 - puñña-kiriyā / puññakiriyā-vatthu＝**福业 / 福业事**（三福业事、十福业事）；不用“功德行”“功德善业”“功德行处”“十种功德基础”。章节标题“居士通过修习福业事来实践道”。单独的 puñña 仍作“功德”（未改，待定）。
 - pattidāna / pattānumodanā＝分享功德 / 随喜功德（“回向”为备选，待定）。〔T1 已定：pattidāna＝回向功德〕
 - mind＝**心**（不用“心识”，viññāṇa 除外）；strength＝力量（不用“精进”）；spiritual faculties（indriya）＝根器 / 诸根；kamma 在正文中作“业”。
-- training（sikkhā）＝**学**（三学、增上戒学等；“学处”专指 sikkhāpada）；gihi-vinaya＝居士律。
+- training（sikkhā）＝**学**（三学、增上戒学等；“学处”专指 sikkhāpada）；gihi-vinaya＝在家戒律（E13 改订，依 glossary-final.csv reader-d-s1；「居士戒律」专用于 āgāriya-vinaya）。
 - sammā-ñāṇa＝正智；knowledge and vision（ñāṇadassana）＝智见；“解脱知见”（vimuttiñāṇadassana）沿用传统译名不改。
 - sammatta＝十正性；asekha-dhamma＝十无学法；nāthakaraṇa-dhamma＝带来保护的美德；sotāpattiyaṅga＝（四）入流支。
 - sorrow, lamentation, pain, grief, despair＝愁、悲、苦、忧、恼（全书标准）。
@@ -1909,7 +1909,7 @@
 
 ## 附：术语补充〔IMG4 用户确认〕
 
-- **色界四禅**：标准写法是“初禅、二禅、三禅、四禅”，不加“那”，“第一禅”统一改为“初禅”。语境需要突出序数时（例如与阿毗达摩五禅体系对照）可以保留“第X禅”。无色禅仍写“第X无色禅”。网址、锚点、经名链接里的“第X禅”一律不改。复数统称四种色界禅那（four jhānas）时作“四种禅那”或“四色界禅”，不单写易与第四禅混同的“四禅”〔D09 sp2-ch08-007〕。
+- **色界四禅**：标准写法是“初禅、二禅、三禅、四禅”，不加“那”，“第一禅”统一改为“初禅”。语境需要突出序数时（例如与阿毗达摩五禅体系对照）可以保留“第X禅”。无色禅仍写“第X无色禅”。网址、锚点、经名链接里的“第X禅”一律不改。复数统称四种色界禅那（four jhānas）时作“四种禅那”或“四色界禅”，不单写易与第四禅混同的“四禅”〔D09 sp2-ch08-007〕。统称八种等至（四色界禅那与四无色界禅那）时作“八定”或“八种禅那”，不作“八禅”〔E08 sp3-ch08-004〕。泛称八定中的“前四禅”（first four jhānas）时作“前四种禅那”〔E08 sp5-ch08-004〕。
 - **无色禅类名**（arūpa-jhāna）：与色界禅那对举或首次解释时作“无色界禅那”，对举的另一边也作“色界禅那”（如“四色界禅那和四无色界禅那”）；其余按语境作“无色禅”或“无色界禅那”。“无色禅那”“无色界禅”分别归入二者。“无色界定”“四无色定”（samāpatti）不动〔User 2026-12-12，Q-D-070，D22 落实〕。
 - **X向**（指修道者，如 maggaṭṭha；sotāpatti-magga 指道本身时为须陀洹道）：一般直接写“须陀洹向、斯陀含向、阿那含向、阿罗汉向”。首次出现或需要说明的地方，可以加括注“（为证得X果而修行的人）”。
 
@@ -2327,7 +2327,7 @@ concepts05 的措辞反馈，独立于引用专项
 
 全书适用的决定如下。理由、例句和读者规则见 `reader-style-guide.md` R12-1 至 R12-10；流程见 `reader-workflow.md`；词表见 `glossary-final.csv` 中标“reader-12”的各行。
 
-1. **经文呼格**统一作“比丘们”（D05）：全书 155 处“诸比丘，”已改。introduction-to-the-middle-way 第 149 行“〔诸比丘回答……〕”是说话人标记（待决项），不动。
+1. **经文呼格**统一作“比丘们”（D05）：全书 155 处“诸比丘，”已改。introduction-to-the-middle-way 第 149 行“〔诸比丘回答……〕”是说话人标记（待决项），不动。〔已由 2026-12-12 说话人标签解冻裁决取代：E12 已改作“〔比丘们回答……〕”，标签其余不动〕
 2. **恒常**取代“常恒”：awakened-beings、nibbana-supreme-peace（附注 6.4 标题“恒常涅槃”及第 619 行引用同改）、six-sense-spheres、three-characteristics。
 3. **常见／断见 与 常见论／断灭论**按巴利后缀分：-diṭṭhi 是个人所持的见，作常见、断见（“断灭见”统一作断见）；-vāda 是学说，作常见论、断灭论，与无作用论、虚无论、无因论一致；vibhava-diṭṭhi 作无有见（nibbana 注 95 原误作断灭见）；“常有论”孤例改常见论。原文两词并举时（ch3：sassata-diṭṭhi 或 sassata-vāda），中文分别对应。
 4. **不再受生／不受后有**：两个巴利套语，按巴利分用，不互换（nāparaṃ itthattāya＝不受后有；natthi dāni punabbhavo、anabhinibbatti＝不再受生）。全书现有用法已符合，未改。

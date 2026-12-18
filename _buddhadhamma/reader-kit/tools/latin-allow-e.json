@@ -5430,5 +5430,368 @@
   ],
   "round": "reader-e-pre-e08",
   "why": "P-087（User 2026-12-16 按推荐 B）：脚注〔82〕英译本编号 dilemma 62／54 改「第 62 难题」「第 54 难题」"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 56,
+  "before": [
+   "saṁyojana",
+   "vijjā",
+   "vijjā",
+   "vimutti",
+   "vimutti",
+   "vimutti",
+   "virāga",
+   "virāga",
+   "āsava"
+  ],
+  "after": [
+   "saṁyojana",
+   "vijjā",
+   "vimutti",
+   "vimutti",
+   "virāga",
+   "āsava"
+  ],
+  "round": "reader-e-e08",
+  "why": "E08 sp0-ch08-015：按 TH 改写“作为道的解脱”一句，明（vijjā）、离贪（virāga）、解脱（vimutti）不再重复括注"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 247,
+  "before": [],
+  "after": [
+   "adhimokkha"
+  ],
+  "round": "reader-e-e08",
+  "why": "E08 sp0-ch08-029#2/030：MN 111 心所“胜解”补括注 adhimokkha（同经同句同译）"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 570,
+  "before": [],
+  "after": [
+   "parikamma"
+  ],
+  "round": "reader-e-e08",
+  "why": "E08 sp1-ch08-061：“预备修习”补括注 parikamma"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 606,
+  "before": [
+   "citta",
+   "iddhi-pāda"
+  ],
+  "after": [
+   "iddhi-pāda"
+  ],
+  "round": "reader-e-e08",
+  "why": "E08 sp2-ch08-007：“心神足”后单注 citta 突兀，删去"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 1032,
+  "before": [
+   "bhavaṅga",
+   "bhavaṅga",
+   "bhavaṅga",
+   "bhavaṅga",
+   "magga-vīthi",
+   "vipassanā-vīthi",
+   "ñāṇa-vīthi"
+  ],
+  "after": [
+   "bhavaṅga",
+   "bhavaṅga",
+   "bhavaṅga",
+   "bhavaṅga",
+   "jhāna-vīthi",
+   "magga-vīthi",
+   "vipassanā-vīthi"
+  ],
+  "round": "reader-e-e08",
+  "why": "E08 sp2-ch08-014：依泰文原书图示（ภวังค → ฌานวิถี → ภวังค，PDF p.529）改“禅那心路”（jhāna-vīthi），EN ñāṇa-vīthi 系误读"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 1171,
+  "before": [
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "M",
+   "M",
+   "M",
+   "M",
+   "MN",
+   "MN",
+   "MN",
+   "MN",
+   "i",
+   "i",
+   "i",
+   "iii",
+   "iv",
+   "jhāna-samāpatti",
+   "nbsp",
+   "nbsp",
+   "nirodha-samāpatti",
+   "pariyāya",
+   "v"
+  ],
+  "after": [
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "M",
+   "M",
+   "M",
+   "M",
+   "MN",
+   "MN",
+   "MN",
+   "MN",
+   "diṭṭhadhamma-nibbāna",
+   "i",
+   "i",
+   "i",
+   "iii",
+   "iv",
+   "jhāna-samāpatti",
+   "nbsp",
+   "nbsp",
+   "nirodha-samāpatti",
+   "pariyāya",
+   "v"
+  ],
+  "round": "reader-e-e08",
+  "why": "E08 sp0-ch08-063：“现法涅槃”补括注 diṭṭhadhamma-nibbāna"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 550,
+  "before": [
+   "Jātaka",
+   "Mahājanaka"
+  ],
+  "after": [
+   "Jātaka",
+   "Mahājanaka",
+   "Maṇimekhalā"
+  ],
+  "round": "reader-e-e09",
+  "why": "E09 sp1/sp0 附录：守护天女补名与巴利 Maṇimekhalā（依泰文 นางมณีเมขลา）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 992,
+  "before": [
+   "Bhikkhu",
+   "Bodhi",
+   "Buddha",
+   "Buddhist",
+   "Discourses",
+   "Numerical",
+   "Publication",
+   "Society",
+   "bhavissati",
+   "nbsp",
+   "nbsp",
+   "of",
+   "the"
+  ],
+  "after": [
+   "Bhikkhu",
+   "Bodhi",
+   "Buddha",
+   "Buddhist",
+   "Discourses",
+   "Numerical",
+   "Publication",
+   "Society",
+   "The",
+   "bhavissati",
+   "nbsp",
+   "nbsp",
+   "of",
+   "the"
+  ],
+  "round": "reader-e-e09",
+  "why": "E09 fn108：英译出处改为“见菩提比丘英译《增支部》（The Numerical Discourses of the Buddha）……出版”，补全书名冠词，删 ©"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 740,
+  "before": [
+   "mettā",
+   "rāga"
+  ],
+  "after": [
+   "mettā",
+   "rāga",
+   "sineha"
+  ],
+  "round": "reader-e-e10",
+  "why": "E10-A-066（sp0-ch10-045）：义注 sampatti／vipatti 句依 TH 改写，补不善的爱（sineha）括注（消除裸义、与 mettā 同句对称）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1100,
+  "before": [],
+  "after": [
+   "vipassanā"
+  ],
+  "round": "reader-e-e10",
+  "why": "E10-A-084（sp0-ch10-057）：TH เอาความรู้แนววิปัสสนามาเป็นข้ออ้าง，改作“拿观禅（vipassanā）方面的知识作借口”，补括注"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1299,
+  "before": [
+   "gaw",
+   "nbsp",
+   "nbsp",
+   "tam",
+   "tam",
+   "yahk",
+   "yahk"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-e10",
+  "why": "E10 P-090：脚注 39 改为向中文读者说明泰文谐音，删英文转写 yahk tam gaw yahk tam"
+ },
+ {
+  "file": "happiness.md",
+  "line": 595,
+  "before": [
+   "Māgandiya",
+   "Sutta"
+  ],
+  "after": [
+   "Māgaṇḍiya",
+   "Sutta"
+  ],
+  "round": "reader-e-e11",
+  "why": "E11：“这部教法”指经；“让我们”英文腔；巴利拼写，与引文出处及全书一致（sp0-ch11-023、sp3-ch11-033#3）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 2068,
+  "before": [
+   "Citta",
+   "Hatthaka",
+   "etadagga",
+   "of",
+   "Āḷavī"
+  ],
+  "after": [
+   "Citta",
+   "Hatthaka",
+   "etadagga",
+   "Āḷavaka"
+  ],
+  "round": "reader-e-e11",
+  "why": "E11：巴利名，与“善友”章一致（sp0-ch11-048）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 2084,
+  "before": [
+   "Pāṇātipāta",
+   "samādiyāmi",
+   "sikkhāpada",
+   "sikkhāpadaṁ",
+   "sīla",
+   "veramaṇī"
+  ],
+  "after": [
+   "Pāṇātipātā",
+   "samādiyāmi",
+   "sikkhāpada",
+   "sikkhāpadaṁ",
+   "sīla",
+   "veramaṇī"
+  ],
+  "round": "reader-e-e11",
+  "why": "E11：RT19-3 不用“教义”；sīla 作“戒”；巴利 Pāṇātipātā 拼写（sp0-ch11-048、sp0-ch11-049、sp1-ch11-056）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 2514,
+  "before": [
+   "M",
+   "MN",
+   "Māgandiya",
+   "Sutta",
+   "i",
+   "jhāna-sukha",
+   "nbsp",
+   "nbsp",
+   "pariyāya"
+  ],
+  "after": [
+   "M",
+   "MN",
+   "Māgaṇḍiya",
+   "Sutta",
+   "i",
+   "jhāna-sukha",
+   "nbsp",
+   "nbsp",
+   "pariyāya"
+  ],
+  "round": "reader-e-e11",
+  "why": "E11：T40-8；巴利拼写，与正文同改（sp0-ch11-023、sp3-ch11-071）"
+ },
+ {
+  "file": "introduction-to-the-middle-way.md",
+  "line": 667,
+  "before": [
+   "adhipaññā-sikkhā"
+  ],
+  "after": [
+   "adhipaññā-sikkhā",
+   "paññā"
+  ],
+  "round": "reader-e-e12",
+  "why": "E12：三段排比巴利加注对称（T40-11），句式与前两段一致；括注融入；要素→道支（sp0-ch12-078#3、sp3-ch12-042#2）"
+ },
+ {
+  "file": "virtuous-friendship.md",
+  "line": 347,
+  "before": [
+   "Gambhīrañca",
+   "kathaṁ",
+   "kattā"
+  ],
+  "after": [
+   "gambhīrañca",
+   "kathaṁ",
+   "kattā"
+  ],
+  "round": "reader-e-e13",
+  "why": "E13：巴利词组统一小写（sp0-ch13-028）"
+ },
+ {
+  "file": "virtuous-friendship.md",
+  "line": 349,
+  "before": [
+   "No",
+   "caṭṭhāne",
+   "niyojaye"
+  ],
+  "after": [
+   "caṭṭhāne",
+   "niyojaye",
+   "no"
+  ],
+  "round": "reader-e-e13",
+  "why": "E13：巴利词组统一小写；译腔改顺（sp0-ch13-028）"
  }
 ]
