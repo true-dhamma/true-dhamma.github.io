@@ -452,7 +452,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 >
 > 两层真理的概念在《论事》（Kathāvatthu）中已开始清晰成形，尽管该书尚未明确区分术语。世俗谛（sammati-sacca）一词见于 Kvu. 311，真实胜义（sacchikattha-paramattha）和胜义（paramattha）见于 Kvu. 1-69。
 >
-> 这些术语的清晰描述和区分见于 PañcA. 12, 84。许多其他文献也提到它们，例如：MA. I. 217 = SA. II. 13；DhA. III. 403；\[Saṅgaṇī Mūlaṭīkā: 165, 280\]；\[Saṅgaṇī Anuṭīkā: 328\]；VismṬ.: Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā；UdA. 396；ItA. I. 162；CompṬ.: Paccayaparicchedavaṇṇanā, Paññattibhedavaṇṇanā。
+> 这些术语的清晰描述和区分见于 PañcA. 12, 84。许多其他文献也提到它们，例如 MA. I. 217 = SA. II. 13；DhA. III. 403；\[Saṅgaṇī Mūlaṭīkā: 165, 280\]；\[Saṅgaṇī Anuṭīkā: 328\]；VismṬ.: Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā；UdA. 396；ItA. I. 162；CompṬ.: Paccayaparicchedavaṇṇanā, Paññattibhedavaṇṇanā。
 >
 > 〔译者注：“世俗”一词巴利语有 sammati 与 sammuti 两种拼写。作者在《佛教词典》中承认两者皆可，但正文只用 sammati，本书从之。另在泰语中，sammuti（世俗）常与读音相近的 vimutti（解脱，此处指胜义谛）成对使用、相互对照。〕
     
@@ -687,7 +687,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 
 然而，在佛法中，这个词单独使用时，通常指进入禅那等至（jhāna-samāpatti）。《分别论》（Vibhaṅga）的义注解释说：“具足等至者、并存在于这些等至之中的智慧，称为‘修所成’（由修行实践所构成）。”[\[59\]](#fn-fn59){:id="fr-fn59"}这似乎是非常狭窄的定义。不过，包括《胜义宝函》（Paramatthamañjūsā）在内的其他典籍解释说，上述定义只是一个例子。修所成慧（bhāvanāmaya-paññā）这个词的根本含义着重于对真相的清晰辨别，指经由观（vipassanā）而成就的道慧（magga-paññā）。
 
-经典中有一种对修所成慧（bhāvanāmaya-paññā）的解释，既涵盖等至，又有更广的含义。这种解释着眼于“安止”（appanā）一词，即禅定核心的定力。例如，《清净道论》（Visuddhimagga）说：“凭修行力量达到安止所成就的智慧，称为‘具修所成’。”[\[60\]](#fn-fn60){:id="fr-fn60"}这个解释与上面那段相关，指对一切现象的精勤观照，等同于观（vipassanā）。观慧（vipassanā-paññā）达到足够的清晰度时，心就达到定力的安止，即禅那。这种清晰的辨别与稳定、专注的注意力，能够净化、消除烦恼（kilesa）这类染污心、束缚心的性质，使心部分或全部从烦恼中解脱出来。带来这种转变的证悟，就是修所成慧（bhāvanāmaya-paññā），等同于道智（magga-ñāṇa）。
+经典中有一种对修所成慧（bhāvanāmaya-paññā）的解释，既涵盖等至，又有更广的含义。这种解释着眼于“安止”（appanā）一词，即定的核心。例如，《清净道论》（Visuddhimagga）说：“凭修行力量达到安止所成就的智慧，称为‘具修所成’。”[\[60\]](#fn-fn60){:id="fr-fn60"}这个解释与上面那段相关，指对一切现象的精勤观照，等同于观（vipassanā）。观慧（vipassanā-paññā）达到足够的清晰度时，心就达到定的安止，即禅那。这种清晰的辨别与稳定、专注的注意力，能够净化、消除烦恼（kilesa）这类染污心、束缚心的性质，使心部分或全部从烦恼中解脱出来。带来这种转变的证悟，就是修所成慧（bhāvanāmaya-paññā），等同于道智（magga-ñāṇa）。
 
 在《导论》中，这三种智慧与四种人的分类联系在一起。这里考察的是可教化者（veneyya）这前三类人在进入修所成慧（bhāvanāmaya-paññā）阶段之前所具备的修行资粮。同时具备闻所成慧（sutamaya-paññā）和思所成慧（cintāmaya-paññā）的人称为速悟者（ugghaṭitaññū），能即时领悟，即使只听到教法的纲要，也能获得洞察。只具备闻所成慧（sutamaya-paññā）的人称为广演知者（vipacitaññū），需要经过详细解释才能理解。两种智慧都不具备的人是可引导者（neyya），需要经教导和引导才能获得理解。尚未达到“可引导者”阶段、今生止于文句的“止于文句者”（padaparama）则不包括在内。
 
@@ -787,7 +787,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 \[14\] 心的思惟构想所产生的想的一个例子：“当他安住于最上想（即无所有处，ākiñcaññāyatana），也就是最微细精妙的想时，他会想到：‘思虑、思维对我来说更糟，没有思虑、思维更好。如果我思虑、造作，〔我所达到的〕这些想就会停止，更粗糙的想就会在我心中生起。我何不停止思虑、造作呢？’”（[DN 9 / D i 184-185](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-09-potthapada/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
-\[15\] 例如：MA. II. 74；SA. II. 382。[&nbsp;↩&nbsp;](#fr-fn15)
+\[15\] 例如 MA. II. 74；SA. II. 382。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
 \[16\] 译者注：阿罗汉即完全觉悟的人。[&nbsp;↩&nbsp;](#fr-fn16)
@@ -808,7 +808,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 \[21\] 与“见”（diṭṭhi）相关的词语包括：执着（abhinivesa）、执取（parāmāsa）和取（upādāna）。取是在更深层面上受爱（taṇhā）制约的执取；参见 Vbh. 149。[&nbsp;↩&nbsp;](#fr-fn21)
 {: id="fn-fn21"}
 
-\[22\] 例如：Vbh. 124, 250。[&nbsp;↩&nbsp;](#fr-fn22)
+\[22\] 例如 Vbh. 124, 250。[&nbsp;↩&nbsp;](#fr-fn22)
 {: id="fn-fn22"}
 
 \[23\] 参见 Ps. I. 23。[&nbsp;↩&nbsp;](#fr-fn23)
@@ -823,7 +823,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 \[26\] 识（viññāṇa）是应遍知法（pariññeyya-dhamma），智慧（paññā）是应修习法（bhāvetabba-dhamma）；参见 [MN 43 / M i 292](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
-\[27\] 参见，例如：[SN 22.56 / S iii 59-60](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#4-sn-2256-五取蕴四谛转经-upādānaparipavattasutta){: target="_blank" rel="noopener"}；[SN 22.57 / S iii 63-64](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；[SN 35.93 / S iv 68-69](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-84-93-channa/#10-sn-3593-二法之二经-dutiyadvayasutta){: target="_blank" rel="noopener"}；[AN 6.63 / A iii 413](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#9-an-663-决择法经-nibbedhikasutta){: target="_blank" rel="noopener"}；[AN 8.83 / A iv 338-339](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-081-090-sati/#3-an-883-根本经-mūlakasutta){: target="_blank" rel="noopener"}；[AN 9.14 / A iv 385](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#4-an-914-三弥提经-samiddhisutta){: target="_blank" rel="noopener"}；Ps. I. 57。[&nbsp;↩&nbsp;](#fr-fn27)
+\[27\] 例如参见 [SN 22.56 / S iii 59-60](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#4-sn-2256-五取蕴四谛转经-upādānaparipavattasutta){: target="_blank" rel="noopener"}；[SN 22.57 / S iii 63-64](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；[SN 35.93 / S iv 68-69](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-84-93-channa/#10-sn-3593-二法之二经-dutiyadvayasutta){: target="_blank" rel="noopener"}；[AN 6.63 / A iii 413](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#9-an-663-决择法经-nibbedhikasutta){: target="_blank" rel="noopener"}；[AN 8.83 / A iv 338-339](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-081-090-sati/#3-an-883-根本经-mūlakasutta){: target="_blank" rel="noopener"}；[AN 9.14 / A iv 385](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#4-an-914-三弥提经-samiddhisutta){: target="_blank" rel="noopener"}；Ps. I. 57。[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
 \[28\] 经意触（mano-samphassa）发生的认识。[&nbsp;↩&nbsp;](#fr-fn28)
@@ -835,7 +835,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 \[30\] Comp.: Pakiṇṇakaparicchedo, Ālambaṇasaṅgaho；CompṬ.: Pakiṇṇakaparicchedavaṇṇanā, Ālambaṇasaṅgahavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn30)
 {: id="fn-fn30"}
 
-\[31\] 此分类常见；重要段落包括：[SN 35.95 / S iv 73](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#2-sn-3595-摩罗迦子经-mālukyaputtasutta){: target="_blank" rel="noopener"}；Vbh. 429；Nd. I. 55。另参见 [DN 29 / D iii 135](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"} = [AN 4.23 / A ii 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#3-an-423-如来觉世间-lokasutta){: target="_blank" rel="noopener"}；[AN 4.24 / A ii 25](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#4-an-424-迦罗迦园-kāḷakārāmasutta){: target="_blank" rel="noopener"} = [Iti 4.13 / It 121-122](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-04-catukka/#113-iti-413-世间经){: target="_blank" rel="noopener"}；[MN 22 / M i 135-136](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 143 / M iii 261](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-143-anathapindikovada/){: target="_blank" rel="noopener"}；[SN 24.1 / S iii 202-203](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-24-ditthi/sn-24-ditthi/#11-sn-241-风不吹经-vātasutta){: target="_blank" rel="noopener"}；[AN 11.7 / A v 318](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#7-an-117-想经-saññāsutta){: target="_blank" rel="noopener"}, [AN 11.18–21 / A v 353-358](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#8-an-1118-三摩地之一-paṭhamasamādhisutta){: target="_blank" rel="noopener"}；[AN 11.8 / A v 321-322](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#8-an-118-作意经-manasikārasutta){: target="_blank" rel="noopener"}。以复合词形式出现于：[MN 102 / M ii 231-232](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-102-pancattaya/){: target="_blank" rel="noopener"}；[Snp 63 / Sn 209-210](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#63-snp-63-海摩迦问经-hemakamāṇavapucchā){: target="_blank" rel="noopener"}；Nd. I. 9, 50-51, 53-54, 133-134, 189-190, 203-204, 227, 245, 247, 333-334；Nd. II. 16。作为所见、所闻、所感（diṭṭha、suta、muta）的三重分类，例如：[SN 9.10 / S i 202-203](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-09-vana/sn-09-vana/#110-sn-910-课诵经-sajjhāyasutta){: target="_blank" rel="noopener"}；[Snp 42 / Sn 155](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#42-snp-42-净八颂经-suddhaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 51 / Sn 175-176](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#51-snp-51-大集积经-mahābyūhasutta){: target="_blank" rel="noopener"}；Nd. I. 95-96, 106, 110-111, 315；Nd. II. 28。[&nbsp;↩&nbsp;](#fr-fn31)
+\[31\] 此分类常见；重要段落包括：[SN 35.95 / S iv 73](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#2-sn-3595-摩罗迦子经-mālukyaputtasutta){: target="_blank" rel="noopener"}；Vbh. 429；Nd. I. 55。另参见 [DN 29 / D iii 135](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"} = [AN 4.23 / A ii 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#3-an-423-如来觉世间-lokasutta){: target="_blank" rel="noopener"}；[AN 4.24 / A ii 25](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#4-an-424-迦罗迦园-kāḷakārāmasutta){: target="_blank" rel="noopener"} = [Iti 4.13 / It 121-122](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-04-catukka/#113-iti-413-世间经){: target="_blank" rel="noopener"}；[MN 22 / M i 135-136](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 143 / M iii 261](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-143-anathapindikovada/){: target="_blank" rel="noopener"}；[SN 24.1 / S iii 202-203](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-24-ditthi/sn-24-ditthi/#11-sn-241-风不吹经-vātasutta){: target="_blank" rel="noopener"}；[AN 11.7 / A v 318](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#7-an-117-想经-saññāsutta){: target="_blank" rel="noopener"}, [AN 11.18–21 / A v 353-358](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#8-an-1118-三摩地之一-paṭhamasamādhisutta){: target="_blank" rel="noopener"}；[AN 11.8 / A v 321-322](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#8-an-118-作意经-manasikārasutta){: target="_blank" rel="noopener"}。以复合词形式出现于：[MN 102 / M ii 231-232](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-102-pancattaya/){: target="_blank" rel="noopener"}；[Snp 63 / Sn 209-210](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#63-snp-63-海摩迦问经-hemakamāṇavapucchā){: target="_blank" rel="noopener"}；Nd. I. 9, 50-51, 53-54, 133-134, 189-190, 203-204, 227, 245, 247, 333-334；Nd. II. 16。作为所见、所闻、所感（diṭṭha、suta、muta）的三重分类，例如 [SN 9.10 / S i 202-203](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-09-vana/sn-09-vana/#110-sn-910-课诵经-sajjhāyasutta){: target="_blank" rel="noopener"}；[Snp 42 / Sn 155](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#42-snp-42-净八颂经-suddhaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 51 / Sn 175-176](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#51-snp-51-大集积经-mahābyūhasutta){: target="_blank" rel="noopener"}；Nd. I. 95-96, 106, 110-111, 315；Nd. II. 28。[&nbsp;↩&nbsp;](#fr-fn31)
 {: id="fn-fn31"}
 
 \[32\] 眼（cakkhu）和耳（sota）能辨识“未到达根处”的所缘：appattavisayaggāhika/appattagāhika。鼻（ghāna）、舌（jivhā）和身（kāya）能辨识“到达根处”的所缘：sampattavisayaggāhika/sampattagāhika。参见 Comp.: Rūpaparicchedo, Rūpavibhāgo；CompṬ.: Rūpaparicchedavaṇṇanā, Rūpavibhāgavaṇṇanā；VismṬ.: Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn32)
@@ -865,7 +865,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 \[40\] 参阅第十三章“善友”，关于修行的初步阶段（第一项因素：善友）。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
-\[41\] 例如：Nd. I. 64-65, 105, 162, 169-170, 310-311。这些术语最常以见（diṭṭhi）、忍（khanti）和意乐（ruci）的形式组合出现，例如：[MV 1 / Vin i 69-70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, Mahākhandhaka, Aññatitthiyapubbakathā；也见于《大义释》（Mahāniddesa）的许多段落。这三个术语有时还与志趣（ajjhāsaya）和意向（adhippāya）并举，例如：Nd. I. 64-65；Nd. II. 43, 50。这些同义词的最大集合包括见（diṭṭhi）、忍（khanti）、意乐（ruci）、所接受的信念（ādāya）、法与律（dhamma-vinaya）、圣教（pāvacana）、梵行（brahmacariya）和导师的教诫（satthu-sāsana，此处指佛陀的教法），例如：Nd. I. 40, 156；Nd. II. 9, 20；Vbh. 245-246。[&nbsp;↩&nbsp;](#fr-fn41)
+\[41\] 例如 Nd. I. 64-65, 105, 162, 169-170, 310-311。这些术语最常以见（diṭṭhi）、忍（khanti）和意乐（ruci）的形式组合出现，例如 [MV 1 / Vin i 69-70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, Mahākhandhaka, Aññatitthiyapubbakathā；也见于《大义释》（Mahāniddesa）的许多段落。这三个术语有时还与志趣（ajjhāsaya）和意向（adhippāya）并举，例如 Nd. I. 64-65；Nd. II. 43, 50。这些同义词的最大集合包括见（diṭṭhi）、忍（khanti）、意乐（ruci）、所接受的信念（ādāya）、法与律（dhamma-vinaya）、圣教（pāvacana）、梵行（brahmacariya）和导师的教诫（satthu-sāsana，此处指佛陀的教法），例如 Nd. I. 40, 156；Nd. II. 9, 20；Vbh. 245-246。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
 \[42\] 另参见附注 2.3“两层真理”。[&nbsp;↩&nbsp;](#fr-fn42)
@@ -877,7 +877,7 @@ title: 第二章：六处 | 佛法 | Buddhadhamma
 \[44\] 译者注：这是泰国流传很广的“惊慌的兔子”故事：兔子听见椰子落地，便以为世界末日来临。《本生经》第 322 经也有兔子听见果子落地的声响、以为大地崩裂而惊走的故事。[&nbsp;↩&nbsp;](#fr-fn44)
 {: id="fn-fn44"}
 
-\[45\] 在阿毗达摩中，“颠倒”（vipallāsa）称为“vipariyesa”（Vbh. 376）。这个替代词来源于经藏，见于 [SN 8.4 / S i 188-189](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-08-vangisa/sn-08-vangisa/#14-sn-84-阿难经-ānandasutta){: target="_blank" rel="noopener"}；对照 SA. I. 271；NdA. I. 163；DhsA. 253。VinṬ.: Dutiyapārājikaṁ, Verañjakaṇḍavaṇṇanā 指出，这三种颠倒依其力量大小排列，从弱到强。[&nbsp;↩&nbsp;](#fr-fn45)
+\[45\] 在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。这个替代词来源于经藏，见于 [SN 8.4 / S i 188-189](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-08-vangisa/sn-08-vangisa/#14-sn-84-阿难经-ānandasutta){: target="_blank" rel="noopener"}；对照 SA. I. 271；NdA. I. 163；DhsA. 253。VinṬ.: Dutiyapārājikaṁ, Verañjakaṇḍavaṇṇanā 指出，这三种颠倒依其力量大小排列，从弱到强。[&nbsp;↩&nbsp;](#fr-fn45)
 {: id="fn-fn45"}
 
 \[46\] 参阅第十五章“如理作意”，关于修行的初步阶段（第二项因素：如理作意）。[&nbsp;↩&nbsp;](#fr-fn46)

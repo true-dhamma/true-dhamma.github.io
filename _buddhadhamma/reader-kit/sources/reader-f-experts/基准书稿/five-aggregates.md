@@ -465,7 +465,7 @@ title: 第一章：五蕴 | 佛法 | Buddhadhamma
 \[1\] 在巴利语中，“事物”可以称为现象（dhamma）、界（dhātu）或自身的性质（sabhāva）。第三个术语的完整词形是 sabhāva-dhammā（源自 sa + bhāva + dhamma），字面意思是“依自身性质而存在的事物”。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
-\[2\] [SN 5.10 / S i 135](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-05-bhikkhuni/sn-05-bhikkhuni/#110-sn-510-金刚经-vajirāsutta){: target="_blank" rel="noopener"}, Vajirā Sutta. 〔译者注：在古印度，这指马车；在现代，我们可以称之为“汽车”。〕[&nbsp;↩&nbsp;](#fr-fn2)
+\[2\] [SN 5.10 / S i 135](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-05-bhikkhuni/sn-05-bhikkhuni/#110-sn-510-金刚经-vajirāsutta){: target="_blank" rel="noopener"}, Vajirā Sutta。〔译者注：在古印度，这指马车；在现代，我们可以称之为“汽车”。〕[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
 \[3\] 最广义的划分是名（nāma）和色（rūpa），或者说心法与色法。阿毗达摩文献偏好三分法：心（citta）、心所（cetasika）和色（rūpa）。如果把这一分析与五蕴对照，可以作如下对应：心（citta）相当于识蕴（viññāṇa-khandha）；心所（cetasika）相当于受蕴（vedanā-khandha）、想蕴（saññā-khandha）和行蕴（saṅkhāra-khandha）；色（rūpa）相当于色蕴（rūpa-khandha）。[&nbsp;↩&nbsp;](#fr-fn3)
@@ -501,13 +501,13 @@ title: 第一章：五蕴 | 佛法 | Buddhadhamma
 \[13\] 念（sati）既有忆起过去的作用，也有不忘失当前所缘的作用。回忆语境可用“忆念”，修习语境常称“正念”。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
-\[14\] [AN 1.219–234 / A i 24-25](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#54-an-1219-234-比丘第一其四){: target="_blank" rel="noopener"}, Catuttha Vagga.[&nbsp;↩&nbsp;](#fr-fn14)
+\[14\] [AN 1.219–234 / A i 24-25](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#54-an-1219-234-比丘第一其四){: target="_blank" rel="noopener"}, Catuttha Vagga。[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
-\[15\] [MN 43 / M i 292-293](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}, Mahāvedalla Sutta.[&nbsp;↩&nbsp;](#fr-fn15)
+\[15\] [MN 43 / M i 292-293](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}, Mahāvedalla Sutta。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] Vism. 436.[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] Vism. 436。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] 译者注：菩萨须大拏（Vessantara）及其妻子曼坻（Maddī）的孩子。[&nbsp;↩&nbsp;](#fr-fn17)
@@ -519,10 +519,10 @@ title: 第一章：五蕴 | 佛法 | Buddhadhamma
 \[19\] 包括《清净道论》（Visuddhimagga）在内的义注有这样的比喻：身体如同碗，感受如同主食，想如同配菜，行如同厨师，识如同吃饭的人。同样，身体如同监狱，感受如同刑罚，想如同罪行，行如同判刑的法官，识如同囚犯。参见 Vism. 479；CompṬ.：Samuccayaparicchedavaṇṇanā, Sabbasaṅgahavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
-\[20\] [MN 135 / M iii 203](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-135-culakammavibhanga/){: target="_blank" rel="noopener"}, Cūḷakammavibhaṅga Sutta.[&nbsp;↩&nbsp;](#fr-fn20)
+\[20\] [MN 135 / M iii 203](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-135-culakammavibhanga/){: target="_blank" rel="noopener"}, Cūḷakammavibhaṅga Sutta。[&nbsp;↩&nbsp;](#fr-fn20)
 {: id="fn-fn20"}
 
-\[21\] [Snp 35 / Sn 118-119](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}, Vāseṭṭha Sutta.[&nbsp;↩&nbsp;](#fr-fn21)
+\[21\] [Snp 35 / Sn 118-119](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}, Vāseṭṭha Sutta。[&nbsp;↩&nbsp;](#fr-fn21)
 {: id="fn-fn21"}
 
 \[22\] 译者注：在巴利语中，有许多术语可以依情况指称“心”，其中最常用的是 citta。[&nbsp;↩&nbsp;](#fr-fn22)
@@ -537,7 +537,7 @@ title: 第一章：五蕴 | 佛法 | Buddhadhamma
 \[25\] 译者注：巴利语作 kamma，梵语作 karma。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
-\[26\] 请注意佛陀的话：“比丘们，对凡夫来说，把这个由四大种组成的身体当作‘我’，要比把心当作‘我’更好。因为可以看到，这个由四大种组成的身体能存续一年、两年、三年、四年、五年、十年、二十年、三十年、四十年、五十年、一百年，甚至更久。但是那个称为‘心’（citta）、‘意’（mano）或‘识’（viññāṇa）的东西，却日夜不停地生起和灭去。”（[SN 12.61 / S ii 94-95](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#1-sn-1261-无闻经之一-assutavāsutta){: target="_blank" rel="noopener"}）[&nbsp;↩&nbsp;](#fr-fn26)
+\[26\] 请注意佛陀的话：“比丘们，对凡夫来说，把这个由四大种组成的身体当作‘我’，要比把心当作‘我’更好。因为可以看到，这个由四大种组成的身体能存续一年、两年、三年、四年、五年、十年、二十年、三十年、四十年、五十年、一百年，甚至更久。但是那个称为‘心’（citta）、‘意’（mano）或‘识’（viññāṇa）的东西，却日夜不停地生起和灭去。”（[SN 12.61 / S ii 94-95](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#1-sn-1261-无闻经之一-assutavāsutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
 \[27\] 参见 [SN 22.1 / S iii 3-5](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#1-sn-221-那拘罗父经-nakulapitusutta){: target="_blank" rel="noopener"}；[SN 22.7 / S iii 16-18](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#7-sn-227-执取与恐慌经之一-upādāparitassanāsutta){: target="_blank" rel="noopener"}；[SN 22.85 / S iii 110-115](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#3-sn-2285-焰摩迦经-yamakasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn27)
@@ -546,7 +546,7 @@ title: 第一章：五蕴 | 佛法 | Buddhadhamma
 \[28\] 参见第四章“缘起”。[&nbsp;↩&nbsp;](#fr-fn28)
 {: id="fn-fn28"}
 
-\[29\] 例如：[SN 22.56 / S iii 60-61](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#4-sn-2256-五取蕴四谛转经-upādānaparipavattasutta){: target="_blank" rel="noopener"}, Upādānaparipavatta Sutta。[&nbsp;↩&nbsp;](#fr-fn29)
+\[29\] 例如 [SN 22.56 / S iii 60-61](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#4-sn-2256-五取蕴四谛转经-upādānaparipavattasutta){: target="_blank" rel="noopener"}, Upādānaparipavatta Sutta。[&nbsp;↩&nbsp;](#fr-fn29)
 {: id="fn-fn29"}
 
 \[30\] 译者注：有关心（citta）、识（viññāṇa）和意（mano）这三个术语的更多说明，请参阅本书末尾的“附录：心、识、意”。[&nbsp;↩&nbsp;](#fr-fn30)
