@@ -1445,7 +1445,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 > **附注 17.6　“非善士”**
 > {: id="note-17-6"}
 >
-> 例如：有人博学多闻（bahussuta），精通律，或善于说法，或奉行住森林、穿粪扫衣、住树下、日中一食等头陀行，或已证得禅那，便因此骄傲、轻视他人；佛陀称这样的人为“非善士”（asappurisa），见 [MN 113 / M iii 39-42](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target="_blank" rel="noopener"}；在道德行为上有所成就，却骄傲自夸的人，称为放逸者（[MN 29 / M i 193-194](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target="_blank" rel="noopener"}）；具有殊胜品质或德行的人，不应让它们成为傲慢、轻视他人的原因（例如：[MN 39 / M i 272-273](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target="_blank" rel="noopener"}；[DN 33 / D iii 224-225](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"} = [AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target="_blank" rel="noopener"}；Nd. II. 59）。
+> 例如：有人博学多闻（bahussuta），精通律，或善于说法，或奉行住森林、穿粪扫衣、住树下、日中一食等头陀行，或已证得禅那，便因此骄傲、轻视他人；佛陀称这样的人为“非善士”（asappurisa），见 [MN 113 / M iii 39-42](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target="_blank" rel="noopener"}；在道德行为上有所成就，却骄傲自夸的人，称为放逸者（[MN 29 / M i 193-194](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target="_blank" rel="noopener"}）；具有殊胜品质或德行的人，不应让它们成为傲慢、轻视他人的原因（例如 [MN 39 / M i 272-273](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target="_blank" rel="noopener"}；[DN 33 / D iii 224-225](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"} = [AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target="_blank" rel="noopener"}；Nd. II. 59）。
 
 这些目的显示出对公共福祉和安乐的重视。同样，律（Vinaya）中关于僧团羯磨（saṅgha-kamma）的规则，强调比丘们合作、协力，也说明了对僧团事务的重视。
 
@@ -1503,7 +1503,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 >
 > “善巧能干”（byatta paṭibala）的比丘，担任唱诵羯磨文（kamma-vācā）之职：他向僧团宣告所办的事项，陈述正式提议（ñatti），征求一致同意，并宣布一致通过。受戒仪式中有两位这样的资深比丘，称为羯磨阿阇梨（kamma-vācācariya）。
 >
-> 如今许多人不了解这个职位的意义和重要性，因为僧团羯磨已变得越来越仪式化，由传统决定。僧团的各种羯磨，例如：受戒（[MV 1 / Vin i 56-57](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[CV 10 / Vin ii 273](https://aipali.true-dhamma.com/vinaya/cv/cv-10-bhikkhuni/){: target="_blank" rel="noopener"}）；布萨日（[MV 2 / Vin i 102](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}）；划定结界（sīmā）（[MV 2 / Vin i 106](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}）；自恣仪式（Pavāraṇā）（[MV 4 / Vin i 159](https://aipali.true-dhamma.com/vinaya/mv/mv-04-pavarana/){: target="_blank" rel="noopener"}）；迦絺那衣仪式（kaṭhina）（[MV 7 / Vin i 254](https://aipali.true-dhamma.com/vinaya/mv/mv-07-kathina/){: target="_blank" rel="noopener"}）；任命比丘在僧团中的正式职位（[MV 8 / Vin i 283-285](https://aipali.true-dhamma.com/vinaya/mv/mv-08-civara/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 167](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 176-177](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}）；施加惩罚（例如：[CV 1 / Vin ii 2](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 1 / Vin ii 7-8](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 1 / Vin ii 13](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 1 / Vin ii 18](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 1 / Vin ii 21](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 5 / Vin ii 125](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}）；解决纠纷（[CV 4 / Vin ii 84](https://aipali.true-dhamma.com/vinaya/cv/cv-04-samatha/){: target="_blank" rel="noopener"}；[CV 4 / Vin ii 87](https://aipali.true-dhamma.com/vinaya/cv/cv-04-samatha/){: target="_blank" rel="noopener"}）；举行正式的教法诵念集会（[CV 11 / Vin ii 285-286](https://aipali.true-dhamma.com/vinaya/cv/cv-11-pancasatika/){: target="_blank" rel="noopener"}）。
+> 如今许多人不了解这个职位的意义和重要性，因为僧团羯磨已变得越来越仪式化，由传统决定。僧团的各种羯磨，例如：受戒（[MV 1 / Vin i 56-57](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[CV 10 / Vin ii 273](https://aipali.true-dhamma.com/vinaya/cv/cv-10-bhikkhuni/){: target="_blank" rel="noopener"}）；布萨日（[MV 2 / Vin i 102](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}）；划定结界（sīmā）（[MV 2 / Vin i 106](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}）；自恣仪式（Pavāraṇā）（[MV 4 / Vin i 159](https://aipali.true-dhamma.com/vinaya/mv/mv-04-pavarana/){: target="_blank" rel="noopener"}）；迦絺那衣仪式（kaṭhina）（[MV 7 / Vin i 254](https://aipali.true-dhamma.com/vinaya/mv/mv-07-kathina/){: target="_blank" rel="noopener"}）；任命比丘在僧团中的正式职位（[MV 8 / Vin i 283-285](https://aipali.true-dhamma.com/vinaya/mv/mv-08-civara/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 167](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 176-177](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}）；施加惩罚（例如 [CV 1 / Vin ii 2](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 1 / Vin ii 7-8](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 1 / Vin ii 13](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 1 / Vin ii 18](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 1 / Vin ii 21](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[CV 5 / Vin ii 125](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}）；解决纠纷（[CV 4 / Vin ii 84](https://aipali.true-dhamma.com/vinaya/cv/cv-04-samatha/){: target="_blank" rel="noopener"}；[CV 4 / Vin ii 87](https://aipali.true-dhamma.com/vinaya/cv/cv-04-samatha/){: target="_blank" rel="noopener"}）；举行正式的教法诵念集会（[CV 11 / Vin ii 285-286](https://aipali.true-dhamma.com/vinaya/cv/cv-11-pancasatika/){: target="_blank" rel="noopener"}）。
 
 ### 禁止比丘宣称超人境界的戒规
 
@@ -1891,7 +1891,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[4\] 十善业道如何归入三学（tisso sikkhā）或八正道，参见附录四。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 对这十项的类似解释见于许多段落，例如：[AN 10.211 / A v 283](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#1-an-10211-地狱天堂之一-paṭhamanirayasaggasutta){: target="_blank" rel="noopener"}；[AN 10.216 / A v 288-289](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#6-an-10216-蛇行法门经-saṃsappanīyasutta){: target="_blank" rel="noopener"}；[AN 10.217 / A v 292](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#7-an-10217-故思业之一经-paṭhamasañcetanikasutta){: target="_blank" rel="noopener"}；[AN 10.218 / A v 297-298](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#8-an-10218-故思业之二经-dutiyasañcetanikasutta){: target="_blank" rel="noopener"}；[AN 10.220 / A v 301-302](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#10-an-10220-非法行为-adhammacariyāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 对这十项的类似解释见于许多段落，例如 [AN 10.211 / A v 283](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#1-an-10211-地狱天堂之一-paṭhamanirayasaggasutta){: target="_blank" rel="noopener"}；[AN 10.216 / A v 288-289](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#6-an-10216-蛇行法门经-saṃsappanīyasutta){: target="_blank" rel="noopener"}；[AN 10.217 / A v 292](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#7-an-10217-故思业之一经-paṭhamasañcetanikasutta){: target="_blank" rel="noopener"}；[AN 10.218 / A v 297-298](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#8-an-10218-故思业之二经-dutiyasañcetanikasutta){: target="_blank" rel="noopener"}；[AN 10.220 / A v 301-302](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#10-an-10220-非法行为-adhammacariyāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
 \[6\] 这与前面所举正业的简要定义相同，没有像十善业道（kusala-kammapatha）那样把这一道支展开。关于“佛教是悲观宗教”的看法，参见附录十。[&nbsp;↩&nbsp;](#fr-fn6)
@@ -1909,7 +1909,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[10\] 这一组称为圣者的增长（ariyā vaḍḍhi）；详见第七章“觉悟者”。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
-\[11\] 参见附录三；义注有时把五戒称为常戒（nicca-sīla），即“恒常的行为”或“始终保持的行为”（例如：SnA. I. 377, 379；Vism. 15）。[&nbsp;↩&nbsp;](#fr-fn11)
+\[11\] 参见附录三；义注有时把五戒称为常戒（nicca-sīla），即“恒常的行为”或“始终保持的行为”（例如 SnA. I. 377, 379；Vism. 15）。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
 \[12\] 译者注：“损害家族名誉与血统”，指已婚妇女生下并非丈夫亲生的孩子。[&nbsp;↩&nbsp;](#fr-fn12)
@@ -1957,7 +1957,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[26\] [MN 117 / M iii 75](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}, Mahācattārīsaka Sutta。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
-\[27\] 例如：[SN 28.10 / S iii 240](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-28-sariputta/sn-28-sariputta/#110-sn-2810-净口游方尼经-sucimukhīsutta){: target="_blank" rel="noopener"}；Nd. I. 372, 495；Nd. II. 61；经中的小戒、中戒、大戒（例如[DN 1 / D i 8](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}；[DN 2 / D i 67](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}）列有相当完整的“邪命”清单。[&nbsp;↩&nbsp;](#fr-fn27)
+\[27\] 例如 [SN 28.10 / S iii 240](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-28-sariputta/sn-28-sariputta/#110-sn-2810-净口游方尼经-sucimukhīsutta){: target="_blank" rel="noopener"}；Nd. I. 372, 495；Nd. II. 61；经中的小戒、中戒、大戒（例如 [DN 1 / D i 8](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}；[DN 2 / D i 67](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}）列有相当完整的“邪命”清单。[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
 \[28\] [PV 4 / Vin v 99](https://aipali.true-dhamma.com/vinaya/pv/pv-04-antarapeyyala/){: target="_blank" rel="noopener"}, Antarapeyyāla。[&nbsp;↩&nbsp;](#fr-fn28)
@@ -1993,7 +1993,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[38\] 这四部经中，两部是为在家人说的，另两部是为比丘说的。[&nbsp;↩&nbsp;](#fr-fn38)
 {: id="fn-fn38"}
 
-\[39\] 这首偈是《巴利三藏》中常见的套语，例如：[AN 4.62 / A ii 69](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-061-070-pattakamma/#2-an-462-无债乐-ānaṇyasutta){: target="_blank" rel="noopener"}；[AN 5.41 / A iii 45](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#1-an-541-得财五因-ādiyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn39)
+\[39\] 这首偈是《巴利三藏》中常见的套语，例如 [AN 4.62 / A ii 69](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-061-070-pattakamma/#2-an-462-无债乐-ānaṇyasutta){: target="_blank" rel="noopener"}；[AN 5.41 / A iii 45](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#1-an-541-得财五因-ādiyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
 \[40\] 参见 J. IV. 166。[&nbsp;↩&nbsp;](#fr-fn40)
@@ -2038,7 +2038,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[53\] 参见前面“增进生命与社会的德行”一节。[&nbsp;↩&nbsp;](#fr-fn53)
 {: id="fn-fn53"}
 
-\[54\] 例如：[DN 31 / D iii 181](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}, Siṅgāla Sutta。[&nbsp;↩&nbsp;](#fr-fn54)
+\[54\] 例如 [DN 31 / D iii 181](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}, Siṅgāla Sutta。[&nbsp;↩&nbsp;](#fr-fn54)
 {: id="fn-fn54"}
 
 \[55\] 译者注：这里的“世俗事物”涵盖作者所用的两个词：loka-dhamma 和 loka-āmisa。[&nbsp;↩&nbsp;](#fr-fn55)
@@ -2053,7 +2053,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[58\] [AN 4.28 / A ii 27-28](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#8-an-428-四圣种-ariyavaṃsasutta){: target="_blank" rel="noopener"}（关于应舍弃的不善法，可与第一项原则，即舍弃贪爱、迷恋等相对照）。类似段落见 [DN 33 / D iii 224-225](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；Nd. II. 59。[&nbsp;↩&nbsp;](#fr-fn58)
 {: id="fn-fn58"}
 
-\[59\] Vism. 15-46；《摄阿毗达摩义论》（Abhidhammatthasaṅgaha）：Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo。注意，《巴利三藏》把根律仪（indriya-saṁvara）归入定（例如：[DN 10 / D i 207](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-10-subha/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn59)
+\[59\] Vism. 15-46；《摄阿毗达摩义论》（Abhidhammatthasaṅgaha）：Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo。注意，《巴利三藏》把根律仪（indriya-saṁvara）归入定（例如 [DN 10 / D i 207](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-10-subha/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn59)
 {: id="fn-fn59"}
 
 \[60\] 禅定成就，指定、禅那、解脱和等至；觉悟阶段，指道、果和涅槃。[&nbsp;↩&nbsp;](#fr-fn60)
@@ -2074,10 +2074,10 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[65\] [DN 26 / D iii 65-66](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"}, [DN 26 / D iii 70-71](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn65)
 {: id="fn-fn65"}
 
-\[66\] 例如：[DN 5 / D i 135](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[DN 26 / D iii 61](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"}。这些教导强调救助，同时鼓励勤奋，也就是说，还要防止因懒惰而致贫。[&nbsp;↩&nbsp;](#fr-fn66)
+\[66\] 例如 [DN 5 / D i 135](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[DN 26 / D iii 61](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"}。这些教导强调救助，同时鼓励勤奋，也就是说，还要防止因懒惰而致贫。[&nbsp;↩&nbsp;](#fr-fn66)
 {: id="fn-fn66"}
 
-\[67\] 例如：[AN 8.1 / A iv 151](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-001-010-metta/#1-an-81-慈心八德经-mettāsutta){: target="_blank" rel="noopener"}；[Iti 1.27 / It 22](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#37-iti-127-修慈经){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn67)
+\[67\] 例如 [AN 8.1 / A iv 151](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-001-010-metta/#1-an-81-慈心八德经-mettāsutta){: target="_blank" rel="noopener"}；[Iti 1.27 / It 22](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#37-iti-127-修慈经){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn67)
 {: id="fn-fn67"}
 
 \[68\] 译者注：指大衣、上衣、下衣、钵、剃刀、针线、腰带和滤水囊。[&nbsp;↩&nbsp;](#fr-fn68)
@@ -2122,16 +2122,16 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[81\] DA. III. 943。[&nbsp;↩&nbsp;](#fr-fn81)
 {: id="fn-fn81"}
 
-\[82\] 例如：[SN 37.24 / S iv 245](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-37-matugama/sn-37-matugama/#210-sn-3724-具足五戒经-pañcasīlasutta){: target="_blank" rel="noopener"}；[AN 5.145 / A iii 170-171](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-141-150-tikandaki/#5-an-5145-地狱五法经-nirayasutta){: target="_blank" rel="noopener"}；[AN 5.171–173 / A iii 203-204](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-171-180-upasaka/#1-an-5171-五法怖畏-sārajjasutta){: target="_blank" rel="noopener"}；[AN 5.286–302 / A iii 275-277](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-272-1151-sammutyadipeyyala/#21-an-5286-比丘经-bhikkhusutta){: target="_blank" rel="noopener"}；另参见 [AN 10.172–173 / A v 257-261](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#6-an-10172-非法之二-dutiyaadhammasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn82)
+\[82\] 例如 [SN 37.24 / S iv 245](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-37-matugama/sn-37-matugama/#210-sn-3724-具足五戒经-pañcasīlasutta){: target="_blank" rel="noopener"}；[AN 5.145 / A iii 170-171](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-141-150-tikandaki/#5-an-5145-地狱五法经-nirayasutta){: target="_blank" rel="noopener"}；[AN 5.171–173 / A iii 203-204](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-171-180-upasaka/#1-an-5171-五法怖畏-sārajjasutta){: target="_blank" rel="noopener"}；[AN 5.286–302 / A iii 275-277](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-272-1151-sammutyadipeyyala/#21-an-5286-比丘经-bhikkhusutta){: target="_blank" rel="noopener"}；另参见 [AN 10.172–173 / A v 257-261](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#6-an-10172-非法之二-dutiyaadhammasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn82)
 {: id="fn-fn82"}
 
-\[83\] 例如：[DN 33 / D iii 235](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；Pv. 591；Vbh. 285。[&nbsp;↩&nbsp;](#fr-fn83)
+\[83\] 例如 [DN 33 / D iii 235](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；Pv. 591；Vbh. 285。[&nbsp;↩&nbsp;](#fr-fn83)
 {: id="fn-fn83"}
 
 \[84\] [CV 6 / Vin ii 162](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}, Senāsanakkhandhaka。[&nbsp;↩&nbsp;](#fr-fn84)
 {: id="fn-fn84"}
 
-\[85\] 例如：Bu. 21。[&nbsp;↩&nbsp;](#fr-fn85)
+\[85\] 例如 Bu. 21。[&nbsp;↩&nbsp;](#fr-fn85)
 {: id="fn-fn85"}
 
 \[86\] 译者注：五戒和十善业道的名称，参见附录三。[&nbsp;↩&nbsp;](#fr-fn86)
@@ -2152,7 +2152,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[91\] 参见 [MV 1 / Vin i 15-16](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 18](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 23](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 36-37](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 5 / Vin i 181](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}；[MV 6 / Vin i 225-226](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 156-157](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；[DN 3 / D i 109-110](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[DN 5 / D i 148](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[DN 14 / D ii 41](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[DN 14 / D ii 44-45](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[MN 56 / M i 379-380](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}；[MN 91 / M ii 145](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[AN 8.12 / A iv 186-187](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#2-an-812-狮子将军经-sīhasutta){: target="_blank" rel="noopener"}；[AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#1-an-821-郁伽居士经之一-paṭhamauggasutta){: target="_blank" rel="noopener"}；[AN 8.22 / A iv 213-214](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#2-an-822-郁伽居士经之二-dutiyauggasutta){: target="_blank" rel="noopener"}；[Ud 5.3 / Ud 49](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target="_blank" rel="noopener"}（这些段落除了听者的名字，内容都相同）。[&nbsp;↩&nbsp;](#fr-fn91)
 {: id="fn-fn91"}
 
-\[92\] 例如：[DN 19 / D ii 222](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[DN 23 / D ii 331-332](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-23-payasi/){: target="_blank" rel="noopener"}；[AN 1.170 / A i 22](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#41-an-1170-174-如来出世的稀有与利益){: target="_blank" rel="noopener"}。参见第七章“觉悟者”。这一重要原则的更多例子，参见附录七。[&nbsp;↩&nbsp;](#fr-fn92)
+\[92\] 例如 [DN 19 / D ii 222](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[DN 23 / D ii 331-332](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-23-payasi/){: target="_blank" rel="noopener"}；[AN 1.170 / A i 22](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#41-an-1170-174-如来出世的稀有与利益){: target="_blank" rel="noopener"}。参见第七章“觉悟者”。这一重要原则的更多例子，参见附录七。[&nbsp;↩&nbsp;](#fr-fn92)
 {: id="fn-fn92"}
 
 \[93\] 参见附录八。[&nbsp;↩&nbsp;](#fr-fn93)
@@ -2173,7 +2173,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[98\] [Iti 1.19 / It 11-12](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#29-iti-119-和合僧经){: target="_blank" rel="noopener"}；对照 [MV 10 / Vin i 358](https://aipali.true-dhamma.com/vinaya/mv/mv-10-kosambaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn98)
 {: id="fn-fn98"}
 
-\[99\] 〔译者注：这种次第依受戒的日期和时刻，或出家年数（字面意思是“雨安居”〔vassa〕的次数）来计算。〕依戒腊敬礼的更多内容，参见附录九。[&nbsp;↩&nbsp;](#fr-fn99)
+\[99\] 依戒腊敬礼的更多内容，参见附录九。〔译者注：这种次第依受戒的日期和时刻，或出家年数（字面意思是“雨安居”〔vassa〕的次数）来计算。〕[&nbsp;↩&nbsp;](#fr-fn99)
 {: id="fn-fn99"}
 
 \[100\] 可对照《弥兰王问经》（Miln.）中的教导：Dutiyavaggo, Seṭṭhadhammapañho sattamo。[&nbsp;↩&nbsp;](#fr-fn100)
@@ -2239,7 +2239,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[120\] 例如第一、第二、第三次结集，以及与弥兰陀王（Milinda）有关的事件（[CV 11 / Vin ii 284-285](https://aipali.true-dhamma.com/vinaya/cv/cv-11-pancasatika/){: target="_blank" rel="noopener"}；[CV 12 / Vin ii 297-300](https://aipali.true-dhamma.com/vinaya/cv/cv-12-sattasatika/){: target="_blank" rel="noopener"}；VinA. I. 57；Miln.: Bāhirakathā；VbhA. 445）。[&nbsp;↩&nbsp;](#fr-fn120)
 {: id="fn-fn120"}
 
-\[121\] 例如：VinA. I. 36；Miln.: Bāhirakathā。[&nbsp;↩&nbsp;](#fr-fn121)
+\[121\] 例如 VinA. I. 36；Miln.: Bāhirakathā。[&nbsp;↩&nbsp;](#fr-fn121)
 {: id="fn-fn121"}
 
 \[122\] [CV 11 / Vin ii 289](https://aipali.true-dhamma.com/vinaya/cv/cv-11-pancasatika/){: target="_blank" rel="noopener"}, Pañcasatikakkhandhaka。[&nbsp;↩&nbsp;](#fr-fn122)
@@ -2248,10 +2248,10 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[123\] VinA. 3/212。[&nbsp;↩&nbsp;](#fr-fn123)
 {: id="fn-fn123"}
 
-\[124\] 第一次宣说六和敬法（sārāṇīya-dhamma），例如：[AN 6.11 / A iii 288-289](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#1-an-611-六可念法之一-paṭhamasāraṇīyasutta){: target="_blank" rel="noopener"}；第二次宣说见于 [AN 10.50 / A v 89](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-041-050-akkosa/#10-an-1050-争讼经-bhaṇḍanasutta){: target="_blank" rel="noopener"}，常称为“作护法”（nāthakaraṇa-dhamma），例如：[AN 10.17 / A v 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#7-an-1017-救护之一-paṭhamanāthasutta){: target="_blank" rel="noopener"}。“乐于帮忙”（kiṅkaraṇīyesu-dakkhatā）这一项还见于其他许多法数，例如：[MV 1 / Vin i 70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[AN 5.87 / A iii 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-081-090-thera/#7-an-587-戒等五法-sīlavantasutta){: target="_blank" rel="noopener"}；[AN 11.14 / A v 338](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#4-an-1114-须菩提-subhūtisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn124)
+\[124\] 第一次宣说六和敬法（sārāṇīya-dhamma），例如 [AN 6.11 / A iii 288-289](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#1-an-611-六可念法之一-paṭhamasāraṇīyasutta){: target="_blank" rel="noopener"}；第二次宣说见于 [AN 10.50 / A v 89](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-041-050-akkosa/#10-an-1050-争讼经-bhaṇḍanasutta){: target="_blank" rel="noopener"}，常称为“作护法”（nāthakaraṇa-dhamma），例如 [AN 10.17 / A v 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#7-an-1017-救护之一-paṭhamanāthasutta){: target="_blank" rel="noopener"}。“乐于帮忙”（kiṅkaraṇīyesu-dakkhatā）这一项还见于其他许多法数，例如 [MV 1 / Vin i 70](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[AN 5.87 / A iii 113-114](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-081-090-thera/#7-an-587-戒等五法-sīlavantasutta){: target="_blank" rel="noopener"}；[AN 11.14 / A v 338](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#4-an-1114-须菩提-subhūtisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn124)
 {: id="fn-fn124"}
 
-\[125\] 例如：[DN 16 / D ii 76](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[AN 7.23 / A iv 21](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-021-031-vajjisattaka/#3-an-723-七不衰法之一经-paṭhamasattakasutta){: target="_blank" rel="noopener"}。“和合散会”（samaggā vuṭṭhahissanti）也可译为“和合协作”（DA. II. 524）。[&nbsp;↩&nbsp;](#fr-fn125)
+\[125\] 例如 [DN 16 / D ii 76](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[AN 7.23 / A iv 21](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-021-031-vajjisattaka/#3-an-723-七不衰法之一经-paṭhamasattakasutta){: target="_blank" rel="noopener"}。“和合散会”（samaggā vuṭṭhahissanti）也可译为“和合协作”（DA. II. 524）。[&nbsp;↩&nbsp;](#fr-fn125)
 {: id="fn-fn125"}
 
 \[126\] 译者注：kuṭī 指禅修小屋，即僧人的住处。[&nbsp;↩&nbsp;](#fr-fn126)
@@ -2263,7 +2263,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[128\] 阿塔达塔长老（Attadattha Thera）的故事，参见 DhA. III. 158（对照 [Dhp 166](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-129-196-danda-jara-atta-loka-buddha/#1210-dhp-166-精进的阿塔达塔比丘的故事-attadatthattheravatthu){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn128)
 {: id="fn-fn128"}
 
-\[129\] 例如：[MV 2 / Vin i 121-122](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}, Uposathakkhandhaka。[&nbsp;↩&nbsp;](#fr-fn129)
+\[129\] 例如 [MV 2 / Vin i 121-122](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}, Uposathakkhandhaka。[&nbsp;↩&nbsp;](#fr-fn129)
 {: id="fn-fn129"}
 
 \[130\] 参见 [AN 7.28 / A iv 24-25](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-021-031-vajjisattaka/#8-an-728-第一衰减经-paṭhamaparihānisutta){: target="_blank" rel="noopener"}, Paṭhamaparihāni Sutta。[&nbsp;↩&nbsp;](#fr-fn130)
@@ -2281,7 +2281,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[134\] 《律藏义注复注》（Vinaya Aṭṭhakathā Ṭīkā）\[1/7\]；《律藏义注复注》：Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn134)
 {: id="fn-fn134"}
 
-\[135\] 例如：[DN 9 / D i 192](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-09-potthapada/){: target="_blank" rel="noopener"}；[AN 3.137 / A i 286](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-134-146-yodhajiva/#4-an-3137-如来出世经-uppādāsutta){: target="_blank" rel="noopener"}；[SN 12.20 / S ii 25-26](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#10-sn-1220-缘经-paccayasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn135)
+\[135\] 例如 [DN 9 / D i 192](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-09-potthapada/){: target="_blank" rel="noopener"}；[AN 3.137 / A i 286](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-134-146-yodhajiva/#4-an-3137-如来出世经-uppādāsutta){: target="_blank" rel="noopener"}；[SN 12.20 / S ii 25-26](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#10-sn-1220-缘经-paccayasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn135)
 {: id="fn-fn135"}
 
 \[136\] [DN 16 / D ii 154](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；DA. II. 591。[&nbsp;↩&nbsp;](#fr-fn136)
@@ -2305,7 +2305,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[142\] [DN 31 / D iii 182](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}；[MN 79 / M ii 35-36](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-079-culasakuludayi/){: target="_blank" rel="noopener"}；[AN 4.64 / A ii 71](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-061-070-pattakamma/#4-an-464-地狱四法经-nirayasutta){: target="_blank" rel="noopener"}；[AN 6.81 / A iii 432-433](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-075-084-arahatta/#7-an-681-地狱经之一-paṭhamanirayasutta){: target="_blank" rel="noopener"}；Vbh. 376。[&nbsp;↩&nbsp;](#fr-fn142)
 {: id="fn-fn142"}
 
-\[143\] 五盖中的贪欲（abhijjhā）与欲贪（kāma-chanda）同义，常用来代替欲贪（例如：[DN 10 / D i 207](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-10-subha/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn143)
+\[143\] 五盖中的贪欲（abhijjhā）与欲贪（kāma-chanda）同义，常用来代替欲贪（例如 [DN 10 / D i 207](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-10-subha/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn143)
 {: id="fn-fn143"}
 
 \[144\] 舍弃五盖的那一刻，属于近行定（upacāra-samādhi）。[&nbsp;↩&nbsp;](#fr-fn144)
@@ -2380,5 +2380,5 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[167\] [MV 4 / Vin i 157-159](https://aipali.true-dhamma.com/vinaya/mv/mv-04-pavarana/){: target="_blank" rel="noopener"}, Pavāraṇākkhandhaka。[&nbsp;↩&nbsp;](#fr-fn167)
 {: id="fn-fn167"}
 
-\[168\] 例如：[AN 3.157–163 / A i 295-296](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-157-163-acelaka/#1-an-3157-163-三种道-paṭipadāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn168)
+\[168\] 例如 [AN 3.157–163 / A i 295-296](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-157-163-acelaka/#1-an-3157-163-三种道-paṭipadāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn168)
 {: id="fn-fn168"}

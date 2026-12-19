@@ -174,10 +174,10 @@ title: 导论 | 佛法 | Buddhadhamma
 \[9\] 参见 [DN 29 / D iii 122-125](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}, Pāsādika Sutta。请注意，“梵行”（brahmacariya，意为“崇高生活”）一词在这里也涵盖在家居士。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
-\[10\] 例如：[AN 3.138 / A i 286-287](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-134-146-yodhajiva/#5-an-3138-发毯经-kesakambalasutta){: target="_blank" rel="noopener"}, Kesakambala Sutta。[&nbsp;↩&nbsp;](#fr-fn10)
+\[10\] 例如 [AN 3.138 / A i 286-287](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-134-146-yodhajiva/#5-an-3138-发毯经-kesakambalasutta){: target="_blank" rel="noopener"}, Kesakambala Sutta。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
-\[11\] 例如：[SN 55.27 / S v 386](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#7-sn-5527-给孤独经之二-dutiyaanāthapiṇḍikasutta){: target="_blank" rel="noopener"}, Dutiyaanāthapiṇḍika Sutta。[&nbsp;↩&nbsp;](#fr-fn11)
+\[11\] 例如 [SN 55.27 / S v 386](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#7-sn-5527-给孤独经之二-dutiyaanāthapiṇḍikasutta){: target="_blank" rel="noopener"}, Dutiyaanāthapiṇḍika Sutta。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
 \[12\] 例如参见 [AN 8.19 / A iv 202-203](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#9-an-819-波呵罗阿修罗王经-pahārādasutta){: target="_blank" rel="noopener"}, Pahārāda Sutta；[DN 27 / D iii 97-98](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-27-agganna/){: target="_blank" rel="noopener"}, Aggañña Sutta。[&nbsp;↩&nbsp;](#fr-fn12)

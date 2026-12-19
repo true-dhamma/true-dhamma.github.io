@@ -592,9 +592,9 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 3.  修习（bhāvanā）：增加了两项：一是听闻佛法（dhamma-savana），听闻佛法教诲，也包括阅读有益的文献；二是弘法（dhamma-desanā），向他人宣讲佛法。
     
 
-*   特殊要素：确立正见（diṭṭhuju-kamma），即使自己的见解正直。这个要素必须伴随所有其他要素，使一切行为都出于正确的理解和正确的意图。这相当于审视每一项活动，并确保真正的进步和良好的结果。
+*   特别的一项：确立正见（diṭṭhuju-kamma），即使自己的见解正直。这一项必须伴随其他各项，使一切行为都出于正确的理解和正确的意图。这相当于审视每一项活动，并确保真正的进步和良好的结果。
 
-这些额外要素的增加构成了十福业事：
+加上这些增补项目，便构成了十福业事：
 
 1.  布施之福德（dāna-maya）：由给予获得的福德。
     
@@ -625,11 +625,11 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 
 道是运用对自然的理解并创建修习方法的起点，它是自然与人们根据具体情况使用的实用方法之间的桥梁。道是修行的关键原则。
 
-作为一种补充教导，三学汲取了道的精髓，并通过调整和组织八正道支，建立起一套系统的修学体系。这项教导的细节和重点根据具体情境或修习目标的不同而有所变化，从而导致要素的顺序与八正道所列的有所不同。
+作为一种补充教导，三学汲取了道的精髓，并通过调整和组织八正道支，建立起一套系统的修学体系。这项教导的细节和重点根据具体情境或修习目标的不同而有所变化，因而各项的顺序与八正道所列的有所不同。
 
 由于道是修行的关键原则，它侧重于修习的必要组成部分。八正道本身只是列出了这些必要要素。这类似于列出完成一项任务所需的工具清单，或者检查一条道路并分析其组成部分，这一阶段尚未说明这些东西将如何使用。
 
-在八正道中，八个要素在佛法修行者个人内部运作，其顺序是根据它们彼此之间的关系来排列的。在这里，正见被列为第一个要素和起点，因为如果缺少这一个道支，其他任何道支都无法产生。
+在八正道中，八个道支在佛法修行者个人内部运作，其顺序是根据它们彼此之间的关系来排列的。在这里，正见被列为第一支和起点，因为如果缺少这一个道支，其他任何道支都无法产生。
 
 就像出门远行，总得知道该走哪条路，至少要知道从哪里起步，否则旅程就无从开始。修行也是如此。首先，要对将要修习的道有所理解，或者至少有适当的信心。以此为起点，才能反思并采取相应的行动。修习依赖理解的基础，就好比启动资本。当正见开辟道路时，随后的道支就会随之生起。
 
@@ -700,7 +700,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 
 这个类比给出了一个宽泛的概述。在实际修习中，这些不同的要素作为更大过程中的辅助性、重复性阶段，持续得到培育。这类似于一条漫长的高速公路，它包含一系列交替出现的平坦、陡峭和复杂的路段。
 
-这证实了强调外在修习的三学与突出内在修行要素功能的八正道之间的联系。修习戒行，心就会专注；心专注时，便能以智慧省察。智慧等同于正见，即道的第一个要素。正见导致正思惟，进而根据道支的相互关系，导致正语、正业和正命。因此，正见生成并促进道德行为，然后引出随后的道支。此外，正见提升了修行的品质，并加强和完善了所有其他道支。[\[30\]](#fn-fn30){:id="fr-fn30"}
+这证实了强调外在修习的三学与突出内在修行要素功能的八正道之间的联系。修习戒行，心就会专注；心专注时，便能以智慧省察。智慧等同于正见，即道的第一支。正见导致正思惟，进而根据道支的相互关系，导致正语、正业和正命。因此，正见生成并促进道德行为，然后引出随后的道支。此外，正见提升了修行的品质，并加强和完善了所有其他道支。[\[30\]](#fn-fn30){:id="fr-fn30"}
 
 从初步的角度来看，三学这个循环类似于三种不同的修习方式始终并行运作。《清净道论》（Visuddhimagga）对安般念（ānāpānasati）的描述便是一例，简而言之如下：警觉并检查自己的行为是否最适合此修习且最有成效，这是增上戒学（adhisīla-sikkhā）；使心坚定稳固（即持续安住于修习或所缘上），这是增上心学（adhicitta-sikkhā）；在此修习中运用智慧或生起的了知，这是增上慧学（adhipaññā-sikkhā）。[\[31\]](#fn-fn31){:id="fr-fn31"}
 
@@ -755,7 +755,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 
 因此，正见是沿着中道修习的起点或主导要素，是主要的道支，在修行的所有阶段都发挥作用。
 
-然而，在修道的过程中，正见不仅是其他道支的先决条件或支持，正见本身也受到其他要素的支持。在道上进展得越远，正见就越得到滋养、加强和净化。最终，正见成为引向道的目标的关键，因此可以说正见是道的始与终。
+然而，在修道的过程中，正见不仅是其他道支的先决条件或支持，正见本身也受到其他道支的支持。在道上进展得越远，正见就越得到滋养、加强和净化。最终，正见成为引向道的目标的关键，因此可以说正见是道的始与终。
 
 正见在道的过程中逐渐展开和深化，这表明正见的品质在修行的不同阶段是变化的。道之初的正见品质与道之终的正见品质有所不同。
 
@@ -809,7 +809,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 
 1.  增上戒学（adhisīla-sikkhā）：作为更高德行的修学，是培育最高善行的方式。
     
-2.  增上心学（adhicitta-sikkhā）：作为更高之心的修学，即培育心以生起最高定力的种种方法。
+2.  增上心学（adhicitta-sikkhā）：作为更高之心的修学，即培育心以生起最高层次之定的种种方法。
     
 3.  增上慧学（adhipaññā-sikkhā）：作为更高智慧的修学，即培育智慧以达到最高了悟境界的种种方法。
     
@@ -886,7 +886,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[10\] 关于“崇高”（brahma）一词的不同定义，参见 MA. I. 34；BvA. 18；VbhA. 399。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
-\[11\] Brahmacariyanti seṭṭhacariyaṁ，例如：DA. III. 708。[&nbsp;↩&nbsp;](#fr-fn11)
+\[11\] Brahmacariyanti seṭṭhacariyaṁ，例如 DA. III. 708。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
 \[12\] 关于戒法（sīla-dhamma）的定义，请参阅第十七章“戒行道支”附录二“戒、律与戒法”。[&nbsp;↩&nbsp;](#fr-fn12)
@@ -895,7 +895,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[13\] 参见第六章“涅槃”附录二“现世与来世”。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
-\[14\] 例如：Nd. II. 57, 66, 72；对照 SnA. I. 74；NdA. II. 296；VismṬ.：Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn14)
+\[14\] 例如 Nd. II. 57, 66, 72；对照 SnA. I. 74；NdA. II. 296；VismṬ.：Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
 \[15\] [AN 8.54 / A iv 281-284](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}, Dīghajāṇu Sutta。[&nbsp;↩&nbsp;](#fr-fn15)
@@ -913,7 +913,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[19\] 此处的出处与前一组三种利益，即现法利益（diṭṭhadhammikattha）、后世利益（samparāyikattha）和究竟利益（paramattha）的出处相同，参见上文所引经文。另参见 VismṬ.：Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā（两处）和 VinṬ.：Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā 中关于佛陀功德（buddha-guṇa）的解释，其中指出自身利益（attattha）与智慧（paññā）的关系，以及他人利益（parattha）与慈悲（karuṇā）的关系。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
-\[20\] 请注意，将三学称为戒（sīla）、定（samādhi）、慧（paññā）是非正式的；在《巴利三藏》中，戒学（sīla-sikkhā）、定学（samādhi-sikkhā）和慧学（paññā-sikkhā）这些术语并不存在。在某些典籍中，三法蕴和三学是按顺序排列的，但它们的原始名称（如增上戒学〔adhisīla-sikkhā〕等）是严格保留的（例如：VbhA. 122；PsA. 196）。[&nbsp;↩&nbsp;](#fr-fn20)
+\[20\] 请注意，将三学称为戒（sīla）、定（samādhi）、慧（paññā）是非正式的；在《巴利三藏》中，戒学（sīla-sikkhā）、定学（samādhi-sikkhā）和慧学（paññā-sikkhā）这些术语并不存在。在某些典籍中，三法蕴和三学是按顺序排列的，但它们的原始名称（如增上戒学〔adhisīla-sikkhā〕等）是严格保留的（例如 VbhA. 122；PsA. 196）。[&nbsp;↩&nbsp;](#fr-fn20)
 {: id="fn-fn20"}
 
 \[21\] 有关三学的法义解释，请参阅附录一。[&nbsp;↩&nbsp;](#fr-fn21)
@@ -931,7 +931,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[25\] 参见 [DN 26 / D iii 61](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"} 中关于转轮圣王职责的教导，以及《究罗檀头经》（Kūṭadanta Sutta, [DN 5 / D i 135](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}）中的“王摄事”（rājasaṅgaha-vatthu）；另参见 SA. I. 144；ItA. I. 93。根据佛法原则为社会制定道德规范的突出例子是阿育王（约佛历 218-260 年或 270-312 年，即公元前 325-283 年或 273-231 年）所规定的统治制度。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
-\[26\] 例如：Vism. 84-228。[&nbsp;↩&nbsp;](#fr-fn26)
+\[26\] 例如 Vism. 84-228。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
 \[27\] 符合法（Dhamma）的行为。[&nbsp;↩&nbsp;](#fr-fn27)
@@ -981,10 +981,10 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[41\] VinA. I. 244。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
-\[42\] 例如：DA. III. 1002。[&nbsp;↩&nbsp;](#fr-fn42)
+\[42\] 例如 DA. III. 1002。[&nbsp;↩&nbsp;](#fr-fn42)
 {: id="fn-fn42"}
 
-\[43\] 例如：[AN 5.235 / A iii 263-264](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-231-240-avasika/#5-an-5235-悲愍在家-anukampasutta){: target="_blank" rel="noopener"}；[AN 7.29 / A iv 25-26](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-021-031-vajjisattaka/#9-an-729-第二衰减经-dutiyaparihānisutta){: target="_blank" rel="noopener"}；另参见 [AN 3.128 / A i 279](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-124-133-kusinara/#5-an-3128-诃多迦经-hatthakasutta){: target="_blank" rel="noopener"} 中他人的相关说法。[&nbsp;↩&nbsp;](#fr-fn43)
+\[43\] 例如 [AN 5.235 / A iii 263-264](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-231-240-avasika/#5-an-5235-悲愍在家-anukampasutta){: target="_blank" rel="noopener"}；[AN 7.29 / A iv 25-26](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-021-031-vajjisattaka/#9-an-729-第二衰减经-dutiyaparihānisutta){: target="_blank" rel="noopener"}；另参见 [AN 3.128 / A i 279](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-124-133-kusinara/#5-an-3128-诃多迦经-hatthakasutta){: target="_blank" rel="noopener"} 中他人的相关说法。[&nbsp;↩&nbsp;](#fr-fn43)
 {: id="fn-fn43"}
 
 \[44\] AA. II. 378；AA. III. 332；AA. IV. 24。[&nbsp;↩&nbsp;](#fr-fn44)
@@ -993,7 +993,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[45\] AA. II. 346。[&nbsp;↩&nbsp;](#fr-fn45)
 {: id="fn-fn45"}
 
-\[46\] 关于此主题的更多信息，参见，例如：VinA. V. 993；UdA. 253；AA. II. 362；AA. III. 357。[&nbsp;↩&nbsp;](#fr-fn46)
+\[46\] 关于此主题的更多信息，例如参见 VinA. V. 993；UdA. 253；AA. II. 362；AA. III. 357。[&nbsp;↩&nbsp;](#fr-fn46)
 {: id="fn-fn46"}
 
 \[47\] 参见 VinA. I. 22 = DA. I. 19 = DhsA. 21；Vism. 5-6；VinṬ.：Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VismṬ.：Paṭhamo Bhāgo, Nidānādikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn47)

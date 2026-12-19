@@ -22,7 +22,7 @@ core,craving,taṇhā,渴爱（taṇhā）为默认；缘起支、三爱名、�
 core,clinging/attachment,upādāna,取（缘起支）/执取；四取为欲取、见取、戒禁取、我语取。普通attachment可用执着；不混同rāga、parāmāsa或uggaha取相。upādāniya是可成为执取对象的。〔m-review-reader-02八项定向复核已落实〕,执取×368; 执着×463（全书字面频数，非错误/审阅计数）
 core,defilement,kilesa,烦恼,烦恼×426; 杂染×27; 染污×78
 core,mental impurity/taint,āsava,漏（āsava）；AN 4.36 等经文中 āsavā 作“诸漏”，不作“烦恼垢染”（t34u P-012）,漏×280; 诸漏×84; 烦恼漏×0
-core,concentration,samādhi,定。单字对举／名相：定；三学第二学：定学。三学双字同层对举沿用戒行、禅定、智慧（禅定在此是广义samādhi，不限jhāna）〔m-review-concepts-02；E11、E12 做法〕。定力用于 samādhi-bala、明指定的力量或日常生活中广义的心稳〔reader-d-s1〕。专修打坐／深定及冻结标题「第十八章：禅定道支」用禅定；确指 jhāna 改禅那。心的功能可称专注，增上心学不机械缩成禅那学。〔P-092 A：清理本行前后两段口径冲突〕,原频数为历史采样；本轮逐项判断见m-review-concepts-02候选台账，不以频数定译名
+core,concentration,samādhi,定。能用单字时优先「戒、定、慧」，三学修学体系可作「戒学、定学、慧学」；单字对举／名相：定；三学第二学：定学。三学须用双字同层并列（含「戒行和禅定」这类两项并举）时，一律作「戒行、禅定、智慧」（禅定在此是广义 samādhi，不限 jhāna）。「定力」只用于不在三学对举、说的也不是深定的地方：日常生活中广义的心稳、专注力，修观所需的一定程度的定，以及五力的 samādhi-bala。说禅那、等至、近行定以上的深定，或心解脱、镇伏解脱所凭的定时，不用「定力」，作「定」或「禅定」；TH กำลังสมาธิ 在这类语境作「定的力量」。冻结标题「第十八章：禅定道支」保留；确指 jhāna 改禅那。心的功能可称专注，增上心学不机械缩成禅那学。〔P-092 User 2026-12-19，取代 reader-d-s1「三学双字并列用定力」之规〕,原频数为历史采样；本轮逐项判断见m-review-concepts-02候选台账，不以频数定译名
 core,absorption,jhāna,禅那（jhāna）；释义作“又译静虑，指心专一安止的定境”，不用“禅定吸收／专注吸收”（t32u P-009）,禅那×532; 禅定×382; 入定×8
 core,meditation,bhāvanā,禅修；bhāvanā=修习；避免“冥想”,禅修×242; 修习×812; 打坐×2
 core,meditation object/meditation technique,kammaṭṭhāna,业处（kammaṭṭhāna）,业处×32; 禅修所缘×20
@@ -496,7 +496,7 @@ t1,benefits / merits (advantages),ānisaṁsa,按语境：利益／好处／优�
 t1,moral conduct as basis of merit,sīla-maya,持戒功德〔T1-r2〕,
 R3,refuge / go for refuge,saraṇa,皈依（全书统一，“归依”已改；B14 D4）；attasaraṇa / attadīpa 以 reader-d-s1 行为准（自依止；仅字源对比处兼提「自归依」）〔D06 sp4-ch05-005#1〕,皈依×32; 自归依×1; 自皈依×0（six-sense-spheres 已统一为“自依止”，E02 sp3-ch02-003）
 R3,perform kamma / volitional action,,造业（动词义）；业（名词）〔T2〕,造业×15; 思业×1; 意图行为×0
-R3-r2,Dictionary of Buddhism / A Dictionary of Buddhist Teachings,,《佛教词典》（พจนานุกรมพุทธศาสน์ ฉบับประมวลธรรม）；不用佛教辞典、佛教教义辞典〔R3-02〕,
+R3-r2,Dictionary of Buddhism / A Dictionary of Buddhist Teachings,,《佛教词典》（พจนานุกรมพุทธศาสตร์ ฉบับประมวลธรรม）；不用佛教辞典、佛教教义辞典〔R3-02；泰文书名 พุทธศาสตร์ 按 TH 原书，reader-e-e14 sp2-ch14-003〕,
 R3-r2,Dictionary of Buddhist Terminology,,《佛教术语词典》（พจนานุกรมพุทธศาสน์ ฉบับประมวลศัพท์）；不用佛教术语辞典〔R3-02〕,
 R3-r2,Apadāna / Parivāra / Veda,,《譬喻经》／《附随》／《吠陀》（泛称“吠陀”，不用“吠陀经”）〔R3-03/04/08〕,
 R4,sensuality / sense desire,kāma,欲（对欲的渴爱、远离欲）,
@@ -821,7 +821,7 @@ pali-auto,,sammatta,十正性〔B10 用户确认〕,正境×1; 正道×1; 正性
 pali-auto,,lokiya,世间/世间的；作为dhamma类别可用世间法。与lokuttara出世间对举，不误作世俗约定；日常非宗教世俗生活与sammuti/vohāra须另判。〔m-review-concepts-05〕,世间法×1
 pali-auto,,yogakkhema,离轭安稳/离系安稳；不是离开现代瑜伽练习。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕；MN 34 的 khema 单作「安稳」，不套用离轭安稳〔E10 sp2-ch10-002#3〕,安稳×3
 pali-auto,,sassata-vāda,常见论（学说、主张；与无作用论、虚无论、无因论同用“论”）〔m-review-reader-12 用户决定〕,常见论×2; 常见×1
-pali-auto,,natthika-vāda,虚无论；与常见论、断灭论、无作用论、无因论对齐，不作“虚无主义”〔m-review-reader-11 第三章确认〕,虚无论×2; 断灭论×1
+pali-auto,,natthika-vāda,虚无论；与常见论、断灭论、无作用论、无因论对齐，不作“虚无主义”，也不作「断灭论」（断灭论专指 uccheda-vāda）〔reader-e-e14，sp2-ch14-002〕〔m-review-reader-11 第三章确认〕,虚无论×2; 断灭论×1
 pali-auto,,upaṭṭhāna,在P1160解释念根作用时作照护心，依上下文可释使对象现前/不忘失；不建立每一词形只许一个中文的规则，也不一律改安住。〔C-A批准，m-review-concepts-05〕,现起×2; 看护×1
 pali-auto,,paccavekkhaṇa-ñāṇa,省察智；paccavekkhaṇa＝省察〔T1〕,省察智×3
 pali-auto,,saṅkhāra-dukkhatā,行苦：有为法持续受生灭逼迫，不限正在体验疼痛或明显不乐；与自性苦类别不同。〔m-review-concepts-05〕,行苦×3
@@ -965,3 +965,10 @@ reader-e-e12,ignoble,anariya,非圣的（SN 56.11 两种极端：低劣的、凡
 reader-e-e12,dhammas conducive to present / future benefit,diṭṭhadhammikattha / samparāyikattha (AN 8.54),有助于现法利益的四法／有助于后世利益的四法；不作「四种即时的、可见的利益」「四种深远利益」〔E12 sp2-ch12-007；泰文 หลักธรรม๔ประการทีเปนไปเพือทิฏฐธัมมิกัตถะ〕,
 reader-e-e12,suitable place for alms,gocara (sappāya),七适宜之行处：行处、托钵之处；不作「觅食之处」〔E12 sp2-ch12-016〕,
 reader-e-e12,bringing into being,bhāvanā (词义说明),说明词义时作「生成」「发展」「培育」「成长」「修习」，避免「生起」（易混 uppāda）；附注 12.4 题作「生成与发展」〔E12 sp2-ch12-015〕,
+reader-e-misc1,origin (of suffering),samudaya,四圣谛语境作集／苦集／集谛（与苦、灭、道对举时不作「生起」）；缘起的 samudaya-vāra 仍作生起过程，其他语境依义〔User 2026-12-19 杂项〕,
+reader-e-misc1,cessation of becoming,bhava-nirodha,有灭：有（bhava）的息灭，不再生起新的有（TH ความดับภพ หรือความไม่เกิดภพ）；不写「存在的止息」，以免与无有（vibhava，断灭）相混〔User 2026-12-19 杂项〕,
+reader-e-e14,faith in ownership of deeds,kammassakatā-saddhā,对“众生以业为己有”的信心（后世“四种信心”之三；TH เชื่อความที่สัตวมีกรรมเปนของตน）；名称层面随 kammassakatā-ñāṇa 行，不作“众生是自身业的主人”〔reader-e-e14，sp1-ch14-002〕,
+reader-e-e15,striving formula,appattassa pattiyā anadhigatassa adhigamāya asacchikatassa sacchikiriyāya,获得尚未获得的，达到尚未达到的，证得尚未证得的（随句首配「去／致力于」；与三法印章一致）〔reader-e-e15，sp0-ch15-011、sp3-ch15-005〕,
+reader-e-e15,delight,nandi,喜（与 abhinandati「欢喜」动词区分；有喜就有染着）〔reader-e-e15，sp2-ch15-050〕,
+reader-e-e15,method of analysis,vibhajja-vidhi,分别法（不作「详细分析法」）；vibhāsā-vidhi 作辩证法〔reader-e-e15，sp0-ch15-054〕,
+reader-e-e15,low arts,tiracchāna-vijjā,旁生术（与超自然章一致；不作「低级技艺」）〔reader-e-e15，sp0-ch15-065〕,

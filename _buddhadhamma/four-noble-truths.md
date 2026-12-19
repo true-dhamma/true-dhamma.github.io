@@ -156,7 +156,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 
 在一些经中，缘起的这两个过程被用作第二圣谛和第三圣谛的定义：生起过程是第二圣谛的定义，而止息过程是第三圣谛的定义。[\[7\]](#fn-fn7){:id="fr-fn7"}
 
-然而，在这些定义中，只有渴爱被揭示为苦的原因（samudaya）。同样地，渴爱的止息是苦灭（nirodha）的定义。这是因为渴爱是最明显的烦恼，起着主导作用，因此被突出来供考察。尽管这种呈现方式是简略的，但缘起的整个过程都隐含其中。
+然而，在这些定义中，只有渴爱被列为苦集（samudaya），即苦的原因。同样地，渴爱的止息是苦灭（nirodha）的定义。这是因为渴爱是最明显的烦恼，起着主导作用，因此被突出来供考察。尽管这种呈现方式是简略的，但缘起的整个过程都隐含其中。
 
 缘起和四圣谛的教导在以下方面有所不同：
 
@@ -920,7 +920,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 \[12\] Vism. 497-498；VbhA. 86；PsA. I. 54, 198。这三部文献中的段落完全相同，此处只摘录其要义。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] 例如：[MN 101 / M ii 214-223](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-101-devadaha/){: target="_blank" rel="noopener"}；[AN 3.62 / A i 173](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#1-an-362-三所依处经-titthāyatanasutta){: target="_blank" rel="noopener"}；Vbh. 367-368；J. V. 232-243；J. VI. 206-211；JA. V. 237-241。神意因论（issaranimmāna-vāda）也称为 issaranimmita-vāda、issarakaraṇa-vāda 或 issarakutti-vāda。尤其在涉及宿作论（pubbekata-vāda）时，区分这种学说与佛法的业论至关重要，而许多佛教徒似乎并未充分重视这一区分。经文强调了这一区分，若深入研究，将有助于清晰理解佛法的业概念。VbhA. 497 中的义注指出，第一种学说是尼乾陀派（nigaṇṭhā）的，第二种是婆罗门的，第三种是阿耆毗迦派（Ājīvaka）的。在 J. V. 239-241 中，断灭论（uccheda-vāda）作为第四项被加入这份邪见列表。[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] 例如 [MN 101 / M ii 214-223](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-101-devadaha/){: target="_blank" rel="noopener"}；[AN 3.62 / A i 173](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#1-an-362-三所依处经-titthāyatanasutta){: target="_blank" rel="noopener"}；Vbh. 367-368；J. V. 232-243；J. VI. 206-211；JA. V. 237-241。神意因论（issaranimmāna-vāda）也称为 issaranimmita-vāda、issarakaraṇa-vāda 或 issarakutti-vāda。尤其在涉及宿作论（pubbekata-vāda）时，区分这种学说与佛法的业论至关重要，而许多佛教徒似乎并未充分重视这一区分。经文强调了这一区分，若深入研究，将有助于清晰理解佛法的业概念。VbhA. 497 中的义注指出，第一种学说是尼乾陀派（nigaṇṭhā）的，第二种是婆罗门的，第三种是阿耆毗迦派（Ājīvaka）的。在 J. V. 239-241 中，断灭论（uccheda-vāda）作为第四项被加入这份邪见列表。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
 \[14\] Ps. I. 27；Ps. II. 220。[&nbsp;↩&nbsp;](#fr-fn14)
@@ -929,7 +929,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 \[15\] 引用自第七章“觉悟者”。三宝（ratanattaya）包含佛法的三个基本支柱，佛教徒应时刻铭记：佛，即“真正的人性”，这一原则指出所有人内在的最高潜能；法，即“自然”，也就是因果的自然法则，理解它将导向证悟超越因缘的终极真理；以及僧，即“僧团”，指由处于不同证法层次、遵循佛陀之道的圣者所组成的理想僧团。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] 描述一个人的品质（例如“身的修习圆满者”）时，巴利语用“bhāvita”一词。[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] 描述一个人的品质（例如“身的修习圆满者”）时，巴利语用 bhāvita 一词。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] 关于泰文版章节顺序，请参见附录二。[&nbsp;↩&nbsp;](#fr-fn17)

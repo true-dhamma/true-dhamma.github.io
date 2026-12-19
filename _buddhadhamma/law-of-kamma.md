@@ -1367,7 +1367,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 
 婆罗门持有的教义是梵天（Brahmā）创造了世界，并为人确立了固定的社会制度，规定了四个种姓的划分：刹帝利（khattiya），国王或统治者；婆罗门（brāhmaṇa）；吠舍（vessa），商人或贸易者；首陀罗（sudda），体力劳动者。人一旦出生于某个社会阶级，就必须终生留在其中，无法改变自己的身份。
 
-佛陀驳斥了这一教义，指出人的世界是依业而行的。他强调的是那些经常造作的业，它们成为个人根深蒂固的生活方式或一个社群的传统。这特别指的是人们的工作或职业（在巴利语中，“kamma”一词常指职业或行业）。
+佛陀驳斥了这一教义，指出人的世界是依业而行的。他强调的是那些经常造作的业，它们成为个人根深蒂固的生活方式或一个社群的传统。这特别指的是人们的工作或职业（在巴利语中，kamma 一词常指职业或行业）。
 
 人们的工作和职业正是“世间随业而转”这句话中“业”一词的含义。人的世界不遵循梵天的指令，也不是以任何不可更改的僵硬方式预先确定的。世间是人自己有意识地选择和从事的工作和活动的结果。
 
@@ -2027,7 +2027,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[2\] 佛陀描述了缘起与业的法则之间的密切联系：“智者如是如实见业：他们是缘起的见者，善知业及其果报……”（[MN 98 / M ii 196](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-098-vasettha/){: target="_blank" rel="noopener"}；[Snp 35 / Sn 123](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 例如：DA. II. 439；DhsA. 272。另参见第三章“三法印”开头的脚注。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 例如 DA. II. 439；DhsA. 272。另参见第三章“三法印”开头的脚注。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] [MN 98 / M ii 196](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-098-vasettha/){: target="_blank" rel="noopener"}；[Snp 35 / Sn 123](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}。也可译为“世间因业而存在”。〔译者注：菩提比丘的译文是：“行动使世间运转。”〕[&nbsp;↩&nbsp;](#fr-fn4)
@@ -2048,7 +2048,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[9\] [SN 22.57 / S iii 63-64](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；对照 Vism. 526-527, 530-531。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
-\[10\] 巴利语 satta 意为“有情”，通常指人。佛陀在觉悟前被称为菩萨（bodhisatta）或大士（mahāsatta）；即使在觉悟后，他有时也被称为“超越一切妄想的有情”（例如：[MN 4 / M i 21](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}；[MN 12 / M i 83](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-012-mahasihanada/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn10)
+\[10\] 巴利语 satta 意为“有情”，通常指人。佛陀在觉悟前被称为菩萨（bodhisatta）或大士（mahāsatta）；即使在觉悟后，他有时也被称为“超越一切妄想的有情”（例如 [MN 4 / M i 21](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}；[MN 12 / M i 83](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-012-mahasihanada/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
 \[11\] “提供”一词是 anupadāna 的翻译，它也可以翻译为“管理”“分享”“分配”或“给予”。[&nbsp;↩&nbsp;](#fr-fn11)
@@ -2099,7 +2099,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[26\] 这些特质在三藏的不同段落中有所提及；参见第七章“觉悟者”中关于觉悟者特质的部分。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
-\[27\] 这一组强调阿罗汉的自由。它在三藏中多处出现，略有变异。参见 [MN 111 / M iii 25](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-111-anupada/){: target="_blank" rel="noopener"}；[MN 112 / M iii 30](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-112-chabbisodhana/){: target="_blank" rel="noopener"}；[SN 22.28 / S iii 30-31](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#7-sn-2228-味经三-tatiyaassādasuttaṃ){: target="_blank" rel="noopener"}；[SN 35.17 / S iv 11-12](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-13-22-yamaka/#5-sn-3517-若无乐味之一-paṭhamanoceassādasutta){: target="_blank" rel="noopener"}；[AN 3.106 / A i 260](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#3-an-3106-滋味之二经-dutiyaassādasutta){: target="_blank" rel="noopener"}；[AN 10.81 / A v 152](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-081-090-thera/#1-an-1081-瓦哈那经-vāhanasutta){: target="_blank" rel="noopener"}；并且在《大义释》中不少于十五次出现，例如：Nd. I. 55-56, 71, 90, 133。[&nbsp;↩&nbsp;](#fr-fn27)
+\[27\] 这一组强调阿罗汉的自由。它在三藏中多处出现，略有变异。参见 [MN 111 / M iii 25](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-111-anupada/){: target="_blank" rel="noopener"}；[MN 112 / M iii 30](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-112-chabbisodhana/){: target="_blank" rel="noopener"}；[SN 22.28 / S iii 30-31](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#7-sn-2228-味经三-tatiyaassādasuttaṃ){: target="_blank" rel="noopener"}；[SN 35.17 / S iv 11-12](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-13-22-yamaka/#5-sn-3517-若无乐味之一-paṭhamanoceassādasutta){: target="_blank" rel="noopener"}；[AN 3.106 / A i 260](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#3-an-3106-滋味之二经-dutiyaassādasutta){: target="_blank" rel="noopener"}；[AN 10.81 / A v 152](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-081-090-thera/#1-an-1081-瓦哈那经-vāhanasutta){: target="_blank" rel="noopener"}；并且在《大义释》中不少于十五次出现，例如 Nd. I. 55-56, 71, 90, 133。[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
 \[28\] 这里的“渴望”“希望”等词是巴利语 rāga 的翻译，它与贪（lobha）同义。rāga 有时仅译作“淫欲”，但它其实具有更广的含义范围。参见 Paṭ: 154-155, 168-169。[&nbsp;↩&nbsp;](#fr-fn28)
@@ -2108,7 +2108,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[29\] 关于这些定义，参见 ItA. I. 78, 152-153；AA. II. 42, 91；UdA. 220；VinA. II. 404；VbhA. 142；VinT. \[2/142\]；VinṬ.: Tatiyapārājikaṁ, Paṭhamapaññattinidānavaṇṇanā；VismṬ.: Khandhaniddesavaṇṇanā, Viññāṇakkhandhakathāvaṇṇanā；VismṬ.: Paññābhūminiddesavaṇṇanā, Avijjāpaccayāsaṅkhārapadakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn29)
 {: id="fn-fn29"}
 
-\[30\] 例如：[SN 49.1 / S v 244](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-49-sammappadhana/sn-49-sammappadhana/#11-sn-491-12-东方等十二经-pācīnādisuttadvādasaka){: target="_blank" rel="noopener"}；[AN 4.13 / A ii 15](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-011-020-cara/#3-an-413-四正勤经-padhānasutta){: target="_blank" rel="noopener"}；SA. I. 266；SnA. \[1/109, 226\]。[&nbsp;↩&nbsp;](#fr-fn30)
+\[30\] 例如 [SN 49.1 / S v 244](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-49-sammappadhana/sn-49-sammappadhana/#11-sn-491-12-东方等十二经-pācīnādisuttadvādasaka){: target="_blank" rel="noopener"}；[AN 4.13 / A ii 15](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-011-020-cara/#3-an-413-四正勤经-padhānasutta){: target="_blank" rel="noopener"}；SA. I. 266；SnA. \[1/109, 226\]。[&nbsp;↩&nbsp;](#fr-fn30)
 {: id="fn-fn30"}
 
 \[31\] DA. III. 858。[&nbsp;↩&nbsp;](#fr-fn31)
@@ -2126,7 +2126,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[35\] [DN 26 / D iii 78-79](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-26-cakkavatti/){: target="_blank" rel="noopener"}。请注意，此段落的义注使用了“出世间福德”（lokuttara-puñña）一词（DA. III. 858）。[&nbsp;↩&nbsp;](#fr-fn35)
 {: id="fn-fn35"}
 
-\[36\] 例如：[SN 12.51 / S ii 82](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}, Parivīmaṁsana Sutta。[&nbsp;↩&nbsp;](#fr-fn36)
+\[36\] 例如 [SN 12.51 / S ii 82](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}, Parivīmaṁsana Sutta。[&nbsp;↩&nbsp;](#fr-fn36)
 {: id="fn-fn36"}
 
 \[37\] 同上。[&nbsp;↩&nbsp;](#fr-fn37)
@@ -2147,7 +2147,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[42\] 善（kusala）与福德（puñña）经常并列出现，在以下段落中具有相同含义：“福德润泽、善润泽”（puññābhisanda kusalābhisanda）一语（[AN 5.45 / A iii 51-52](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#5-an-545-五者生福-puññābhisandasutta){: target="_blank" rel="noopener"}；[AN 8.39 / A iv 245-246](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-031-040-dana/#9-an-839-等流果-abhisandasutta){: target="_blank" rel="noopener"}；对照 [SN 55.31–32 / S v 391](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#1-sn-5531-润泽之一-paṭhamapuññābhisandasutta){: target="_blank" rel="noopener"}）；“尽管他想：‘让我行福德之事’，他却行了非福之事。尽管他想：‘让我做善事’，他却做了不善事”（[AN 7.47 / A iv 42-43](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#4-an-747-火之二经-dutiyaaggisutta){: target="_blank" rel="noopener"}）。另请注意上文 [Iti 3.34 / It 77-78](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#44-iti-334-五前相经){: target="_blank" rel="noopener"} 中，无依善（nirūpadhi-kusala）与有依福德（opadhika-puñña）的配对。[&nbsp;↩&nbsp;](#fr-fn42)
 {: id="fn-fn42"}
 
-\[43\] 例如：[MV 5 / Vin i 182](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}；[MN 67 / M i 461](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-067-catuma/){: target="_blank" rel="noopener"}；[AN 4.122 / A ii 125](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-121-130-bhaya/#2-an-4122-浪怖畏-ūmibhayasutta){: target="_blank" rel="noopener"}；[AN 6.55 / A iii 374-375](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#1-an-655-尊者守笼那经-soṇasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn43)
+\[43\] 例如 [MV 5 / Vin i 182](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}；[MN 67 / M i 461](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-067-catuma/){: target="_blank" rel="noopener"}；[AN 4.122 / A ii 125](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-121-130-bhaya/#2-an-4122-浪怖畏-ūmibhayasutta){: target="_blank" rel="noopener"}；[AN 6.55 / A iii 374-375](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#1-an-655-尊者守笼那经-soṇasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn43)
 {: id="fn-fn43"}
 
 \[44\] [MN 82 / M ii 57](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-082-ratthapala/){: target="_blank" rel="noopener"}；[AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#1-an-821-郁伽居士经之一-paṭhamauggasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn44)
@@ -2162,10 +2162,10 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[47\] [Iti 1.22 / It 15](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#32-iti-122-慈心经){: target="_blank" rel="noopener"}；ItA. I. 75。[&nbsp;↩&nbsp;](#fr-fn47)
 {: id="fn-fn47"}
 
-\[48\] 例如：Vism. 229。[&nbsp;↩&nbsp;](#fr-fn48)
+\[48\] 例如 Vism. 229。[&nbsp;↩&nbsp;](#fr-fn48)
 {: id="fn-fn48"}
 
-\[49\] 例如：PsA. I. 18。[&nbsp;↩&nbsp;](#fr-fn49)
+\[49\] 例如 PsA. I. 18。[&nbsp;↩&nbsp;](#fr-fn49)
 {: id="fn-fn49"}
 
 \[50\] 请注意，阿毗达摩通常不使用福德（puñña）和恶（pāpa）这两个词语。例外情况是，当恶（pāpa）用作不善（akusala）一词的修饰语时，以及当福德（puñña）出现在具有特殊指定含义的福行（puññābhisaṅkhāra）一词中时。阿毗达摩义注提到十福业事（puññakiriyā-vatthu）来解释欲界善心（kāmāvacara-kusalacitta），参见 DhsA. 157。[&nbsp;↩&nbsp;](#fr-fn50)
@@ -2249,7 +2249,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[76\] 有两部相邻的经文（《愚智经》〔Bālapaṇḍita Sutta〕和《天使经》〔Devadūta Sutta〕）是后来关于天堂与地狱文学作品的重要来源（[MN 129 / M iii 163-178](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-129-balapandita/){: target="_blank" rel="noopener"} 和 [MN 130 / M iii 178-187](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-130-devaduta/){: target="_blank" rel="noopener"}）；三种地狱的名称见于 [MN 50 / M i 337](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-050-maratajjaniya/){: target="_blank" rel="noopener"}；关于投生天界（deva-loka）和天人寿命，例如参见 [AN 3.71 / A i 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target="_blank" rel="noopener"}；[AN 3.71 / A i 212-213](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target="_blank" rel="noopener"}；[AN 4.123 / A ii 126-127](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-121-130-bhaya/#3-an-4123-殊异不共之一-paṭhamanānākaraṇasutta){: target="_blank" rel="noopener"}；[AN 7.52 / A iv 62](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#9-an-752-布施大果经-dānamahapphalasutta){: target="_blank" rel="noopener"}；[AN 7.53 / A iv 65](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#10-an-753-难陀母优婆夷经-nandamātāsutta){: target="_blank" rel="noopener"}；[AN 8.35–36 / A iv 239-243](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-031-040-dana/#5-an-835-八布施受生-dānūpapattisutta){: target="_blank" rel="noopener"}；[AN 8.42–45 / A iv 252-261](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-041-050-uposatha/#2-an-842-布萨广说经-vitthatūposathasutta){: target="_blank" rel="noopener"}；Vbh. 421-426；并参见七种“识住”（viññāṇaṭṭhiti）和九种“有情住”（sattāvāsa），例如参见 [DN 33 / D iii 253](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 33 / D iii 263](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 282](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[DN 34 / D iii 289](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 7.44 / A iv 39-40](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#1-an-744-七识住经-sattaviññāṇaṭṭhitisutta){: target="_blank" rel="noopener"}；[AN 9.24 / A iv 401](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-021-031-sattavasa/#4-an-924-九有情居经-sattāvāsasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn76)
 {: id="fn-fn76"}
 
-\[77\] 例如：[AN 5.34 / A iii 38-39](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#4-an-534-狮子将军经-sīhasenāpatisutta){: target="_blank" rel="noopener"}；[AN 5.211–217 / A iii 252-256](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-211-220-akkosaka/#1-an-5211-谤圣五失-akkosakasutta){: target="_blank" rel="noopener"}；[AN 11.15 / A v 342](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#5-an-1115-慈心功德经-mettāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn77)
+\[77\] 例如 [AN 5.34 / A iii 38-39](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#4-an-534-狮子将军经-sīhasenāpatisutta){: target="_blank" rel="noopener"}；[AN 5.211–217 / A iii 252-256](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-211-220-akkosaka/#1-an-5211-谤圣五失-akkosakasutta){: target="_blank" rel="noopener"}；[AN 11.15 / A v 342](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#5-an-1115-慈心功德经-mettāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn77)
 {: id="fn-fn77"}
 
 \[78\] 参见第十章“佛陀关于欲望的教导”。[&nbsp;↩&nbsp;](#fr-fn78)
@@ -2276,13 +2276,13 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[85\] 译者注：法和律。[&nbsp;↩&nbsp;](#fr-fn85)
 {: id="fn-fn85"}
 
-\[86\] [MV 2 / Vin i 126](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}. Ahaṁ āvuso itthannāmāya āpattiyā vematiko yadā nibbematiko bhavissāmi tadā taṁ āpattiṁ paṭikarissāmi. 注意“补救”（paṭikamma）对应的动词词干是 paṭikara（句中作 paṭikarissāmi）。[&nbsp;↩&nbsp;](#fr-fn86)
+\[86\] [MV 2 / Vin i 126](https://aipali.true-dhamma.com/vinaya/mv/mv-02-uposatha/){: target="_blank" rel="noopener"}。Ahaṁ āvuso itthannāmāya āpattiyā vematiko yadā nibbematiko bhavissāmi tadā taṁ āpattiṁ paṭikarissāmi。注意“补救”（paṭikamma）对应的动词词干是 paṭikara（句中作 paṭikarissāmi）。[&nbsp;↩&nbsp;](#fr-fn86)
 {: id="fn-fn86"}
 
-\[87\] [MV 4 / Vin i 159-160](https://aipali.true-dhamma.com/vinaya/mv/mv-04-pavarana/){: target="_blank" rel="noopener"}. Saṅghaṁ āvuso pavāremi diṭṭhena vā sutena vā parisaṅkāya vā vadantu maṁ āyasmanto anukampaṁ upādāya passanto paṭikarissāmi.[&nbsp;↩&nbsp;](#fr-fn87)
+\[87\] [MV 4 / Vin i 159-160](https://aipali.true-dhamma.com/vinaya/mv/mv-04-pavarana/){: target="_blank" rel="noopener"}。Saṅghaṁ āvuso pavāremi diṭṭhena vā sutena vā parisaṅkāya vā vadantu maṁ āyasmanto anukampaṁ upādāya passanto paṭikarissāmi。[&nbsp;↩&nbsp;](#fr-fn87)
 {: id="fn-fn87"}
 
-\[88\] [CV 7 / Vin ii 192](https://aipali.true-dhamma.com/vinaya/cv/cv-07-sanghabheda/){: target="_blank" rel="noopener"}. Yato ca kho tvaṁ āvuso accayaṁ accayato disvā yathādhammaṁ paṭikarosi tante mayaṁ paṭiggaṇhāma vuddhi hesā āvuso ariyassa vinaye yo accayaṁ accayato disvā yathādhammaṁ paṭikaroti āyatiṁ saṁvaraṁ āpajjati.[&nbsp;↩&nbsp;](#fr-fn88)
+\[88\] [CV 7 / Vin ii 192](https://aipali.true-dhamma.com/vinaya/cv/cv-07-sanghabheda/){: target="_blank" rel="noopener"}。Yato ca kho tvaṁ āvuso accayaṁ accayato disvā yathādhammaṁ paṭikarosi tante mayaṁ paṭiggaṇhāma vuddhi hesā āvuso ariyassa vinaye yo accayaṁ accayato disvā yathādhammaṁ paṭikaroti āyatiṁ saṁvaraṁ āpajjati。[&nbsp;↩&nbsp;](#fr-fn88)
 {: id="fn-fn88"}
 
 \[89\] 尊者鸯掘摩罗在 [MN 86 / M ii 104-105](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-086-angulimala/){: target="_blank" rel="noopener"}；[Thag 16.8 / Thag 第 871-872 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-168-鸯掘摩罗长老偈-aṅgulimālattheragāthā){: target="_blank" rel="noopener"} 中说。[&nbsp;↩&nbsp;](#fr-fn89)
@@ -2303,7 +2303,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 \[94\] [AN 4.21 / A ii 21](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-021-030-uruvela/#1-an-421-优楼频螺之一-paṭhamauruvelasutta){: target="_blank" rel="noopener"}, Paṭhamauruvela Sutta。[&nbsp;↩&nbsp;](#fr-fn94)
 {: id="fn-fn94"}
 
-\[95\] 《清净道论》精辟地指出：“没有造业者，没有承受其果报者；只有纯粹的自然现象存在。识别此〔真理〕即是正见（sammā-dassana）。”（Vism. 602）[&nbsp;↩&nbsp;](#fr-fn95)
+\[95\] 《清净道论》精辟地指出：“没有造业者，没有承受其果报者；只有纯粹的自然现象存在。识别此〔真理〕即是正见（sammā-dassana）。”（Vism. 602）。[&nbsp;↩&nbsp;](#fr-fn95)
 {: id="fn-fn95"}
 
 \[96\] 阿毗达摩的复注解释说，概念（paññatti，又译“施设”或“名称”）是离于时（kāla-vinimutta，即独立于时间）的，因为它们不可摧毁，也不受衰败影响，然而它们终究不是真实存在的。“时间”的概念是由于各种现象的生起与消逝而产生的（DhsA. 59；CompṬ.: Pakiṇṇakaparicchedavaṇṇanā, Ālambaṇasaṅgahavaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn96)

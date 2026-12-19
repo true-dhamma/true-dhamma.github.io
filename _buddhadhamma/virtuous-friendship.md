@@ -54,11 +54,11 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 > **附注 13.1　善士与智者**
 > {: id="note-13-1"}
 >
-> 当善士（sappurisa）与圣者（ariya）搭配使用时，义注提出了各种定义：ariya 指佛陀，而 sappurisa 指独觉佛和如来的弟子，或指所有弟子；也有解释认为两者含义相同（例如：MA. I. 21, 24；SA. II. 252, 254；NdA. 76, 79；DhsA. 349, 353）。
+> 当善士（sappurisa）与圣者（ariya）搭配使用时，义注提出了各种定义：ariya 指佛陀，而 sappurisa 指独觉佛和如来的弟子，或指所有弟子；也有解释认为两者含义相同（例如 MA. I. 21, 24；SA. II. 252, 254；NdA. 76, 79；DhsA. 349, 353）。
 >
-> 当善士（sappurisa）单独出现时，它指佛陀和上述所有人（例如：DA. III. 1020, 1058；AA. III. 63）。
+> 当善士（sappurisa）单独出现时，它指佛陀和上述所有人（例如 DA. III. 1020, 1058；AA. III. 63）。
 >
-> “智者”（paṇḍita）一词可用于指佛陀和上述所有人（例如：KhA. 128；SnA. I. 300）。
+> “智者”（paṇḍita）一词可用于指佛陀和上述所有人（例如 KhA. 128；SnA. I. 300）。
 >
 > 一般来说，圣者（ariya）、善士（sappurisa）和智者（paṇḍita）这些词的含义是重叠的，有时可以互换使用。但若严格依佛陀的用法，paṇḍita 指的是实现前几章所述两种利益（attha）的人，此外还有一些专门定义；而 sappurisa 指的是具备下文所述特定品质的人。
 
@@ -354,7 +354,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 >
 > 在《巴利三藏》中，“能耐心倾听”（vacanakkhamo）一词指能够忍受他人责备和批评，并愿意改过、提升自己的人。
 >
-> 尊者舍利弗被赞誉为具此美德者的典范（例如：[SN 2.29 / S i 64](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-02-devaputta/sn-02-21-30-nanatitthiya/#9-sn-229-须师摩经-susimasutta){: target="_blank" rel="noopener"}）。
+> 尊者舍利弗被赞誉为具此美德者的典范（例如 [SN 2.29 / S i 64](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-02-devaputta/sn-02-21-30-nanatitthiya/#9-sn-229-须师摩经-susimasutta){: target="_blank" rel="noopener"}）。
 >
 > 义注说，有些人能够规劝他人，但一旦自己受到规劝就发怒；舍利弗却既能规劝他人，又能虚心接受规劝。
 >
@@ -730,7 +730,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[11\] 即四入流支，见 [SN 55.5 / S v 347](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#5-sn-555-舍利弗经之二-dutiyasāriputtasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
-\[12\] 此教导是对比丘宣说的，例如：[DN 33 / D iii 266-267](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 10.17 / A v 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#7-an-1017-救护之一-paṭhamanāthasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn12)
+\[12\] 此教导是对比丘宣说的，例如 [DN 33 / D iii 266-267](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 10.17 / A v 23-24](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#7-an-1017-救护之一-paṭhamanāthasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
 \[13\] 其中最著名的包括：两只红胸鹦鹉兄弟（Sattigumba Jātaka: J. IV. 432；JA. IV. 430）；味道异常的芒果（Dadhivāhana Jātaka: J. II. 106；JA. II. 101）；马和它的驯马师（Giridatta Jātaka〔亦称 Somadatta Jātaka〕: J. II. 98；JA. II. 164）；性情改变的大象（Mahilāmukha Jātaka: J. I. 188；JA. I. 185）；鸽子和乌鸦（Kapota Jātaka: J. I. 244；JA. I. 241；J. III. 225；JA. III. 224；Lola Jātaka: J. II. 363；JA. II. 361）；豺和狮子幼崽（Manoja Jātaka: J. III. 323；JA. III. 321）；鸡和鹰（Kukkuṭa Jātaka: J. IV. 56；JA. IV. 55）。另参见 Mittāmitta Jātaka (J. II. 131；JA. II. 130；J. IV. 197；JA. IV. 196)；Vyaggha Jātaka (J. II. 357；JA. II. 355)；Kuntinī Jātaka (J. III. 135；JA. III. 134)；Mahāsuvarāja Jātaka (J. III. 491；JA. III. 490)；Kusanāḷi Jātaka (J. I. 443；JA. I. 440)；Kuruṅgamiga Jātaka (J. II. 153；JA. II. 152)；Mahā-ukkusa Jātaka (J. IV. 291；JA. IV. 288)。《本生经》故事中还有许多关于人际交往的说法，与此主题不直接相关。[&nbsp;↩&nbsp;](#fr-fn13)
@@ -799,7 +799,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[34\] 经典将这样的人比作照看别人牛群的牧牛人：他只是数牛，却从未品尝过五种乳制品（参见 [Dhp 19](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-001-032-yamaka-appamada/#114-dhp-19-20-知识与实践的故事-dvesahāyakabhikkhuvatthu){: target="_blank" rel="noopener"}；DhA. I. 155）。[&nbsp;↩&nbsp;](#fr-fn34)
 {: id="fn-fn34"}
 
-\[35\] 例如：[SN 22.89 / S iii 126-132](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#7-sn-2289-差摩经-khemakasutta){: target="_blank" rel="noopener"}, Khemaka Sutta。[&nbsp;↩&nbsp;](#fr-fn35)
+\[35\] 例如 [SN 22.89 / S iii 126-132](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#7-sn-2289-差摩经-khemakasutta){: target="_blank" rel="noopener"}, Khemaka Sutta。[&nbsp;↩&nbsp;](#fr-fn35)
 {: id="fn-fn35"}
 
 \[36\] 另见 Nd. I. 31-32；Nd. II. 21。[&nbsp;↩&nbsp;](#fr-fn36)
@@ -877,10 +877,10 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[60\] 译者注：此附录包含泰文原书脚注 1203 的材料。[&nbsp;↩&nbsp;](#fr-fn60)
 {: id="fn-fn60"}
 
-\[61\] 例如：AA. II. 24, 162；AA. III. 281。[&nbsp;↩&nbsp;](#fr-fn61)
+\[61\] 例如 AA. II. 24, 162；AA. III. 281。[&nbsp;↩&nbsp;](#fr-fn61)
 {: id="fn-fn61"}
 
-\[62\] 例如：[AN 10.176 / A v 267-268](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；Vbh. 328；ItA. II. 25。[&nbsp;↩&nbsp;](#fr-fn62)
+\[62\] 例如 [AN 10.176 / A v 267-268](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；Vbh. 328；ItA. II. 25。[&nbsp;↩&nbsp;](#fr-fn62)
 {: id="fn-fn62"}
 
 \[63\] VinA. I. 244 和 MA. I. 196。[&nbsp;↩&nbsp;](#fr-fn63)

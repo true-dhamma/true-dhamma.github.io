@@ -11,7 +11,8 @@ R027（佛法/佛教计数）自 m-review-reader-13、R039/K4（哲学计数）�
   - 经 User 批准的标题解冻、经号改动、有序列表重新编号（kind=list_renumber）与整行删除（kind=line_delete，按基线行号与原文核对）登记在同目录 frozen-allow.json（总是自动读取）：
     {"kind":"headings","file":"x.md","before":"## 旧","after":"## 新","round":"...","approved_by":"...","why":"..."}
     {"kind":"refs","file":"x.md","line":N,"before":[...sorted],"after":[...],"round":"...","approved_by":"...","why":"..."}
-    {"kind":"line_insert","file":"x.md","line":N(现稿行号),"text":"整行原文","round":"...","approved_by":"...","why":"..."}"""
+    {"kind":"line_insert","file":"x.md","line":N(现稿行号),"text":"整行原文","round":"...","approved_by":"...","why":"..."}
+    {"kind":"frontmatter","file":"x.md","before":"基线 front matter 整段","after":"现稿整段","round":"...","approved_by":"...","why":"..."}"""
 import re,subprocess,sys,collections,json,os
 repo,base=sys.argv[1],sys.argv[2]
 ALLOW=[]
@@ -87,6 +88,9 @@ for f in files:
                     if ok: f_allowed.append((f,'refs',i+1))
                     else: d.append(i+1)
                 if d: bad.append((f,k,d[:10]))
+            elif k=='frontmatter' and any(a.get('kind')=='frontmatter' and a['file']==f and a['before']==mb[k] and a['after']==mw[k] for a in FALLOW):
+                # User 特批改页面 front matter（frozen-allow kind=frontmatter，按基线与现稿整段核对；如 2026-12-19 附录标题去巴利）
+                f_allowed.append((f,'frontmatter',1))
             elif k=='headings' and len(mb[k])==len(mw[k]):
                 d=[]
                 for x,y in zip(mb[k],mw[k]):

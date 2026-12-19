@@ -2058,12 +2058,10 @@
   ],
   "after": [
    "Dhamma",
-   "Dhamma",
-   "Saṅgha",
    "Saṅgha"
   ],
-  "round": "reader-e-e00",
-  "why": "T40-18（sp7-ch17-009）"
+  "round": "reader-e-e00+reader-e-e14",
+  "why": "T40-18（sp7-ch17-009） ＋ reader-e-e14：E14：同段首现已注巴利，后文不重复；措辞（sp0-ch14-018、sp3-ch14-023）"
  },
  {
   "file": "faith-and-confidence.md",
@@ -2072,12 +2070,9 @@
    "Dhamma",
    "Sangha"
   ],
-  "after": [
-   "Dhamma",
-   "Saṅgha"
-  ],
-  "round": "reader-e-e00",
-  "why": "T40-18（sp7-ch17-009）"
+  "after": [],
+  "round": "reader-e-e00+reader-e-e14",
+  "why": "T40-18（sp7-ch17-009） ＋ reader-e-e14：E14：去重复巴利；作风（sp0-ch14-018）"
  },
  {
   "file": "faith-and-confidence.md",
@@ -2088,14 +2083,9 @@
    "Sangha",
    "Sangha"
   ],
-  "after": [
-   "Dhamma",
-   "Dhamma",
-   "Saṅgha",
-   "Saṅgha"
-  ],
-  "round": "reader-e-e00",
-  "why": "T40-18（sp7-ch17-009）"
+  "after": [],
+  "round": "reader-e-e00+reader-e-e14",
+  "why": "T40-18（sp7-ch17-009） ＋ reader-e-e14：E14：去重复巴利；bhūtaṁ 如实；作风；措辞（sp0-ch14-018、sp3-ch14-023）"
  },
  {
   "file": "faith-and-confidence.md",
@@ -5793,5 +5783,318 @@
   ],
   "round": "reader-e-e13",
   "why": "E13：巴利词组统一小写；译腔改顺（sp0-ch13-028）"
+ },
+ {
+  "file": "appendix-citta-vinnana-mano.md",
+  "line": 2,
+  "before": [
+   "Buddhadhamma",
+   "Citta",
+   "Mano",
+   "Viññāṇa",
+   "title"
+  ],
+  "after": [
+   "Buddhadhamma",
+   "title"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：与目录一致，页面标题去巴利（User 2026-12-19 杂项，冻结标题解冻）（MISC-1）"
+ },
+ {
+  "file": "appendix-citta-vinnana-mano.md",
+  "line": 5,
+  "before": [
+   "Citta",
+   "Mano",
+   "Viññāṇa"
+  ],
+  "after": [],
+  "round": "reader-e-misc1",
+  "why": "MISC1：与目录一致，页内主标题去巴利（User 2026-12-19 杂项，冻结标题解冻；文内小标题仍保留巴利，G4）（MISC-1）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 1988,
+  "before": [
+   "Mahāniddesa",
+   "suddhi",
+   "vimutti"
+  ],
+  "after": [
+   "Cūḷaniddesa",
+   "Mahāniddesa",
+   "suddhi",
+   "vimutti"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：经名对举时巴利括注要么都加要么都不加（新规）（User 2026-12-19 杂项）（MISC-1）"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 1038,
+  "before": [
+   "Abhidhammatthavibhāvinī",
+   "Mahāṭīkā",
+   "Suddhāvāsā",
+   "Visuddhimagga",
+   "samāpatti",
+   "suddhavipassanā-yānika",
+   "sukkha-vipassaka"
+  ],
+  "after": [
+   "Abhidhammatthavibhāvinī",
+   "Mahāṭīkā",
+   "Suddhāvāsā",
+   "Visuddhimagga",
+   "Visuddhimagga",
+   "samāpatti",
+   "suddhavipassanā-yānika",
+   "sukkha-vipassaka"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：经名对举巴利括注对齐（User 2026-12-19 杂项）（MISC-1）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 1988,
+  "before": [
+   "Abhidhamma",
+   "Dasuttara",
+   "Saṅgīti",
+   "Sutta",
+   "Sutta"
+  ],
+  "after": [
+   "Abhidhamma",
+   "Dasuttara",
+   "Dhammacakkappavattana",
+   "Saṅgīti",
+   "Sutta",
+   "Sutta",
+   "Sutta"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：经名对举巴利括注对齐（User 举例）（User 2026-12-19 杂项）（MISC-1）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2096,
+  "before": [
+   "Diṭṭhi",
+   "Sutta",
+   "bhava-nirodha",
+   "vibhava"
+  ],
+  "after": [
+   "Diṭṭhi",
+   "Sutta",
+   "bhava",
+   "bhava-nirodha",
+   "vibhava"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：依 TH：วิภพ ความปราศจากภพ ความสิ้นภพ ความขาดสูญ；ภวนิโรธ ความดับภพ หรือความไม่เกิดภพ。说的是「有」（bhava），不是一般的存在（User 2026-12-19 杂项）（MISC-1）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2197,
+  "before": [
+   "Aṭṭhakathā",
+   "S",
+   "SN",
+   "Vbh",
+   "Vibhaṅga",
+   "ii",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Aṭṭhakathā",
+   "S",
+   "SN",
+   "Vbh",
+   "Vibhaṅga",
+   "Visuddhimagga",
+   "ii",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：经名对举巴利括注对齐（User 2026-12-19 杂项）（MISC-1）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 1222,
+  "before": [
+   "Sammohavinodanī",
+   "bodhipakkhiya-dhamma",
+   "lokuttara-dhamma",
+   "sati-sampajañña"
+  ],
+  "after": [
+   "Sammohavinodanī",
+   "Visuddhimagga",
+   "bodhipakkhiya-dhamma",
+   "lokuttara-dhamma",
+   "sati-sampajañña"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：经名对举巴利括注对齐（User 2026-12-19 杂项）（MISC-1）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 1375,
+  "before": [
+   "Atthasālinī",
+   "DhsA",
+   "Kammaṭṭhānaggahaṇaniddesavaṇṇanā",
+   "Samādhicatukkavaṇṇanā",
+   "Vism",
+   "VismṬ",
+   "abhiññā",
+   "appanā-paññā"
+  ],
+  "after": [
+   "Atthasālinī",
+   "DhsA",
+   "Kammaṭṭhānaggahaṇaniddesavaṇṇanā",
+   "Samādhicatukkavaṇṇanā",
+   "Vism",
+   "VismṬ",
+   "Visuddhimagga",
+   "abhiññā",
+   "appanā-paññā"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：经名对举巴利括注对齐（User 2026-12-19 杂项）（MISC-1）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 295,
+  "before": [
+   "Dhammapada"
+  ],
+  "after": [
+   "Dhammapada",
+   "Jātaka"
+  ],
+  "round": "reader-e-misc1",
+  "why": "MISC1：经名对举巴利括注对齐（User 2026-12-19 杂项）（MISC-1）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 67,
+  "before": [
+   "magga",
+   "majjhimā-paṭipadā"
+  ],
+  "after": [
+   "ariya-magga",
+   "magga",
+   "majjhimā-paṭipadā"
+  ],
+  "round": "reader-e-e15",
+  "why": "E15：按 TH 改写（sp1-ch15-011）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 89,
+  "before": [
+   "kammassakatā-ñāṇa",
+   "lokiya-sammādiṭṭhi"
+  ],
+  "after": [
+   "kammassakatā-sammādiṭṭhi",
+   "lokiya-sammādiṭṭhi"
+  ],
+  "round": "reader-e-e15",
+  "why": "E15：TH กัมมัสสกตาสัมมาทิฏฐิ（词表 703 知业为己有正见），非「之智」；ขั้นจริยธรรม 伦理道德层面，非「戒行」（sp3-ch15-016、sp6-ch15-007）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 503,
+  "before": [
+   "Dhamma"
+  ],
+  "after": [],
+  "round": "reader-e-e15",
+  "why": "E15：按 TH 改写；「只限于降伏烦恼」为原因（เพราะเปนเพียงขั้นขัดเกลากิเลส），去分号（sp3-ch15-048）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 624,
+  "before": [
+   "Dhamma"
+  ],
+  "after": [],
+  "round": "reader-e-e15",
+  "why": "E15：按 TH 改写（sp0-ch15-057）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 957,
+  "before": [
+   "kāma",
+   "kāma"
+  ],
+  "after": [
+   "kāma"
+  ],
+  "round": "reader-e-e15",
+  "why": "E15：kāmānaṃ nissaraṇaṃ 诸欲的出离（非「从欲中解脱」）；按 TH 补「比丘们」「诸漏」（sp0-ch15-066、sp2-ch15-038、sp5-ch15-037）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 1801,
+  "before": [
+   "Buasri",
+   "Buddhism",
+   "Democracy",
+   "Education",
+   "Philosophy",
+   "Saroj",
+   "Synthesis",
+   "Thai",
+   "The",
+   "and",
+   "of",
+   "of"
+  ],
+  "after": [
+   "A",
+   "Buasri",
+   "Buddhism",
+   "Confluence",
+   "Democracy",
+   "Education",
+   "Philosophy",
+   "Saroj",
+   "Thailand",
+   "The",
+   "and",
+   "for",
+   "of",
+   "of"
+  ],
+  "round": "reader-e-e15",
+  "why": "E15：书名按 TH 所列原书名（）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 1887,
+  "before": [
+   "nbsp",
+   "nbsp",
+   "tadaṅga-nibbāna"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp",
+   "tadaṅga-nibbuta",
+   "tadaṅga-nibbāna"
+  ],
+  "round": "reader-e-e15",
+  "why": "E15：与正文同步；词表 881 不作「暂时涅槃」；TH นิพพานเฉพาะกรณี（sp3-ch15-061）"
  }
 ]

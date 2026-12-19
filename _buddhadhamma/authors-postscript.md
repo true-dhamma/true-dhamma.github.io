@@ -213,7 +213,7 @@ title: 作者后记 | 佛法 | Buddhadhamma
 \[5\] 参见 VinA. I. 225；MA. \[3/147, 3/523\]；AA. V. 33。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] “巴利”（Pali）一词的这种用法，可见于《清净道论》（Visuddhimagga）等，例如：Vism. 107, 450。[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] “巴利”（Pali）一词的这种用法，可见于《清净道论》（Visuddhimagga）等，例如 Vism. 107, 450。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
 \[7\] 译者注：本书所说的“巴利三藏”，指前一种含义，即三藏（Tipiṭaka）的原典内容。[&nbsp;↩&nbsp;](#fr-fn7)

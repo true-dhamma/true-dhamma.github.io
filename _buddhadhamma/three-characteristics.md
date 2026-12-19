@@ -812,7 +812,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 > “苦的。”
 >
 > “对无常、苦、会变异的事物，是否适合这样认为：‘这是我的，我就是这个，这是我的自我’？”  
-> 例如：[SN 22.59 / S iii 68](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#7-sn-2259-无我相经-anattalakkhaṇasutta){: target="_blank" rel="noopener"}, Anattalakkhaṇa Sutta；前文已引
+> 例如 [SN 22.59 / S iii 68](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#7-sn-2259-无我相经-anattalakkhaṇasutta){: target="_blank" rel="noopener"}, Anattalakkhaṇa Sutta；前文已引
 
 三法印彼此相关，是同一真理的三个方面，可以简要说明如下：一切有为法都由组成部分和合而生。每个部分都会生起、维持和消散，进而作为其他部分的条件，不断变化。我们可以把这种复合体称为“因果相续”，它具有以下共同特征：
 
@@ -1147,7 +1147,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
     
 *   诉诸道德和正义：鼓励羞耻心、自尊心和正念。能使这些品质坚固有力的人很少，人们通常屈服于欲望，因此戒行时好时坏。在诱惑和低级价值观充斥的时代，这种动机所带来的保护尤其薄弱。
     
-*   诉诸信心：以坚定的信念专注于一个理想。这很难实现，即使成功也不可靠，因为信心依赖外部事物。信心并不等于亲自了知，单靠信心仍会受烦恼染污：有时烦恼增强，蒙蔽了信心；有时信心自行减弱、消失。初步心解脱（cetovimutti）层次的定力，也属于这一类。
+*   诉诸信心：以坚定的信念专注于一个理想。这很难实现，即使成功也不可靠，因为信心依赖外部事物。信心并不等于亲自了知，单靠信心仍会受烦恼染污：有时烦恼增强，蒙蔽了信心；有时信心自行减弱、消失。初步心解脱（cetovimutti）层次的定，也属于这一类。
     
 *   诉诸善法欲（chanda）：激发培育德行的兴趣。这种力量与渴爱相对，而渴爱是不道德行为的幕后推手。若还不能培养心的解脱，就应着重激发这种意欲和热忱，因为它是善的力量，与智慧相结合，比上述任何方法都更直接地支持解脱。
     
@@ -1745,7 +1745,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 >
 > 智者应坚持希望，不要气馁。  
 > 我亲眼见到自己的心愿一一实现。  
-> 例如：J. I. 267；J. IV. 269；J. VI. 43
+> 例如 J. I. 267；J. IV. 269；J. VI. 43
 
 <!-- quotation-boundary -->
 
@@ -1922,7 +1922,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 \[22\] Vism. 611。[&nbsp;↩&nbsp;](#fr-fn22)
 {: id="fn-fn22"}
 
-\[23\] 另一种说法是，“它已出现然后消失”（例如：Vism. 628）。[&nbsp;↩&nbsp;](#fr-fn23)
+\[23\] 另一种说法是，“它已出现然后消失”（例如 Vism. 628）。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
 \[24\] 另一种说法是，“它已存在然后停止存在”（Vism. 640）。[&nbsp;↩&nbsp;](#fr-fn24)
@@ -1946,7 +1946,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 \[30\] Vism. 611。[&nbsp;↩&nbsp;](#fr-fn30)
 {: id="fn-fn30"}
 
-\[31\] 例如：Vism. 502。[&nbsp;↩&nbsp;](#fr-fn31)
+\[31\] 例如 Vism. 502。[&nbsp;↩&nbsp;](#fr-fn31)
 {: id="fn-fn31"}
 
 \[32\] Vism. 618；MA. II. 113（在该处，第一个定义是热恼〔santāpa〕，见下文）；VbhA. 48。[&nbsp;↩&nbsp;](#fr-fn32)
@@ -1955,7 +1955,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 \[33\] “难以忍受”照字面看，似乎指感受（dukkha-vedanā），例如疼痛或苦，即“人难以忍受的东西”，其实这个巴利语惯用语的意思是不能持久存在，是一切有为法的共同特征，如上文所述。[&nbsp;↩&nbsp;](#fr-fn33)
 {: id="fn-fn33"}
 
-\[34\] 义注和复注把具有苦相的对象说成三苦（见下文）与轮回苦（saṁsāra-dukkha）的所依；例如，VinṬ. Mahākhandhakaṁ, Anattalakkhaṇasuttavaṇṇanā；VismṬ. Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā（Cattārīsākāra-anupassanakathāvaṇṇanā、Rūpasattakasammasanakathāvaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn34)
+\[34\] 义注和复注把具有苦相的对象说成三苦（见下文）与轮回苦（saṁsāra-dukkha）的所依；例如 VinṬ. Mahākhandhakaṁ, Anattalakkhaṇasuttavaṇṇanā；VismṬ. Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā（Cattārīsākāra-anupassanakathāvaṇṇanā、Rūpasattakasammasanakathāvaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn34)
 {: id="fn-fn34"}
 
 \[35\] Ps. I. 19；Ps. II. 104；Vism. 494 中提及；VbhA. 83。MA. II. 113 将热恼（santāpa）归类为上述四种意义中的第一种。[&nbsp;↩&nbsp;](#fr-fn35)
@@ -1994,7 +1994,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 \[46\] 此处每段末尾都有“圣谛”（ariya-sacca）一词；在 [SN 56.14 / S v 426](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#4-sn-5614-处-ajjhattikāyatanasutta){: target="_blank" rel="noopener"} 中，经文说苦圣谛应当说成六内处。[&nbsp;↩&nbsp;](#fr-fn46)
 {: id="fn-fn46"}
 
-\[47\] 例如：[DN 22 / D ii 305](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[SN 56.11 / S v 421](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#1-sn-5611-转法轮经-dhammacakkappavattanasutta){: target="_blank" rel="noopener"}；Vism. 498-501；VismṬ. Indriyasaccaniddesavaṇṇanā（从 Saccavitthārakathāvaṇṇanā 到 Pañcupādānakkhandaniddesavaṇṇanā）。生苦的分类，即第 1 项下的七个小项，出自义注。[&nbsp;↩&nbsp;](#fr-fn47)
+\[47\] 例如 [DN 22 / D ii 305](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[SN 56.11 / S v 421](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#1-sn-5611-转法轮经-dhammacakkappavattanasutta){: target="_blank" rel="noopener"}；Vism. 498-501；VismṬ. Indriyasaccaniddesavaṇṇanā（从 Saccavitthārakathāvaṇṇanā 到 Pañcupādānakkhandaniddesavaṇṇanā）。生苦的分类，即第 1 项下的七个小项，出自义注。[&nbsp;↩&nbsp;](#fr-fn47)
 {: id="fn-fn47"}
 
 \[48\] 这组苦不包括病（byādhi），而在别处苦的列举中，病通常紧接在老之后。义注解释说，病并非必然的苦：许多人会生病，但有些人未必。此外，病也已包含在身苦（第 6 项）之中（VismṬ. Indriyasaccaniddesavaṇṇanā, Saccavitthārakathāvaṇṇanā）。不过，有些经典把病单独列入这组苦；对此请参见 VinṬ. Dhammacakkappavattanasuttavaṇṇanā 中的解释。[&nbsp;↩&nbsp;](#fr-fn48)
@@ -2012,7 +2012,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 \[52\] [MN 13 / M i 83-90](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}, [MN 14 / M i 91-95](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn52)
 {: id="fn-fn52"}
 
-\[53\] 例如：Vism. 531；VbhA. 145, 149；泰文字母版《小义释》有几处，例如 Nd. II. 7，作 saṁsāra-dukkha，这是误印，应作 saṅkhāra-dukkha。[&nbsp;↩&nbsp;](#fr-fn53)
+\[53\] 例如 Vism. 531；VbhA. 145, 149；泰文字母版《小义释》有几处，例如 Nd. II. 7，作 saṁsāra-dukkha，这是误印，应作 saṅkhāra-dukkha。[&nbsp;↩&nbsp;](#fr-fn53)
 {: id="fn-fn53"}
 
 \[54\] 最后三种苦常列在八种引生悚惧的所缘（saṁvega-vatthu）之中，例如 Vism. 135；DA. III. 795；MA. I. 298；SA. III. 163；等等；求食之苦（āhārapariyeṭṭhi-dukkha）对应上述第一项，即因职业而生的苦。其余两项即使不是直接，也间接包含在上述描述中。[&nbsp;↩&nbsp;](#fr-fn54)
@@ -2060,7 +2060,7 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 \[68\] 译者注：基于髻智比丘（Bhikkhu Ñāṇamoli）的译文。[&nbsp;↩&nbsp;](#fr-fn68)
 {: id="fn-fn68"}
 
-\[69\] 例如：[SN 35.1 / S iv 1](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-01-12-anicca/#1-sn-351-内六处无常-ajjhattāniccasutta){: target="_blank" rel="noopener"}, Ajjhattānicca Sutta。[&nbsp;↩&nbsp;](#fr-fn69)
+\[69\] 例如 [SN 35.1 / S iv 1](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-01-12-anicca/#1-sn-351-内六处无常-ajjhattāniccasutta){: target="_blank" rel="noopener"}, Ajjhattānicca Sutta。[&nbsp;↩&nbsp;](#fr-fn69)
 {: id="fn-fn69"}
 
 \[70\] Vism. 640；VbhA. 50；VismṬ. Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn70)
@@ -2120,10 +2120,10 @@ anattā 通常译作“无我”，也可解作“非我”或“无自我”。
 \[88\] 依阿毗达摩，已证得最高出世间境界的阿罗汉，以大唯作心（mahākiriya-citta）行事，此心是世间的，属于欲界。[&nbsp;↩&nbsp;](#fr-fn88)
 {: id="fn-fn88"}
 
-\[89\] 反之，面对三法印而不能真正理解，正是苦的原因（例如：[SN 22.1 / S iii 3](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#1-sn-221-那拘罗父经-nakulapitusutta){: target="_blank" rel="noopener"}；[SN 22.7 / S iii 16](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#7-sn-227-执取与恐慌经之一-upādāparitassanāsutta){: target="_blank" rel="noopener"}；[SN 22.43 / S iii 42-43](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn89)
+\[89\] 反之，面对三法印而不能真正理解，正是苦的原因（例如 [SN 22.1 / S iii 3](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#1-sn-221-那拘罗父经-nakulapitusutta){: target="_blank" rel="noopener"}；[SN 22.7 / S iii 16](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#7-sn-227-执取与恐慌经之一-upādāparitassanāsutta){: target="_blank" rel="noopener"}；[SN 22.43 / S iii 42-43](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn89)
 {: id="fn-fn89"}
 
-\[90\] 例如：[AN 9.12 / A iv 380-381](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#2-an-912-有余依经-saupādisesasutta){: target="_blank" rel="noopener"}；Pug. 37。[&nbsp;↩&nbsp;](#fr-fn90)
+\[90\] 例如 [AN 9.12 / A iv 380-381](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#2-an-912-有余依经-saupādisesasutta){: target="_blank" rel="noopener"}；Pug. 37。[&nbsp;↩&nbsp;](#fr-fn90)
 {: id="fn-fn90"}
 
 \[91\] 此处的“创造”一词带有戏谑意味；准确地说，人是相互关联过程中影响其他条件的条件之一。[&nbsp;↩&nbsp;](#fr-fn91)

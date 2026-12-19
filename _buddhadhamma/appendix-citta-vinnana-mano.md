@@ -1,8 +1,8 @@
 ---
-title: 附录：心（Citta）、识（Viññāṇa）、意（Mano） | 佛法 | Buddhadhamma
+title: 附录：心、识、意 | 佛法 | Buddhadhamma
 ---
 
-# 附录：心（Citta）、识（Viññāṇa）、意（Mano）
+# 附录：心、识、意
 
 ![image](./images/illustrations/wat-sri-chum-trade.jpg)
 
@@ -19,10 +19,10 @@ title: 附录：心（Citta）、识（Viññāṇa）、意（Mano） | 佛法 
 
 然而，在义注中，心（citta）通常定义如下：
 
-> 心（citta）一词的定义是：之所以称为“citta”，是因为它思维所缘，意思是它充分识知所缘。
+> 心（citta）一词的定义是：之所以称为 citta，是因为它思维所缘，意思是它充分识知所缘。
 >
 > Cittanti ārammaṇaṁ cintetīti cittaṁ vijānātīti attho.  
-> 例如：DhsA. 63
+> 例如 DhsA. 63
 
 请注意，“充分识知”（vijānāti）正是识（viññāṇa）的动词形式。
 
@@ -101,7 +101,7 @@ viññāṇa 一词通常在狭义上使用，专门指了知所缘（ārammaṇ
 \[1\] 对泰国人来说，这些术语，尤其是“心”（citta，泰语作“jit”，จิต），是日常用语，因此不太可能造成混淆。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
-\[2\] 这段经文在阿毗达摩典籍中经常被引用，例如：Vbh. 144。[&nbsp;↩&nbsp;](#fr-fn2)
+\[2\] 这段经文在阿毗达摩典籍中经常被引用，例如 Vbh. 144。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
 \[3\] 译者注：关于这个主题的更多内容，请参见第三章“三法印”附录二。[&nbsp;↩&nbsp;](#fr-fn3)

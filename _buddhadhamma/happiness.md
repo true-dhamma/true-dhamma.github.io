@@ -438,7 +438,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 > 这种乐和喜……称为欲乐（kāma-sukha）。  
 > [MN 80 / M ii 42-43](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-080-vekhanasa/){: target="_blank" rel="noopener"}；[SN 36.19 / S iv 225](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-36-vedana/sn-36-vedana/#29-sn-3619-般阇康伽经-pañcakaṅgasutta){: target="_blank" rel="noopener"}；[AN 9.34 / A iv 415-416](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#3-an-934-涅槃是乐经-nibbānasukhasutta){: target="_blank" rel="noopener"}；Nd. II. 66-67
 >
-> “kāma”这个词指的是两件事：可欲之物（vatthu-kāma），以及烦恼欲（kilesa-kāma，即滋生欲的烦恼）。
+> kāma 这个词指的是两件事：可欲之物（vatthu-kāma），以及烦恼欲（kilesa-kāma，即滋生欲的烦恼）。
 >
 > 什么是可欲之物？令人愉悦的色、声、香、味、触；地毯、毯子、男女仆人、山羊、绵羊、鸡、猪、大象、牛、马、驴、稻田、土地、银、金、房屋、村庄、王城、省份、国家、军队和皇家宝藏——凡是作为执着基础的物质事物，都称为可欲之物。此外，所有存在于过去、现在和未来的欲求之物；存在于内、外或内外兼具的；那些低劣的、中等的以及殊胜的；那些属于恶趣众生、人类以及天人的；那些即时可得的（paccupaṭṭhitā）、那些自造的（nimmitā）以及那些他造的（paranimmitā）；那些已拥有和未拥有的；那些被觊觎和未被觊觎的；那些完全属于欲界（kāmāvacara）、那些完全属于色界（rūpāvacara）以及那些完全属于无色界（arūpāvacara）——凡此种种作为渴爱依处、渴爱所缘的，都因是欲求之依处、迷醉之依处而称为欲。这些都称为可欲之物。
 >
@@ -669,7 +669,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 > **附注 11.2　开示**
 > {: id="note-11-2"}
 >
-> 在《巴利三藏》和其他经典中，只提到了三种“开示”（kathā）：布施开示（dāna-kathā）、戒行开示（sīla-kathā）和生天开示（sagga-kathā）。接下来的两个因素，“欲乐的过患”（kāmādīnava）和“出离欲乐的功德”（nekkhammānisaṁsa），并没有加上“kathā”一词。它们是相关的教法，描述了前三个因素，特别是生天开示（sagga-kathā）的要旨，并指出了达到更精微之乐的途径。然而，后来的文献将“kathā”一词添加到了这两个因素中。甚至在某些缅甸版《巴利三藏》、义注和复注中，也创造并插入了“kāmādīnava-kathā”一词（与“nekkhammānisaṁsakathā”不同，后者只出现在后来的文献中）。
+> 在《巴利三藏》和其他经典中，只提到了三种“开示”（kathā）：布施开示（dāna-kathā）、戒行开示（sīla-kathā）和生天开示（sagga-kathā）。接下来的两个因素，“欲乐的过患”（kāmādīnava）和“出离欲乐的功德”（nekkhammānisaṁsa），并没有加上 kathā 一词。它们是相关的教法，描述了前三个因素，特别是生天开示（sagga-kathā）的要旨，并指出了达到更精微之乐的途径。然而，后来的文献将 kathā 一词添加到了这两个因素中。甚至在某些缅甸版《巴利三藏》、义注和复注中，也创造并插入了 kāmādīnava-kathā 一词（与 nekkhammānisaṁsakathā 不同，后者只出现在后来的文献中）。
 
 如果听者准备好了，佛陀就会继续描述欲乐的过患（kāmādīnava）。他会解释说，无论依赖物质所缘的欲乐有多大，它仍然有其缺点或不足，为痛苦和损失铺平了道路。当听者充分理解了这第四个因素并希望找到出路时，佛陀就会描述出离欲乐的功德（nekkhammānisaṁsa），即他会指出一种自由、独立于物质、无拘无束的安乐生活，这种安乐成为一种恒常的内在品质。听者就会变得乐于接受，并向往非物质之乐（nirāmisa-sukha），也就是不依赖感官所缘的乐。佛陀就是这样培养人们的领受之心，并使心有所准备。他逐步调治听众的心，正如古语所说：“净化自心。”
 
@@ -1510,7 +1510,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 ### 善用附加条件机制
 
-现代社会一个常见的问题是，善法欲在工作领域中如何发挥作用。“chanda”一词可以简单地翻译为“乐意”“喜欢”或“欢喜”。例如，在求职面试中，若被问到：“你喜欢这份工作吗？”这里的“喜欢”一词是模棱两可的。一个人可能会回答“我喜欢”，但暗示他喜欢高薪，或者这份工作只需很少努力并有很多空闲时间。这是一种喜欢。另一个人可能会回答“我喜欢”，理由是这份工作能发挥自己的专长，而且对社会有益、富有建设性。“喜欢”和“欲望”这两个词涵盖了“渴爱”（taṇhā）和“善法欲”（chanda）。因此，澄清如何使用这些术语非常重要。
+现代社会一个常见的问题是，善法欲在工作领域中如何发挥作用。chanda 一词可以简单地翻译为“乐意”“喜欢”或“欢喜”。例如，在求职面试中，若被问到：“你喜欢这份工作吗？”这里的“喜欢”一词是模棱两可的。一个人可能会回答“我喜欢”，但暗示他喜欢高薪，或者这份工作只需很少努力并有很多空闲时间。这是一种喜欢。另一个人可能会回答“我喜欢”，理由是这份工作能发挥自己的专长，而且对社会有益、富有建设性。“喜欢”和“欲望”这两个词涵盖了“渴爱”（taṇhā）和“善法欲”（chanda）。因此，澄清如何使用这些术语非常重要。
 
 理解“你喜欢这类工作吗？”这个问题的真正含义需要辨识力，这个真正含义是：“这项工作符合你的技能吗？你看到这项工作的价值了吗？”这不是仅仅因为高收入或有偷懒、有很多空闲时间的机会而喜欢这份工作，那源于自私和渴爱。如果我们有善法欲，我们就会真正热爱我们的工作，因为我们认识到它的价值，看到它如何造福社会并帮助国家发展。
 
@@ -1641,7 +1641,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 为避免将“培育乐”理解为没有明确终点、可以一直延续下去的过程，佛法将最终目标表述为“苦的止息”。“止息”这个词是巴利语 nirodha 的翻译，它带有一些特定的语言问题，因为其含义并非完全清晰，可能会引起误解。当人们听到“苦的止息”这个短语时，他们可能会把它理解成：心中已有的苦被逐渐、持续地消除或移除。事实上，nirodha 的真正含义是指苦的不生起，或彻底完全地解脱苦。在最高层面上，nirodha 指的是涅槃，一个完全没有苦的状态。
 
-有时使用“anuppāda-nirodha”一词，译为“不生之止息”，即绝对或完全的止息。因此，为了方便起见，也可以将 dukkha-nirodha 译为“苦的不生起”或“解脱苦”。
+有时使用 anuppāda-nirodha 一词，译为“不生之止息”，即绝对或完全的止息。因此，为了方便起见，也可以将 dukkha-nirodha 译为“苦的不生起”或“解脱苦”。
 
 部分是为了听众的安心，当讨论这个主题时，“苦”这个词常常被避免使用，取而代之的是将这个过程描述为“培育乐”。然而请注意，这样做并非忽视苦的问题，最终仍需相应地处理它。“培育乐”这个表达必然包含对苦的妥善管理。
 
@@ -1945,7 +1945,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 佛法始于布施。佛陀为在家居士提出了三种修行方式，称为三福业事（puññakiriyā-vatthu）[\[78\]](#fn-fn78){:id="fr-fn78"}，与僧团的三学相配。简单来说，三学（tisso sikkhā）是僧尼的修行，而三福业事，即布施（dāna）、持戒（sīla）和修心（bhāvanā），则构成了居士的修行。
 
-福业的第一个要素是布施（dāna）。在佛陀教导的与大众相关的所有重要内心品质群体中，布施始终是第一个要素。“布施”（dāna）这个词是什么意思？它是指，一般来说，对普通人而言，物质事物的追求、占有、分配和消费是主要活动，是人们生活中的主要问题。所有这些与物质事物打交道的活动，最终都归结到消费这一活动上。
+福业事的第一项是布施（dāna）。在佛陀教导的与大众相关的所有重要内心品质群体中，布施始终是第一项。“布施”（dāna）这个词是什么意思？它是指，一般来说，对普通人而言，物质事物的追求、占有、分配和消费是主要活动，是人们生活中的主要问题。所有这些与物质事物打交道的活动，最终都归结到消费这一活动上。
 
 大多数人基本的思维方式，基本的内心关注是什么？由于想要生存的压力，人们努力为自己获取事物。这种反复尝试获取事物的思维模式最终成为习惯，成为一种潜在的心性倾向。然而，对事物的追求、获取和积累是无止境的，人们通常不知道什么是足够。此外，物质事物数量有限，从而引发竞争和压迫，这种竞争和压迫不断升级，直到整个世界都陷入冲突。
 
@@ -1955,9 +1955,9 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 布施是四摄事（saṅgaha-vatthu）之一，是促进社会融合的德行：布施（dāna）、爱语（piya-vācā）、利行（atthacariyā）和同事（samānattatā）。
 
-布施是十王法（dasarāja-dhamma，统治者的德行）中的第一个要素：布施（dāna）、持戒（sīla）、舍己（pariccāga）、正直（ājjava）、温和（maddava）、自制（tapa）、无嗔（akkodha）、无害（avihiṁsā）、忍耐（khanti）和遵法（avirodhana）。
+布施是十王法（dasarāja-dhamma，统治者的德行）中的第一项：布施（dāna）、持戒（sīla）、舍己（pariccāga）、正直（ājjava）、温和（maddava）、自制（tapa）、无嗔（akkodha）、无害（avihiṁsā）、忍耐（khanti）和遵法（avirodhana）。
 
-布施甚至是十波罗蜜（pāramī，菩萨所圆满的德行）中的第一项：布施（dāna）、持戒（sīla）、出离（nekkhamma）、智慧（paññā）、精进（viriya）、忍耐（khanti）、真实（sacca）、决意（adhiṭṭhāna）、慈（mettā）和舍（upekkhā）。布施是其他几组内心品质中的第一个要素。它的重要性显而易见。当人们缺衣少食、濒临饿死时，正是布施救济了他们。
+布施甚至是十波罗蜜（pāramī，菩萨所圆满的德行）中的第一项：布施（dāna）、持戒（sīla）、出离（nekkhamma）、智慧（paññā）、精进（viriya）、忍耐（khanti）、真实（sacca）、决意（adhiṭṭhāna）、慈（mettā）和舍（upekkhā）。布施是其他几组内心品质中的第一项。它的重要性显而易见。当人们缺衣少食、濒临饿死时，正是布施救济了他们。
 
 布施有助于缓解因追求个人享乐而导致竞争或压迫的社会中的痛苦，并产生快乐。除了其固有的益处，布施也是戒行（sīla）等其他品质的辅助因素。分享物质财富使人们更容易保持善行。在基本层面上，当人们从他人那里得到东西时，他们就不太可能用非法手段去攫取它们。
 
@@ -1977,7 +1977,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 考察比丘的生活与律（Vinaya）的关系，人们可以看到这种生活的社群性，也可以看到它与在家生活有所区别。比丘的社群生活由律引导，其核心与佛法基本原则相连，因为律的要旨与作为真理原则的佛法相符。然而，这种联系需要准确辨识。比丘的社群生活建立在和谐的基础上，这种和谐是通过律来产生和维持的。一旦我们在此专注于和谐，我们就立即与佛法联系起来了。此时，我们可以审视那些作为和谐基础的原则。
 
-在《经藏》（Suttanta Piṭaka）和《律藏》（Vinaya Piṭaka）中反复提及的教导是关于有助于社群生活的六和敬法（sārāṇīya-dhamma），这些法直接用来维持僧团的稳定。这是一项实用性教导。例如，获得慈心这一内在美德，并在日常生活中将其外显。这六和敬法在僧团生活中受到极大的重视。让我们回顾这些要素：
+在《经藏》（Suttanta Piṭaka）和《律藏》（Vinaya Piṭaka）中反复提及的教导是关于有助于社群生活的六和敬法（sārāṇīya-dhamma），这些法直接用来维持僧团的稳定。这是一项实用性教导。例如，获得慈心这一内在美德，并在日常生活中将其外显。这六和敬法在僧团生活中受到极大的重视。下面回顾这六项：
 
 1.  慈身业（mettā-kāyakamma）：相互体谅与合作的身体行为。
     
@@ -2317,7 +2317,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 在结束本章之前，还有一点需要提及。完整而圆满的安乐具有外显的特质。阿罗汉已圆满他们的修学，并使安乐臻于完美。事实上，他们所有的心性品质都已圆满，汇聚于智慧，即导向解脱的至高觉悟之智。他们与事物的互动正确而平衡。阿罗汉被称为所作已办者（katakaraṇīya）。为了达到圆满状态，或为了使自己快乐，已没有什么需要再做的了。他们的修行和培育中没有留下任何未完成之处。他们的修行培育已圆满。他们是无学（asekha），已经修习圆满（bhāvita）。
 
-当个人事务已了，也无须再为自己的快乐或内心培育做什么时，他们会做什么呢？此时依然活着，在戒行、定力和智慧上都臻于完美，并且充满了非凡的体验。答案是，将剩余的所有精力用于增进众生的福祉。这是一项佛法原则，即证得涅槃者为世间的福祉而行动。
+当个人事务已了，也无须再为自己的快乐或内心培育做什么时，他们会做什么呢？此时依然活着，在戒行、禅定和智慧上都臻于完美，并且充满了非凡的体验。答案是，将剩余的所有精力用于增进众生的福祉。这是一项佛法原则，即证得涅槃者为世间的福祉而行动。
 
 如上所述，智慧导向心解脱。已解脱者已充分准备好回应那些仍然被痛苦折磨的人。他们生起真诚的悲心，并致力于减轻他人的痛苦。这是阿罗汉的基本任务。
 
@@ -2396,7 +2396,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 ## 附录三：三种乐：欲乐、天人之乐与爱尽之乐
 
-欲乐已在前文详述。天人之乐，义注定义为禅那之乐，特指世间禅那之乐（lokiyajhāna-sukha）。[\[94\]](#fn-fn94){:id="fr-fn94"}义注将天人之乐等同于禅那之乐，因为义注师根据《长部》（Dīgha Nikāya）中的教导，将禅那认定为一种“天住”（dibba-vihāra）。[\[95\]](#fn-fn95){:id="fr-fn95"}《长部》的义注指出，天人之乐指的是八定之乐。[\[96\]](#fn-fn96){:id="fr-fn96"}天人的欲乐已包含在欲乐的范畴内。爱尽之乐（taṇhakkhaya-sukha）指的是涅槃之乐（nibbāna-sukha），因为“taṇhakkhaya”一词是涅槃的同义词。
+欲乐已在前文详述。天人之乐，义注定义为禅那之乐，特指世间禅那之乐（lokiyajhāna-sukha）。[\[94\]](#fn-fn94){:id="fr-fn94"}义注将天人之乐等同于禅那之乐，因为义注师根据《长部》（Dīgha Nikāya）中的教导，将禅那认定为一种“天住”（dibba-vihāra）。[\[95\]](#fn-fn95){:id="fr-fn95"}《长部》的义注指出，天人之乐指的是八定之乐。[\[96\]](#fn-fn96){:id="fr-fn96"}天人的欲乐已包含在欲乐的范畴内。爱尽之乐（taṇhakkhaya-sukha）指的是涅槃之乐（nibbāna-sukha），因为 taṇhakkhaya 一词是涅槃的同义词。
 
 然而，《自说经》（Udāna）的义注将爱尽之乐（taṇhakkhaya-sukha）解释为果定之乐（phalasamāpatti-sukha），从须陀洹以上的所有已觉悟者，以涅槃为所缘，都可达到此乐。这里是广义地使用涅槃之乐（nibbāna-sukha）一词，包括果定之乐、灭尽定之乐（nirodha-samāpatti，一种类似于涅槃的状态），以及解脱之乐（vimutti-sukha），后者在经典中经常被提及。解脱之乐指的是属于阿罗汉境界的最高果定（phala-samāpatti）。[\[97\]](#fn-fn97){:id="fr-fn97"}
 
@@ -2427,13 +2427,13 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 ![image](./images/illustrations/buddha-seated-trade.jpg)
 
-\[1\] [Iti 1.22 / It 15](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#32-iti-122-慈心经){: target="_blank" rel="noopener"}；[AN 7.62 / A iv 89](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-054-064-abyakata/#9-an-762-慈心经-mettasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] [Iti 1.22 / It 15](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#32-iti-122-慈心经){: target="_blank" rel="noopener"}；[AN 7.62 / A iv 89](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-054-064-abyakata/#9-an-762-慈心经-mettasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
-\[2\] 例如：[DN 34 / D iii 288](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[SN 46.3 / S v 69](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#3-sn-463-戒具足经-sīlasutta){: target="_blank" rel="noopener"}；[SN 54.13 / S v 332](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#23-sn-5413-阿难经之一-paṭhamaānandasutta){: target="_blank" rel="noopener"}；Ps. I. 86.[&nbsp;↩&nbsp;](#fr-fn2)
+\[2\] 例如 [DN 34 / D iii 288](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[SN 46.3 / S v 69](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#3-sn-463-戒具足经-sīlasutta){: target="_blank" rel="noopener"}；[SN 54.13 / S v 332](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#23-sn-5413-阿难经之一-paṭhamaānandasutta){: target="_blank" rel="noopener"}；Ps. I. 86。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 例如：[DN 33 / D iii 222](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 8 / M i 40-41](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-008-sallekha/){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 例如 [DN 33 / D iii 222](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 8 / M i 40-41](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-008-sallekha/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] 这个问题将在下文更详细地讨论。[&nbsp;↩&nbsp;](#fr-fn4)
@@ -2448,10 +2448,10 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[7\] 参见 [MN 36 / M i 246-247](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}；[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}。这两处经文记载了佛陀对自身修行的叙述。此处的“苦”（dukkha）一词指的是自苦行（dukkara-kiriyā）所带来的痛苦。这不应与苦的行道（dukkha-paṭipadā）和乐的行道（sukha-paṭipadā）混淆，前者仅指困难、艰苦的修行（[AN 4.161–163 / A ii 149-152](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-161-170-patipada/#1-an-4161-简略经-saṃkhittasutta){: target="_blank" rel="noopener"}）。尼乾陀派教徒（耆那教徒）认为：“乐无法由乐证得，只能由苦证得。”因此，他们实行严苛的苦行和自苦行（atta-kilamathānuyoga），见 [MN 14 / M i 93-94](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}。在佛陀觉悟之前，他也有相同的理解，因此长时间徒劳地实行极度苦行（[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
-\[8\] Eseva maggo bodhiyā. 例如：[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}[&nbsp;↩&nbsp;](#fr-fn8)
+\[8\] Eseva maggo bodhiyā。例如 [MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
-\[9\] DhsA. \[166\].[&nbsp;↩&nbsp;](#fr-fn9)
+\[9\] DhsA. \[166\]。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
 \[10\] 在巴利语中，这种乐由“寂静之乐”（santi-sukha）一词表示。[&nbsp;↩&nbsp;](#fr-fn10)
@@ -2460,10 +2460,10 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[11\] 前面提到 chanda 可以翻译为“欲望”，但就佛法而言，使用“爱”是恰当的。chanda 是对真理的爱，对善的爱。关于慈（mettā）和悲（karuṇā），chanda 是对众生的爱。对佛法、对真理、对正义和对正法的爱，会唤起智慧，并使人达到舍（upekkhā）的境界。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
-\[12\] [MN 14 / M i 91-92](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}, Cūḷadukkhakkhandha Sutta.[&nbsp;↩&nbsp;](#fr-fn12)
+\[12\] [MN 14 / M i 91-92](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}, Cūḷadukkhakkhandha Sutta。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] [MN 68 / M i 463-464](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-068-nalakapana/){: target="_blank" rel="noopener"}, Naḷakapāna Sutta.[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] [MN 68 / M i 463-464](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-068-nalakapana/){: target="_blank" rel="noopener"}, Naḷakapāna Sutta。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
 \[14\] 译者注：巴利语 sukha，本章统称“乐”；普通叙述则依语境酌用“快乐”“幸福”或“安乐”。[&nbsp;↩&nbsp;](#fr-fn14)
@@ -2472,7 +2472,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[15\] 关于这些成对的分类，请参阅附录一。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] 对照 [MN 59 / M i 398](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-059-bahuvedaniya/){: target="_blank" rel="noopener"}；[SN 36.19 / S iv 225](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-36-vedana/sn-36-vedana/#29-sn-3619-般阇康伽经-pañcakaṅgasutta){: target="_blank" rel="noopener"}.[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] 对照 [MN 59 / M i 398](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-059-bahuvedaniya/){: target="_blank" rel="noopener"}；[SN 36.19 / S iv 225](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-36-vedana/sn-36-vedana/#29-sn-3619-般阇康伽经-pañcakaṅgasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] 请注意，“欲”（kāma）一词并非仅限于狭义上普遍理解的性欲。五欲境（kāma-guṇa）指的是所有美丽的景象、悦耳的声音、芬芳的气味、美味的口感和令人愉悦的触觉所缘（例如柔软丝滑的床），无一例外。它们包括所有带来物质之乐（āmisa-sukha）的事物。因此，即使出家者也可能沉溺于享受五欲境。[&nbsp;↩&nbsp;](#fr-fn17)
@@ -2502,7 +2502,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[25\] 另一种解释这个比喻的方式如下：感官所缘就像树的果实，而树干正被无常和不稳定所砍伐。例如，衰败和死亡不断侵蚀树干，将其磨损并最终导致其倒塌。沉溺于欲乐的人不断受到这种不稳定和不确定所带来的恐惧和忧虑的威胁。越是沉迷于欲而无法舍弃，就越有被倒下的树严重伤害的风险。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
-\[26\] 前七个比喻的描述参见 [MN 54 / M i 364-367](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；其他所引经文则只列出全部十个比喻的名目，例如：[CV 1 / Vin ii 25-26](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[BV 5.7.8 / Vin iv 134](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-07-sappanaka/#8-单堕六十八邪见障道-ariṭṭhasikkhāpada){: target="_blank" rel="noopener"}；[MN 22 / M i 130](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[AN 5.76 / A iii 96-97](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#6-an-576-战士经之二-dutiyayodhājīvasutta){: target="_blank" rel="noopener"}。这些比喻的简要解释参见 Nd. I. 6-7, 19；Nd. II. 67；VinA. IV. 869；AA. III. 269；NdA. I. 32；VinṬ.：Sappāṇakavaggo, Ariṭṭhasikkhāpadavaṇṇanā；这些比喻某些方面的描述参见 [SN 35.244 / S iv 189](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#7-sn-35244-苦法经-dukkhadhammasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn26)
+\[26\] 前七个比喻的描述参见 [MN 54 / M i 364-367](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；其他所引经文则只列出全部十个比喻的名目，例如 [CV 1 / Vin ii 25-26](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[BV 5.7.8 / Vin iv 134](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-07-sappanaka/#8-单堕六十八邪见障道-ariṭṭhasikkhāpada){: target="_blank" rel="noopener"}；[MN 22 / M i 130](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[AN 5.76 / A iii 96-97](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#6-an-576-战士经之二-dutiyayodhājīvasutta){: target="_blank" rel="noopener"}。这些比喻的简要解释参见 Nd. I. 6-7, 19；Nd. II. 67；VinA. IV. 869；AA. III. 269；NdA. I. 32；VinṬ.：Sappāṇakavaggo, Ariṭṭhasikkhāpadavaṇṇanā；这些比喻某些方面的描述参见 [SN 35.244 / S iv 189](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#7-sn-35244-苦法经-dukkhadhammasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
 \[27\] 对照 [MN 13 / M i 85-86](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}, Mahādukkhakkhandha Sutta。[&nbsp;↩&nbsp;](#fr-fn27)
@@ -2523,10 +2523,10 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[32\] [MN 26 / M i 173-174](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}, Pāsarāsi Sutta。[&nbsp;↩&nbsp;](#fr-fn32)
 {: id="fn-fn32"}
 
-\[33\] 例如：DA. III. 1013；MA. III. 50；SA. II. 163；AA. II. 373；AA. III. 52；NdA. 464；NdA. II. 123。“如理省察的能力”对应于 paṭisaṅkhā yoniso 和 yoniso paṭisaṅkhā，它们是如理作意（yoniso-manasikāra）的同义词。[&nbsp;↩&nbsp;](#fr-fn33)
+\[33\] 例如 DA. III. 1013；MA. III. 50；SA. II. 163；AA. II. 373；AA. III. 52；NdA. 464；NdA. II. 123。“如理省察的能力”对应于 paṭisaṅkhā yoniso 和 yoniso paṭisaṅkhā，它们是如理作意（yoniso-manasikāra）的同义词。[&nbsp;↩&nbsp;](#fr-fn33)
 {: id="fn-fn33"}
 
-\[34\] 参见 Nd. I. 495；在某些段落中，出离智慧（nissaraṇa-paññā）被描述为通过使用（必需品）来消除诸漏，参见 [MN 2 / M i 10](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}；[DN 29 / D iii 130](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}。食知节量称为 bhojane-mattaññutā（经常提及，例如：[MN 53 / M i 355](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-053-sekha/){: target="_blank" rel="noopener"}；[MN 107 / M iii 2](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}）。这些参考文献在第十章“佛陀关于欲望的教导”中已被引用。[&nbsp;↩&nbsp;](#fr-fn34)
+\[34\] 参见 Nd. I. 495；在某些段落中，出离智慧（nissaraṇa-paññā）被描述为通过使用（必需品）来消除诸漏，参见 [MN 2 / M i 10](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}；[DN 29 / D iii 130](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}。食知节量称为 bhojane-mattaññutā（经常提及，例如 [MN 53 / M i 355](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-053-sekha/){: target="_blank" rel="noopener"}；[MN 107 / M iii 2](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}）。这些参考文献在第十章“佛陀关于欲望的教导”中已被引用。[&nbsp;↩&nbsp;](#fr-fn34)
 {: id="fn-fn34"}
 
 \[35\] 译者注：如第七章“觉悟者”所述，“多闻圣弟子”（sutavā ariya-sāvaka）在某些情况下可以指“未觉悟的贤善凡夫”（kalyāṇa-puthujjana）；此外，“圣弟子”（ariya-sāvaka）一词在某些情况下指的是“佛陀这位圣者的弟子”，而非“一位圣者弟子”。[&nbsp;↩&nbsp;](#fr-fn35)
@@ -2541,7 +2541,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[38\] 分为三种的分类法参见 Nd. I. 168-169, 178, 357；Nd. II. 57。[&nbsp;↩&nbsp;](#fr-fn38)
 {: id="fn-fn38"}
 
-\[39\] 例如：[SN 12.22 / S ii 29](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#2-sn-1222-十力之二经-dutiyadasabalasutta){: target="_blank" rel="noopener"}；[SN 46.55 / S v 121-122](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#5-sn-4655-伤歌逻水钵喻经-saṅgāravasutta){: target="_blank" rel="noopener"}；[AN 1.45–46 / A i 9](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-001-050-pathamapannasaka/#55-an-145-浑水之喻){: target="_blank" rel="noopener"}；[AN 5.51 / A iii 63-64](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#1-an-551-五盖障碍经-āvaraṇasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn39)
+\[39\] 例如 [SN 12.22 / S ii 29](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#2-sn-1222-十力之二经-dutiyadasabalasutta){: target="_blank" rel="noopener"}；[SN 46.55 / S v 121-122](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#5-sn-4655-伤歌逻水钵喻经-saṅgāravasutta){: target="_blank" rel="noopener"}；[AN 1.45–46 / A i 9](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-001-050-pathamapannasaka/#55-an-145-浑水之喻){: target="_blank" rel="noopener"}；[AN 5.51 / A iii 63-64](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#1-an-551-五盖障碍经-āvaraṇasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
 \[40\] [AN 5.63–64 / A iii 80](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#3-an-563-五增长经之一-paṭhamavaḍḍhisutta){: target="_blank" rel="noopener"}；[AN 8.25 / A iv 220-221](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#5-an-825-摩诃那摩经-mahānāmasutta){: target="_blank" rel="noopener"}。vaḍḍhi 的字面翻译是“利润”“增益”。[AN 10.74 / A v 137](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-071-080-akankha/#4-an-1074-十增长经-vaḍḍhisutta){: target="_blank" rel="noopener"} 描述了圣弟子在十种圣者增长（ariyā vaḍḍhi）中成长；其中五种是现法利益（diṭṭhadhammikattha），即在耕地、财富和谷物、妻儿、仆人、工人和劳工以及牲畜方面增长；这五种现法利益受到另外五种因素的保护，即归类为后世利益（samparāyikattha）的信心、戒行、多闻、布施和智慧。[&nbsp;↩&nbsp;](#fr-fn40)
@@ -2622,7 +2622,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[65\] [AN 9.34 / A iv 415](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#3-an-934-涅槃是乐经-nibbānasukhasutta){: target="_blank" rel="noopener"}, Nibbānasukha Sutta。[&nbsp;↩&nbsp;](#fr-fn65)
 {: id="fn-fn65"}
 
-\[66\] “无限心”（vimariyādikatena cetasā），此词在多处出现，例如：[MN 111 / M iii 26](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-111-anupada/){: target="_blank" rel="noopener"}；[SN 14.33 / S ii 173](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-14-dhatu/sn-14-30-39-catuttha/#4-sn-1433-若无四界经-nocedaṃsutta){: target="_blank" rel="noopener"}；[AN 3.106 / A i 260](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#3-an-3106-滋味之二经-dutiyaassādasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn66)
+\[66\] “无限心”（vimariyādikatena cetasā），此词在多处出现，例如 [MN 111 / M iii 26](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-111-anupada/){: target="_blank" rel="noopener"}；[SN 14.33 / S ii 173](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-14-dhatu/sn-14-30-39-catuttha/#4-sn-1433-若无四界经-nocedaṃsutta){: target="_blank" rel="noopener"}；[AN 3.106 / A i 260](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#3-an-3106-滋味之二经-dutiyaassādasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn66)
 {: id="fn-fn66"}
 
 \[67\] 此处的“有为法”指的是“有为之物”（saṅkhata-dhammā），它涵盖了所有五蕴（khandha），并非专指第四蕴“行”（saṅkhāra）。[&nbsp;↩&nbsp;](#fr-fn67)
@@ -2691,7 +2691,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[88\] [AN 6.60 / A iii 392-399](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#6-an-660-尊者象舍利弗经-hatthisāriputtasutta){: target="_blank" rel="noopener"}；尽管他已证得较高的安住等至（vihāra-samāpatti），但他仍然还俗。此事见于 AA. III. 402；DhA. I. 305；JA. I. 310。〔译者注：作者使用拼写 Cittahatthasārīputta。〕关于泰国短期出家的习俗，请参阅附录四。[&nbsp;↩&nbsp;](#fr-fn88)
 {: id="fn-fn88"}
 
-\[89\] 例如：[DN 33 / D iii 232](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 110 / M iii 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-110-culapunnama/){: target="_blank" rel="noopener"}；[AN 4.186 / A ii 179](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-181-190-brahmana/#6-an-4186-善问经-ummaggasutta){: target="_blank" rel="noopener"}。然而请注意，此处所说的“伤害自己”，与有正当理由的自我牺牲或舍弃不同，后者是另一种法（Dhamma）的修习。[&nbsp;↩&nbsp;](#fr-fn89)
+\[89\] 例如 [DN 33 / D iii 232](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 110 / M iii 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-110-culapunnama/){: target="_blank" rel="noopener"}；[AN 4.186 / A ii 179](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-181-190-brahmana/#6-an-4186-善问经-ummaggasutta){: target="_blank" rel="noopener"}。然而请注意，此处所说的“伤害自己”，与有正当理由的自我牺牲或舍弃不同，后者是另一种法（Dhamma）的修习。[&nbsp;↩&nbsp;](#fr-fn89)
 {: id="fn-fn89"}
 
 \[90\] [AN 2.65–77 / A i 80-82](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-053-118-dutiyapannasaka/#2-an-265-77-乐品-sukhavagga){: target="_blank" rel="noopener"}。此处的解释与 AA. II. 152 一致。[&nbsp;↩&nbsp;](#fr-fn90)

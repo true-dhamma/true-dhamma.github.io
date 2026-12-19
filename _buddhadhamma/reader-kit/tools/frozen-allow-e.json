@@ -142,5 +142,23 @@
   "round": "reader-e-pre-e08",
   "approved_by": "User 2026-12-16",
   "why": "P-084 按推荐 B：原标题读似「涅槃的一切皆可证得」，改为与正文一致"
+ },
+ {
+  "kind": "frontmatter",
+  "file": "appendix-citta-vinnana-mano.md",
+  "before": "---\ntitle: 附录：心（Citta）、识（Viññāṇa）、意（Mano） | 佛法 | Buddhadhamma",
+  "after": "---\ntitle: 附录：心、识、意 | 佛法 | Buddhadhamma",
+  "round": "reader-e-misc1",
+  "approved_by": "User 2026-12-19",
+  "why": "附录页面标题去巴利，与目录一致（User 2026-12-19 杂项）"
+ },
+ {
+  "kind": "headings",
+  "file": "appendix-citta-vinnana-mano.md",
+  "before": "# 附录：心（Citta）、识（Viññāṇa）、意（Mano）",
+  "after": "# 附录：心、识、意",
+  "round": "reader-e-misc1",
+  "approved_by": "User 2026-12-19",
+  "why": "附录主标题去巴利，与目录一致（User 2026-12-19 杂项）"
  }
 ]

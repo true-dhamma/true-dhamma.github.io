@@ -10,9 +10,9 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 ## 导论
 
-止（samatha，音译奢摩他）一词，字面意思是“平静”或“寂静”，但通常指使心平静的方法，也就是训练心生起平静、进而培育深度禅定的种种修法。止的目的是达到禅那（jhāna）。[\[1\]](#fn-fn1){:id="fr-fn1"}在修习止的过程中，修行者将心安住于单一所缘（ārammaṇa）上，直至形成心一境性，这就称为定。定力稳固建立后，心便进入禅那。在四种色界禅那（rūpa-jhāna）中，修行者以色法为所缘。比这更微细的是四种无色界禅那（arūpa-jhāna），修行者以无色法为所缘。这八种禅那合称为八定（samāpatti）。
+止（samatha，音译奢摩他）一词，字面意思是“平静”或“寂静”，但通常指使心平静的方法，也就是训练心生起平静、进而培育深度禅定的种种修法。止的目的是达到禅那（jhāna）。[\[1\]](#fn-fn1){:id="fr-fn1"}在修习止的过程中，修行者将心安住于单一所缘（ārammaṇa）上，直至形成心一境性，这就称为定。定稳固建立后，心便进入禅那。在四种色界禅那（rūpa-jhāna）中，修行者以色法为所缘。比这更微细的是四种无色界禅那（arūpa-jhāna），修行者以无色法为所缘。这八种禅那合称为八定（samāpatti）。
 
-在禅那中，心安乐、平静而明亮，没有昏沉或扰动，远离了五盖（nīvaraṇa）。[\[2\]](#fn-fn2){:id="fr-fn2"}可以说，在禅那期间，修行者暂时脱离了烦恼（kilesa）。然而一出禅那，烦恼又会回来。以定力镇伏烦恼，称为镇伏灭（vikkhambhana-nirodha）和镇伏解脱（vikkhambhana-vimutti）。禅那还可能带来五种神通（abhiññā）：神足通、他心通、宿命通、天耳通和天眼通（参见附注 8.1“证智”）。
+在禅那中，心安乐、平静而明亮，没有昏沉或扰动，远离了五盖（nīvaraṇa）。[\[2\]](#fn-fn2){:id="fr-fn2"}可以说，在禅那期间，修行者暂时脱离了烦恼（kilesa）。然而一出禅那，烦恼又会回来。以定镇伏烦恼，称为镇伏灭（vikkhambhana-nirodha）和镇伏解脱（vikkhambhana-vimutti）。禅那还可能带来五种神通（abhiññā）：神足通、他心通、宿命通、天耳通和天眼通（参见附注 8.1“证智”）。
 
 “止”这个词通常特指“定”。把止等同于定，符合阿毗达摩和经藏的说法，因为无论修成哪种神通或等至（samāpatti），止的本质都是定。[\[3\]](#fn-fn3){:id="fr-fn3"}
 
@@ -25,13 +25,13 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > 译者注：“证智”（abhiññā）一词在不同语境中所指不同，共有六种：前五种即上文所列，属于世间；第六种漏尽智（āsavakkhaya-ñāṇa）则属于出世间。本书把这六种总称为“证智”；单指前五种世间能力时，称为“神通”。
 
-止的目标是禅那，观的目标是观智。[\[5\]](#fn-fn5){:id="fr-fn5"}人们可以单独修习止，希望能享受这种修行的成果：禅那和神通（abhiññā）。他们可能就此止步，不关心观和智慧的培育。但修观的人必须以一定程度的定力为依托。他们可以先证得禅那，再以禅那为基础修观；也可以先修观，再修止；或者止观同时修习。那些被称为纯观乘者（suddhavipassanā-yānika）的人，并不直接或专门修习止，在培育智慧之前不先证得禅那，但广义而言，他们仍然依托止，也就是依托定力。修观者起初的定力可能是刹那定（khaṇika-samādhi），但在证得道果（magga-phala）之时，定已稳固建立，成为安止定（appanā-samādhi），至少达到初禅。
+止的目标是禅那，观的目标是观智。[\[5\]](#fn-fn5){:id="fr-fn5"}人们可以单独修习止，希望能享受这种修行的成果：禅那和神通（abhiññā）。他们可能就此止步，不关心观和智慧的培育。但修观的人必须以一定程度的定力为依托。他们可以先证得禅那，再以禅那为基础修观；也可以先修观，再修止；或者止观同时修习。那些被称为纯观乘者（suddhavipassanā-yānika）的人，并不直接或专门修习止，在培育智慧之前不先证得禅那，但广义而言，他们仍然依托止，也就是依托定。修观者起初的定可能是刹那定（khaṇika-samādhi），但在证得道果（magga-phala）之时，定已稳固建立，成为安止定（appanā-samādhi），至少达到初禅。
 
 无论禅那或神通多么非凡，只要还只是止禅的成果，就仍属世间，仍是凡夫的境界。[\[6\]](#fn-fn6){:id="fr-fn6"}这类成就的例子有提婆达多（Devadatta）的神通[\[7\]](#fn-fn7){:id="fr-fn7"}、尊者瞿提迦（Godhika）的暂时解脱[\[8\]](#fn-fn8){:id="fr-fn8"}，以及经文中记载的比丘、苦行者和居士证得禅那的事迹。[\[9\]](#fn-fn9){:id="fr-fn9"}
 
 由止所生的等至与神通，早在佛陀时代之前就已存在。[\[10\]](#fn-fn10){:id="fr-fn10"}当时，其他宗教传统中已有人证得这些等至，例如证得第三无色禅的阿罗罗·迦罗摩（Āḷāra Kālāma）和证得第四无色禅的郁陀迦·罗摩子（Uddaka Rāmaputta）。[\[11\]](#fn-fn11){:id="fr-fn11"}这些等至并非佛法的目标，因为它们不能使人真正从苦与烦恼中解脱。其他传统中有些出家人，证得四种禅那后仍持有邪见，主张安住于这些禅那就等同于涅槃，这种主张遭到佛陀的驳斥。[\[12\]](#fn-fn12){:id="fr-fn12"}
 
-佛法中，止的真正目的是生起定力，并以此作为观的基础（参见附注 8.2“以止为观的基础”）。在定力支持下修观，能导向佛法的终极目标。具足止的殊胜成果并达到这个最高目标的人，自然受到敬仰和尊崇。但仅仅证得观之果的人，仍胜过那些获得了禅那和神通却尚未觉悟的凡夫。阿那含即使未证得八定或五神通（abhiññā），其定仍称得上“圆满”，因为它稳固而坚定，已没有烦恼能侵蚀或扰乱它。那些证得禅那或神通、却未修观或未证得道果的人则不然。他们的定力虽可能颇为深厚，稳定性却没有保证，依然容易为烦恼所压倒。即使是须陀洹和斯陀含的定力，也可能受欲贪扰乱而削弱，因此他们的定仍属“不圆满”。[\[13\]](#fn-fn13){:id="fr-fn13"}
+佛法中，止的真正目的是生起定，并以此作为观的基础（参见附注 8.2“以止为观的基础”）。在定的支持下修观，能导向佛法的终极目标。具足止的殊胜成果并达到这个最高目标的人，自然受到敬仰和尊崇。但仅仅证得观之果的人，仍胜过那些获得了禅那和神通却尚未觉悟的凡夫。阿那含即使未证得八定或五神通（abhiññā），其定仍称得上“圆满”，因为它稳固而坚定，已没有烦恼能侵蚀或扰乱它。那些证得禅那或神通、却未修观或未证得道果的人则不然。他们的定虽可能颇为深厚，稳定性却没有保证，依然容易为烦恼所压倒。即使是须陀洹和斯陀含的定，也可能受欲贪扰乱而削弱，因此他们的定仍属“不圆满”。[\[13\]](#fn-fn13){:id="fr-fn13"}
 
 止与观这一主题，与下文将讨论的心解脱和慧解脱有关。
 
@@ -60,21 +60,21 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > 这些解释符合义注的定义。
 >
-> 作为道和果的解脱，例如：DA. I. 220；MA. II. 281；AA. II. 263；AA. III. 378。
+> 作为道和果的解脱，例如 DA. I. 220；MA. II. 281；AA. II. 263；AA. III. 378。
 >
-> 作为果和涅槃的解脱，例如：Ps2. 143-144；MA. I. 43；UdA. 69；ItA. I. 166。
+> 作为果和涅槃的解脱，例如 Ps2. 143-144；MA. I. 43；UdA. 69；ItA. I. 166。
 >
-> 作为阿罗汉果（arahatta-phala）的解脱，例如：VinA. VII. 1366；DA. III. 1062；SA. I. 62, 171；AA. III. 227；VinṬ.: Paṭhamo Bhāgo, Vinayānisaṁsakathāvaṇṇanā；VismṬ.: Sīlaniddesavaṇṇanā, Sīlappabhedakathāvaṇṇanā。
+> 作为阿罗汉果（arahatta-phala）的解脱，例如 VinA. VII. 1366；DA. III. 1062；SA. I. 62, 171；AA. III. 227；VinṬ.: Paṭhamo Bhāgo, Vinayānisaṁsakathāvaṇṇanā；VismṬ.: Sīlaniddesavaṇṇanā, Sīlappabhedakathāvaṇṇanā。
 >
-> 与明（vijjā）配对的解脱，前面在第七章“觉悟者”中“阿罗汉的特质”一节已引用，例如：DA. III. 1057；VismṬ.: Anussatikammaṭṭhānaniddesavaṇṇanā, Ānāpānassatikathāvaṇṇanā。
+> 与明（vijjā）配对的解脱，前面在第七章“觉悟者”中“阿罗汉的特质”一节已引用，例如 DA. III. 1057；VismṬ.: Anussatikammaṭṭhānaniddesavaṇṇanā, Ānāpānassatikathāvaṇṇanā。
 >
 > 在《巴利三藏》（Tipiṭaka）中：[DN 34 / D iii 274](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 149 / M iii 290](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-149-mahasalayatanika/){: target="_blank" rel="noopener"}；[AN 2.91 / A i 83](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-053-118-dutiyapannasaka/#44-an-291-明与解脱){: target="_blank" rel="noopener"}；[AN 4.254 / A ii 247](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-254-263-abhinna/#1-an-4254-通慧经-abhiññāsutta){: target="_blank" rel="noopener"}。
 >
-> 在“由离贪而解脱”（virāgā vimuccati）这个短语中，解脱与离贪配对出现多次，例如：[SN 23.1 / S iii 189](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-23-radha/sn-23-radha/#11-sn-231-魔罗经-mārasutta){: target="_blank" rel="noopener"}；[SN 35.1 / S iv 2](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-01-12-anicca/#1-sn-351-内六处无常-ajjhattāniccasutta){: target="_blank" rel="noopener"}。
+> 在“由离贪而解脱”（virāgā vimuccati）这个短语中，解脱与离贪配对出现多次，例如 [SN 23.1 / S iii 189](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-23-radha/sn-23-radha/#11-sn-231-魔罗经-mārasutta){: target="_blank" rel="noopener"}；[SN 35.1 / S iv 2](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-01-12-anicca/#1-sn-351-内六处无常-ajjhattāniccasutta){: target="_blank" rel="noopener"}。
 >
-> 更多解释可参见，例如：Ps. II. 140；SA. II. 268。
+> 更多解释可例如参见 Ps. II. 140；SA. II. 268。
 
-作为果的解脱（vimutti），尤其是作为阿罗汉果的解脱，分为两种：心解脱（cetovimutti）和慧解脱（paññāvimutti）。其中，心解脱是凭借定力而达成的解脱。它是一种定心的状态，能平息贪欲，使心摆脱烦恼的束缚。[\[15\]](#fn-fn15){:id="fr-fn15"}慧解脱既指“凭借智慧而解脱”，也可理解为“智慧本身的解脱”，因为它指的是阿罗汉清净而圆满的智慧。这种智慧能驱散无明，使人从烦恼中解脱。
+作为果的解脱（vimutti），尤其是作为阿罗汉果的解脱，分为两种：心解脱（cetovimutti）和慧解脱（paññāvimutti）。其中，心解脱是凭借定而达成的解脱。它是一种定心的状态，能平息贪欲，使心摆脱烦恼的束缚。[\[15\]](#fn-fn15){:id="fr-fn15"}慧解脱既指“凭借智慧而解脱”，也可理解为“智慧本身的解脱”，因为它指的是阿罗汉清净而圆满的智慧。这种智慧能驱散无明，使人从烦恼中解脱。
 
 > 因离贪而有心解脱，因离无明而有慧解脱。  
 > [AN 2.32 / A i 61](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-001-052-pathamapannasaka/#311-an-232-离贪无明){: target="_blank" rel="noopener"}；Ps. II. 99
@@ -82,7 +82,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 义注将心解脱（cetovimutti）定义为阿罗汉果的定（samādhi），并将慧解脱（paññāvimutti）定义为阿罗汉果的慧与智。[\[16\]](#fn-fn16){:id="fr-fn16"}凡证得阿罗汉果的人，都已圆满这两种解脱。因此，在谈及阿罗汉果的经文中，这两个术语总是成对出现，例如：
 
 > 随着诸漏的灭尽，他于现法中亲身证知无漏的心解脱与慧解脱。  
-> 例如：[DN 6 / D i 156](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-06-mahali/){: target="_blank" rel="noopener"}；[DN 8 / D i 167](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-08-mahasihanada/){: target="_blank" rel="noopener"}；[DN 15 / D ii 71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}；[DN 19 / D ii 251](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[DN 28 / D iii 107](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-28-sampasadaniya/){: target="_blank" rel="noopener"}；[DN 29 / D iii 132](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}；[MN 40 / M i 284](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-040-culaassapura/){: target="_blank" rel="noopener"}；[MN 54 / M i 367](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；[SN 51.11 / S v 266](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-11-20-pasadakampana/#1-sn-5111-现等觉前经-pubbasutta){: target="_blank" rel="noopener"}；[SN 51.31 / S v 289](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-21-32-ayogula/#11-sn-5131-目犍连经-moggallānasutta){: target="_blank" rel="noopener"}；[AN 3.74 / A i 220](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#3-an-374-释迦族人摩诃那摩经-mahānāmasakkasutta){: target="_blank" rel="noopener"}； 
+> 例如 [DN 6 / D i 156](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-06-mahali/){: target="_blank" rel="noopener"}；[DN 8 / D i 167](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-08-mahasihanada/){: target="_blank" rel="noopener"}；[DN 15 / D ii 71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}；[DN 19 / D ii 251](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[DN 28 / D iii 107](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-28-sampasadaniya/){: target="_blank" rel="noopener"}；[DN 29 / D iii 132](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}；[MN 40 / M i 284](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-040-culaassapura/){: target="_blank" rel="noopener"}；[MN 54 / M i 367](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；[SN 51.11 / S v 266](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-11-20-pasadakampana/#1-sn-5111-现等觉前经-pubbasutta){: target="_blank" rel="noopener"}；[SN 51.31 / S v 289](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-21-32-ayogula/#11-sn-5131-目犍连经-moggallānasutta){: target="_blank" rel="noopener"}；[AN 3.74 / A i 220](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#3-an-374-释迦族人摩诃那摩经-mahānāmasakkasutta){: target="_blank" rel="noopener"}； 
 > [AN 5.28 / A iii 29](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#8-an-528-五正定-pañcaṅgikasutta){: target="_blank" rel="noopener"}, [AN 6.70 / A iii 425-426](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-065-074-devata-2/#6-an-670-三摩地-samādhisutta){: target="_blank" rel="noopener"}
 
 心解脱是止之果，慧解脱是观之果。[\[17\]](#fn-fn17){:id="fr-fn17"}义注认为，这两个术语成对出现，表明无论在“果”（phala）的层面还是在“道”（magga）的层面，止和观都必须结合。[\[18\]](#fn-fn18){:id="fr-fn18"}这里的止可以广义地理解为所需程度的定力，不一定指导向更高等至的深度专注。
@@ -101,7 +101,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.4　心解脱与慧解脱**
 > {: id="note-8-4"}
 >
-> 在《巴利三藏》中，心解脱（cetovimutti）和慧解脱（paññāvimutti）的成就用作阿罗汉果的定义（例如：[SN 55.52 / S v 406](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#2-sn-5552-雨安居经-vassaṃvutthasutta){: target="_blank" rel="noopener"}）。这证明所有阿罗汉都获得了这两种解脱。当这些术语成对用于指阿罗汉时，总是冠以“无漏”（anāsava）一词。[AN 4.87 / A ii 87](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-081-090-macala/#7-an-487-四种沙门经-puttasutta){: target="_blank" rel="noopener"} 中的段落提到，有些阿罗汉虽然获得了心解脱和慧解脱，但并未证得八解脱，即禅那等至和想受灭尽定。这段文字证实，阿罗汉的心解脱是指支持智慧根除诸漏所必需的专注程度。这不同于下文所说、专指八定（samāpatti）的那种心解脱。
+> 在《巴利三藏》中，心解脱（cetovimutti）和慧解脱（paññāvimutti）的成就用作阿罗汉果的定义（例如 [SN 55.52 / S v 406](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#2-sn-5552-雨安居经-vassaṃvutthasutta){: target="_blank" rel="noopener"}）。这证明所有阿罗汉都获得了这两种解脱。当这些术语成对用于指阿罗汉时，总是冠以“无漏”（anāsava）一词。[AN 4.87 / A ii 87](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-081-090-macala/#7-an-487-四种沙门经-puttasutta){: target="_blank" rel="noopener"} 中的段落提到，有些阿罗汉虽然获得了心解脱和慧解脱，但并未证得八解脱，即禅那等至和想受灭尽定。这段文字证实，阿罗汉的心解脱是指支持智慧根除诸漏所必需的专注程度。这不同于下文所说、专指八定（samāpatti）的那种心解脱。
 >
 > 义注将止定义为心一境性（cittekaggatā），即定；将观定义为思惟有为法的智慧（AA. II. 119）。
 
@@ -122,7 +122,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.5　思惟涅槃**
 > {: id="note-8-5"}
 >
-> 这种将解脱（vimutti）等同于决意（adhimutti）的定义可以用于涅槃，意思是“决意于”或“思惟”涅槃，也可用于未觉悟和已觉悟的众生，乃至阿罗汉（例如：[SN 6.13 / S i 154](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-06-brahma/sn-06-brahma/#23-sn-613-安陀迦频陀经-andhakavindasutta){: target="_blank" rel="noopener"}；[DN 33 / D iii 239-240](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 5.200 / A iii 245](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#10-an-5200-出离五要经-nissāraṇīyasutta){: target="_blank" rel="noopener"}；MA. I. 43；SA. I. 220；ItA. I. 166）。
+> 这种将解脱（vimutti）等同于决意（adhimutti）的定义可以用于涅槃，意思是“决意于”或“思惟”涅槃，也可用于未觉悟和已觉悟的众生，乃至阿罗汉（例如 [SN 6.13 / S i 154](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-06-brahma/sn-06-brahma/#23-sn-613-安陀迦频陀经-andhakavindasutta){: target="_blank" rel="noopener"}；[DN 33 / D iii 239-240](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 5.200 / A iii 245](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#10-an-5200-出离五要经-nissāraṇīyasutta){: target="_blank" rel="noopener"}；MA. I. 43；SA. I. 220；ItA. I. 166）。
 >
 > 阿毗达摩给出了解脱（vimutti）的两个定义：“专注的投入”（cittassa adhimutti）和涅槃（Dhs. 234）。义注解释说，专注的投入指的是八定（samāpatti），因为修行者全心投入禅修所缘，并摆脱了有害的心境（DhsA. 409）。
 >
@@ -140,7 +140,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 有些人认为安住于禅那就是涅槃，或者认为最高的等至，即想受灭尽定（saññāvedayita-nirodha 或 nirodha-samāpatti）就是涅槃。事实上，这些等至是证得阿罗汉果的工具，能使心准备就绪、适于觉悟。这些等至连同其中的色法和名法都是有为法，修行者以观智观照它们，从而生起明（vijjā）。[\[37\]](#fn-fn37){:id="fr-fn37"}
 
-阿罗汉以这些等至作为歇息之处，以圣者的方式享受安乐，因此这些等至称为现法乐住（diṭṭhadhamma-sukhavihāra）[\[38\]](#fn-fn38){:id="fr-fn38"}、天住（dibba-vihāra）[\[39\]](#fn-fn39){:id="fr-fn39"}和次第住（anupubba-vihāra）。[\[40\]](#fn-fn40){:id="fr-fn40"}然而，这些状态并非涅槃本身。简言之，它们是证得涅槃的工具，也是已证得涅槃者的安乐住处。反过来，正是证得涅槃，使人能够正确地进入并运用这些等至，从中获得更大的利益。例如，证得八定的人，在证得阿那含果或阿罗汉果时，便具备进入想受灭尽定（nirodha-samāpatti）所需的定力和智慧。[\[41\]](#fn-fn41){:id="fr-fn41"}
+阿罗汉以这些等至作为歇息之处，以圣者的方式享受安乐，因此这些等至称为现法乐住（diṭṭhadhamma-sukhavihāra）[\[38\]](#fn-fn38){:id="fr-fn38"}、天住（dibba-vihāra）[\[39\]](#fn-fn39){:id="fr-fn39"}和次第住（anupubba-vihāra）。[\[40\]](#fn-fn40){:id="fr-fn40"}然而，这些状态并非涅槃本身。简言之，它们是证得涅槃的工具，也是已证得涅槃者的安乐住处。反过来，正是证得涅槃，使人能够正确地进入并运用这些等至，从中获得更大的利益。例如，证得八定的人，在证得阿那含果或阿罗汉果时，便具备进入想受灭尽定（nirodha-samāpatti）所需的定和慧的力量。[\[41\]](#fn-fn41){:id="fr-fn41"}
 
 尚未证得阿罗汉果的人，对色有与无色有仍有一定程度的执着，可能迷恋、贪著于等至。尽管禅那非常殊胜，但在佛法看来，耽著禅那仍是一种弱点或缺失。事实上，这种耽著可能成为证得涅槃的障碍。佛陀说，如果一位比丘证得最高的无色界禅那，即非想非非想处（nevasaññānāsaññāyatana），却耽著于其中的感受，他就无法证得涅槃，因为仍然存在取（upādāna）。佛陀称这种对微细状态的执着为“最胜之取”（upādāna-seṭṭha），参见附注 8.6“一种被认为殊胜的状态”。阿罗汉以禅那作为安乐的住处，却毫不耽著。
 
@@ -162,7 +162,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 慧解脱（paññāvimutti）是决定性的，等同于证得涅槃。心解脱（cetovimutti）无论是早已证得、过去反复体验过的，还是与慧解脱同时生起的，[\[43\]](#fn-fn43){:id="fr-fn43"}都会经由这种解脱转变为不动心解脱（akuppā-cetovimutti），因为此时诸漏已经根除。
 
-觉悟者善加运用心解脱（cetovimutti），既不自害，也不害他。他们既不沉溺于这些等至，也不为满足自我而滥用定力所生的世间神通。这里心解脱和慧解脱成对出现，正如经典中常说的：“于心解脱、慧解脱中，那些恶不善法无余灭尽。”[\[44\]](#fn-fn44){:id="fr-fn44"}佛陀说，这种由心解脱（cetovimutti）与慧解脱（paññāvimutti）相结合的不动心解脱，是佛法的精髓和目标：
+觉悟者善加运用心解脱（cetovimutti），既不自害，也不害他。他们既不沉溺于这些等至，也不为满足自我而滥用由定所生的世间神通。这里心解脱和慧解脱成对出现，正如经典中常说的：“于心解脱、慧解脱中，那些恶不善法无余灭尽。”[\[44\]](#fn-fn44){:id="fr-fn44"}佛陀说，这种由心解脱（cetovimutti）与慧解脱（paññāvimutti）相结合的不动心解脱，是佛法的精髓和目标：
 
 > 他保持不放逸，便证得非暂时解脱（asamaya-vimutti）。那位比丘不可能从那种非暂时解脱中退失。
 >
@@ -177,7 +177,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 义注沿用归类“灭”（nirodha）诸定义的模式，把解脱的众多定义归纳为五组。[\[48\]](#fn-fn48){:id="fr-fn48"}这五组是很好的总结，涵盖了上述所有定义的要义：[\[49\]](#fn-fn49){:id="fr-fn49"}
 
-1.  镇伏解脱（vikkhambhana-vimutti）：以定力镇伏烦恼，暂时止息五盖。这指的是八定（samāpatti，即四种色界禅那和四种无色界禅那），有时也包括近行定（upacāra-samādhi）。
+1.  镇伏解脱（vikkhambhana-vimutti）：以定镇伏烦恼，暂时止息五盖。这指的是八定（samāpatti，即四种色界禅那和四种无色界禅那），有时也包括近行定（upacāra-samādhi）。
     
 2.  对治解脱（tadaṅga-vimutti）：又称彼分解脱，以对治的方式从特定烦恼中解脱，也就是以相反的品质取代不善法而得解脱。具体而言，是运用观或智慧，从邪见和执着中解脱。例如，观照无常可以使人摆脱对常住的信念。但它也可用于一般的道德伦理方面，例如：热心布施，使人摆脱吝啬和贪婪；倾心于慈，使人摆脱嗔恚和凡事往坏处想的心态；心向悲悯或不害，使人摆脱恼害和暴力。
     
@@ -394,9 +394,9 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.13　俱解脱**
 > {: id="note-8-13"}
 >
-> 请参阅第七章“觉悟者”中“七种圣者”一节。这里列出的第一位俱解脱者（ubhatobhāga-vimutta），即已证入想受灭的人，至少要到阿那含的阶段，才能达到这种最高的定力成就。
+> 请参阅第七章“觉悟者”中“七种圣者”一节。这里列出的第一位俱解脱者（ubhatobhāga-vimutta），即已证入想受灭的人，至少要到阿那含的阶段，才能达到这种最高的等至。
 >
-> 想受灭以外的等至在任何修行阶段都可以达到。前八种等至是止的成果，而想受灭则是止和观结合的成果。特别是，想受灭要求定力达到最高的强度和纯度，心中没有丝毫欲贪（kāma-chanda）。欲贪（kāma-chanda）是欲染（kāma-rāga）的同义词，它是一种“结”（saṁyojana），只有阿那含和阿罗汉才能断除。因此，只有已证得八定的阿那含和阿罗汉才能进入想受灭（例如：Vism. 702-705；PsA. I. 314）。
+> 想受灭以外的等至在任何修行阶段都可以达到。前八种等至是止的成果，而想受灭则是止和观结合的成果。特别是，想受灭要求定达到最高的强度和纯度，心中没有丝毫欲贪（kāma-chanda）。欲贪（kāma-chanda）是欲染（kāma-rāga）的同义词，它是一种“结”（saṁyojana），只有阿那含和阿罗汉才能断除。因此，只有已证得八定的阿那含和阿罗汉才能进入想受灭（例如 Vism. 702-705；PsA. I. 314）。
 
 一、俱解脱者（ubhatobhāga-vimutta）：
 
@@ -425,11 +425,11 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 10.  慧解脱者，为纯观行者。
     
 
-前九种阿罗汉以止为乘，在修观之前已有定力成就。第十种阿罗汉以观为乘。
+前九种阿罗汉以止为乘，在修观之前已先修成定。第十种阿罗汉以观为乘。
 
 ## 修止的基本原则
 
-《巴利三藏》中描述特定修行方法的段落，即使出现在不同地方，用语也相当固定。先止后观的修行方法有两种主要纲要，都是在修观之前先证得较高层次的定力，可称为殊胜的修行方法。以下是这两种主要纲要的例子，摘自记载佛陀觉悟的段落：
+《巴利三藏》中描述特定修行方法的段落，即使出现在不同地方，用语也相当固定。先止后观的修行方法有两种主要纲要，都是在修观之前先证得较高层次的定，可称为殊胜的修行方法。以下是这两种主要纲要的例子，摘自记载佛陀觉悟的段落：
 
 ### 纲要一
 
@@ -513,15 +513,15 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 如果他希望：“愿我能施展各种神通……愿我能听到两种声音，天音和人音……愿我能了知他人的心……愿我能回忆起种种过去生……愿我能看到众生生死……愿我在此生中进入并安住于无漏心解脱……”，只要条件具备，就能亲身证得。  
 > [AN 3.102 / A i 254](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#10-an-3102-洗涤尘垢-paṃsudhovakasutta){: target="_blank" rel="noopener"}；[AN 5.23 / A iii 16-17](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#3-an-523-五随烦恼-upakkilesasutta){: target="_blank" rel="noopener"}, [AN 5.28 / A iii 25](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#8-an-528-五正定-pañcaṅgikasutta){: target="_blank" rel="noopener"}, [AN 5.68 / A iii 82-83](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#8-an-568-神足五法经之二-dutiyaiddhipādasutta){: target="_blank" rel="noopener"}；[AN 9.35 / A iv 421](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#4-an-935-牛喻经-gāvīupamāsutta){: target="_blank" rel="noopener"}；[MN 119 / M iii 97](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-119-kayagatasati/){: target="_blank" rel="noopener"}
 
-达到这些成就所需的定力水平如下：
+达到这些成就所需的定，其层次如下：
 
-二、四禅的定力（samādhi）是最高形式的定力。甚至无色禅的定力也归入四禅的定力，[\[85\]](#fn-fn85){:id="fr-fn85"}因为无色禅的禅支与四禅相同，都是舍（upekkhā）和心一境性（ekaggatā）两支。[\[86\]](#fn-fn86){:id="fr-fn86"}四禅的定力是普遍适用的：例如，它可以作为观、证智（abhiññā）或想受灭的基础。[\[87\]](#fn-fn87){:id="fr-fn87"}但有一点需要说明：无色禅的定力比四禅的定力更微细，更远离心的障碍（paccanīka-dhamma）。[\[88\]](#fn-fn88){:id="fr-fn88"}各无色禅之间，也是一层比一层微细。[\[89\]](#fn-fn89){:id="fr-fn89"}正因为如此，那些在证得四禅之后获得阿罗汉果的人归为慧解脱者（paññāvimutta），而不是俱解脱者（ubhatobhāga-vimutta）。要归为俱解脱者，必须事先达到其中一种无色禅。[\[90\]](#fn-fn90){:id="fr-fn90"}因此，义注说四禅是其他成就的基础，须附加一个条件：有些情况用一般的四禅定力即可，有些情况则需要更精微的四禅定力，也就是无色禅的定力。
+二、四禅的定（samādhi）是最高层次的定。甚至无色禅的定也归入四禅的定，[\[85\]](#fn-fn85){:id="fr-fn85"}因为无色禅的禅支与四禅相同，都是舍（upekkhā）和心一境性（ekaggatā）两支。[\[86\]](#fn-fn86){:id="fr-fn86"}四禅的定普遍适用：例如，它可以作为观、证智（abhiññā）或想受灭的基础。[\[87\]](#fn-fn87){:id="fr-fn87"}但有一点需要说明：无色禅的定比四禅的定更微细，更远离心的障碍（paccanīka-dhamma）。[\[88\]](#fn-fn88){:id="fr-fn88"}各无色禅之间，也是一层比一层微细。[\[89\]](#fn-fn89){:id="fr-fn89"}正因为如此，那些在证得四禅之后获得阿罗汉果的人归为慧解脱者（paññāvimutta），而不是俱解脱者（ubhatobhāga-vimutta）。要归为俱解脱者，必须事先达到其中一种无色禅。[\[90\]](#fn-fn90){:id="fr-fn90"}因此，义注说四禅是其他成就的基础，须附加一个条件：有些情况用一般的四禅之定即可，有些情况则需要更精微的四禅之定，也就是无色禅之定。
 
 如前所述，从字面意义上讲，慧解脱者（paññā-vimutta）只获得了漏尽智，并没有获得其他明或神通，也没有获得无色禅。获得三明或六种证智，属于同时也证得无色禅的俱解脱者（ubhatobhāga-vimutta）。[\[91\]](#fn-fn91){:id="fr-fn91"}这是《巴利三藏》中标准的定义。
 
-义注的界定更为详细，可概括如下：先修止禅至四禅，再证得全部八定。但这些定必须由修习光明遍处和虚空遍处以外的八种遍处禅而来。[\[92\]](#fn-fn92){:id="fr-fn92"}精通八定之后，心变得柔软堪用。[\[93\]](#fn-fn93){:id="fr-fn93"}此时，只需进入四禅，再依自己的意愿，将心导向生起或运用某一种神通（abhiññā）。[\[94\]](#fn-fn94){:id="fr-fn94"}作为准备，必须入八定，但实际运用神通（abhiññā）时，入四禅就足够了。由于此前已修过八定，这时的定力比从未超出四禅的人更为精细。
+义注的界定更为详细，可概括如下：先修止禅至四禅，再证得全部八定。但这些定必须由修习光明遍处和虚空遍处以外的八种遍处禅而来。[\[92\]](#fn-fn92){:id="fr-fn92"}精通八定之后，心变得柔软堪用。[\[93\]](#fn-fn93){:id="fr-fn93"}此时，只需进入四禅，再依自己的意愿，将心导向生起或运用某一种神通（abhiññā）。[\[94\]](#fn-fn94){:id="fr-fn94"}作为准备，必须入八定，但实际运用神通（abhiññā）时，入四禅就足够了。由于此前已修过八定，这时的定比从未超出四禅的人更为精细。
 
-从这种义注的解释角度来看，可以说四禅是证智（abhiññā）的基础。这与以下说法相符：四禅的定力发展到无色界定的程度时，具足八种品质的心便“堪任作业”，成为一切须亲自证知的境界的基础，也就是近因（padaṭṭhāna）。[\[95\]](#fn-fn95){:id="fr-fn95"}不过，具有深厚宿世修行（pubba-yoga，即过去曾精勤修行、积累福德）的人是例外，例如佛陀、独觉佛（pacceka-buddha）和上首弟子。他们不需要遵循此程序并精通无色禅，只需精通四禅即可获得神通。[\[96\]](#fn-fn96){:id="fr-fn96"}
+从这种义注的解释角度来看，可以说四禅是证智（abhiññā）的基础。这与以下说法相符：四禅的定发展到无色界定的程度时，具足八种品质的心便“堪任作业”，成为一切须亲自证知的境界的基础，也就是近因（padaṭṭhāna）。[\[95\]](#fn-fn95){:id="fr-fn95"}不过，具有深厚宿世修行（pubba-yoga，即过去曾精勤修行、积累福德）的人是例外，例如佛陀、独觉佛（pacceka-buddha）和上首弟子。他们不需要遵循此程序并精通无色禅，只需精通四禅即可获得神通。[\[96\]](#fn-fn96){:id="fr-fn96"}
 
 上文描述佛陀觉悟的两段经文虽然没有提到“宿世修行”，仍与这种解释相符。在第一段经文中，佛陀进入四禅，然后将心导向证得三明。早年随阿罗罗·迦罗摩和郁陀迦·罗摩子两位师长学习时，他已在止方面奠定了坚实的基础，并获得了八种禅那。[\[97\]](#fn-fn97){:id="fr-fn97"}第二段经文揭示了佛陀在觉悟之前，已经熟练掌握了所有层次的禅定。
 
@@ -537,9 +537,9 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 以这善加修习的无量的定，凡是须以证智证悟的法，他将心导向哪一种，只要条件具备，就能亲身证得。如果他希望：“愿我能施展各种神通……愿我能听到两种声音，天音和人音……愿我在此生中进入并安住于无漏心解脱……”，只要条件具备，就能亲身证得。  
 > [AN 9.35 / A iv 421](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#4-an-935-牛喻经-gāvīupamāsutta){: target="_blank" rel="noopener"}；对照 [DN 15 / D ii 71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}
 
-在第二段经文中，“进入想受灭”和“漏尽”是分开的。证得想受灭只是辅助条件，使心具备适当的定力，之后才“以智慧观照”，安住于无漏心解脱。这些段落证实，前述两种先止后观的修行纲要实质意义相同。
+在第二段经文中，“进入想受灭”和“漏尽”是分开的。证得想受灭只是辅助条件，使心具备适当的定，之后才“以智慧观照”，安住于无漏心解脱。这些段落证实，前述两种先止后观的修行纲要实质意义相同。
 
-四、从前面澄清误解的三个要点可以看出，这两个主要纲要只是从不同角度描述同一条修行道路。第一种纲要着重于运用充分发展的定力成就证智和观，由此达到最高证悟。第二种纲要则描述止禅的各个中间阶段，以及止的真正目的，也就是最后的修观阶段。就此而言，前面三点已经消除了“两种纲要描述两条不同修行道路”的误解。
+四、从前面澄清误解的三个要点可以看出，这两个主要纲要只是从不同角度描述同一条修行道路。第一种纲要着重于运用充分发展的定成就证智和观，由此达到最高证悟。第二种纲要则描述止禅的各个中间阶段，以及止的真正目的，也就是最后的修观阶段。就此而言，前面三点已经消除了“两种纲要描述两条不同修行道路”的误解。
 
 五、第二点和第三点已经触及了修行和证悟方面的时间问题。在第一种纲要中，佛陀在同一夜的三更里依次证得三明。但其他修行者获得各种明或神通，可能前后相继，也可能相隔数月或数年。[\[98\]](#fn-fn98){:id="fr-fn98"}
 
@@ -547,7 +547,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 经文中有很多段落证实了这一事实，例如《长爪经》（Dīghanakha Sutta）中尊者舍利弗的故事。[\[100\]](#fn-fn100){:id="fr-fn100"}佛陀在灵鹫山野猪洞为游方者长爪（Dīghanakha）说法，讲受（vedanā）等主题时，舍利弗站在佛陀身后为佛陀扇风。舍利弗思惟这番开示，证得了阿罗汉果。这发生在舍利弗受戒两周后。若单看这部经，人们可能以为舍利弗两周前“开启法眼”、证得须陀洹果之后，再没有任何成就，直到那一刻才一举证得完全的觉悟，即阿罗汉果。但读《无间经》就会知道，在这两周内，舍利弗不间断地修习止观双运（yuganaddha-samatha-vipassanā），从初禅到想受灭。可见他在听闻《长爪经》之前，已证得阿那含果。[\[101\]](#fn-fn101){:id="fr-fn101"}
 
-最后一个需要解决的问题是：阿罗汉在觉悟后能否继续修习止禅并增进等至或神通？以观为乘者（vipassanā-yānika）原先没有禅那，但在证悟道果的那一刻，定力稳固，证得了初禅。此后，他们可以随时进入初禅的果定（phala-samāpatti），安住于现法乐住。问题是他们能否培育更高层次的禅那。复注认为可以，因为他们的心境有助于使定力更精纯、更强固。他们修止，可能是为了增进现法乐住（diṭṭhadhamma-sukhavihāra），参见附注 8.14“住”。
+最后一个需要解决的问题是：阿罗汉在觉悟后能否继续修习止禅并增进等至或神通？以观为乘者（vipassanā-yānika）原先没有禅那，但在证悟道果的那一刻，定稳固，证得了初禅。此后，他们可以随时进入初禅的果定（phala-samāpatti），安住于现法乐住。问题是他们能否培育更高层次的禅那。复注认为可以，因为他们的心境有助于使定更精纯、更强固。他们修止，可能是为了增进现法乐住（diṭṭhadhamma-sukhavihāra），参见附注 8.14“住”。
 
 > **附注 8.14　住**
 > {: id="note-8-14"}
@@ -638,7 +638,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 比丘们，色蕴是苦（dukkha）的……受蕴……想蕴……行蕴……识蕴是苦的……如是见时，多闻圣弟子生起厌离……
 >
 > 比丘们，色蕴是无我（anattā）的……受蕴……想蕴……行蕴……识蕴是无我的……如是见时，多闻圣弟子生起厌离。[\[109\]](#fn-fn109){:id="fr-fn109"}  
-> 例如：[SN 22.12–14 / S iii 21](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-12-21-anicca/#1-sn-2212-无常经-aniccasutta){: target="_blank" rel="noopener"}
+> 例如 [SN 22.12–14 / S iii 21](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-12-21-anicca/#1-sn-2212-无常经-aniccasutta){: target="_blank" rel="noopener"}
 
 本段对三法印的观照，有时会换成类似的观照，例如“色是魔罗”[\[110\]](#fn-fn110){:id="fr-fn110"}、“受是炽热的余烬”“色是生灭法”等。[\[111\]](#fn-fn111){:id="fr-fn111"}
 
@@ -847,7 +847,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 #### 增上心学
 
 {:start="2"}
-2.  心清净（citta-visuddhi）：修习心的品质和能力，直到拥有足够的定力作为观的基础。《清净道论》说，这包括从近行定（upacāra-samādhi）到八定的安止定。书中还说明了修定直至证得五种世间神通（abhiññā）的方法。
+2.  心清净（citta-visuddhi）：修习心的品质和能力，直到拥有足够的定作为观的基础。《清净道论》说，这包括从近行定（upacāra-samādhi）到八定的安止定。书中还说明了修定直至证得五种世间神通（abhiññā）的方法。
 
 #### 增上慧学
 
@@ -930,7 +930,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 关于在禅那中是否可以修观或运用如理作意，存在很多争议。主张不可能的人往往以禅那的“禅支”为据：初禅中有寻和伺，更高的禅那最多只有喜、乐和心一境性，在这种状态下怎能思考或省察呢？其实，这些禅支只是用来判定是否已证得禅那、属于哪一层禅那的标准，并不表示禅那中只有这些心所。
 
-禅那中的心具有许多心所，经文和早期阿毗达摩文献都可以证明。例如，[MN 111 / M iii 26-27](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-111-anupada/){: target="_blank" rel="noopener"} 描述了与每个禅那层次相关的心所，从初禅到无所有处定，包括欲（chanda）、胜解（adhimokkha）、精进（viriya）、念（sati）、舍（upekkhā）和作意（manasikāra）。同样，Dhs. 31 和 75 描述了每个禅那层次中存在的众多心所，特别是在“出世间禅那”[\[143\]](#fn-fn143){:id="fr-fn143"}中，包括信、精进、念、定、慧五根，完整的八正道各支，以及止与观。一些后来的义注[\[144\]](#fn-fn144){:id="fr-fn144"}阐发 PsA. I. 132、Vism. 148-149 和 NdA. I. 133 的段落，明确指出定与慧在禅那心（jhāna-citta）中协同运作。
+禅那中的心具有许多心所，经文和早期阿毗达摩文献都可以证明。例如 [MN 111 / M iii 26-27](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-111-anupada/){: target="_blank" rel="noopener"} 描述了与每个禅那层次相关的心所，从初禅到无所有处定，包括欲（chanda）、胜解（adhimokkha）、精进（viriya）、念（sati）、舍（upekkhā）和作意（manasikāra）。同样，Dhs. 31 和 75 描述了每个禅那层次中存在的众多心所，特别是在“出世间禅那”[\[143\]](#fn-fn143){:id="fr-fn143"}中，包括信、精进、念、定、慧五根，完整的八正道各支，以及止与观。一些后来的义注[\[144\]](#fn-fn144){:id="fr-fn144"}阐发 PsA. I. 132、Vism. 148-149 和 NdA. I. 133 的段落，明确指出定与慧在禅那心（jhāna-citta）中协同运作。
 
 更高的禅那之所以没有寻和伺，是因为心已稳固而大为增强，不必再借寻（vitakka）把心投向所缘，也不必借伺（vicāra）把心维系在所缘上；心中的观照已超越寻、伺这两种运作方式。《清净道论》这样描述观的培育：
 
@@ -966,7 +966,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 从禅那出定后，由于在禅那中培育出的心力，心立即恢复了安止定（appanā-samādhi）的稳定。人们可能误以为出定就是回到心烦意乱或迷惑的状态。出定之后，运用安止定修观，观照刚出定的那层禅那所具的诸要素，依三法印了知它们。[\[153\]](#fn-fn153){:id="fr-fn153"}这些要素成为观的所缘。总而言之，要省察禅那法（jhāna-dhamma）、禅那相应法（jhānasampayutta-dhamma）、等至法（samāpatti-dhamma）、等至相应法（samāpattisampayutta-dhamma）、在禅那中生起的心和心所，乃至一切有为法。
 
-禅那的定力，以及更高等至的定力，使修观更有效、更纯熟，这正是以止为先导修观的特殊价值。[\[154\]](#fn-fn154){:id="fr-fn154"}义注用“以禅那为基础修观”来描述运用禅那所得的定力观照有为法的过程。这里的禅那称为“作为观基础的禅那”[\[155\]](#fn-fn155){:id="fr-fn155"}，并依所证禅那的层次有各种说法，例如“以初禅为基础”“以二禅为基础”“以无所有处为基础”“以初禅为基础的观”“以二禅为基础的观”“以无色禅为基础的观”等。禅那的层次越高，用于观的定力就越深、越强。
+禅那之定，以及更高等至之定，使修观更有效、更纯熟，这正是以止为先导修观的特殊价值。[\[154\]](#fn-fn154){:id="fr-fn154"}义注用“以禅那为基础修观”来描述运用禅那所得的定观照有为法的过程。这里的禅那称为“作为观基础的禅那”[\[155\]](#fn-fn155){:id="fr-fn155"}，并依所证禅那的层次有各种说法，例如“以初禅为基础”“以二禅为基础”“以无所有处为基础”“以初禅为基础的观”“以二禅为基础的观”“以无色禅为基础的观”等。禅那的层次越高，用于观的定就越深、越强。
 
 从这种观的修习中获得的智慧也可以按禅那的层次分类，例如“初禅的观智”或“初禅观智”。[\[156\]](#fn-fn156){:id="fr-fn156"}随后生起的道（magga），其所具的禅那也与作为基础的那一层禅那相同，但“非想非非想处”和“灭尽定”的情况除外。关于道与禅那的关系，前文已提到 DhsA. 228 和 Vism. 666-667 等处的不同意见。
 
@@ -976,7 +976,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 作了这样的区分，就需要一个新的说法来描述这个过程，因为心虽已出定，却并未回到入禅那之前的状态。义注师们创造了“以禅那为基础”的表达。他们还用有分心（bhavaṅga-citta）的原理来界定出定或中断禅那。[\[158\]](#fn-fn158){:id="fr-fn158"}由此可以断定，较宽泛的说法“在禅那中修观”，等同于义注中较具体的说法：“进入禅那后，出定并省察有为法”[\[159\]](#fn-fn159){:id="fr-fn159"}；“从基础禅那出定，省察诸法”[\[160\]](#fn-fn160){:id="fr-fn160"}；“将禅那确立为基础，修观”[\[161\]](#fn-fn161){:id="fr-fn161"}；“证得禅那后，以禅那为基础修观”[\[162\]](#fn-fn162){:id="fr-fn162"}；以及“从等至出定后，以坚固的心修观”[\[163\]](#fn-fn163){:id="fr-fn163"}。
 
-经文与阿毗达摩两种教导的根本要旨相同：运用禅那所生的定力，为智慧洞见诸法真相创造最佳条件。进入禅那后，心为下一阶段的修观做好了准备。由于依靠禅那，义注把这个过程称为“以禅那为基础的观”或“以禅那为因的观”。这种解释与常被引用的经文相符：“当我的定心如此清净、明亮……柔软、堪用、稳固……我将其导向智……”[\[164\]](#fn-fn164){:id="fr-fn164"}有了禅那，便为投入修习做好了心的准备。这种心的状态称为“适于趣向”（abhinīhārakkhama），能导向更高的证得。义注师依据经文，指出这样的心具备九种品质：[\[165\]](#fn-fn165){:id="fr-fn165"}
+经文与阿毗达摩两种教导的根本要旨相同：运用禅那所生的定，为智慧洞见诸法真相创造最佳条件。进入禅那后，心为下一阶段的修观做好了准备。由于依靠禅那，义注把这个过程称为“以禅那为基础的观”或“以禅那为因的观”。这种解释与常被引用的经文相符：“当我的定心如此清净、明亮……柔软、堪用、稳固……我将其导向智……”[\[164\]](#fn-fn164){:id="fr-fn164"}有了禅那，便为投入修习做好了心的准备。这种心的状态称为“适于趣向”（abhinīhārakkhama），能导向更高的证得。义注师依据经文，指出这样的心具备九种品质：[\[165\]](#fn-fn165){:id="fr-fn165"}
 
 1.  得定（samāhita）；
     
@@ -1009,7 +1009,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 由此可知，非想非非想处定只用于体验这一等至本身的成果。出此定时是彻底出定，不会留下这一层次的心的状态。就修观而言，从非想非非想处定出定不同于从其他禅那等至出定，不是为了转移注意的焦点，而是降到较低的无所有处。[\[175\]](#fn-fn175){:id="fr-fn175"}这在各方面都是真正出了此等至。
 
-因此，作为修观的准备，经文使用“从非想非非想处定出定”的说法，而没有明确提到将非想非非想处定作为“观的基础”。不过，仍然可以使用“修观的基础”这个说法，因为从非想非非想处定出定后，心变得高度微细，尽管严格说来，此时修观所用的心仍是无所有处层次的安止定。另须注意：所有无色界定的定力都与四禅同一水平，只是越来越微细，更远离心的障碍（paccanīka-dhamma）。[\[176\]](#fn-fn176){:id="fr-fn176"}
+因此，作为修观的准备，经文使用“从非想非非想处定出定”的说法，而没有明确提到将非想非非想处定作为“观的基础”。不过，仍然可以使用“修观的基础”这个说法，因为从非想非非想处定出定后，心变得高度微细，尽管严格说来，此时修观所用的心仍是无所有处层次的安止定。另须注意：所有无色界定在定的层次上都与四禅相同，只是越来越微细，更远离心的障碍（paccanīka-dhamma）。[\[176\]](#fn-fn176){:id="fr-fn176"}
 
 想受灭尽定（saññāvedayita-nirodha）显然仅限于体验这种特定等至的成果。在这种状态下不可能培育观，因为此定中没有想和受，也没有其他蕴（khandha）可作观照的焦点。这种状态有一个独特之处：它是唯一不归入定（samādhi）的等至（samāpatti）〔译者注：中文“想受灭尽定”是沿用已久的译名，其中的“定”对应 samāpatti，并不表示此状态属于定（samādhi）〕，这一点证实了必须先出此定才能修观的说法。[\[177\]](#fn-fn177){:id="fr-fn177"}
 
@@ -1035,7 +1035,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 ## 附录五：阿那含死后
 
-阿毗达摩说，阿那含死后会投生于净居天（Suddhāvāsā），并将净居天归类为四禅的境界。[\[185\]](#fn-fn185){:id="fr-fn185"}然而，《阿毗达摩义广释》（Abhidhammatthavibhāvinī）解释说，阿那含将投生于与其禅那层次相对应的天界；唯一固定的规则是，净居天只为阿那含所有。[\[186\]](#fn-fn186){:id="fr-fn186"}这就引出一个疑问：《清净道论》和《清净道论大复注》（Visuddhimagga Mahāṭīkā）提到的那些身为纯观乘者或纯观行者（suddhavipassanā-yānika 或 sukkha-vipassaka）、未证得四禅的阿那含，如何能投生于净居天？[\[187\]](#fn-fn187){:id="fr-fn187"}《阿毗达摩义广释》回应这一疑问说：尽管那些阿那含是纯观行者，但在临终时，他们总会进入等至（samāpatti），因为他们已圆满了定力的修习。[\[188\]](#fn-fn188){:id="fr-fn188"}不过，《巴利三藏》的经文确认，证得前四种禅那中任何一种的阿那含都会投生于净居天。[\[189\]](#fn-fn189){:id="fr-fn189"}对此，义注也解释说，这些阿那含在投生于净居天之前会证得四禅。[\[190\]](#fn-fn190){:id="fr-fn190"}
+阿毗达摩说，阿那含死后会投生于净居天（Suddhāvāsā），并将净居天归类为四禅的境界。[\[185\]](#fn-fn185){:id="fr-fn185"}然而，《阿毗达摩义广释》（Abhidhammatthavibhāvinī）解释说，阿那含将投生于与其禅那层次相对应的天界；唯一固定的规则是，净居天只为阿那含所有。[\[186\]](#fn-fn186){:id="fr-fn186"}这就引出一个疑问：《清净道论》（Visuddhimagga）和《清净道论大复注》（Visuddhimagga Mahāṭīkā）提到的那些身为纯观乘者或纯观行者（suddhavipassanā-yānika 或 sukkha-vipassaka）、未证得四禅的阿那含，如何能投生于净居天？[\[187\]](#fn-fn187){:id="fr-fn187"}《阿毗达摩义广释》回应这一疑问说：尽管那些阿那含是纯观行者，但在临终时，他们总会进入等至（samāpatti），因为他们已圆满修定。[\[188\]](#fn-fn188){:id="fr-fn188"}不过，《巴利三藏》的经文确认，证得前四种禅那中任何一种的阿那含都会投生于净居天。[\[189\]](#fn-fn189){:id="fr-fn189"}对此，义注也解释说，这些阿那含在投生于净居天之前会证得四禅。[\[190\]](#fn-fn190){:id="fr-fn190"}
 
 ## 附录六：想受灭尽定
 
@@ -1066,7 +1066,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[2\] 五盖（nīvaraṇa）：贪欲盖（kāma-chanda）、嗔恚盖（byāpāda）、昏沉睡眠盖（thīna-middha）、掉举恶作盖（uddhacca-kukkucca）和疑盖（vicikicchā）。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 阿毗达摩，例如：Dhs. 61, 64, 68。经文，例如：[AN 2.32 / A i 61](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-001-052-pathamapannasaka/#311-an-232-离贪无明){: target="_blank" rel="noopener"}（AA. II. 119 中解释）。在 [AN 6.54 / A iii 373](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#12-an-654-昙弥经-dhammikasutta){: target="_blank" rel="noopener"} 中，谈到五根（indriya）时，止（samatha）取代定（samādhi），观（vipassanā）取代慧（paññā）。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 阿毗达摩，例如 Dhs. 61, 64, 68。经文，例如 [AN 2.32 / A i 61](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-001-052-pathamapannasaka/#311-an-232-离贪无明){: target="_blank" rel="noopener"}（AA. II. 119 中解释）。在 [AN 6.54 / A iii 373](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#12-an-654-昙弥经-dhammikasutta){: target="_blank" rel="noopener"} 中，谈到五根（indriya）时，止（samatha）取代定（samādhi），观（vipassanā）取代慧（paññā）。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] 译者注：samuccheda 意为“断除”“摧毁”。[&nbsp;↩&nbsp;](#fr-fn4)
@@ -1075,7 +1075,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[5\] 尽管止（samatha）可以导向五神通（abhiññā），而神通属于智（ñāṇa）的层次，但这种成就必须以禅那为先导。心在适当的定（samādhi）支持下，运用禅那的力量来达到进一步的智。严格来说，止（samatha）以禅那为终点，不会超越非想非非想处禅那（nevasaññānāsaññāyatana-jhāna），参见 VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] 例如：Vism. 370-372。[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] 例如 Vism. 370-372。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
 \[7\] [CV 7 / Vin ii 184-185](https://aipali.true-dhamma.com/vinaya/cv/cv-07-sanghabheda/){: target="_blank" rel="noopener"}；J. IV. 200。[&nbsp;↩&nbsp;](#fr-fn7)
@@ -1084,7 +1084,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[8\] [SN 4.23 / S i 120-121](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-04-mara/sn-04-mara/#33-sn-423-瞿低迦经-godhikasutta){: target="_blank" rel="noopener"}, Godhika Sutta。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
-\[9\] 例如：Vism. 689；J. II. 274；SnA. I. 70；\[1/87\]。[&nbsp;↩&nbsp;](#fr-fn9)
+\[9\] 例如 Vism. 689；J. II. 274；SnA. I. 70；\[1/87\]。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
 \[10\] MA. IV 165。[&nbsp;↩&nbsp;](#fr-fn10)
@@ -1096,7 +1096,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[12\] [DN 1 / D i 36-37](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}, Brahmajāla Sutta。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] 阿那含拥有“圆满的”定（samādhi），例如：[AN 3.87 / A i 232](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}；[AN 9.12 / A iv 380](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#2-an-912-有余依经-saupādisesasutta){: target="_blank" rel="noopener"}；对照 Vism. 704；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。关于阿那含死后的去处，请参见附录五。[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] 阿那含拥有“圆满的”定（samādhi），例如 [AN 3.87 / A i 232](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}；[AN 9.12 / A iv 380](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#2-an-912-有余依经-saupādisesasutta){: target="_blank" rel="noopener"}；对照 Vism. 704；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。关于阿那含死后的去处，请参见附录五。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
 \[14\] 一些义注段落断言，涅槃等同于解脱（vimutti），因为所摆脱的是一切有为法（saṅkhata-dhamma），而不仅仅是烦恼。参见 DA. III. 985。[&nbsp;↩&nbsp;](#fr-fn14)
@@ -1105,7 +1105,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[15\] 在此，以及通常在《巴利三藏》中，贪欲（rāga）并不局限于其“性欲”的狭义。它指的是对物质或心理对象的任何欲望或迷恋。它是渴爱（taṇhā）的同义词，也包含嗔恨（dosa）的含义，因为嗔恨是贪欲直接导致的一种反应。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] 心解脱（cetovimutti）= 果定（phala-samādhi）、阿罗汉果定（arahattaphala-samādhi）或阿罗汉果心（arahattaphala-citta）。慧解脱（paññāvimutti）= 果智（phala-ñāṇa）、果慧（phala-paññā）、阿罗汉果智（arahattaphala-ñāṇa）或阿罗汉果慧（arahattaphala-paññā）。例如：DA. I. 313；SA. II. 175, 399；\[3/411\]；AA. II. 154；\[2/93；3/8, 61, 407\]；UdA. 177；ItA. II. 74；SnA. II. 504；PañcA. 245。当伴随着“无漏”（anāsava）一词时，这些术语特指阿罗汉的禅定和智慧。[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] 心解脱（cetovimutti）= 果定（phala-samādhi）、阿罗汉果定（arahattaphala-samādhi）或阿罗汉果心（arahattaphala-citta）。慧解脱（paññāvimutti）= 果智（phala-ñāṇa）、果慧（phala-paññā）、阿罗汉果智（arahattaphala-ñāṇa）或阿罗汉果慧（arahattaphala-paññā）。例如 DA. I. 313；SA. II. 175, 399；\[3/411\]；AA. II. 154；\[2/93；3/8, 61, 407\]；UdA. 177；ItA. II. 74；SnA. II. 504；PañcA. 245。当伴随着“无漏”（anāsava）一词时，这些术语特指阿罗汉的禅定和智慧。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] ItA. II. 74。[&nbsp;↩&nbsp;](#fr-fn17)
@@ -1120,16 +1120,16 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[20\] 《无碍解道》（Paṭisambhidāmagga）使用“解脱”（vimokkha）一词，并配以修饰形容词来描述不同种类的解脱（参见 Ps. II. 35-71，特别是第 40-41 页）。至于“解脱”（vimutti）一词，《无碍解道》提供了广泛的定义，从戒清净（sīla-visuddhi）到涅槃。甚至受（vedanā）也可以是一种解脱，但所有这些定义都分为两类：涅槃，以及以涅槃为禅修所缘（ārammaṇa）而产生的事物（参见 Ps. II. 140-146）。[&nbsp;↩&nbsp;](#fr-fn20)
 {: id="fn-fn20"}
 
-\[21\] 在许多地方，不同版本的《巴利三藏》互换使用不动解脱（akuppā-vimutti）和不动心解脱（akuppā-cetovimutti）——泰文字母版使用 akuppā-vimutti，而罗马字母版使用 akuppā-cetovimutti，例如：[MV 1 / Vin i 11](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 22.26–27 / S iii 29](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#5-sn-2226-味经一-assādasuttaṃ){: target="_blank" rel="noopener"}；[SN 35.15 / S iv 9](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-13-22-yamaka/#3-sn-3515-寻求乐味与过患之一-paṭhamaassādapariyesanasutta){: target="_blank" rel="noopener"}；[SN 48.21 / S v 204](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-21-30-chalindriya/#1-sn-4821-后有-punabbhavasutta){: target="_blank" rel="noopener"}；[SN 56.11 / S v 423](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#1-sn-5611-转法轮经-dhammacakkappavattanasutta){: target="_blank" rel="noopener"}；[AN 3.104 / A i 259](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#1-an-3104-正觉以前经-pubbevasambodhasutta){: target="_blank" rel="noopener"}；[AN 7.50 / A iv 56](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#7-an-750-婬欲偶合经-methunasutta){: target="_blank" rel="noopener"}。akuppā-vimutti 始终用于：[MN 26 / M i 167](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[MN 128 / M iii 162](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-128-upakkilesa/){: target="_blank" rel="noopener"}；[AN 3.86 / A i 231](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#5-an-386-有学经-sekkhasutta){: target="_blank" rel="noopener"}；[AN 6.45 / A iii 354](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#3-an-645-负债经-iṇasutta){: target="_blank" rel="noopener"}；[Iti 3.13 / It 53](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#23-iti-313-根经){: target="_blank" rel="noopener"}；[Thag 2.31 / Thag 第 182 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-231-弥格悉拉长老偈-migasirattheragāthā){: target="_blank" rel="noopener"}。akuppā-cetovimutti 始终用于：[DN 34 / D iii 273](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 29 / M i 197](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target="_blank" rel="noopener"}；[AN 8.64 / A iv 305](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-061-070-bhumicala/#4-an-864-伽耶象头山-gayāsīsasutta){: target="_blank" rel="noopener"}；[AN 9.41 / A iv 448](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#10-an-941-多梨富沙居士经-tapussasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn21)
+\[21\] 在许多地方，不同版本的《巴利三藏》互换使用不动解脱（akuppā-vimutti）和不动心解脱（akuppā-cetovimutti）——泰文字母版使用 akuppā-vimutti，而罗马字母版使用 akuppā-cetovimutti，例如 [MV 1 / Vin i 11](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 22.26–27 / S iii 29](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#5-sn-2226-味经一-assādasuttaṃ){: target="_blank" rel="noopener"}；[SN 35.15 / S iv 9](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-13-22-yamaka/#3-sn-3515-寻求乐味与过患之一-paṭhamaassādapariyesanasutta){: target="_blank" rel="noopener"}；[SN 48.21 / S v 204](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-21-30-chalindriya/#1-sn-4821-后有-punabbhavasutta){: target="_blank" rel="noopener"}；[SN 56.11 / S v 423](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#1-sn-5611-转法轮经-dhammacakkappavattanasutta){: target="_blank" rel="noopener"}；[AN 3.104 / A i 259](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-104-113-sambodha/#1-an-3104-正觉以前经-pubbevasambodhasutta){: target="_blank" rel="noopener"}；[AN 7.50 / A iv 56](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#7-an-750-婬欲偶合经-methunasutta){: target="_blank" rel="noopener"}。akuppā-vimutti 始终用于：[MN 26 / M i 167](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[MN 128 / M iii 162](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-128-upakkilesa/){: target="_blank" rel="noopener"}；[AN 3.86 / A i 231](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#5-an-386-有学经-sekkhasutta){: target="_blank" rel="noopener"}；[AN 6.45 / A iii 354](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#3-an-645-负债经-iṇasutta){: target="_blank" rel="noopener"}；[Iti 3.13 / It 53](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#23-iti-313-根经){: target="_blank" rel="noopener"}；[Thag 2.31 / Thag 第 182 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-231-弥格悉拉长老偈-migasirattheragāthā){: target="_blank" rel="noopener"}。akuppā-cetovimutti 始终用于：[DN 34 / D iii 273](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 29 / M i 197](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target="_blank" rel="noopener"}；[AN 8.64 / A iv 305](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-061-070-bhumicala/#4-an-864-伽耶象头山-gayāsīsasutta){: target="_blank" rel="noopener"}；[AN 9.41 / A iv 448](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#10-an-941-多梨富沙居士经-tapussasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn21)
 {: id="fn-fn21"}
 
-\[22\] [MN 29 / M i 197](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target="_blank" rel="noopener"}：此处用 asamaya-vimokkha 作为非暂时解脱（asamaya-vimutti）的同义词。这个词有时也用于指人，即非暂时解脱者（asamaya-vimutta），例如：[AN 11.13 / A v 336](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#3-an-1113-释氏难提-nandiyasutta){: target="_blank" rel="noopener"}；Pug. 3, 11。[&nbsp;↩&nbsp;](#fr-fn22)
+\[22\] [MN 29 / M i 197](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target="_blank" rel="noopener"}：此处用 asamaya-vimokkha 作为非暂时解脱（asamaya-vimutti）的同义词。这个词有时也用于指人，即非暂时解脱者（asamaya-vimutta），例如 [AN 11.13 / A v 336](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#3-an-1113-释氏难提-nandiyasutta){: target="_blank" rel="noopener"}；Pug. 3, 11。[&nbsp;↩&nbsp;](#fr-fn22)
 {: id="fn-fn22"}
 
 \[23\] 非暂时、永久的解脱（[MN 122 / M iii 110](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-122-mahasunnata/){: target="_blank" rel="noopener"}；Nd. II. 64）。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
-\[24\] 例如：DA. III. 1057；MA. II. 174；\[2/312\]。然而，MA. IV 158 指出非暂时解脱（asāmāyika-vimutti）与 asāmāyika-vimokkha 相同，即指四道（magga）和四果（phala）。[&nbsp;↩&nbsp;](#fr-fn24)
+\[24\] 例如 DA. III. 1057；MA. II. 174；\[2/312\]。然而，MA. IV 158 指出非暂时解脱（asāmāyika-vimutti）与 asāmāyika-vimokkha 相同，即指四道（magga）和四果（phala）。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
 \[25\] 参见 [DN 33 / D iii 249](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 43 / M i 296-299](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；[SN 41.7 / S iv 297](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#17-sn-417-牛达多经-godattasutta){: target="_blank" rel="noopener"}；[AN 6.13 / A iii 292](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#3-an-613-六出离界-nissāraṇīyasutta){: target="_blank" rel="noopener"}；MA. II. 352；SA. III. 98；Vism. 700；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Phalasamāpattikathāvaṇṇanā。DA. III. 1036 认为此术语仅指阿罗汉果定（arahattaphala-samāpatti），但 AA. III. 347 则说它指熟练的观层次。[&nbsp;↩&nbsp;](#fr-fn25)
@@ -1138,7 +1138,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[26\] 在 [MN 29 / M i 196](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target="_blank" rel="noopener"} 中，暂时解脱（samaya-vimutti）与同义词 samaya-vimokkha 互用，指世间解脱（lokiya-vimutti），即八定（samāpatti），参见 MA. II. 232；AA. III. 292，并对照 Ps. II. 40。在《巴利三藏》中，samaya-vimutti 有时用来指代人，就像暂时解脱者（samaya-vimutta）一词（[AN 5.149–150 / A iii 173](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-141-150-tikandaki/#9-an-5149-时解脱者之一经-paṭhamasamayavimuttasutta){: target="_blank" rel="noopener"}）一样。然而，阿毗达摩将后一个术语保留给那些证得了八定的须陀洹、斯陀含和阿那含（参见 Pug. 10；PañcA. 179）。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
-\[27\] 例如：Nd. II. 41；DA. III. 985, 1032；SA. I. 183, 220；AA. III. 321；AA. V. 64；SnA. II. 601；NdA. 59；PsA. I. 88。[&nbsp;↩&nbsp;](#fr-fn27)
+\[27\] 例如 Nd. II. 41；DA. III. 985, 1032；SA. I. 183, 220；AA. III. 321；AA. V. 64；SnA. II. 601；NdA. 59；PsA. I. 88。[&nbsp;↩&nbsp;](#fr-fn27)
 {: id="fn-fn27"}
 
 \[28\] [MN 122 / M iii 110-111](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-122-mahasunnata/){: target="_blank" rel="noopener"}；Nd. II. 64；[SN 4.23 / S i 120-121](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-04-mara/sn-04-mara/#33-sn-423-瞿低迦经-godhikasutta){: target="_blank" rel="noopener"}；[Snp 3 / Sn 9](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#3-snp-3-犀角经-khaggavisāṇasutta){: target="_blank" rel="noopener"}；MA. IV. 158；SA. I. 183；SnA. I. 105。禅那中暂时解脱的例子参见 [AN 4.200 / A ii 214](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#10-an-4200-四类爱憎经-pemasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn28)
@@ -1156,7 +1156,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[32\] [AN 10.94 / A v 192](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#4-an-1094-跋耆居士-vajjiyamāhitasutta){: target="_blank" rel="noopener"}；AA. V. 64。这种解脱很可能列入 [DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 8 / M i 42](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-008-sallekha/){: target="_blank" rel="noopener"}；[AN 10.103 / A v 211-212](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-101-112-samanasanna/#3-an-10103-邪性经-micchattasutta){: target="_blank" rel="noopener"} 的十邪性（micchatta）中的邪解脱（micchā-vimutti）。[&nbsp;↩&nbsp;](#fr-fn32)
 {: id="fn-fn32"}
 
-\[33\] 例如：[MN 43 / M i 297](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；[MN 99 / M ii 207](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-099-subha/){: target="_blank" rel="noopener"}；[MN 127 / M iii 146](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-127-anuruddha/){: target="_blank" rel="noopener"}；[DN 13 / D i 250](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[DN 33 / D iii 248](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 1.383–389 / A i 38-39](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#12-an-1383-389-第二禅等七经){: target="_blank" rel="noopener"}；[AN 6.13 / A iii 290-291](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#3-an-613-六出离界-nissāraṇīyasutta){: target="_blank" rel="noopener"}；[AN 8.63 / A iv 301](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-061-070-bhumicala/#3-an-863-略说法要-saṃkhittasutta){: target="_blank" rel="noopener"}；[AN 10.219 / A v 299](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#9-an-10219-业所生身经-karajakāyasutta){: target="_blank" rel="noopener"}；[SN 20.3 / S ii 264](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-20-opamma/sn-20-opamma/#13-sn-203-家经-kulasutta){: target="_blank" rel="noopener"}；[SN 42.8 / S iv 322](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-42-gamani/sn-42-gamani/#18-sn-428-螺贝经-saṅkhadhamasutta){: target="_blank" rel="noopener"}；ItA. I. 89；PsA. I. 88。[&nbsp;↩&nbsp;](#fr-fn33)
+\[33\] 例如 [MN 43 / M i 297](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；[MN 99 / M ii 207](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-099-subha/){: target="_blank" rel="noopener"}；[MN 127 / M iii 146](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-127-anuruddha/){: target="_blank" rel="noopener"}；[DN 13 / D i 250](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[DN 33 / D iii 248](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 1.383–389 / A i 38-39](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#12-an-1383-389-第二禅等七经){: target="_blank" rel="noopener"}；[AN 6.13 / A iii 290-291](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#3-an-613-六出离界-nissāraṇīyasutta){: target="_blank" rel="noopener"}；[AN 8.63 / A iv 301](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-061-070-bhumicala/#3-an-863-略说法要-saṃkhittasutta){: target="_blank" rel="noopener"}；[AN 10.219 / A v 299](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#9-an-10219-业所生身经-karajakāyasutta){: target="_blank" rel="noopener"}；[SN 20.3 / S ii 264](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-20-opamma/sn-20-opamma/#13-sn-203-家经-kulasutta){: target="_blank" rel="noopener"}；[SN 42.8 / S iv 322](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-42-gamani/sn-42-gamani/#18-sn-428-螺贝经-saṅkhadhamasutta){: target="_blank" rel="noopener"}；ItA. I. 89；PsA. I. 88。[&nbsp;↩&nbsp;](#fr-fn33)
 {: id="fn-fn33"}
 
 \[34\] 尊者舍利弗的教导；[MN 43 / M i 297](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；在 MA. \[2/476-477\] 中解释。[&nbsp;↩&nbsp;](#fr-fn34)
@@ -1168,16 +1168,16 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[36\] 尊者阿那律（Anuruddha）的教导（[MN 127 / M iii 146-147](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-127-anuruddha/){: target="_blank" rel="noopener"}；在 MA. IV. 200 中解释）。〔译者注：十遍处禅修包括地遍处、水遍处、火遍处、风遍处、青遍处、黄遍处、赤遍处、白遍处、空遍处和识遍处（或光明遍处）。〕[&nbsp;↩&nbsp;](#fr-fn36)
 {: id="fn-fn36"}
 
-\[37\] 例如：[MN 52 / M i 350-352](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-052-atthakanagara/){: target="_blank" rel="noopener"}；[MN 64 / M i 436](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target="_blank" rel="noopener"}；[AN 11.16 / A v 343-346](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#6-an-1116-八城居士-aṭṭhakanāgarasutta){: target="_blank" rel="noopener"}。另参见 [MN 25 / M i 159-160](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-025-nivapa/){: target="_blank" rel="noopener"}；[MN 113 / M iii 45](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target="_blank" rel="noopener"}；[AN 9.41 / A iv 438-448](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#10-an-941-多梨富沙居士经-tapussasutta){: target="_blank" rel="noopener"}。须注意，禅那等至（jhāna-samāpatti）有时以方便说（pariyāya）称为现法涅槃（diṭṭhadhamma-nibbāna），意指禅那期间烦恼暂时止息。关于灭尽定（nirodha-samāpatti），详见附录六。[&nbsp;↩&nbsp;](#fr-fn37)
+\[37\] 例如 [MN 52 / M i 350-352](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-052-atthakanagara/){: target="_blank" rel="noopener"}；[MN 64 / M i 436](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target="_blank" rel="noopener"}；[AN 11.16 / A v 343-346](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#6-an-1116-八城居士-aṭṭhakanāgarasutta){: target="_blank" rel="noopener"}。另参见 [MN 25 / M i 159-160](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-025-nivapa/){: target="_blank" rel="noopener"}；[MN 113 / M iii 45](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target="_blank" rel="noopener"}；[AN 9.41 / A iv 438-448](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#10-an-941-多梨富沙居士经-tapussasutta){: target="_blank" rel="noopener"}。须注意，禅那等至（jhāna-samāpatti）有时以方便说（pariyāya）称为现法涅槃（diṭṭhadhamma-nibbāna），意指禅那期间烦恼暂时止息。关于灭尽定（nirodha-samāpatti），详见附录六。[&nbsp;↩&nbsp;](#fr-fn37)
 {: id="fn-fn37"}
 
-\[38\] 四色界禅作为现法乐住的境界，例如：[MN 107 / M iii 4](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}；[AN 8.30 / A iv 231-232](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#10-an-830-阿那律八大人觉经-anuruddhamahāvitakkasutta){: target="_blank" rel="noopener"}；[AN 10.30 / A v 68](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#10-an-1030-拘萨罗国之二-dutiyakosalasutta){: target="_blank" rel="noopener"}；[AN 11.14 / A v 339](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#4-an-1114-须菩提-subhūtisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn38)
+\[38\] 四色界禅作为现法乐住的境界，例如 [MN 107 / M iii 4](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}；[AN 8.30 / A iv 231-232](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#10-an-830-阿那律八大人觉经-anuruddhamahāvitakkasutta){: target="_blank" rel="noopener"}；[AN 10.30 / A v 68](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#10-an-1030-拘萨罗国之二-dutiyakosalasutta){: target="_blank" rel="noopener"}；[AN 11.14 / A v 339](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#4-an-1114-须菩提-subhūtisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn38)
 {: id="fn-fn38"}
 
 \[39\] 四色界禅那和四无色界禅那作为天住：[DN 33 / D iii 220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；DA. III. 1006。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
-\[40\] 八定加上想受灭（saññāvedayita-nirodha），例如：[DN 33 / D iii 265](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 44 / M i 301-302](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}；[SN 16.9 / S ii 212](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-16-kassapa/sn-16-kassapa/#19-sn-169-定与胜智经-jhānābhiññasutta){: target="_blank" rel="noopener"}；[AN 1.435–442 / A i 41](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#111-an-1435-442-八解脱等八经){: target="_blank" rel="noopener"}；[AN 9.33 / A iv 410-414](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#2-an-933-次第住定经-anupubbavihārasamāpattisutta){: target="_blank" rel="noopener"}；Vbh. 335, 342-343。[&nbsp;↩&nbsp;](#fr-fn40)
+\[40\] 八定加上想受灭（saññāvedayita-nirodha），例如 [DN 33 / D iii 265](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 44 / M i 301-302](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}；[SN 16.9 / S ii 212](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-16-kassapa/sn-16-kassapa/#19-sn-169-定与胜智经-jhānābhiññasutta){: target="_blank" rel="noopener"}；[AN 1.435–442 / A i 41](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#111-an-1435-442-八解脱等八经){: target="_blank" rel="noopener"}；[AN 9.33 / A iv 410-414](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#2-an-933-次第住定经-anupubbavihārasamāpattisutta){: target="_blank" rel="noopener"}；Vbh. 335, 342-343。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
 \[41\] Vism. 702。[&nbsp;↩&nbsp;](#fr-fn41)
@@ -1204,7 +1204,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[48\] 译者注：请参阅第六章“涅槃”中“禅那、灭与涅槃”一节。[&nbsp;↩&nbsp;](#fr-fn48)
 {: id="fn-fn48"}
 
-\[49\] 参见 UdA. 32；DA. III. 879；MA. IV. 168；SA. III. 209；DhA. I. 158, 434；Vism. 410。与 VbhA. 316 中的离系（viveka）以及 Ps. I. 26-27；Ps. II. 220；Vism. 693-694 中的舍断（pahāna）进行比较。UdA. 220 提到了导致解脱（vimutti）的成熟因素（paripācaniya-dhamma），例如：[Ud 4.1 / Ud 36](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}；[SN 35.121 / S iv 105](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#8-sn-35121-教诫罗睺罗经-rāhulovādasutta){: target="_blank" rel="noopener"}；[MN 147 / M iii 277](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-147-cularahulovada/){: target="_blank" rel="noopener"}。[DN 33 / D iii 243](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"} 提到了五种使人逐步获得更大程度解脱的事物。[&nbsp;↩&nbsp;](#fr-fn49)
+\[49\] 参见 UdA. 32；DA. III. 879；MA. IV. 168；SA. III. 209；DhA. I. 158, 434；Vism. 410。与 VbhA. 316 中的离系（viveka）以及 Ps. I. 26-27；Ps. II. 220；Vism. 693-694 中的舍断（pahāna）进行比较。UdA. 220 提到了导致解脱（vimutti）的成熟因素（paripācaniya-dhamma），例如 [Ud 4.1 / Ud 36](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}；[SN 35.121 / S iv 105](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#8-sn-35121-教诫罗睺罗经-rāhulovādasutta){: target="_blank" rel="noopener"}；[MN 147 / M iii 277](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-147-cularahulovada/){: target="_blank" rel="noopener"}。[DN 33 / D iii 243](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"} 提到了五种使人逐步获得更大程度解脱的事物。[&nbsp;↩&nbsp;](#fr-fn49)
 {: id="fn-fn49"}
 
 \[50\] 括号中的段落不见于泰国 Siam Raṭṭha 版，但见于缅甸版等其他版本。[&nbsp;↩&nbsp;](#fr-fn50)
@@ -1276,7 +1276,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[72\] 例如：VismṬ.：Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn72)
 {: id="fn-fn72"}
 
-\[73\] 例如：Vism. 588。[&nbsp;↩&nbsp;](#fr-fn73)
+\[73\] 例如 Vism. 588。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
 \[74\] 对照 VinA. II. 433；Vism. 289；VismṬ.：Anussatikammaṭṭhānaniddesavaṇṇanā, Ānāpānassatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn74)
@@ -1288,10 +1288,10 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[76\] DA. II. 512；DA. III. 889；MA. III. 188；PañcA. 190。[&nbsp;↩&nbsp;](#fr-fn76)
 {: id="fn-fn76"}
 
-\[77\] 也在许多其他地方出现，例如：[BV 1.0 / Vin iii 3-4](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-00-veranjaka/){: target="_blank" rel="noopener"}；[MN 4 / M i 21-22](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}；[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}；[MN 100 / M ii 212](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-100-sangarava/){: target="_blank" rel="noopener"}；[AN 8.11 / A iv 176](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#1-an-811-鞞兰若婆罗门经-verañjasutta){: target="_blank" rel="noopener"}。六角括号内的段落（“当我吃过粗食并恢复体力后”）有时替换为：“我坚定不移、精进不懈，正念确立而不忘失，身体轻安而不躁动，内心得定而专注一境。”[&nbsp;↩&nbsp;](#fr-fn77)
+\[77\] 也在许多其他地方出现，例如 [BV 1.0 / Vin iii 3-4](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-00-veranjaka/){: target="_blank" rel="noopener"}；[MN 4 / M i 21-22](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}；[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}；[MN 100 / M ii 212](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-100-sangarava/){: target="_blank" rel="noopener"}；[AN 8.11 / A iv 176](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#1-an-811-鞞兰若婆罗门经-verañjasutta){: target="_blank" rel="noopener"}。六角括号内的段落（“当我吃过粗食并恢复体力后”）有时替换为：“我坚定不移、精进不懈，正念确立而不忘失，身体轻安而不躁动，内心得定而专注一境。”[&nbsp;↩&nbsp;](#fr-fn77)
 {: id="fn-fn77"}
 
-\[78\] 例如：[MN 27 / M i 181-182](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-027-culahatthipadopama/){: target="_blank" rel="noopener"}；[MN 39 / M i 276](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target="_blank" rel="noopener"}；[MN 51 / M i 347](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-051-kandaraka/){: target="_blank" rel="noopener"}；[MN 60 / M i 412-413](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-060-apannaka/){: target="_blank" rel="noopener"}；[MN 65 / M i 440-441](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-065-bhaddali/){: target="_blank" rel="noopener"}；[MN 76 / M i 521-522](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-076-sandaka/){: target="_blank" rel="noopener"}；[MN 79 / M ii 38](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-079-culasakuludayi/){: target="_blank" rel="noopener"}；[AN 3.59 / A i 163](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#8-an-359-提坎那婆罗门经-tikaṇṇasutta){: target="_blank" rel="noopener"}；[AN 3.60 / A i 166-167](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#9-an-360-生闻婆罗门经-jāṇussoṇisutta){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 210-211](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}。这些段落大多描述了从比丘受戒到证得阿罗汉果的修习。[&nbsp;↩&nbsp;](#fr-fn78)
+\[78\] 例如 [MN 27 / M i 181-182](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-027-culahatthipadopama/){: target="_blank" rel="noopener"}；[MN 39 / M i 276](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-039-mahaassapura/){: target="_blank" rel="noopener"}；[MN 51 / M i 347](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-051-kandaraka/){: target="_blank" rel="noopener"}；[MN 60 / M i 412-413](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-060-apannaka/){: target="_blank" rel="noopener"}；[MN 65 / M i 440-441](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-065-bhaddali/){: target="_blank" rel="noopener"}；[MN 76 / M i 521-522](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-076-sandaka/){: target="_blank" rel="noopener"}；[MN 79 / M ii 38](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-079-culasakuludayi/){: target="_blank" rel="noopener"}；[AN 3.59 / A i 163](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#8-an-359-提坎那婆罗门经-tikaṇṇasutta){: target="_blank" rel="noopener"}；[AN 3.60 / A i 166-167](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#9-an-360-生闻婆罗门经-jāṇussoṇisutta){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 210-211](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}。这些段落大多描述了从比丘受戒到证得阿罗汉果的修习。[&nbsp;↩&nbsp;](#fr-fn78)
 {: id="fn-fn78"}
 
 \[79\] [DN 2 / D i 73-85](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}。八种智：1. 智见（ñāṇa-dassana），DA. I. 220 说这等于观智（vipassanā-ñāṇa）；2. 意生身（manomayābhinimmāna 或 manomayiddhi），即创造意所成身；3. 神足通（iddhi-vidhā），即示现种种神变；4. 天耳（dibba-sota）；5. 他心智（cetopariya-ñāṇa），即他心通；6. 宿命智；7. 死生智；8. 漏尽智。[&nbsp;↩&nbsp;](#fr-fn79)
@@ -1315,7 +1315,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[85\] Dhs. 55-56；DA. II. 387, 514；VinṬ.：Catutthapārājikaṁ, Vinītavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn85)
 {: id="fn-fn85"}
 
-\[86\] 例如：Vism. 325, 338-339；VismṬ.：Āruppaniddesavaṇṇanā, Paṭhamāruppavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn86)
+\[86\] 例如 Vism. 325, 338-339；VismṬ.：Āruppaniddesavaṇṇanā, Paṭhamāruppavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn86)
 {: id="fn-fn86"}
 
 \[87\] 参见 AA. II. 100。[&nbsp;↩&nbsp;](#fr-fn87)
@@ -1327,7 +1327,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[89\] 参见 Vism. 336-337；VinṬ.：Dutiyapārājikaṁ, Dhaniyavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn89)
 {: id="fn-fn89"}
 
-\[90\] 例如：[MN 70 / M i 477-478](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-070-kitagiri/){: target="_blank" rel="noopener"}；Pug. 72；DA. II. 514；DA. III. 889；MA. III. 188；PañcA. 190；有关原因，请参见 DA. II. 514（所有这些引用之前已提及）。[&nbsp;↩&nbsp;](#fr-fn90)
+\[90\] 例如 [MN 70 / M i 477-478](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-070-kitagiri/){: target="_blank" rel="noopener"}；Pug. 72；DA. II. 514；DA. III. 889；MA. III. 188；PañcA. 190；有关原因，请参见 DA. II. 514（所有这些引用之前已提及）。[&nbsp;↩&nbsp;](#fr-fn90)
 {: id="fn-fn90"}
 
 \[91\] 须注意，有些俱解脱者（ubhatobhāga-vimutta）并未证得全部三明（vijjā）或全部六种证智（abhiññā），也就是没有证得世间的明与神通；参见 [SN 8.7 / S i 191](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-08-vangisa/sn-08-vangisa/#17-sn-87-自恣经-pavāraṇāsutta){: target="_blank" rel="noopener"}；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Āhuneyyabhāvādisiddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn91)
@@ -1339,16 +1339,16 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[93\] Vism. 370-375；VismṬ.：Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn93)
 {: id="fn-fn93"}
 
-\[94\] 例如：Vism. 382-385, 404-405, 410-411, 427-428；VismṬ.：Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn94)
+\[94\] 例如 Vism. 382-385, 404-405, 410-411, 427-428；VismṬ.：Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn94)
 {: id="fn-fn94"}
 
-\[95\] Vism. 376-378。八个要素是心（1）得定，（2）清净，（3）明亮，（4）无瑕，（5）离随烦恼，（6）柔软，（7）堪用，（8）稳固而达到不动。〔译者注：参见前文“修止的基本原则”中“纲要一”下，描述四禅之后接着证得三明（vijjā）的引文。〕[&nbsp;↩&nbsp;](#fr-fn95)
+\[95\] Vism. 376-378。八种品质是心（1）得定，（2）清净，（3）明亮，（4）无瑕，（5）离随烦恼，（6）柔软，（7）堪用，（8）稳固而达到不动。〔译者注：参见前文“修止的基本原则”中“纲要一”下，描述四禅之后接着证得三明（vijjā）的引文。〕[&nbsp;↩&nbsp;](#fr-fn95)
 {: id="fn-fn95"}
 
 \[96\] Vism. 373-376；VismṬ.：Iddhividhaniddesavaṇṇanā, Abhiññākathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn96)
 {: id="fn-fn96"}
 
-\[97\] 例如：[MN 26 / M i 163-166](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[MN 36 / M i 240](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn97)
+\[97\] 例如 [MN 26 / M i 163-166](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[MN 36 / M i 240](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn97)
 {: id="fn-fn97"}
 
 \[98\] 如果遵循《清净道论》（第 385-428 页）中描述的概述，每个阶段的证得都需要很长时间。尊者阿那律在证得“天眼”很久之后才证得阿罗汉果（参见 [AN 3.131 / A i 281-282](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-124-133-kusinara/#8-an-3131-阿那律经之二-dutiyaanuruddhasutta){: target="_blank" rel="noopener"}；AA. I. 191）。摩诃那伽长老（Mahānāga Thera）在证得神通六十年后才证得阿罗汉果（Vism. 634-635）。[&nbsp;↩&nbsp;](#fr-fn98)
@@ -1429,10 +1429,10 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[123\] 行者修行四念住。[&nbsp;↩&nbsp;](#fr-fn123)
 {: id="fn-fn123"}
 
-\[124\] 以下经文（[SN 22.123 / S iii 169](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-113-125-dhammakathika/#11-sn-22123-有闻经-sutavantasutta){: target="_blank" rel="noopener"}）类似，但将“具戒比丘”改为“多闻比丘”。[SN 52.4 / S v 298-299](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-52-anuruddha/sn-52-anuruddha/#14-sn-524-坎它契之一-paṭhamakaṇḍakīsutta){: target="_blank" rel="noopener"} 指出，有学（sekha）和无学（asekha）都应“进入并安住”于四念住。四种禅那通常由有学乃至有学以下的人修习，但阿罗汉也可将其用于“现法乐住”以及正念和正知（例如：[MN 107 / M iii 4](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}；[DN 33 / D iii 222-223](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 4.41 / A ii 44-45](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-041-050-rohitassa/#1-an-441-四种修定经-samādhibhāvanāsutta){: target="_blank" rel="noopener"}；[AN 6.29 / A iii 323](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#9-an-629-优陀夷六随念住经-udāyīsutta){: target="_blank" rel="noopener"}）。身至念也同样用于“现法乐住”（参见 [AN 1.563–570 / A i 43](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#2-an-1563-599-身至念品-kāyagatāsativagga){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn124)
+\[124\] 以下经文（[SN 22.123 / S iii 169](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-113-125-dhammakathika/#11-sn-22123-有闻经-sutavantasutta){: target="_blank" rel="noopener"}）类似，但将“具戒比丘”改为“多闻比丘”。[SN 52.4 / S v 298-299](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-52-anuruddha/sn-52-anuruddha/#14-sn-524-坎它契之一-paṭhamakaṇḍakīsutta){: target="_blank" rel="noopener"} 指出，有学（sekha）和无学（asekha）都应“进入并安住”于四念住。四种禅那通常由有学乃至有学以下的人修习，但阿罗汉也可将其用于“现法乐住”以及正念和正知（例如 [MN 107 / M iii 4](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}；[DN 33 / D iii 222-223](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 4.41 / A ii 44-45](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-041-050-rohitassa/#1-an-441-四种修定经-samādhibhāvanāsutta){: target="_blank" rel="noopener"}；[AN 6.29 / A iii 323](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#9-an-629-优陀夷六随念住经-udāyīsutta){: target="_blank" rel="noopener"}）。身至念也同样用于“现法乐住”（参见 [AN 1.563–570 / A i 43](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#2-an-1563-599-身至念品-kāyagatāsativagga){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn124)
 {: id="fn-fn124"}
 
-\[125\] 这种教导散见于经典中（例如：[DN 2 / D i 62-84](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[AN 10.99 / A v 203](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#9-an-1099-优波离-upālisutta){: target="_blank" rel="noopener"}；Pug. 56-57）。[&nbsp;↩&nbsp;](#fr-fn125)
+\[125\] 这种教导散见于经典中（例如 [DN 2 / D i 62-84](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[AN 10.99 / A v 203](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#9-an-1099-优波离-upālisutta){: target="_blank" rel="noopener"}；Pug. 56-57）。[&nbsp;↩&nbsp;](#fr-fn125)
 {: id="fn-fn125"}
 
 \[126\] [DN 3 / D i 100](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[MN 53 / M i 354](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-053-sekha/){: target="_blank" rel="noopener"}；Nd. II. 47。[&nbsp;↩&nbsp;](#fr-fn126)
@@ -1522,7 +1522,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[154\] Vism. 371。[&nbsp;↩&nbsp;](#fr-fn154)
 {: id="fn-fn154"}
 
-\[155\] vipassanāpādaka-jhāna、vipassanāpāda-samāpatti、pādakajjhāna 等；例如：DA. III. 804；MA. V. 24；PsA. I. 193；DhsA. 228；VbhA. 121；Vism. 666-668；VinA. I. 156 = MA. I. 124 = AA. II. 100 = VinA. I. 167 = DA. I. 223 = MA. III. 265 = AA. II. 263 = PañcA. 243；VinA. I. 244 = DA. III. 897, 1002 = MA. II. 87 = SA. I. 26 = NdA. I. 120 = VinṬ.：Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā, Dibbacakkuñāṇakathā；MA. II. 146 = NdA. II. 332 = VinṬ.：Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā；MA. \[2/468\]；MA. IV. 160；\[3/571\]；VbhA. 413；MA. IV. 200；AA. I. 223；AA. II. 41；MA. I. 142；\[1/257\]；MA. II. 234。[&nbsp;↩&nbsp;](#fr-fn155)
+\[155\] vipassanāpādaka-jhāna、vipassanāpāda-samāpatti、pādakajjhāna 等；例如 DA. III. 804；MA. V. 24；PsA. I. 193；DhsA. 228；VbhA. 121；Vism. 666-668；VinA. I. 156 = MA. I. 124 = AA. II. 100 = VinA. I. 167 = DA. I. 223 = MA. III. 265 = AA. II. 263 = PañcA. 243；VinA. I. 244 = DA. III. 897, 1002 = MA. II. 87 = SA. I. 26 = NdA. I. 120 = VinṬ.：Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā, Dibbacakkuñāṇakathā；MA. II. 146 = NdA. II. 332 = VinṬ.：Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā；MA. \[2/468\]；MA. IV. 160；\[3/571\]；VbhA. 413；MA. IV. 200；AA. I. 223；AA. II. 41；MA. I. 142；\[1/257\]；MA. II. 234。[&nbsp;↩&nbsp;](#fr-fn155)
 {: id="fn-fn155"}
 
 \[156\] AA. IV. 206。[&nbsp;↩&nbsp;](#fr-fn156)
@@ -1531,25 +1531,25 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[157\] 关于经教（suttanta-desanā）属于“方便说”（pariyāya），而阿毗达摩教法（abhidhamma-desanā）属于“究竟说”（nippariyāya）的论述，参见 DhsA. 307；VismṬ.：Āruppaniddesavaṇṇanā, Nevasaññānāsaññāyatanakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn157)
 {: id="fn-fn157"}
 
-\[158\] 在《巴利三藏》中，“有分”（bhavaṅga）或“有分心”（bhavaṅga-citta）这两个术语仅出现在阿毗达摩的《发趣论》（Paṭṭhāna）中，例如：Paṭ. 159, 160, 169-170, 325-326。在义注中，这些术语被频繁使用。[&nbsp;↩&nbsp;](#fr-fn158)
+\[158\] 在《巴利三藏》中，“有分”（bhavaṅga）或“有分心”（bhavaṅga-citta）这两个术语仅出现在阿毗达摩的《发趣论》（Paṭṭhāna）中，例如 Paṭ. 159, 160, 169-170, 325-326。在义注中，这些术语被频繁使用。[&nbsp;↩&nbsp;](#fr-fn158)
 {: id="fn-fn158"}
 
-\[159\] 例如：AA. II. 100。[&nbsp;↩&nbsp;](#fr-fn159)
+\[159\] 例如 AA. II. 100。[&nbsp;↩&nbsp;](#fr-fn159)
 {: id="fn-fn159"}
 
-\[160\] 例如：Vism. 666-667。[&nbsp;↩&nbsp;](#fr-fn160)
+\[160\] 例如 Vism. 666-667。[&nbsp;↩&nbsp;](#fr-fn160)
 {: id="fn-fn160"}
 
 \[161\] 例如：VismṬ.：Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn161)
 {: id="fn-fn161"}
 
-\[162\] 例如：Vism. 189-190；VismṬ.：Anussatikammaṭṭhānaniddesavaṇṇanā, Kāyagatāsatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn162)
+\[162\] 例如 Vism. 189-190；VismṬ.：Anussatikammaṭṭhānaniddesavaṇṇanā, Kāyagatāsatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn162)
 {: id="fn-fn162"}
 
-\[163\] 例如：MA. I. 124；Vism. 371。[&nbsp;↩&nbsp;](#fr-fn163)
+\[163\] 例如 MA. I. 124；Vism. 371。[&nbsp;↩&nbsp;](#fr-fn163)
 {: id="fn-fn163"}
 
-\[164\] 例如：[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}, Bodhirājakumāra Sutta。[&nbsp;↩&nbsp;](#fr-fn164)
+\[164\] 例如 [MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}, Bodhirājakumāra Sutta。[&nbsp;↩&nbsp;](#fr-fn164)
 {: id="fn-fn164"}
 
 \[165\] NdA. II. 357；Vism. 373。[&nbsp;↩&nbsp;](#fr-fn165)
@@ -1567,13 +1567,13 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[169\] 参见 [MN 102 / M ii 231-232](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-102-pancattaya/){: target="_blank" rel="noopener"}；[SN 14.11 / S ii 150-151](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-14-dhatu/sn-14-11-22-dutiya/#1-sn-1411-七界等至-sattadhātusutta){: target="_blank" rel="noopener"}；DA. II. 372；MA. IV. 88；SA. II. 135；DhsA. 206-211；Vism. 335-337；VismṬ.：Āruppaniddesavaṇṇanā, Nevasaññānāsaññāyatanakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn169)
 {: id="fn-fn169"}
 
-\[170\] 例如：PsA. I. 194 = DhsA. 228 = Vism. 666-667；MA. II. 146, \[2/468\]；MA. IV. 160, \[3/571\]；AA. IV. 202；VinA. I. 244；VbhA. 413；NdA. I. 120；NdA. II. 332；VinṬ.：Pārājikakaṇḍaṁ, Sikkhāsājīvapadabhājanīyavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn170)
+\[170\] 例如 PsA. I. 194 = DhsA. 228 = Vism. 666-667；MA. II. 146, \[2/468\]；MA. IV. 160, \[3/571\]；AA. IV. 202；VinA. I. 244；VbhA. 413；NdA. I. 120；NdA. II. 332；VinṬ.：Pārājikakaṇḍaṁ, Sikkhāsājīvapadabhājanīyavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn170)
 {: id="fn-fn170"}
 
-\[171\] 例如：UdA. 186。[&nbsp;↩&nbsp;](#fr-fn171)
+\[171\] 例如 UdA. 186。[&nbsp;↩&nbsp;](#fr-fn171)
 {: id="fn-fn171"}
 
-\[172\] 例如：MA. II. 234。[&nbsp;↩&nbsp;](#fr-fn172)
+\[172\] 例如 MA. II. 234。[&nbsp;↩&nbsp;](#fr-fn172)
 {: id="fn-fn172"}
 
 \[173\] DA. II. 372。[&nbsp;↩&nbsp;](#fr-fn173)

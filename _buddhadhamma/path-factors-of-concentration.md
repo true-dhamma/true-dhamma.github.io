@@ -36,7 +36,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 在这些定义中，值得留意善法欲（chanda）：它是正精进的先导，也是一切正当精勤的精髓。
 
-上述经文把正精进分成四个要素，这四者也称为正勤（sammappadhāna）[\[2\]](#fn-fn2){:id="fr-fn2"}，或四正勤（padhāna）。[\[3\]](#fn-fn3){:id="fr-fn3"}这四种正勤各自的名称如下：
+上述经文把正精进分成四项，这四者也称为正勤（sammappadhāna）[\[2\]](#fn-fn2){:id="fr-fn2"}，或四正勤（padhāna）。[\[3\]](#fn-fn3){:id="fr-fn3"}这四种正勤各自的名称如下：
 
 1.  律仪勤（saṁvara-padhāna）：防护未生起的恶不善法。
     
@@ -58,7 +58,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 4.  护勤（anurakkhanā-padhāna）：比丘培育“定的心相”（samādhi-nimitta），即六种“想”（saññā）[\[5\]](#fn-fn5){:id="fr-fn5"}。
     
 
-精进在佛法中至关重要：正精进与正见、正念一道，是八正道里须时时扶持其余道支的三个要素之一。[\[6\]](#fn-fn6){:id="fr-fn6"}经典里几乎所有修行要素的组合都含有精进，只是巴利用语不同。[\[7\]](#fn-fn7){:id="fr-fn7"}佛陀下面的话，可以看出精进有多重要：
+精进在佛法中至关重要：正精进与正见、正念一道，是八正道里须时时扶持其余道支的三支之一。[\[6\]](#fn-fn6){:id="fr-fn6"}经典里几乎所有修行要素的组合都含有精进，只是巴利用语不同。[\[7\]](#fn-fn7){:id="fr-fn7"}佛陀下面的话，可以看出精进有多重要：
 
 > 此法是为精进者，非为懈怠者。  
 > [AN 8.30 / A iv 233](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#10-an-830-阿那律八大人觉经-anuruddhamahāvitakkasutta){: target="_blank" rel="noopener"}, Anuruddhamahāvitakka Sutta
@@ -632,7 +632,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 > 3.  随着喜的消退，他安住于舍，正念具足，正知圆满，身[\[31\]](#fn-fn31){:id="fr-fn31"}仍感受着乐，进入并安住于三禅；圣者如此宣称：“他舍而具念，安乐而住。”
 > 4.  随着乐和苦的舍弃，以及先前喜和忧的消失，他进入并安住于四禅；四禅无乐无苦，因舍（upekkhā）而念清净。
 >
-> 例如：[DN 22 / D ii 312-313](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 62](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 141 / M iii 252](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-141-saccavibhanga/){: target="_blank" rel="noopener"}；Vbh. 105
+> 例如 [DN 22 / D ii 312-313](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 62](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 141 / M iii 252](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-141-saccavibhanga/){: target="_blank" rel="noopener"}；Vbh. 105
 
 对这个“定”的定义，应看作描述定的圆满的一种方式。这是因为经藏有时把定根简单地定义为“心一境性”（cittassekaggatā），例如：
 
@@ -940,7 +940,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 
 尽管八种禅那层次是极其精细的心境，但若仅仅是止禅的结果，就仍然是世间现象，不应与佛法的目标混为一谈。
 
-在止禅所产生的禅那状态中，烦恼（kilesa）被平息，因此这些状态也称为一种解脱。然而，这种解脱只是暂时的，只在处于该定境期间才有。它不可靠，且容易退失。因此，经典把这种解脱称为世间解脱（lokiya-vimokkha）、动摇解脱（kuppa-vimokkha）[\[74\]](#fn-fn74){:id="fr-fn74"}以及镇伏解脱（vikkhambhana-vimokkha）[\[75\]](#fn-fn75){:id="fr-fn75"}。镇伏解脱是指烦恼被定力镇伏而平息，好比以石头压草，石头一移开，草又会重新生长。
+在止禅所产生的禅那状态中，烦恼（kilesa）被平息，因此这些状态也称为一种解脱。然而，这种解脱只是暂时的，只在处于该定境期间才有。它不可靠，且容易退失。因此，经典把这种解脱称为世间解脱（lokiya-vimokkha）、动摇解脱（kuppa-vimokkha）[\[74\]](#fn-fn74){:id="fr-fn74"}以及镇伏解脱（vikkhambhana-vimokkha）[\[75\]](#fn-fn75){:id="fr-fn75"}。镇伏解脱是指烦恼被定的力量镇伏而平息，好比以石头压草，石头一移开，草又会重新生长。
 
 从前面的观察可以看出，在佛法修行中，关键而决定性的因素是智慧。修行最后阶段所用的智慧，特别称为“观”（vipassanā）。因此，修行要真正有效，就必须达到观的阶段。
 
@@ -955,7 +955,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 
 如果不停在第二种方法上，就会进入智慧（观）的阶段；在这个阶段，烦恼和心的垢染被彻底去除。这与上面的第一种方法相似，但实际修习起来更容易，因为心已经准备好了。因此，这种方法是完整的，止（samatha）和观（vipassanā）两者都包含在内。
 
-就依这两种修行方法而觉悟的人来说，依第一种方法而觉悟的人称为慧解脱者（paññā-vimutta）。严格来说，这样的人称为纯观行者（sukkha-vipassaka，亦称干观行者），其定力在证得道（magga）的那一刻才达到禅那的层次；在慧解脱者的分类中，纯观行者被列为最低或最末的一类。
+就依这两种修行方法而觉悟的人来说，依第一种方法而觉悟的人称为慧解脱者（paññā-vimutta）。严格来说，这样的人称为纯观行者（sukkha-vipassaka，亦称干观行者），其定在证得道（magga）的那一刻才达到禅那的层次；在慧解脱者的分类中，纯观行者被列为最低或最末的一类。
 
 依第二种方法觉悟的人称为俱解脱者（ubhatobhāga-vimutta），即既依等至而解脱，也依圣道（ariya-magga）而解脱。[\[76\]](#fn-fn76){:id="fr-fn76"}
 
@@ -1219,7 +1219,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 
 反之，觉支的去滋养，是对上述能生起这些因素的特定事物不作意（amanasikāra）。
 
-作为念觉支基础的事物，就是念所忆持的对象。有一段义注把它说成三十七道品（bodhipakkhiya-dhamma）和九出世间法（lokuttara-dhamma）。[\[113\]](#fn-fn113){:id="fr-fn113"}然而，从更广阔的角度看，这指的是四念住的修行。《清净道论》和《破除痴迷》（Sammohavinodanī）还说明了另外四种使念觉支生起的特质：[\[114\]](#fn-fn114){:id="fr-fn114"}念与正知（sati-sampajañña），避免与失念的人交往，与善护念的人交往，以及对念觉支的投入。
+作为念觉支基础的事物，就是念所忆持的对象。有一段义注把它说成三十七道品（bodhipakkhiya-dhamma）和九出世间法（lokuttara-dhamma）。[\[113\]](#fn-fn113){:id="fr-fn113"}然而，从更广阔的角度看，这指的是四念住的修行。《清净道论》（Visuddhimagga）和《破除痴迷》（Sammohavinodanī）还说明了另外四种使念觉支生起的特质：[\[114\]](#fn-fn114){:id="fr-fn114"}念与正知（sati-sampajañña），避免与失念的人交往，与善护念的人交往，以及对念觉支的投入。
 
 义注概述了七种使择法觉支生起的特质：（1）好问；（2）使事物清洁明亮[\[115\]](#fn-fn115){:id="fr-fn115"}；（3）平衡诸根；（4）避免与愚人交往；（5）与智者交往；（6）思惟需要深刻洞察的事物；（7）致力于培育择法觉支。
 
@@ -1323,7 +1323,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 4.  有些人修行轻松，并快速获得证智（sukhā paṭipadā khippābhiññā）。
     
 
-定也是决定修行难度和获得智慧之速度的因素。前面提到，佛法修行者可能仅凭初步的定（止）就能立即开展观，此人甚至可能证得漏尽智（āsavakkhaya-ñāṇa）这一终极目标。然而，一个先培育定力并达到禅那（jhāna）的人，能够为培育观打下坚实的基础。这在上述四种修行方式的背景下，会变得更加清楚。一个已获得四禅那的人，被描述为轻松修行（sukhā paṭipadā）。至于那些修习不净观、食厌想或念死的人（这些修习只能导向初禅或近行定），他们的修行将是艰辛且不那么愉悦的（dukkhā paṭipadā）。
+定也是决定修行难度和获得智慧之速度的因素。前面提到，佛法修行者可能仅凭初步的定（止）就能立即开展观，此人甚至可能证得漏尽智（āsavakkhaya-ñāṇa）这一终极目标。然而，一个先修定并达到禅那（jhāna）的人，能够为培育观打下坚实的基础。这在上述四种修行方式的背景下，会变得更加清楚。一个已获得四禅那的人，被描述为轻松修行（sukhā paṭipadā）。至于那些修习不净观、食厌想或念死的人（这些修习只能导向初禅或近行定），他们的修行将是艰辛且不那么愉悦的（dukkhā paṭipadā）。
 
 佛陀的下述教导，说明了三十七道品与八正道支相连的修行方式。从表面上看，这些修行可能显得容易。对有准备的人来说，它们确实容易；但对没有准备的人来说，它们是困难的，这样的人可能需要先作许多其他修行才能准备就绪：
 
@@ -1372,7 +1372,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 >
 > 按字面，它可以译为“直接智”“穿透智”“精确智”或“超越智”（最后一种说法可解释为“超越五根所能辨识的智慧”）。
 >
-> 《显义》（Atthasālinī）和《清净道论》把证智（abhiññā）解释为从近行定到安止定阶段存在的智慧（DhsA. 182；Vism. 86-87）。《胜义宝函》把它明确界定为安止慧（appanā-paññā），即在安止定状态下生起的智慧（VismṬ.: Kammaṭṭhānaggahaṇaniddesavaṇṇanā, Samādhicatukkavaṇṇanā）。有时它类似于直觉的智慧（直觉的心理状态应再作研究）。
+> 《显义》（Atthasālinī）和《清净道论》（Visuddhimagga）把证智（abhiññā）解释为从近行定到安止定阶段存在的智慧（DhsA. 182；Vism. 86-87）。《胜义宝函》把它明确界定为安止慧（appanā-paññā），即在安止定状态下生起的智慧（VismṬ.: Kammaṭṭhānaggahaṇaniddesavaṇṇanā, Samādhicatukkavaṇṇanā）。有时它类似于直觉的智慧（直觉的心理状态应再作研究）。
 
 类似的段落指出：
 
@@ -1402,7 +1402,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 
 拿破仑皇帝的这一事迹，若与经典中的故事相比，就不算什么稀奇了。例如，有一个关于阿罗罗·迦罗摩（Āḷāra Kālāma）的故事：他在长途旅行中坐在一棵树荫下。[\[138\]](#fn-fn138){:id="fr-fn138"}大约五百辆马车的车队从他身边经过，但他既没有看见，也没有听见。佛陀自己也曾一度住在阿图玛镇（Ātumā），当时一场响亮的雷暴爆发了。两位农民和四头牛在他坐的地方附近被闪电击中身亡，但佛陀安住于寂静，什么也没听到。[\[139\]](#fn-fn139){:id="fr-fn139"}佛陀曾教导说，只有四种众生不会被闪电惊吓：阿罗汉、训练有素的大象、纯种马和狮子。[\[140\]](#fn-fn140){:id="fr-fn140"}
 
-在普通人中，当谈及心力、智慧的力量和心的稳定性时，存在着巨大的差异。对大多数人来说，心的稳定性和力量不强，他们的智慧也不敏锐。因此，许多当代老师说，如果没有适当地准备好心，作为智慧运作的场所，那么凭出世间智慧（lokuttara-paññā）证悟真理的机会是极其渺茫的。他们强调通过正式禅修（即培育定力〔samādhi-bhāvanā〕）来修习自心，以此作为认真培养智慧的坚实基础。
+在普通人中，当谈及心力、智慧的力量和心的稳定性时，存在着巨大的差异。对大多数人来说，心的稳定性和力量不强，他们的智慧也不敏锐。因此，许多当代老师说，如果没有适当地准备好心，作为智慧运作的场所，那么凭出世间智慧（lokuttara-paññā）证悟真理的机会是极其渺茫的。他们强调通过正式禅修（即修定〔samādhi-bhāvanā〕）来修习自心，以此作为认真培养智慧的坚实基础。
 
 尽管修定的精髓可以用寥寥数语概括，但实际的禅修方法却非常详细。若把统一的心作为智慧修行的领域，以达成佛法的最高目标，那么修定这一主题将变得更加广泛和详细。整个禅修体系可分为止（samatha）和观（vipassanā）两大部分，这本身足以另成一部专书。然而在这里，我将只概述修定的主要原则。
 
@@ -1502,7 +1502,7 @@ samādhi 一词指“心专注”或“一心不乱的注意力”。samādhi �
 
 iddhi 作为“成功”：
 
-> “iddhi”意为成功、圆满、殊胜成就、获得、顺遂、善成、达成、证得、现证、具足。  
+> iddhi 意为成功、圆满、殊胜成就、获得、顺遂、善成、达成、证得、现证、具足。  
 > Vbh. 217
 
 iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）：
@@ -1708,7 +1708,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 >
 > 在《巴利三藏》中，这些不净观被归类为想（saññā）：Ps. I. 95；Dhs. 55。
 >
-> 在经藏中，只提到了其中五种（结合其他因素，例如：[SN 46.57–61 / S v 131](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-57-66-anapana/#1-sn-4657-骨想功德-aṭṭhikamahapphalasutta){: target="_blank" rel="noopener"}；[AN 1.463–472 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#114-an-1463-472-修膨胀十想等十经){: target="_blank" rel="noopener"}；[AN 10.57 / A v 106-107](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#7-an-1057-膨胀十想经-dutiyasaññāsutta){: target="_blank" rel="noopener"}）或六种（例如：[DN 33 / D iii 226](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 4.14 / A ii 16-17](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-011-020-cara/#4-an-414-律仪勤经--四勤经-saṃvarasutta){: target="_blank" rel="noopener"}）；与这十不净业处最接近的是念住法（satipaṭṭhāna）或身至念法（kāyagatā-sati）中的九种墓地不净观（nava-sīvathikā），例如：[DN 22 / D ii 295-296](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 58](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 119 / M iii 91](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-119-kayagatasati/){: target="_blank" rel="noopener"}；[AN 6.29 / A iii 324](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#9-an-629-优陀夷六随念住经-udāyīsutta){: target="_blank" rel="noopener"}。
+> 在经藏中，只提到了其中五种（结合其他因素，例如 [SN 46.57–61 / S v 131](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-57-66-anapana/#1-sn-4657-骨想功德-aṭṭhikamahapphalasutta){: target="_blank" rel="noopener"}；[AN 1.463–472 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#114-an-1463-472-修膨胀十想等十经){: target="_blank" rel="noopener"}；[AN 10.57 / A v 106-107](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#7-an-1057-膨胀十想经-dutiyasaññāsutta){: target="_blank" rel="noopener"}）或六种（例如 [DN 33 / D iii 226](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 4.14 / A ii 16-17](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-011-020-cara/#4-an-414-律仪勤经--四勤经-saṃvarasutta){: target="_blank" rel="noopener"}）；与这十不净业处最接近的是念住法（satipaṭṭhāna）或身至念法（kāyagatā-sati）中的九种墓地不净观（nava-sīvathikā），例如 [DN 22 / D ii 295-296](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 58](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 119 / M iii 91](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-119-kayagatasati/){: target="_blank" rel="noopener"}；[AN 6.29 / A iii 324](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#9-an-629-优陀夷六随念住经-udāyīsutta){: target="_blank" rel="noopener"}。
 
 义注说，这四十种业处因其对不同个人适合程度的差异而有所区别。人们应选择适合自己性格和倾向的方法，这里称之为性行（cariya）。如果选择适当的业处，禅修练习将迅速而成功；如果选择不当的方法，练习可能会缓慢而无效。
 
@@ -1750,7 +1750,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 
 *   学僧应以如下方式向佛陀托付自己：“世尊，我将自己托付于您。”[\[161\]](#fn-fn161){:id="fr-fn161"}或者他把自己交给一位老师：“尊贵的老师，我将自己托付于您。”[\[162\]](#fn-fn162){:id="fr-fn162"}这种自我托付，是培养修行中真诚与决心的一种方式。它能消除焦虑，在师生之间建立起一种温暖的感觉，并让老师能够尽可能好地给予帮助。学僧应在心中建立无贪、无嗔、无痴、出离、希求独处和希求解脱的品质，并渴望定和涅槃。此时，他应请求一种禅修方法。
     
-*   如果老师拥有他心通的能力，他应运用这种力量来确定学僧的性情。如果他没有这种能力，他应加以询问，例如：“你是哪种性情？”“你的主要特质、情绪和思维模式是什么？”“哪种观察方法让你感到相应自在？”“你倾向于哪种禅修方法？”然后，老师选择一种适合学僧性情的禅修方法，解释如何开始禅修，如何保持专注，以及如何培育禅修，并解释心相（nimitta）的性质、定的各个阶段，以及保护和增强定力的方法（参见附注 18.9“禅修的五个环节”）。
+*   如果老师拥有他心通的能力，他应运用这种力量来确定学僧的性情。如果他没有这种能力，他应加以询问，例如：“你是哪种性情？”“你的主要特质、情绪和思维模式是什么？”“哪种观察方法让你感到相应自在？”“你倾向于哪种禅修方法？”然后，老师选择一种适合学僧性情的禅修方法，解释如何开始禅修，如何保持专注，以及如何培育禅修，并解释心相（nimitta）的性质、定的各个阶段，以及保护和增强定的方法（参见附注 18.9“禅修的五个环节”）。
     
 
 > **附注 18.9　禅修的五个环节**
@@ -1836,7 +1836,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 
 选择安般念的原因有很多：
 
-*   这是一种非常便于培育定力的业处，因为它利用呼吸，而呼吸是每个人生命中自然的一部分。这种禅修可以随时随地练习；它不需要像遍处禅修那样准备任何禅修工具。它使用色法（呼吸）作为其所缘，这对心的专注来说足够清晰；其他禅修方法所用的无形现象，必须借由想（saññā）才能带入心识，呼吸则不像它们那样微细。这种练习也非常简单，不需要像四大分别观那样分析现象；所需要做的只是正念并专注于呼吸。那些心因思考过多而疲惫的人，可以毫不困难地练习安般念。
+*   这是一种非常便于修定的业处，因为它利用呼吸，而呼吸是每个人生命中自然的一部分。这种禅修可以随时随地练习；它不需要像遍处禅修那样准备任何禅修工具。它使用色法（呼吸）作为其所缘，这对心的专注来说足够清晰；其他禅修方法所用的无形现象，必须借由想（saññā）才能带入心识，呼吸则不像它们那样微细。这种练习也非常简单，不需要像四大分别观那样分析现象；所需要做的只是正念并专注于呼吸。那些心因思考过多而疲惫的人，可以毫不困难地练习安般念。
     
 *   从一开始就能从这种练习中获得益处；无需等到达到特定的定的层次。身体变得放松、得到休息，心体验到逐渐更深的平静。不善的心所被消除，善的心所得到增强。
     
@@ -2255,10 +2255,10 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[19\] 这与《大四十经》（Mahācattārīsaka Sutta, [MN 117 / M iii 72-75](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}）中的教导相符。关于将精进（ātāpī）等同于正精进（sammā-vāyāma）的经文，例如参见 Vbh. 194-195。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
-\[20\] 例如：DA. III. 776；MA. I. 280；VbhA. 217, 268。[&nbsp;↩&nbsp;](#fr-fn20)
+\[20\] 例如 DA. III. 776；MA. I. 280；VbhA. 217, 268。[&nbsp;↩&nbsp;](#fr-fn20)
 {: id="fn-fn20"}
 
-\[21\] 例如：Vbh. 197-198。《巴利三藏》中有经文描述凭他心通（cetopariya-ñāṇa）得知他人心思，这与念住中的教导相符（例如：[DN 2 / D i 79-80](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn21)
+\[21\] 例如 Vbh. 197-198。《巴利三藏》中有经文描述凭他心通（cetopariya-ñāṇa）得知他人心思，这与念住中的教导相符（例如 [DN 2 / D i 79-80](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn21)
 {: id="fn-fn21"}
 
 \[22\] 例如参见 N. P. Jacobson，《佛教：分析的宗教》（Buddhism: The Religion of Analysis，伊利诺伊州卡本代尔，南伊利诺伊大学出版社，1970 年，第 93-123 页）。[&nbsp;↩&nbsp;](#fr-fn22)
@@ -2267,7 +2267,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[23\] 不受渴爱（taṇhā）和见（diṭṭhi）的奴役。[&nbsp;↩&nbsp;](#fr-fn23)
 {: id="fn-fn23"}
 
-\[24\] 正念与智慧一同生起，因此具有力量；没有智慧，正念是微弱的（MA. III. 30；VbhA. 312）。没有正念就没有智慧（VismṬ.: Asubhakammaṭṭhānaniddesavaṇṇanā, Vinicchayakathāvaṇṇanā）。没有正念的人无法运用随观（anupassanā），例如：DA. III. 758；SA. III. 180。提到正念（sati），往往也指智慧（paññā），例如：AA. III. 360，这是对 [AN 6.29 / A iii 324-325](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#9-an-629-优陀夷六随念住经-udāyīsutta){: target="_blank" rel="noopener"} 的解释；见具念行者（satokārī）一词的常见解释，例如：Ps. I. 176-177；并参见 Vism. 271 的相关记载。[&nbsp;↩&nbsp;](#fr-fn24)
+\[24\] 正念与智慧一同生起，因此具有力量；没有智慧，正念是微弱的（MA. III. 30；VbhA. 312）。没有正念就没有智慧（VismṬ.: Asubhakammaṭṭhānaniddesavaṇṇanā, Vinicchayakathāvaṇṇanā）。没有正念的人无法运用随观（anupassanā），例如 DA. III. 758；SA. III. 180。提到正念（sati），往往也指智慧（paññā），例如 AA. III. 360，这是对 [AN 6.29 / A iii 324-325](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#9-an-629-优陀夷六随念住经-udāyīsutta){: target="_blank" rel="noopener"} 的解释；见具念行者（satokārī）一词的常见解释，例如 Ps. I. 176-177；并参见 Vism. 271 的相关记载。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
 \[25\] 另参见 [SN 54.13 / S v 329](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#23-sn-5413-阿难经之一-paṭhamaānandasutta){: target="_blank" rel="noopener"}；[MN 118 / M iii 82](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-118-anapanassati/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn25)
@@ -2294,7 +2294,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[32\] 义注解释说，“舍离”在这里是指涅槃，即以涅槃为觉知对象（SA. III. 234）。[&nbsp;↩&nbsp;](#fr-fn32)
 {: id="fn-fn32"}
 
-\[33\] 注意义注中对正定的其他定义：yāthāva-samādhi，即“真定”或“与真理相应的定”；niyyānika-samādhi，即“引出轮回（saṁsāra）的定”，也就是引向解脱、从苦中解脱；以及 kusala-samādhi，即“善定”。例如：DhsA. 144。[&nbsp;↩&nbsp;](#fr-fn33)
+\[33\] 注意义注中对正定的其他定义：yāthāva-samādhi，即“真定”或“与真理相应的定”；niyyānika-samādhi，即“引出轮回（saṁsāra）的定”，也就是引向解脱、从苦中解脱；以及 kusala-samādhi，即“善定”。例如 DhsA. 144。[&nbsp;↩&nbsp;](#fr-fn33)
 {: id="fn-fn33"}
 
 \[34\] PsA. I. 125。请注意，在某些教导中，“定”（三摩地）一词直接用于指观（vipassanā），尤其是在三种定的教导中：“空三摩地”（suññata-samādhi）、“无相三摩地”（animitta-samādhi）和“无愿三摩地”（appaṇihita-samādhi）；参见 [DN 33 / D iii 219-220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 3.184 / A i 299](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-164-184-kammapathadipeyyala/#2-贪广说-rāgapeyyāla){: target="_blank" rel="noopener"}；Ps. I. 48-49；AA. II. 386；PsA. I. 102。然而，这种“三摩地”的用法应被视为例外。[&nbsp;↩&nbsp;](#fr-fn34)
@@ -2315,10 +2315,10 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[39\] 大概这本经是阿毗达摩中描述的五种禅那（jhāna）分类的来源之一。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
-\[40\] 这部经文的第二和第三段也出现在其他地方，例如：[MN 4 / M i 21-22](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}。samādahati 一词意为“坚定地建立”或“专注”于心，也可以指“安顿心”“收摄心”或“整理心”。这个定义给人一种运动或活动的感觉，就像把这个词译作：“镇定、稳定而持续地运作”，如同一个在钢丝上保持平衡的专注者。asāraddho 一词意为“不受困扰”，也可以译为“没有压力”。[&nbsp;↩&nbsp;](#fr-fn40)
+\[40\] 这部经文的第二和第三段也出现在其他地方，例如 [MN 4 / M i 21-22](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}。samādahati 一词意为“坚定地建立”或“专注”于心，也可以指“安顿心”“收摄心”或“整理心”。这个定义给人一种运动或活动的感觉，就像把这个词译作：“镇定、稳定而持续地运作”，如同一个在钢丝上保持平衡的专注者。asāraddho 一词意为“不受困扰”，也可以译为“没有压力”。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
-\[41\] 例如：PsA. I. 125。[&nbsp;↩&nbsp;](#fr-fn41)
+\[41\] 例如 PsA. I. 125。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
 \[42\] upakkilesa：心的杂染、染污或烦恼。[&nbsp;↩&nbsp;](#fr-fn42)
@@ -2327,7 +2327,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[43\] “导致无知” = “导致无明”。[&nbsp;↩&nbsp;](#fr-fn43)
 {: id="fn-fn43"}
 
-\[44\] 以贪欲（abhijjhā）作为第一个因素的五盖描述，往往出现在紧随其后描述证得禅那的段落中，例如：[DN 2 / D i 71](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[DN 10 / D i 207](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-10-subha/){: target="_blank" rel="noopener"}；[DN 25 / D iii 48-49](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-25-udumbarika/){: target="_blank" rel="noopener"}；[MN 27 / M i 181](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-027-culahatthipadopama/){: target="_blank" rel="noopener"}；[MN 125 / M iii 134](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-125-dantabhumi/){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 210-211](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[AN 5.75 / A iii 92-93](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#5-an-575-战士经之一-paṭhamayodhājīvasutta){: target="_blank" rel="noopener"}；[AN 10.99 / A v 206-207](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#9-an-1099-优波离-upālisutta){: target="_blank" rel="noopener"}；Vbh. 244-245。以 kāma-chanda 作为第一个因素的五盖教导往往是独立的，并列出这五个因素的名称而不描述其属性，例如：[DN 13 / D i 246](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[DN 33 / D iii 234](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 278](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 23 / M i 144](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-023-vammika/){: target="_blank" rel="noopener"}；[SN 45.178 / S v 60](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#107-sn-45178-盖经-nīvaraṇasutta){: target="_blank" rel="noopener"}；[SN 46.40 / S v 97](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-31-40-nivarana/#10-sn-4640-盖经-nīvaraṇasutta){: target="_blank" rel="noopener"}；[AN 5.51 / A iii 64](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#1-an-551-五盖障碍经-āvaraṇasutta){: target="_blank" rel="noopener"}；Vbh. 378。参见对六盖（五盖加上无明〔avijjā〕）的解释，例如：Dhs. 204-205；Vism. 146。abhijjhā = kāma-chanda，例如：PsA. I. 176。abhijjhā = lobha，例如：Dhs. 190。[&nbsp;↩&nbsp;](#fr-fn44)
+\[44\] 以贪欲（abhijjhā）作为第一个因素的五盖描述，往往出现在紧随其后描述证得禅那的段落中，例如 [DN 2 / D i 71](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[DN 10 / D i 207](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-10-subha/){: target="_blank" rel="noopener"}；[DN 25 / D iii 48-49](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-25-udumbarika/){: target="_blank" rel="noopener"}；[MN 27 / M i 181](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-027-culahatthipadopama/){: target="_blank" rel="noopener"}；[MN 125 / M iii 134](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-125-dantabhumi/){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 210-211](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[AN 5.75 / A iii 92-93](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#5-an-575-战士经之一-paṭhamayodhājīvasutta){: target="_blank" rel="noopener"}；[AN 10.99 / A v 206-207](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#9-an-1099-优波离-upālisutta){: target="_blank" rel="noopener"}；Vbh. 244-245。以 kāma-chanda 作为第一个因素的五盖教导往往是独立的，并列出这五个因素的名称而不描述其属性，例如 [DN 13 / D i 246](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[DN 33 / D iii 234](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 278](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 23 / M i 144](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-023-vammika/){: target="_blank" rel="noopener"}；[SN 45.178 / S v 60](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#107-sn-45178-盖经-nīvaraṇasutta){: target="_blank" rel="noopener"}；[SN 46.40 / S v 97](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-31-40-nivarana/#10-sn-4640-盖经-nīvaraṇasutta){: target="_blank" rel="noopener"}；[AN 5.51 / A iii 64](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#1-an-551-五盖障碍经-āvaraṇasutta){: target="_blank" rel="noopener"}；Vbh. 378。参见对六盖（五盖加上无明〔avijjā〕）的解释，例如 Dhs. 204-205；Vism. 146。abhijjhā = kāma-chanda，例如 PsA. I. 176。abhijjhā = lobha，例如 Dhs. 190。[&nbsp;↩&nbsp;](#fr-fn44)
 {: id="fn-fn44"}
 
 \[45\] 义注将这里的“身”（kāya）解释为“名身”，即心所（cetasika）的集合；参见 DhsA. 377。[&nbsp;↩&nbsp;](#fr-fn45)
@@ -2351,7 +2351,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[51\] 目标 = attha；如实知见 = yathābhūta-ñāṇadassana。[&nbsp;↩&nbsp;](#fr-fn51)
 {: id="fn-fn51"}
 
-\[52\] 例如：[DN 16 / D ii 98-99](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[SN 1.38 / S i 27-29](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-31-40-satullapakayika/#8-sn-138-岩石破片经-sakalikasutta){: target="_blank" rel="noopener"}；[SN 47.9 / S v 152-153](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-01-10-ambapali/#9-sn-479-病经-gilānasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn52)
+\[52\] 例如 [DN 16 / D ii 98-99](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[SN 1.38 / S i 27-29](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-31-40-satullapakayika/#8-sn-138-岩石破片经-sakalikasutta){: target="_blank" rel="noopener"}；[SN 47.9 / S v 152-153](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-01-10-ambapali/#9-sn-479-病经-gilānasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn52)
 {: id="fn-fn52"}
 
 \[53\] [SN 1.10 / S i 5](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-01-10-nala/#10-sn-110-住森林-araññasutta){: target="_blank" rel="noopener"}, Arañña Sutta。[&nbsp;↩&nbsp;](#fr-fn53)
@@ -2405,7 +2405,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[69\] 译者注：有关此主题的更多内容，请参阅第九章“神通与天人”。[&nbsp;↩&nbsp;](#fr-fn69)
 {: id="fn-fn69"}
 
-\[70\] 例如：[MN 6 / M i 34](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-006-akankheyya/){: target="_blank" rel="noopener"}；[MN 108 / M iii 13-14](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-108-gopakamoggallana/){: target="_blank" rel="noopener"}。请注意后期经典中关于佛陀时代之前的隐士和苦行者的故事，他们非常擅长禅那，并将禅那当作一种享乐（kīḷā）。这里使用了术语 jhāna-kīḷā，意指禅那作为一种游戏或作为苦行者闲暇时的享乐来源（例如：Ap. 18；AA. I. 304；DhA. IV. 55；JA. II. 55, 139, 272, 379, \[4/282\]）。偶尔也有记载，独觉佛（paccekabuddha）（SA. II. 190；AA. I. 173）和尚未证得阿罗汉果的佛法弟子从事 jhāna-kīḷā（DhA. III. 427；SnA. I. 15），但我从未见过佛陀或阿罗汉从事 jhāna-kīḷā 的记载。这一观察，可用来区分佛法中理想的生活方式，并区分处于不同修行阶段的人所适合的修行方式。[&nbsp;↩&nbsp;](#fr-fn70)
+\[70\] 例如 [MN 6 / M i 34](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-006-akankheyya/){: target="_blank" rel="noopener"}；[MN 108 / M iii 13-14](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-108-gopakamoggallana/){: target="_blank" rel="noopener"}。请注意后期经典中关于佛陀时代之前的隐士和苦行者的故事，他们非常擅长禅那，并将禅那当作一种享乐（kīḷā）。这里使用了术语 jhāna-kīḷā，意指禅那作为一种游戏或作为苦行者闲暇时的享乐来源（例如 Ap. 18；AA. I. 304；DhA. IV. 55；JA. II. 55, 139, 272, 379, \[4/282\]）。偶尔也有记载，独觉佛（paccekabuddha）（SA. II. 190；AA. I. 173）和尚未证得阿罗汉果的佛法弟子从事 jhāna-kīḷā（DhA. III. 427；SnA. I. 15），但我从未见过佛陀或阿罗汉从事 jhāna-kīḷā 的记载。这一观察，可用来区分佛法中理想的生活方式，并区分处于不同修行阶段的人所适合的修行方式。[&nbsp;↩&nbsp;](#fr-fn70)
 {: id="fn-fn70"}
 
 \[71\] 参见 [SN 54.11 / S v 325-326](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#21-sn-5411-一奢能伽罗经-icchānaṅgalasutta){: target="_blank" rel="noopener"}, Icchānaṅgala Sutta。[&nbsp;↩&nbsp;](#fr-fn71)
@@ -2420,7 +2420,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[74\] 即它不稳定、易变和易坏：Ps. II 40-41。[&nbsp;↩&nbsp;](#fr-fn74)
 {: id="fn-fn74"}
 
-\[75\] 此术语在义注中频繁使用，例如：DA. II. 426；MA. IV. 167；SA. III. 209；Vism. 410。对照《巴利三藏》中使用的术语“镇伏灭”（vikkhambhana-nirodha），见 Ps. II. 220。[&nbsp;↩&nbsp;](#fr-fn75)
+\[75\] 此术语在义注中频繁使用，例如 DA. II. 426；MA. IV. 167；SA. III. 209；Vism. 410。对照《巴利三藏》中使用的术语“镇伏灭”（vikkhambhana-nirodha），见 Ps. II. 220。[&nbsp;↩&nbsp;](#fr-fn75)
 {: id="fn-fn75"}
 
 \[76\] 参见第八章“止与观”中题为“心解脱与慧解脱”的部分。[&nbsp;↩&nbsp;](#fr-fn76)
@@ -2432,7 +2432,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[78\] 参见 [SN 45.149 / S v 45](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#81-sn-45149-力喻经-balasutta){: target="_blank" rel="noopener"}；[SN 46.1 / S v 63](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#1-sn-461-雪山经-himavantasutta){: target="_blank" rel="noopener"}；[SN 46.11 / S v 78](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-11-20-gilana/#1-sn-4611-生类经-pāṇasutta){: target="_blank" rel="noopener"}；[SN 47.3 / S v 143](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-01-10-ambapali/#3-sn-473-比丘经-bhikkhusutta){: target="_blank" rel="noopener"}；[SN 49.23–34 / S v 246](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-49-sammappadhana/sn-49-sammappadhana/#31-sn-4923-34-力喻等十二经-balakaraṇīyādisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn78)
 {: id="fn-fn78"}
 
-\[79\] 例如：[SN 46.31–32 / S v 91](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-31-40-nivarana/#1-sn-4631-善经之一-paṭhamakusalasutta){: target="_blank" rel="noopener"}；[SN 46.48–49 / S v 101](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-41-50-cakkavatti/#8-sn-4648-日轮经-ādiccasutta){: target="_blank" rel="noopener"}。这些出处仅与觉支（bojjhaṅga）有关，其他方面的出处参见前面的引用。[&nbsp;↩&nbsp;](#fr-fn79)
+\[79\] 例如 [SN 46.31–32 / S v 91](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-31-40-nivarana/#1-sn-4631-善经之一-paṭhamakusalasutta){: target="_blank" rel="noopener"}；[SN 46.48–49 / S v 101](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-41-50-cakkavatti/#8-sn-4648-日轮经-ādiccasutta){: target="_blank" rel="noopener"}。这些出处仅与觉支（bojjhaṅga）有关，其他方面的出处参见前面的引用。[&nbsp;↩&nbsp;](#fr-fn79)
 {: id="fn-fn79"}
 
 \[80\] 例如：戒（sīla）→ 无追悔（avippaṭisāra）→ 悦（pāmojja）→ 喜（pīti）→ 轻安（passaddhi）→ 乐（sukha）→ 定（samādhi）；参见 [AN 10.1–2 / A v 1-3](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn80)
@@ -2441,7 +2441,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[81\] Vism. 85。《巴利三藏》中有许多段落支持此论点。参见前一脚注中引用的关于依缘起过程培育定的段落。[&nbsp;↩&nbsp;](#fr-fn81)
 {: id="fn-fn81"}
 
-\[82\] 例如：[AN 10.1–2 / A v 1-3](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn82)
+\[82\] 例如 [AN 10.1–2 / A v 1-3](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-001-010-anisamsa/#1-an-101-解脱何因经-kimatthiyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn82)
 {: id="fn-fn82"}
 
 \[83\] [SN 56.1 / S v 414](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-01-10-samadhi/#1-sn-561-定经-samādhisutta){: target="_blank" rel="noopener"}, Samādhi Sutta。[&nbsp;↩&nbsp;](#fr-fn83)
@@ -2450,7 +2450,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[84\] 这里的“禅那”一词可以指专注于任何注意对象（ārammaṇūpanijjhāna）或对三法印（lakkhaṇūpanijjhāna）的禅修。[&nbsp;↩&nbsp;](#fr-fn84)
 {: id="fn-fn84"}
 
-\[85\] Vism. 85；NdA. II. 388；PsA. I. 17；DhsA. 118。《无碍解道》（Paṭisambhidāmagga）指出，不散乱（avikkhepa，不扰乱）是定和正定的目的（attha）（例如：Ps. I. 21, 30, 73-74）。[&nbsp;↩&nbsp;](#fr-fn85)
+\[85\] Vism. 85；NdA. II. 388；PsA. I. 17；DhsA. 118。《无碍解道》（Paṭisambhidāmagga）指出，不散乱（avikkhepa，不扰乱）是定和正定的目的（attha）（例如 Ps. I. 21, 30, 73-74）。[&nbsp;↩&nbsp;](#fr-fn85)
 {: id="fn-fn85"}
 
 \[86\] 参见 Vism. 141-169；VinA. I. 144-156；PsA. I. 181-193；DhsA. 114-118。在《摄阿毗达摩义论》（Abhidhammatthasaṅgaha，Comp.: Samuccayaparicchedo, Missakasaṅgaho）中提到了七种禅那因素，用喜受（somanassa）和忧受（domanassa）这两个因素来替代乐（sukha）。[&nbsp;↩&nbsp;](#fr-fn86)
@@ -2468,7 +2468,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[90\] Vism. 141。关于阿毗达摩对四禅、五禅以及各种禅那因素的原始解释，参见 Vbh. 263-268。[&nbsp;↩&nbsp;](#fr-fn90)
 {: id="fn-fn90"}
 
-\[91\] 参见 [SN 48.8–11 / S v 196-201](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#8-sn-488-应观五根经-daṭṭhabbasutta){: target="_blank" rel="noopener"}。佛陀没有直接教导五根的具体功能；这些直接教导见于 Vism. 129-130，它是经典段落的概要，例如：Ps. I. 16, 180；Ps. II. 21-22。[&nbsp;↩&nbsp;](#fr-fn91)
+\[91\] 参见 [SN 48.8–11 / S v 196-201](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#8-sn-488-应观五根经-daṭṭhabbasutta){: target="_blank" rel="noopener"}。佛陀没有直接教导五根的具体功能；这些直接教导见于 Vism. 129-130，它是经典段落的概要，例如 Ps. I. 16, 180；Ps. II. 21-22。[&nbsp;↩&nbsp;](#fr-fn91)
 {: id="fn-fn91"}
 
 \[92\] 译者注：关于四入流支，请参阅第七章“觉悟者”。[&nbsp;↩&nbsp;](#fr-fn92)
@@ -2585,7 +2585,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[129\] “四道”（catumagga）这个集合术语指明了阶段的数量，首次出现在义注中，通常以复合词的形式出现。参见 SA. I. 206；SA. II. 384；SnA. I. 6；PsA. I. 171；Vism. 688-689。它与术语“四果”（catuphala）配对。[&nbsp;↩&nbsp;](#fr-fn129)
 {: id="fn-fn129"}
 
-\[130\] 就我所知，“法之和合”（dhamma-sāmaggī）这个术语在《巴利三藏》中仅在此处（Nd. I. 132）使用过一次。在义注中更常使用，例如：NdA. I. 66；VbhA. 310。偶尔，术语 dhamma-sāmaggī 与术语“具足道者”（magga-samaṅgī）混淆，后者意指完全具备圣道四阶段之一的人（例如：Pug. 72）。在 [MN 108 / M iii 9](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-108-gopakamoggallana/){: target="_blank" rel="noopener"} 中使用了术语 dhamma-sāmaggī，但含义不同。[&nbsp;↩&nbsp;](#fr-fn130)
+\[130\] 就我所知，“法之和合”（dhamma-sāmaggī）这个术语在《巴利三藏》中仅在此处（Nd. I. 132）使用过一次。在义注中更常使用，例如 NdA. I. 66；VbhA. 310。偶尔，术语 dhamma-sāmaggī 与术语“具足道者”（magga-samaṅgī）混淆，后者意指完全具备圣道四阶段之一的人（例如 Pug. 72）。在 [MN 108 / M iii 9](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-108-gopakamoggallana/){: target="_blank" rel="noopener"} 中使用了术语 dhamma-sāmaggī，但含义不同。[&nbsp;↩&nbsp;](#fr-fn130)
 {: id="fn-fn130"}
 
 \[131\] MA. I. 83；KhA. 84。[&nbsp;↩&nbsp;](#fr-fn131)
@@ -2618,13 +2618,13 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[140\] [AN 2.58–60 / A i 77](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-053-118-dutiyapannasaka/#16-an-258-漏尽比丘与良象){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn140)
 {: id="fn-fn140"}
 
-\[141\] 忆念善行或自己的德行，例如：[MV 8 / Vin i 293-294](https://aipali.true-dhamma.com/vinaya/mv/mv-08-civara/){: target="_blank" rel="noopener"}；[MN 7 / M i 37-38](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-007-vattha/){: target="_blank" rel="noopener"}；[AN 6.10 / A iii 284-285](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-001-010-ahuneyya/#10-an-610-释氏摩诃那摩经-mahānāmasutta){: target="_blank" rel="noopener"}；[AN 11.11 / A v 328-329](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#1-an-1111-摩诃那摩之一-paṭhamamahānāmasutta){: target="_blank" rel="noopener"}。思惟特定教法并随后获得洞见，例如：[DN 33 / D iii 241-242](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 288](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 5.26 / A iii 21](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#6-an-526-五解脱处-vimuttāyatanasutta){: target="_blank" rel="noopener"}；Ps. I. 86。认识到自己的道德无瑕疵，例如：[DN 2 / D i 73-74](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[DN 13 / D i 249-250](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[MN 40 / M i 283](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-040-culaassapura/){: target="_blank" rel="noopener"}。定作为德行的果报，例如：[SN 35.97 / S iv 78-79](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#4-sn-3597-放逸住者经-pamādavihārīsutta){: target="_blank" rel="noopener"}；[SN 42.13 / S iv 353](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-42-gamani/sn-42-gamani/#113-sn-4213-婆多利耶问幻经-pāṭaliyasutta){: target="_blank" rel="noopener"}；[AN 11.2 / A v 312-313](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#2-an-112-不思经-cetanākaraṇīyasutta){: target="_blank" rel="noopener"}；作为不放逸的果报：[SN 55.40 / S v 398](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#10-sn-5540-难提-nandiyasakkasutta){: target="_blank" rel="noopener"}；作为符合七觉支修习的一部分，例如：[MN 118 / M iii 85](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-118-anapanassati/){: target="_blank" rel="noopener"}；[SN 46.3 / S v 67-69](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#3-sn-463-戒具足经-sīlasutta){: target="_blank" rel="noopener"}；Vbh. 227；由能振奋心的相（nimitta）产生，例如：[SN 47.10 / S v 156](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-01-10-ambapali/#10-sn-4710-比丘尼经-bhikkhunupassayasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn141)
+\[141\] 忆念善行或自己的德行，例如 [MV 8 / Vin i 293-294](https://aipali.true-dhamma.com/vinaya/mv/mv-08-civara/){: target="_blank" rel="noopener"}；[MN 7 / M i 37-38](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-007-vattha/){: target="_blank" rel="noopener"}；[AN 6.10 / A iii 284-285](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-001-010-ahuneyya/#10-an-610-释氏摩诃那摩经-mahānāmasutta){: target="_blank" rel="noopener"}；[AN 11.11 / A v 328-329](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#1-an-1111-摩诃那摩之一-paṭhamamahānāmasutta){: target="_blank" rel="noopener"}。思惟特定教法并随后获得洞见，例如 [DN 33 / D iii 241-242](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 288](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 5.26 / A iii 21](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#6-an-526-五解脱处-vimuttāyatanasutta){: target="_blank" rel="noopener"}；Ps. I. 86。认识到自己的道德无瑕疵，例如 [DN 2 / D i 73-74](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[DN 13 / D i 249-250](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[MN 40 / M i 283](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-040-culaassapura/){: target="_blank" rel="noopener"}。定作为德行的果报，例如 [SN 35.97 / S iv 78-79](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#4-sn-3597-放逸住者经-pamādavihārīsutta){: target="_blank" rel="noopener"}；[SN 42.13 / S iv 353](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-42-gamani/sn-42-gamani/#113-sn-4213-婆多利耶问幻经-pāṭaliyasutta){: target="_blank" rel="noopener"}；[AN 11.2 / A v 312-313](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-001-010-nissaya/#2-an-112-不思经-cetanākaraṇīyasutta){: target="_blank" rel="noopener"}；作为不放逸的果报：[SN 55.40 / S v 398](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#10-sn-5540-难提-nandiyasakkasutta){: target="_blank" rel="noopener"}；作为符合七觉支修习的一部分，例如 [MN 118 / M iii 85](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-118-anapanassati/){: target="_blank" rel="noopener"}；[SN 46.3 / S v 67-69](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#3-sn-463-戒具足经-sīlasutta){: target="_blank" rel="noopener"}；Vbh. 227；由能振奋心的相（nimitta）产生，例如 [SN 47.10 / S v 156](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-01-10-ambapali/#10-sn-4710-比丘尼经-bhikkhunupassayasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn141)
 {: id="fn-fn141"}
 
 \[142\] 括号内的部分揭示了在这种情况下悦的来源；在其他情况下提及了其他来源。括号外的部分是标准段落。[&nbsp;↩&nbsp;](#fr-fn142)
 {: id="fn-fn142"}
 
-\[143\] 例如：[SN 51.13 / S v 268](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-11-20-pasadakampana/#3-sn-5113-欲三摩地经-chandasamādhisutta){: target="_blank" rel="noopener"}；在 Vism. 88-89 中提及。[&nbsp;↩&nbsp;](#fr-fn143)
+\[143\] 例如 [SN 51.13 / S v 268](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-11-20-pasadakampana/#3-sn-5113-欲三摩地经-chandasamādhisutta){: target="_blank" rel="noopener"}；在 Vism. 88-89 中提及。[&nbsp;↩&nbsp;](#fr-fn143)
 {: id="fn-fn143"}
 
 \[144\] 参阅第十章“佛陀关于欲望的教导”。[&nbsp;↩&nbsp;](#fr-fn144)
@@ -2645,7 +2645,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[149\] 论藏对欲定（chanda-samādhi）提出了略微不同的定义，例如：比丘使热忱成为主导；因此他的心专注且一境。这称为因热忱而生起的定（参见 Vbh. 216-226）。[&nbsp;↩&nbsp;](#fr-fn149)
 {: id="fn-fn149"}
 
-\[150\] Vism. 84-435；其中一些技巧在以下文献中提及，例如：VinA. II. 414。[&nbsp;↩&nbsp;](#fr-fn150)
+\[150\] Vism. 84-435；其中一些技巧在以下文献中提及，例如 VinA. II. 414。[&nbsp;↩&nbsp;](#fr-fn150)
 {: id="fn-fn150"}
 
 \[151\] 出世间定是与“圣道”相关的定，称为“道定”（magga-samādhi）。出世间定的开展是培育智慧的一部分；培育智慧时，道定也同时得到培育；因此，它不必被区分为一个独立的因素（Vism. 89）。[&nbsp;↩&nbsp;](#fr-fn151)
@@ -2654,16 +2654,16 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[152\] 参见第十三章“善友”。[&nbsp;↩&nbsp;](#fr-fn152)
 {: id="fn-fn152"}
 
-\[153\] 这十种遍处禅（kasiṇa）在《清净道论》中提及。请注意，在《巴利三藏》中没有提及光明遍处（āloka-kasiṇa）；相反，作为第十个因素，有识遍处（viññāṇa-kasiṇa），而虚空遍处（ākāsa-kasiṇa）则被提及为第九个因素（例如：[DN 33 / D iii 268](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 77 / M ii 14-15](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-077-mahasakuludayi/){: target="_blank" rel="noopener"}；[AN 1.443–452 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#112-an-1443-452-修十遍等十经){: target="_blank" rel="noopener"}；[AN 10.25 / A v 46](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#5-an-1025-十遍处经-kasiṇasutta){: target="_blank" rel="noopener"}；[AN 10.29 / A v 60-61](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}；Ps. I. 95）。[&nbsp;↩&nbsp;](#fr-fn153)
+\[153\] 这十种遍处禅（kasiṇa）在《清净道论》中提及。请注意，在《巴利三藏》中没有提及光明遍处（āloka-kasiṇa）；相反，作为第十个因素，有识遍处（viññāṇa-kasiṇa），而虚空遍处（ākāsa-kasiṇa）则被提及为第九个因素（例如 [DN 33 / D iii 268](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 77 / M ii 14-15](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-077-mahasakuludayi/){: target="_blank" rel="noopener"}；[AN 1.443–452 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#112-an-1443-452-修十遍等十经){: target="_blank" rel="noopener"}；[AN 10.25 / A v 46](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#5-an-1025-十遍处经-kasiṇasutta){: target="_blank" rel="noopener"}；[AN 10.29 / A v 60-61](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}；Ps. I. 95）。[&nbsp;↩&nbsp;](#fr-fn153)
 {: id="fn-fn153"}
 
 \[154\] 这十种随念作为一个整体在《巴利三藏》中出现于：[AN 1.296–297 / A i 30](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#71-an-1296-297-随念的修习){: target="_blank" rel="noopener"}；[AN 1.473–482 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#115-an-1473-482-修十随念等十经){: target="_blank" rel="noopener"}；Nd. I. 6-7, 9-10, 491-492；Ps. I. 95；它们单独出现于许多其他地方。在《巴利三藏》中经常单独出现或作为另一个群体一部分的两个因素是身至念（kāyagatā-sati），以及最著名的安般念（ānāpānasati），它是这十种中最突出的。[&nbsp;↩&nbsp;](#fr-fn154)
 {: id="fn-fn154"}
 
-\[155\] 四无量心（appamaññā）在《巴利三藏》中非常频繁地出现，例如：[DN 13 / D i 250-251](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[DN 33 / D iii 223-224](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。这些素质在以下文献中称为四梵住（brahmavihāra），例如：[DN 17 / D ii 195-196](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-17-mahasudassana/){: target="_blank" rel="noopener"}；[MN 83 / M ii 82](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-083-maghadeva/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn155)
+\[155\] 四无量心（appamaññā）在《巴利三藏》中非常频繁地出现，例如 [DN 13 / D i 250-251](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[DN 33 / D iii 223-224](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。这些素质在以下文献中称为四梵住（brahmavihāra），例如 [DN 17 / D ii 195-196](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-17-mahasudassana/){: target="_blank" rel="noopener"}；[MN 83 / M ii 82](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-083-maghadeva/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn155)
 {: id="fn-fn155"}
 
-\[156\] 在《经藏》（Sutta Piṭaka）中，这种思惟伴随着十想（saññā）中的五种不净观（asubha）：例如：[AN 1.463–472 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#114-an-1463-472-修膨胀十想等十经){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn156)
+\[156\] 在《经藏》（Sutta Piṭaka）中，这种思惟伴随着十想（saññā）中的五种不净观（asubha）：例如 [AN 1.463–472 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#114-an-1463-472-修膨胀十想等十经){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn156)
 {: id="fn-fn156"}
 
 \[157\] 这种思惟有时被缩写为界差别（dhātu-vavaṭṭhāna）、界作意（dhātu-manasikāra）或界业处（dhātu-kammaṭṭhāna）；它出现在 [DN 22 / D ii 294](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 57-58](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}（即关于身念住〔kāyānupassanā-satipaṭṭhāna〕的部分）。[&nbsp;↩&nbsp;](#fr-fn157)
@@ -2708,7 +2708,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[170\] [SN 54.8 / S v 317](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#18-sn-548-灯喻经-padīpopamasutta){: target="_blank" rel="noopener"}, Padīpopama Sutta。[&nbsp;↩&nbsp;](#fr-fn170)
 {: id="fn-fn170"}
 
-\[171\] 译者注：想受灭（saññāvedayita-nirodha）= 灭尽定（nirodha-samāpatti）。见上文表 18.1“禅修业处、行者类型与成就范围”。请注意，根据义注师的说法，安般念（ānāpānasati）不能导致无色界禅那，因为他们认为无色界禅那依赖于遍处禅（kasiṇa）（例如：Vism. 324-325）。[&nbsp;↩&nbsp;](#fr-fn171)
+\[171\] 译者注：想受灭（saññāvedayita-nirodha）= 灭尽定（nirodha-samāpatti）。见上文表 18.1“禅修业处、行者类型与成就范围”。请注意，根据义注师的说法，安般念（ānāpānasati）不能导致无色界禅那，因为他们认为无色界禅那依赖于遍处禅（kasiṇa）（例如 Vism. 324-325）。[&nbsp;↩&nbsp;](#fr-fn171)
 {: id="fn-fn171"}
 
 \[172\] 安般念（ānāpānasati）作为身念住（kāyānupassanā-satipaṭṭhāna）的一个方面：[DN 22 / D ii 291](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 56](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}。《入出息念经》（Ānāpānasati Sutta）中描述了一种包含所有四念住的修行方式：[MN 118 / M iii 83-84](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-118-anapanassati/){: target="_blank" rel="noopener"}；[SN 54.10–16 / S v 323-340](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#110-sn-5410-金毗罗经-kimilasutta){: target="_blank" rel="noopener"}。其他对安般念十六阶段修行核心的描述：[BV 1.3 / Vin iii 70](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-03-tatiya/){: target="_blank" rel="noopener"}；[MN 62 / M i 425](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-062-maharahulovada/){: target="_blank" rel="noopener"}；[SN 54.1–10 / S v 311-323](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#11-sn-541-一法经-ekadhammasutta){: target="_blank" rel="noopener"}；[AN 10.60 / A v 111-112](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#10-an-1060-耆利摩难经-girimānandasutta){: target="_blank" rel="noopener"}。详细解释参见 Ps. I. 162-196。安般念也频繁出现在随念（anussati）列表和其他地方。[&nbsp;↩&nbsp;](#fr-fn172)
@@ -2729,7 +2729,7 @@ iddhi 作为“神通力”（超自然力量，常作 iddhi-pāṭihāriya）�
 \[177\] 律藏的义注将 assāsa 翻译为“呼气”，将 passāsa 翻译为“吸气”。然而，经藏的义注将这些术语反过来翻译：assāsa 翻译为“吸气”，passāsa 翻译为“呼气”（参见 Vism. 271）。在此，采用的是泰国普遍接受的翻译，与律藏义注一致。那些偏好经藏义注解释的人应自行转换。[&nbsp;↩&nbsp;](#fr-fn177)
 {: id="fn-fn177"}
 
-\[178\] 义注的观点是，初学禅修者只应练习第一个四组，即第一组的四个要素；随后的四组可在证得禅那之后练习。此外，前三个四组可用于止禅和观禅；然而，第四个四组只能用于观禅。参见 Vism. 275-276, 290。[&nbsp;↩&nbsp;](#fr-fn178)
+\[178\] 义注的观点是，初学禅修者只应练习第一个四组，即第一组的四项；随后的四组可在证得禅那之后练习。此外，前三个四组可用于止禅和观禅；然而，第四个四组只能用于观禅。参见 Vism. 275-276, 290。[&nbsp;↩&nbsp;](#fr-fn178)
 {: id="fn-fn178"}
 
 \[179\] 《清净道论》中解释这种计数方法的段落过于简短，导致了不同的解释。泰国、斯里兰卡和西方的解释往往有所不同。为了简明起见，我阐述了泰国所教导的方法：无论是从吸气还是呼气开始都没有关系，以更清晰者为准。为了展示原始体系，我说明了《清净道论》中所载的修行方法。修行者可以根据自己的意愿修改这个体系，好比现代禅修中心教导念诵佛陀（buddho）圣号，或使用计数以外的方法来保持对呼吸的专注（关键因素是找到一种善巧方便来保持心专注）。[&nbsp;↩&nbsp;](#fr-fn179)

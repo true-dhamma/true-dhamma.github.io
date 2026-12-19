@@ -905,7 +905,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > **附注 4.3　四种漏**
 > {: id="note-4-3"}
 >
-> 这四种漏分别称为欲漏（kāmāsava）、有漏（bhavāsava）、见漏（diṭṭhāsava）和无明漏（avijjāsava）。四漏的分类见于阿毗达摩；经藏（Suttanta Piṭaka）只提到三种，没有见漏（diṭṭhāsava）。见漏（diṭṭhāsava）是无明漏（avijjāsava）和有漏（bhavāsava）之间的中间因素：它依无明而确立，经由有漏表现出来。三漏：例如，[DN 16 / D ii 81](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[SN 38.8 / S iv 256](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-38-jambukhadaka/sn-38-jambukhadaka/#18-sn-388-漏烦恼经-āsavapañhāsutta){: target="_blank" rel="noopener"}。四漏：例如，Vbh. 373-374。“漏”（āsava）的含义可从几个意象来理解：向内流入的冲动、渗流、偏向，以及侵蚀心的痼疾。其中有漏的“有”，也可理解为“以自我为中心的追求”。MA. I. 67 说，见漏（diṭṭhāsava）摄于有漏（bhavāsava），因为对存在的渴望或对禅那的执着，与常见或断见等相关联。更多材料请参见 Nd. II. 7；DA. III. 999；VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā。
+> 这四种漏分别称为欲漏（kāmāsava）、有漏（bhavāsava）、见漏（diṭṭhāsava）和无明漏（avijjāsava）。四漏的分类见于阿毗达摩；经藏（Suttanta Piṭaka）只提到三种，没有见漏（diṭṭhāsava）。见漏（diṭṭhāsava）是无明漏（avijjāsava）和有漏（bhavāsava）之间的中间因素：它依无明而确立，经由有漏表现出来。三漏：例如 [DN 16 / D ii 81](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[SN 38.8 / S iv 256](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-38-jambukhadaka/sn-38-jambukhadaka/#18-sn-388-漏烦恼经-āsavapañhāsutta){: target="_blank" rel="noopener"}。四漏：例如 Vbh. 373-374。“漏”（āsava）的含义可从几个意象来理解：向内流入的冲动、渗流、偏向，以及侵蚀心的痼疾。其中有漏的“有”，也可理解为“以自我为中心的追求”。MA. I. 67 说，见漏（diṭṭhāsava）摄于有漏（bhavāsava），因为对存在的渴望或对禅那的执着，与常见或断见等相关联。更多材料请参见 Nd. II. 7；DA. III. 999；VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā。
 
 这些漏支配着未觉悟者的思想和行动，人却毫不知情。人把事物看作“我”或“我所”，也就是认作“我的”或“归我所有”，这一基本错误背后的推手就是漏，这是最根本的无明。漏是缘起的起点：漏一生起，无明也随之生起。无明于是成为行的条件，人便带着虚幻的“自我”感行事。所以也可以说，人并不自由，因为他们的行为受着自己没有察觉的意志冲动支配。
 
@@ -1093,7 +1093,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > 有身体，便因身思而在内生起乐和苦；有言语，便因语思而在内生起乐和苦；有意，便因意思而在内生起乐和苦。
 >
 > 以无明为条件，人自发地造作那缘生内在乐和苦的身行，或者在他人促使下造作那缘生内在乐和苦的身行。人要么故意造作那缘生内在乐和苦的身行，要么非故意地造作那缘生内在乐和苦的身行……人自发地造作那语行……人自发地造作那意行……或者在他人促使下……要么故意……要么非故意地造作那缘生内在乐和苦的意行。在所有这些情况下都有无明参与。  
-> 例如：[SN 12.25 / S ii 39-40](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#5-sn-1225-浮弥经-bhūmijasutta){: target="_blank" rel="noopener"}；对照 [DN 2 / D i 53-54](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[DN 29 / D iii 137](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}；[SN 5.9 / S i 134](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-05-bhikkhuni/sn-05-bhikkhuni/#19-sn-59-世罗经-selāsutta){: target="_blank" rel="noopener"}；[AN 6.37 / A iii 336-337](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-031-042-devata/#7-an-637-六支施物-chaḷaṅgadānasutta){: target="_blank" rel="noopener"}, [AN 6.95 / A iii 440](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-085-095-siti/#11-an-695-不可能处经之四-catutthaabhabbaṭṭhānasutta){: target="_blank" rel="noopener"}；[Ud 6.5 / Ud 69-70](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#5-ud-65-戏论二-dutiyanānātitthiyasutta){: target="_blank" rel="noopener"}；Vbh. 376-377
+> 例如 [SN 12.25 / S ii 39-40](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#5-sn-1225-浮弥经-bhūmijasutta){: target="_blank" rel="noopener"}；对照 [DN 2 / D i 53-54](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[DN 29 / D iii 137](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}；[SN 5.9 / S i 134](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-05-bhikkhuni/sn-05-bhikkhuni/#19-sn-59-世罗经-selāsutta){: target="_blank" rel="noopener"}；[AN 6.37 / A iii 336-337](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-031-042-devata/#7-an-637-六支施物-chaḷaṅgadānasutta){: target="_blank" rel="noopener"}, [AN 6.95 / A iii 440](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-085-095-siti/#11-an-695-不可能处经之四-catutthaabhabbaṭṭhānasutta){: target="_blank" rel="noopener"}；[Ud 6.5 / Ud 69-70](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#5-ud-65-戏论二-dutiyanānātitthiyasutta){: target="_blank" rel="noopener"}；Vbh. 376-377
 
 ### 二元论之四
 
@@ -1161,7 +1161,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > “……他们会给出这样的答案：‘世间是永恒的’‘世间不是永恒的’……‘众生死后既非存在也非不存在’。而当乔达摩大师被问及这些问题时，他为何不给出这样的答案呢？”
 >
 > “婆蹉，其他教派的游方者视色为我，或我拥有色，或色在我中，或我在色中。他们视受为我……视想为我……视行为我……视识为我，或我拥有识，或识在我中，或我在识中。所以，其他教派的游方者被问到这些问题时，会给出‘世间是永恒的……’之类的答案。但是如来、阿罗汉、等正觉者，不视色为我……也不视我在识中。所以，如来被问到这些问题时，不会给出这样的答案。”[\[74\]](#fn-fn74){:id="fr-fn74"}  
-> 例如：[SN 44.8 / S iv 395-396](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#18-sn-448-婆蹉瞿多经-vacchagottasutta){: target="_blank" rel="noopener"}, Vacchagotta Sutta
+> 例如 [SN 44.8 / S iv 395-396](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#18-sn-448-婆蹉瞿多经-vacchagottasutta){: target="_blank" rel="noopener"}, Vacchagotta Sutta
 
 还有一些关于业的错误学说和理论，也与缘起教法相冲突，这些将在“业的法则”一章另行讨论。[\[75\]](#fn-fn75){:id="fr-fn75"}
 
@@ -1214,7 +1214,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 >
 > 于是生起责备、欺骗、惩罚和争斗 → 智者看到政府的必要性；
 >
-> 于是形成了选举领袖或国王，即“刹帝利”（khattiya）的做法；一些人对社会腐败感到失望，于是到森林中生活，以摆脱邪恶并修习禅那；其中一些人住在人口稠密的地区附近，他们学习和撰写经文，于是有了“婆罗门”（brāhmaṇa）一词；那些有家庭并从事各种事业的人称为“吠舍”（vessa）；其他行为被认为是粗俗或低劣的人被称为“首陀”（sudda） →
+> 于是形成了选举领袖或国王，即“刹帝利”（khattiya）的做法；一些人对社会腐败感到失望，于是到森林中生活，以摆脱邪恶并修习禅那；其中一些人住在人口稠密的地区附近，他们学习和撰写经文，于是有了“婆罗门”（brāhmaṇa）一词；那些有家庭并从事各种事业的人称为“吠舍”（vessa）；其他行为被认为是粗俗或低劣的人被称为“首陀罗”（sudda） →
 >
 > 这四个群体中，都有成员舍弃各自的习俗，离开居家生活，出家为沙门（samaṇa）。
 
@@ -1318,16 +1318,16 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 ## 打破循环
 
-佛陀还说明了另一种通向苦灭的缘起过程。它的前半段与标准的生起过程相同，从无明一直到苦的生起。此后则不依次列出各缘起支如何止息，而是说明善法如何连贯相续，直至觉悟。这是一种不同的展开方式，并非逐支描述生起过程中各要素的止息。
+佛陀还说明了另一种通向苦灭的缘起过程。它的前半段与标准的生起过程相同，从无明一直到苦的生起。此后则不依次列出各缘起支如何止息，而是说明善法如何连贯相续，直至觉悟。这是一种不同的展开方式，并非逐支描述生起过程中各支的止息。
 
 这个纲要是重要的例子，说明怎样把道支运用于佛法修行体系。换句话说，它是成功地依道而行、达到圆满证悟的人所经历的过程。佛陀在许多场合都描述过这种解脱模式，细节略有不同：
 
 > 无明（avijjā） → 行（saṅkhāra） → 识（viññāṇa） → 名色（nāma-rūpa） → 六处（saḷāyatana） → 触（phassa） → 受（vedanā） → 爱（taṇhā） → 取（upādāna） → 有（bhava） → 生（jāti） → 苦（dukkha） → 信心（saddhā） → 悦（pāmojja） → 喜（pīti） → 轻安（passaddhi） → 乐（sukha） → 定（samādhi） → 如实知见（yathābhūta-ñāṇadassana） → 厌离（nibbidā） → 离贪（virāga） → 解脱（vimutti） → 漏尽智（khaya-ñāṇa）。[\[93\]](#fn-fn93){:id="fr-fn93"}  
 > [SN 12.23 / S ii 31](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#3-sn-1223-漏尽之缘经-upanisasutta){: target="_blank" rel="noopener"}, Upanisa Sutta
 
-这个过程从无明开始，直到苦，这里的苦（dukkha）代替了老死（jarāmaraṇa）和愁、悲、苦、忧、恼（soka-parideva-dukkha-domanassa-upāyāsā）。但从这里开始，它没有回到无明、重新开始苦的生起过程，而是转向善的、积极的方向：苦之后不再接续无明，而是生起信心。它最终达到漏尽智，不再回到无明。如果以苦为关键要素，那么苦之前和之后的要素数量相同。
+这个过程从无明开始，直到苦，这里的苦（dukkha）代替了老死（jarāmaraṇa）和愁、悲、苦、忧、恼（soka-parideva-dukkha-domanassa-upāyāsā）。但从这里开始，它没有回到无明、重新开始苦的生起过程，而是转向善的、积极的方向：苦之后不再接续无明，而是生起信心。它最终达到漏尽智，不再回到无明。如果以苦为中心，那么苦之前和之后的支数相同。
 
-这个新纲要可以分为两部分：第一部分，从无明到苦；第二部分，从信心到漏尽智。在第二部分，信心代替无明，成为起始要素。回顾本书前面的章节，可以认识到，这里的信心相当于“有纪律的”或已经减弱的无明。在这个阶段，无明不再完全“盲目”，而是透进了一丝理解，这一丝理解萌发为达到德行目标的愿望，最终绽放为真知和彻底解脱。
+这个新纲要可以分为两部分：第一部分，从无明到苦；第二部分，从信心到漏尽智。在第二部分，信心代替无明，成为起点。读过前面缘起一章的人会明白，这里的信心简单说就是受到压制、已被削弱的无明。也就是说，此时它已不再是盲目的无明，而是有了理解的种子，引导人朝向良好的目标前进，直至生起真知，最终解脱。
 
 这时，循环从无明推进到苦，人便会寻求出离。如果得到正确的教导，或仔细考察因果法则，对善生起信心（saddhā），就会生起喜悦、满足，以及逐步增进德行的决心，直到达到目标。
 
@@ -1351,7 +1351,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > 如理作意 → 悦 → 喜 → 轻安 → 乐 → 定 → 如实知见 → 厌离 → 离贪 → 解脱。  
 > [DN 34 / D iii 288](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}, Dasuttara Sutta
 
-这段教导并没有提出截然不同的观念，只是让这个过程始于人分析、运用智慧考察因果的能力。这个过程不是从信心开始，而是从如理作意开始（信心相当于把自己的智慧寄托于他人或他物）。如理作意引生如实了知诸法，也引生明亮而喜悦的心。后续的要素与前面几种模式相同。
+这段教导并没有提出截然不同的观念，只是让这个过程始于人分析、运用智慧考察因果的能力。这个过程不是从信心开始，而是从如理作意开始（信心相当于把自己的智慧寄托于他人或他物）。如理作意引生如实了知诸法，也引生明亮而喜悦的心。后续各支与前面几种模式相同。
 
 图 4.5：烦恼的灭尽之道
 {: style="text-align:center"}
@@ -1421,17 +1421,17 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 #### 梵行的圆满
 
-这种修行方式在经典中经常出现，称为梵行的圆满（[MN 76 / M i 521-522](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-076-sandaka/){: target="_blank" rel="noopener"}），也等同于三学（[DN 10 / D i 206-209](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-10-subha/){: target="_blank" rel="noopener"}）。根据这种模式，根律仪被归类于“定”之下；但在后来的文献中（例如 Vism. 15-16 和 Comp.: Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo），它被归类于戒行之下，称为根律仪戒（indriyasaṁvara-sīla），是四种遍净戒（pārisuddhi-sīla）的第二个要素。许多情况下未提及知足。另参见 [DN 2 / D i 62-85](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[MN 27 / M i 178-184](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-027-culahatthipadopama/){: target="_blank" rel="noopener"}；[MN 38 / M i 265-271](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}；[MN 51 / M i 344-349](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-051-kandaraka/){: target="_blank" rel="noopener"}；[MN 60 / M i 412](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-060-apannaka/){: target="_blank" rel="noopener"}；[MN 79 / M ii 38](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-079-culasakuludayi/){: target="_blank" rel="noopener"}；[MN 94 / M ii 162-164](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-094-ghotamukha/){: target="_blank" rel="noopener"}；[MN 101 / M ii 226-227](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-101-devadaha/){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 207-208](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[AN 10.99 / A v 203](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#9-an-1099-优波离-upālisutta){: target="_blank" rel="noopener"}；Dhtk. 27。
+这种修行方式在经典中经常出现，称为梵行的圆满（[MN 76 / M i 521-522](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-076-sandaka/){: target="_blank" rel="noopener"}），也等同于三学（[DN 10 / D i 206-209](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-10-subha/){: target="_blank" rel="noopener"}）。根据这种模式，根律仪被归类于“定”之下；但在后来的文献中（例如 Vism. 15-16 和 Comp.: Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo），它被归类于戒行之下，称为根律仪戒（indriyasaṁvara-sīla），是四种遍净戒（pārisuddhi-sīla）的第二种。许多情况下未提及知足。另参见 [DN 2 / D i 62-85](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[MN 27 / M i 178-184](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-027-culahatthipadopama/){: target="_blank" rel="noopener"}；[MN 38 / M i 265-271](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}；[MN 51 / M i 344-349](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-051-kandaraka/){: target="_blank" rel="noopener"}；[MN 60 / M i 412](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-060-apannaka/){: target="_blank" rel="noopener"}；[MN 79 / M ii 38](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-079-culasakuludayi/){: target="_blank" rel="noopener"}；[MN 94 / M ii 162-164](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-094-ghotamukha/){: target="_blank" rel="noopener"}；[MN 101 / M ii 226-227](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-101-devadaha/){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 207-208](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[AN 10.99 / A v 203](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#9-an-1099-优波离-upālisutta){: target="_blank" rel="noopener"}；Dhtk. 27。
 
-**戒行：**
+戒行：
 
 遇见佛陀（= 亲近善士） → 听闻正法 → 信心 → （“出家”为比丘） → 高尚的戒行（即无过之乐〔anavajja-sukha〕） +
 
-**禅定：**
+禅定：
 
 守护诸根（即无染之乐〔avyāseka-sukha〕） + 正念与正知 + 知足（santosa） → （在僻静处修习定） → 消除五盖（即悦〔pāmojja〕） → 四种禅那（即禅那之乐〔jhāna-sukha〕） →
 
-**智慧：**
+智慧：
 
 三明（vijjā）、六神通（abhiññā）或八明 → 解脱 → 漏尽智。
 
@@ -1494,7 +1494,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 *   正见 → 善趣（sugati） → 解脱（vimutti）。
 
-有人可能会提出异议：这个过程不包含任何与禅定相关的要素。日常生活中虽然通常不强调修习禅定，但与禅定相关的要素其实已包含在这个过程中：修习其他一切道支，都离不开正精进和正念。[\[109\]](#fn-fn109){:id="fr-fn109"}此外，禅定（samādhi）的一个定义是远离诸盖（nīvaraṇa），这对应于法行（dhamma-cariyā）的第八和第九个要素：不贪和不嗔。这里的贪欲（abhijjhā）或欲贪（kāma-chanda）指贪欲盖，嗔恚（byāpāda）指嗔恚盖。佛陀把不贪和不嗔归为心的圆满（citta-sampadā）。[\[110\]](#fn-fn110){:id="fr-fn110"}
+有人可能会提出异议：这个过程不包含任何与禅定相关的要素。日常生活中虽然通常不强调修习禅定，但与禅定相关的要素其实已包含在这个过程中：修习其他一切道支，都离不开正精进和正念。[\[109\]](#fn-fn109){:id="fr-fn109"}此外，禅定（samādhi）的一个定义是远离诸盖（nīvaraṇa），这对应于法行（dhamma-cariyā）的第八和第九项：不贪和不嗔。这里的贪欲（abhijjhā）或欲贪（kāma-chanda）指贪欲盖，嗔恚（byāpāda）指嗔恚盖。佛陀把不贪和不嗔归为心的圆满（citta-sampadā）。[\[110\]](#fn-fn110){:id="fr-fn110"}
 
 此外，从内在修行成长的角度来看，“法行”的整个过程都是为定的修习和圆满做准备。[\[111\]](#fn-fn111){:id="fr-fn111"}
 
@@ -1548,7 +1548,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 1.  此缘性（idappaccayatā）：包含十二缘起支的缘起法。[\[118\]](#fn-fn118){:id="fr-fn118"}
     
-2.  无常性（aniccatā）、苦性（dukkhatā）和无我性（anattatā）的法则。从义注开始，这三个要素称为“三法印”（tilakkhaṇa）。[\[119\]](#fn-fn119){:id="fr-fn119"}
+2.  无常性（aniccatā）、苦性（dukkhatā）和无我性（anattatā）的法则。从义注开始，这三条法则称为“三法印”（tilakkhaṇa）。[\[119\]](#fn-fn119){:id="fr-fn119"}
     
 
 这两项原理有一对专门术语：法住性（dhammaṭṭhitatā）和法定性（dhammaniyāmatā）。[\[120\]](#fn-fn120){:id="fr-fn120"}
@@ -1641,7 +1641,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 > “苦（dukkha）在‘如是’（tathā）的意义上如何成为谛（sacca）？苦有四义，都是如是、不虚妄、不变异的。即苦有逼迫义、有为义、热恼义、变异义……
 >
-> “生起（samudaya，苦的因）在‘如是’的意义上如何成为谛？生起有四义，都是如是、不虚妄、不变异的。即生起有积集义、因（nidāna，‘源头’）义、系缚义、障碍义……
+> “集（samudaya，苦的因）在‘如是’的意义上如何成为谛？集有四义，都是如是、不虚妄、不变异的。即集有积集义、因（nidāna，‘源头’）义、系缚义、障碍义……
 >
 > “灭（nirodha）在‘如是’的意义上如何成为谛？灭有四义，都是如是、不虚妄、不变异的。即灭有解脱义、寂静义、无为义、不死义……
 >
@@ -1694,7 +1694,7 @@ tathatā 这个词指的是“如”（tatha）的状态，就像 aniccatā 指�
 
 无常性（aniccatā）、苦性（dukkhatā）和无我性（anattatā）这三个词，以这种特定的语法形式，从来没有作为一组出现在三藏中，而是根据不同的情况分别使用。
 
-“无常性”（aniccatā）一词在三藏中虽然相当常见，但最常用于说明物质事物（rūpa-dhamma）的坏灭，包括讲肉体的死亡（maraṇa）。佛陀本人从未明确用过这个词，用它的是尊者舍利弗和其他弟子，阿毗达摩的解释中也出现过。佛陀用过“苦性”（dukkhatā）一词，但只用在三种苦这一组中，即苦苦、行苦和坏苦（dukkha-dukkhatā、saṅkhāra-dukkhatā、vipariṇāma-dukkhatā）。“无我性”（anattatā）这个词在三藏中没有出现。
+“无常性”（aniccatā）一词在三藏中虽然相当常见，但最常用于说明色法（rūpa-dhamma）的坏灭，包括讲肉体的死亡（maraṇa）。佛陀本人从未明确用过这个词，用它的是尊者舍利弗和其他弟子，阿毗达摩的解释中也出现过。佛陀用过“苦性”（dukkhatā）一词，但只用在三种苦这一组中，即苦苦、行苦和坏苦（dukkha-dukkhatā、saṅkhāra-dukkhatā、vipariṇāma-dukkhatā）。“无我性”（anattatā）这个词在三藏中没有出现。
 
 义注师们经常提及、解释这一组三个因素，于是想出了一种方便的简称，不必把三者一一列出，只在无常性（aniccatā）后面加上“始于”（ādi）即可，例如：aniccatādi-paṭisaṁyuttaṁ、aniccatādi-lakkhaṇattayaṁ、aniccatādi-vasena、aniccatādi-sāmaññalakkhaṇaṁ 和 aniccatādinaṁ。直到复注，才见到这三个词完整地并列在一起，不过这种情形也不多见。
 
@@ -1759,7 +1759,7 @@ tathatā 这个词指的是“如”（tatha）的状态，就像 aniccatā 指�
 经藏中有许多段落，是佛陀叙述自己出家和精进修行，直到觉悟的经过。[\[130\]](#fn-fn130){:id="fr-fn130"}其中一个关键段落讲的是他觉悟的时刻：
 
 > “当我的心如此得定……我将其导向漏尽智。我如实地直接了知：‘这是苦’‘这是苦集’‘这是苦灭’‘这是导向苦灭之道’。我如实地直接了知：‘这些是漏’‘这是漏集’‘这是漏灭’‘这是导向漏灭之道’。我如此知、如此见，心便解脱了……”  
-> 例如：[MN 36 / M i 247-249](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}, Mahāsaccaka Sutta
+> 例如 [MN 36 / M i 247-249](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}, Mahāsaccaka Sutta
 
 这段经文清楚地表明，佛陀在觉悟时证悟了四圣谛。这似乎与上面引用的经文有所不同，但仔细分析这些经文，就会发现它们本质上说的是同一件事。
 
@@ -1775,7 +1775,7 @@ tathatā 这个词指的是“如”（tatha）的状态，就像 aniccatā 指�
     
 3.  心的法则（citta-niyāma）：与心的功能相关的法则。
     
-4.  业的法则（kamma-niyāma）。
+4.  业的法则（kamma-niyāma）：关于业及其果报的法则。
     
 5.  法的法则（dhamma-niyāma）：因缘间的相互关系法则，尤其是事物依其本性自然而然呈现的规律。例如：依靠条件而存在的事物必然会终结，须陀洹自然不会退转，等等。
     
@@ -1985,7 +1985,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 
 欲爱、有爱和无有爱这三种爱的译法，特别是后两种，可能因为对这些术语理解不足、看法分歧而引起问题。以下几点或许有助于澄清：
 
-尽管有些经明确提及这三种爱，例如《转法轮经》[\[157\]](#fn-fn157){:id="fr-fn157"}、《众集经》（Saṅgīti Sutta）和《十上经》（Dasuttara Sutta）[\[158\]](#fn-fn158){:id="fr-fn158"}，但经藏从未明确概述或直接论及这三者的定义。所以，我们只能依靠阿毗达摩（Abhidhamma）和义注中的解释。然而，人们收集到的信息有时片面、不完整，或者无法把这些信息解释清楚，因此对这一主题产生了分歧和相互冲突的观点。
+尽管有些经明确提及这三种爱，例如《转法轮经》（Dhammacakkappavattana Sutta）[\[157\]](#fn-fn157){:id="fr-fn157"}、《众集经》（Saṅgīti Sutta）和《十上经》（Dasuttara Sutta）[\[158\]](#fn-fn158){:id="fr-fn158"}，但经藏从未明确概述或直接论及这三者的定义。所以，我们只能依靠阿毗达摩（Abhidhamma）和义注中的解释。然而，人们收集到的信息有时片面、不完整，或者无法把这些信息解释清楚，因此对这一主题产生了分歧和相互冲突的观点。
 
 经藏中虽然没有这三种爱的明确定义，但佛陀的一些教导和相关段落，对理解这些术语的含义有所启发。下面列出经藏、阿毗达摩和义注中的证据，供读者思考。
 
@@ -2060,7 +2060,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 > 〔或者，〕在这三种爱中，什么是欲爱？即伴随着欲界（kāma-dhātu）的欲求、迷恋……心意沉溺。这称为欲爱。伴随着色界与无色界（dhātu）的欲求、迷恋……心意沉溺，这称为有爱。伴随着断见的欲求、迷恋……心意沉溺，这称为无有爱。  
 > Vbh. 365
 
-前文提及的《如是语》第一部经的义注将“bhavābhave”解释为“陷入微小和巨大存在状态的心”，又给“bhava”另一种定义，即常见，给“abhava”的定义则是断见。[\[163\]](#fn-fn163){:id="fr-fn163"}心执着于存在与非存在，执着于常见和断见，因此这里的“bhava”和“vibhava”指的是有爱（bhava-taṇhā）和无有爱（vibhava-taṇhā）。前文提及的《如是语》第二部经的义注将“bhavābhave”解释为“微小和巨大的存在状态”，或者说，例如，执着于断见。[\[164\]](#fn-fn164){:id="fr-fn164"}同一部义注的另一部分这样解释“bhavābhavo”：bhava = 繁荣、增长（sampatti），abhava = 减少、衰退（vipatti）。[\[165\]](#fn-fn165){:id="fr-fn165"}
+前文提及的《如是语》第一部经的义注将 bhavābhave 解释为“陷入微小和巨大存在状态的心”，又给 bhava 另一种定义，即常见，给 abhava 的定义则是断见。[\[163\]](#fn-fn163){:id="fr-fn163"}心执着于存在与非存在，执着于常见和断见，因此这里的 bhava 和 vibhava 指的是有爱（bhava-taṇhā）和无有爱（vibhava-taṇhā）。前文提及的《如是语》第二部经的义注将 bhavābhave 解释为“微小和巨大的存在状态”，或者说，例如，执着于断见。[\[164\]](#fn-fn164){:id="fr-fn164"}同一部义注的另一部分这样解释 bhavābhavo：bhava = 繁荣、增长（sampatti），abhava = 减少、衰退（vipatti）。[\[165\]](#fn-fn165){:id="fr-fn165"}
 
 《经集》和《大义释》的义注中对《破裂前经》（见上文）的解释是：“Bhavāya vibhavāya vāti sassatāya ucchedāya vā”。这个解释可以译为：“〔对〕存在或非存在的〔爱〕，即对常住或断灭的〔爱〕。”[\[166\]](#fn-fn166){:id="fr-fn166"}有些译者在这里加上“对常见或断见的”一语，以与其他文本对应。
 
@@ -2093,7 +2093,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 3.  无有爱（vibhava-taṇhā）：对非存在的爱；与断见相关的欲望，这种欲望表达为对不存在或断灭的渴求。
     
 
-请注意，无有（vibhava）与有灭（bhava-nirodha）是不同的：无有指不存在、存在的终结、断灭；有灭指存在的止息、不再有进一步的生成，是值得追求的状态。如果这一点仍不清楚，请回顾上文提及的《见经》（Diṭṭhi Sutta）。
+请注意，无有（vibhava）与有灭（bhava-nirodha）是不同的：无有指没有有、有的断尽，也就是断灭；有灭指有（bhava）的息灭，也就是不再生起新的有，是值得追求的状态。如果这一点仍不清楚，请回顾上文提及的《见经》（Diṭṭhi Sutta）。
 
 ## 附录九：心识的详细描述
 
@@ -2107,43 +2107,43 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 
 佛陀所处的时代，人们热衷于这些问题，许多宗教宗派的领袖都参与这类辩论。可以说，这些是当时人们的标志性问题和观念。然而，人们过于沉溺其中，以致与自身存在的现实疏远了。与这些人在这个层面上辩论没有益处，所以佛陀的策略是保持沉默，不助长辩论，而是引导人们转向他所教导的主题。请参阅《佛法》第十九章“四圣谛”。[\[173\]](#fn-fn173){:id="fr-fn173"}
 
-\[1\] VismṬ.：《般若地品说》（Paññābhūminiddesavaṇṇanā），《缘起说》（Paṭiccasamuppādakathā-vaṇṇanā）指出，这种普遍的呈现有时也用于缘起的单一支（例如，[SN 12.62 / S ii 96-97](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#2-sn-1262-无闻经之二-dutiyaassutavāsutta){: target="_blank" rel="noopener"} 中的“触”），这时称为“单一主题缘起”（ekaṅga-paṭiccasamuppāda）。这种普遍的呈现与“此缘性”（idappaccayatā）一词相对应。[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] VismṬ.：《般若地品说》（Paññābhūminiddesavaṇṇanā），《缘起说》（Paṭiccasamuppādakathā-vaṇṇanā）指出，这种普遍的呈现有时也用于缘起的单一支（例如 [SN 12.62 / S ii 96-97](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#2-sn-1262-无闻经之二-dutiyaassutavāsutta){: target="_blank" rel="noopener"} 中的“触”），这时称为“单一主题缘起”（ekaṅga-paṭiccasamuppāda）。这种普遍的呈现与“此缘性”（idappaccayatā）一词相对应。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
-\[2\] 译者注：名色（nāma-rūpa）有“心与身”“心识与物质”“名与形”等多种译法。[&nbsp;↩&nbsp;](#fr-fn2)
+\[2\] \[本条脚注待删除\]译者注：名色（nāma-rūpa）有“心与身”“心识与物质”“名与形”等多种译法。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 例如：[SN 12.32 / S ii 52](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#2-sn-1232-伽拉罗经-kaḷārasutta){: target="_blank" rel="noopener"}, Kaḷāra Sutta。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 例如 [SN 12.32 / S ii 52](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#2-sn-1232-伽拉罗经-kaḷārasutta){: target="_blank" rel="noopener"}, Kaḷāra Sutta。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
-\[4\] 例如：[MN 38 / M i 266-267](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}, Mahātaṇhāsaṅkhaya Sutta。[&nbsp;↩&nbsp;](#fr-fn4)
+\[4\] 例如 [MN 38 / M i 266-267](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-038-mahatanhasankhaya/){: target="_blank" rel="noopener"}, Mahātaṇhāsaṅkhaya Sutta。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 例如：[SN 12.49 / S ii 77-78](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#9-sn-1249-圣弟子经-ariyasāvakasutta){: target="_blank" rel="noopener"}, Ariyasāvaka Sutta。[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 例如 [SN 12.49 / S ii 77-78](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#9-sn-1249-圣弟子经-ariyasāvakasutta){: target="_blank" rel="noopener"}, Ariyasāvaka Sutta。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] 例如：[SN 12.11 / S ii 11](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#1-sn-1211-食经-āhārasutta){: target="_blank" rel="noopener"}；[SN 12.64 / S ii 101](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#4-sn-1264-有贪经-atthirāgasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] 例如 [SN 12.11 / S ii 11](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#1-sn-1211-食经-āhārasutta){: target="_blank" rel="noopener"}；[SN 12.64 / S ii 101](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#4-sn-1264-有贪经-atthirāgasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
 \[7\] 阿毗达摩提到了二十四种缘，见《发趣论》（Paṭṭhāna）。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
-\[8\] 此缘性（idappaccayatā）是缘起的另一个名称。它也可以翻译为“条件因素的汇聚”。在后出的文献中，缘起有时也称为“因缘过程”（paccayākāra），意指诸法互为条件、相续生起的方式。义注和复注使用“paccayākāra”一词比“idappaccayatā”更频繁。[&nbsp;↩&nbsp;](#fr-fn8)
+\[8\] 此缘性（idappaccayatā）是缘起的另一个名称。它也可以翻译为“条件因素的汇聚”。在后出的文献中，缘起有时也称为“因缘过程”（paccayākāra），意指诸法互为条件、相续生起的方式。义注和复注使用 paccayākāra 一词比 idappaccayatā 更频繁。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
 \[9\] “原理”（dhātu）：这里指本来如此、自然成立的规律，不是独立恒常的实体。这与佛陀关于三法印（tilakkhaṇa）的教导几乎完全相同。见第三章“三法印”。[&nbsp;↩&nbsp;](#fr-fn9)
 {: id="fn-fn9"}
 
-\[10\] ālaya：执取、执着、依赖；对外部条件的依靠。[&nbsp;↩&nbsp;](#fr-fn10)
+\[10\] 执着（ālaya）：即执取、耽著、依赖，对外在条件的依靠。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
-\[11\] 例如：[SN 12.44 / S ii 73](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#4-sn-1244-世间经-lokasutta){: target="_blank" rel="noopener"}, Loka Sutta。[&nbsp;↩&nbsp;](#fr-fn11)
+\[11\] 例如 [SN 12.44 / S ii 73](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#4-sn-1244-世间经-lokasutta){: target="_blank" rel="noopener"}, Loka Sutta。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
 \[12\] [SN 12.38 / S ii 65](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#8-sn-1238-思经-cetanāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] [SN 12.43 / S ii 72-73](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#3-sn-1243-苦经-dukkhasutta){: target="_blank" rel="noopener"}, Dukkha Sutta。译者注：原书正文称本经为 Dukkhanirodha Sutta，并称下一注所引经为 Lokanirodha Sutta；本译正文依所引版本的题名，分别作《苦经》（Dukkha Sutta）与《世间经》（Loka Sutta）。[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] [SN 12.43 / S ii 72-73](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#3-sn-1243-苦经-dukkhasutta){: target="_blank" rel="noopener"}, Dukkha Sutta。〔译者注：原书正文称本经为《苦灭经》（Dukkhanirodha Sutta），并称下一注所引经为《世间灭经》（Lokanirodha Sutta）；本译正文依所引版本的题名，分别作《苦经》（Dukkha Sutta）与《世间经》（Loka Sutta）。〕[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
 \[14\] [SN 12.44 / S ii 73](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#4-sn-1244-世间经-lokasutta){: target="_blank" rel="noopener"}, Loka Sutta。[&nbsp;↩&nbsp;](#fr-fn14)
@@ -2152,7 +2152,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[15\] 《缘起分别论》中的《阿毗达摩分别》（Abhidhamma-Bhājanīya）：Vbh. 138-192。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] 〔译者注：一种“宇宙论论证”或“第一因论证”的形式。〕这种论证的一些支持者，把“无明”（avijjā）定义为一种“未知实体”，指作为生命起源的物质；另一些人把“无明”译为“不可知”或“不可测”，等同于神。而第二支“行”（saṅkhāra）一词，偶尔被错误地定义为“一切有为现象”。[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] 这种论证〔译者注：即“宇宙论论证”或“第一因论证”的一种〕的一些支持者，把“无明”（avijjā）定义为一种“未知实体”，指作为生命起源的物质；另一些人把“无明”译为“不可知”或“不可测”，等同于神。而第二支“行”（saṅkhāra）一词，偶尔被错误地定义为“一切有为现象”。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] 参见 Vism. 517-586；VbhA. 129-213，其中第 199-213 页说明了缘起在单一心识刹那中的完整过程。[&nbsp;↩&nbsp;](#fr-fn17)
@@ -2194,10 +2194,10 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[29\] 见《缘起分别论》（Paccayākāra-Vibhaṅga）：Vbh. 135-192；Vism. 517-586；VbhA. 129-213；Comp.: Paccayaparicchedo。[&nbsp;↩&nbsp;](#fr-fn29)
 {: id="fn-fn29"}
 
-\[30\] 关于这些定义，例如参见 [SN 12.2 / S ii 2-4](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#2-sn-122-分别经-vibhaṅgasutta){: target="_blank" rel="noopener"}；Vbh. 135-138。进一步的解释，参见上文所引《清净道论》和《分别论义注》（Vibhaṅga Aṭṭhakathā）的相关段落。[&nbsp;↩&nbsp;](#fr-fn30)
+\[30\] 关于这些定义，例如参见 [SN 12.2 / S ii 2-4](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#2-sn-122-分别经-vibhaṅgasutta){: target="_blank" rel="noopener"}；Vbh. 135-138。进一步的解释，参见上文所引《清净道论》（Visuddhimagga）和《分别论义注》（Vibhaṅga Aṭṭhakathā）的相关段落。[&nbsp;↩&nbsp;](#fr-fn30)
 {: id="fn-fn30"}
 
-\[31\] pubbanta、aparanta 和 pubbantāparanta，即过去、未来以及过去和未来，参见 Dhs. 195-196。[&nbsp;↩&nbsp;](#fr-fn31)
+\[31\] 过去、未来、过去和未来（pubbanta、aparanta、pubbantāparanta）：参见 Dhs. 195-196。[&nbsp;↩&nbsp;](#fr-fn31)
 {: id="fn-fn31"}
 
 \[32\] 身行（kāya-saṅkhāra）= 身思（kāya-sañcetanā），指经身体的二十种思行，即欲界的八种善思和十二种不善思。语行（vacī-saṅkhāra）= 语思（vacī-sañcetanā），指经言语的二十种思行，同上。意行（citta-saṅkhāra）= 意思（mano-sañcetanā），指意门的二十九种思行，它们尚未显现为身体或言语的沟通媒介（viññatti）。[&nbsp;↩&nbsp;](#fr-fn32)
@@ -2335,7 +2335,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[76\] [DN 15 / D ii 55-71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}。此处请注意，佛陀讨论与人心相关的缘起时，把爱（taṇhā）定义为六种爱：对色、声、香、味、触和法的爱。然而，讨论与社会相关的缘起时，他把爱定义为三种爱：欲爱（kāma-taṇhā）、有爱（bhava-taṇhā）和无有爱（vibhava-taṇhā）。[&nbsp;↩&nbsp;](#fr-fn76)
 {: id="fn-fn76"}
 
-\[77\] 这一组从爱开始的品质见于许多地方，称为九种“以爱为根的品质”（taṇhāmūlaka-dhamma），例如：[DN 34 / D iii 288-289](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 9.23 / A iv 400-401](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-021-031-sattavasa/#3-an-923-九渴爱根经-taṇhāmūlakasutta){: target="_blank" rel="noopener"}；Vbh. 390。Ps. I. 130 指出世间众生受这九种品质的束缚。[&nbsp;↩&nbsp;](#fr-fn77)
+\[77\] 这一组从爱开始的品质见于许多地方，称为九种“以爱为根的品质”（taṇhāmūlaka-dhamma），例如 [DN 34 / D iii 288-289](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 9.23 / A iv 400-401](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-021-031-sattavasa/#3-an-923-九渴爱根经-taṇhāmūlakasutta){: target="_blank" rel="noopener"}；Vbh. 390。Ps. I. 130 指出世间众生受这九种品质的束缚。[&nbsp;↩&nbsp;](#fr-fn77)
 {: id="fn-fn77"}
 
 \[78\] [Snp 49 / Sn 168-169](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#49-snp-49-争论经-kalahavivādasutta){: target="_blank" rel="noopener"}, Kalahavivāda Sutta。[&nbsp;↩&nbsp;](#fr-fn78)
@@ -2422,13 +2422,13 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[105\] [MN 41 / M i 287-288](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-041-saleyyaka/){: target="_blank" rel="noopener"}, Sāleyyaka Sutta。[&nbsp;↩&nbsp;](#fr-fn105)
 {: id="fn-fn105"}
 
-\[106\] 例如：[AN 10.176 / A v 266](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；也可译为“导向善趣的善行”。[&nbsp;↩&nbsp;](#fr-fn106)
+\[106\] 例如 [AN 10.176 / A v 266](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-167-177-janussoni/#10-an-10176-金匠淳陀-cundasutta){: target="_blank" rel="noopener"}；也可译为“导向善趣的善行”。[&nbsp;↩&nbsp;](#fr-fn106)
 {: id="fn-fn106"}
 
 \[107\] [AN 10.179 / A v 274](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-178-188-sadhu/#2-an-10179-圣法经-ariyadhammasutta){: target="_blank" rel="noopener"}；也可译为“导向高贵的品质”。[&nbsp;↩&nbsp;](#fr-fn107)
 {: id="fn-fn107"}
 
-\[108\] 也可译为“人道品质”。例如：MA. II. 21；SA. III. 101；AA. I. 58；VinṬ.：Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VismṬ.：Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn108)
+\[108\] 也可译为“人道品质”。例如 MA. II. 21；SA. III. 101；AA. I. 58；VinṬ.：Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VismṬ.：Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn108)
 {: id="fn-fn108"}
 
 \[109\] [MN 117 / M iii 71-78](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}。〔译者注：八正道可分为三部分，对应于三学：第 3、4、5 项构成增上戒学；第 6、7、8 项（包括正精进和正念）构成增上心学，这一部分整体上有时简称为定；第 1、2 项构成增上慧学。〕[&nbsp;↩&nbsp;](#fr-fn109)
@@ -2485,7 +2485,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[126\] Ps. I. 50。[&nbsp;↩&nbsp;](#fr-fn126)
 {: id="fn-fn126"}
 
-\[127\] 例如：DA. III. 1062；SA. II. 68, 126；PsA. I. 128；VbhA. 422；Vism. 604-605；VismṬ.：Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Vuṭṭhānagāminīvipassanākathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn127)
+\[127\] 例如 DA. III. 1062；SA. II. 68, 126；PsA. I. 128；VbhA. 422；Vism. 604-605；VismṬ.：Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Vuṭṭhānagāminīvipassanākathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn127)
 {: id="fn-fn127"}
 
 \[128\] [MV 1 / Vin i 4-5](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}。按三藏所述的事件顺序，这发生在佛陀觉悟后的第五周；义注的记载多出三周，因此是在第八周初。[&nbsp;↩&nbsp;](#fr-fn128)
@@ -2506,31 +2506,31 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[133\] 关于这组例子，参见 [MV 1 / Vin i 14](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MN 8 / M i 40](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-008-sallekha/){: target="_blank" rel="noopener"}；[MN 22 / M i 135-136](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 28 / M i 185-189](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-028-mahahatthipadopama/){: target="_blank" rel="noopener"}；[MN 35 / M i 232-235](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-035-culasaccaka/){: target="_blank" rel="noopener"}；[MN 62 / M i 421-422](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-062-maharahulovada/){: target="_blank" rel="noopener"}；[MN 140 / M iii 240](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-140-dhatuvibhanga/){: target="_blank" rel="noopener"}；[MN 146 / M iii 271-272](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-146-nandakovada/){: target="_blank" rel="noopener"}；[SN 12.61 / S ii 94](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#1-sn-1261-无闻经之一-assutavāsutta){: target="_blank" rel="noopener"}；[SN 12.70 / S ii 124](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#10-sn-1270-须深游方者经-susimaparibbājakasutta){: target="_blank" rel="noopener"}；[SN 18.1–20 / S ii 245-252](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-18-rahula/sn-18-rahula/#11-sn-181-眼经-cakkhusutta){: target="_blank" rel="noopener"}；[SN 22.8 / S iii 18](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#8-sn-228-执取与恐慌经之二-dutiyaupādāparitassanāsutta){: target="_blank" rel="noopener"}；[SN 22.45–46 / S iii 45](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#3-sn-2245-无常经-aniccasutta){: target="_blank" rel="noopener"}；[SN 22.59 / S iii 67-68](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#7-sn-2259-无我相经-anattalakkhaṇasutta){: target="_blank" rel="noopener"}；[SN 22.82 / S iii 104](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#10-sn-2282-满月经-puṇṇamasutta){: target="_blank" rel="noopener"}；[SN 22.151 / S iii 182](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-150-159-ditthi/#2-sn-22151-我所经-etaṃmamasutta){: target="_blank" rel="noopener"}；[SN 22.159 / S iii 187](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-150-159-ditthi/#10-sn-22159-阿难经-ānandasutta){: target="_blank" rel="noopener"}；[SN 24.2 / S iii 204](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-24-ditthi/sn-24-ditthi/#12-sn-242-我所经-etaṃmamasutta){: target="_blank" rel="noopener"}；[SN 24.71–96 / S iii 223](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-24-ditthi/sn-24-ditthi/#41-sn-2471-风不吹经-navātasutta){: target="_blank" rel="noopener"}；[SN 35.1–6 / S iv 1-4](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-01-12-anicca/#1-sn-351-内六处无常-ajjhattāniccasutta){: target="_blank" rel="noopener"}；[SN 35.32 / S iv 24-25](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-23-32-sabba/#10-sn-3532-有效熄灭六想之二-dutiyasamugghātasappāyasutta){: target="_blank" rel="noopener"}；[SN 35.62 / S iv 34-35](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-53-62-avijja/#10-sn-3562-灭尽一切取著之二-dutiyasabbupādānapariyādānasutta){: target="_blank" rel="noopener"}；[SN 35.71–73 / S iv 43-45](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#9-sn-3571-如实知见六触处经之一-paṭhamachaphassāyatanasutta){: target="_blank" rel="noopener"}；[SN 35.86 / S iv 54-55](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-84-93-channa/#3-sn-3586-简约经-saṃkhittadhammasutta){: target="_blank" rel="noopener"}；[SN 35.87 / S iv 58-59](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-84-93-channa/#4-sn-3587-阐陀经-channasutta){: target="_blank" rel="noopener"}；[SN 35.89 / S iv 63-64](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-84-93-channa/#6-sn-3589-婆醯迦经-bāhiyasutta){: target="_blank" rel="noopener"}；[SN 35.121 / S iv 105-106](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#8-sn-35121-教诫罗睺罗经-rāhulovādasutta){: target="_blank" rel="noopener"}；[SN 35.204–221 / S iv 151-156](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-168-227-satthipeyyala/#17-sn-35204-内六处过去凡无常者经-ajjhattātītayadaniccasutta){: target="_blank" rel="noopener"}；[SN 44.2 / S iv 382](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#12-sn-442-阿努罗陀经-anurādhasutta){: target="_blank" rel="noopener"}；[SN 44.7 / S iv 393](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#17-sn-447-目犍连经-moggallānasutta){: target="_blank" rel="noopener"}；[AN 3.134 / A i 284](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-134-146-yodhajiva/#1-an-3134-战士经-yodhājīvasutta){: target="_blank" rel="noopener"}；[AN 4.177 / A ii 164-165](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-171-180-sancetaniya/#7-an-4177-罗睺罗经-rāhulasutta){: target="_blank" rel="noopener"}；[AN 4.181 / A ii 171](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-181-190-brahmana/#1-an-4181-战士经-yodhājīvasutta){: target="_blank" rel="noopener"}；[AN 4.196 / A ii 202](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#6-an-4196-离车人萨尔哈经-sāḷhasutta){: target="_blank" rel="noopener"}；[AN 10.93 / A v 187](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#3-an-1093-云何见-kiṃdiṭṭhikasutta){: target="_blank" rel="noopener"} 等。表达相反意思的段落是：netaṁ mama, nesohamasmi, na eso me attā-ti。[&nbsp;↩&nbsp;](#fr-fn133)
 {: id="fn-fn133"}
 
-\[134\] 这段话只出现在少数地方，例如：[MN 28 / M i 185-189](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-028-mahahatthipadopama/){: target="_blank" rel="noopener"}；[SN 35.246 / S iv 197](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#9-sn-35246-琵琶经-vīṇopamasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn134)
+\[134\] 这段话只出现在少数地方，例如 [MN 28 / M i 185-189](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-028-mahahatthipadopama/){: target="_blank" rel="noopener"}；[SN 35.246 / S iv 197](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#9-sn-35246-琵琶经-vīṇopamasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn134)
 {: id="fn-fn134"}
 
-\[135\] 例如：[MN 72 / M i 485](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-072-aggivaccha/){: target="_blank" rel="noopener"}；[MN 109 / M iii 19](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-109-mahapunnama/){: target="_blank" rel="noopener"}；[MN 112 / M iii 32-36](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-112-chabbisodhana/){: target="_blank" rel="noopener"}；[SN 18.21 / S ii 252](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-18-rahula/sn-18-rahula/#23-sn-1821-随眠经-anusayasutta){: target="_blank" rel="noopener"}；[SN 21.2 / S ii 274-275](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-21-bhikkhu/sn-21-bhikkhu/#12-sn-212-优波低舍经-upatissasutta){: target="_blank" rel="noopener"}；[SN 22.71–72 / S iii 79-81](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-63-72-arahanta/#9-sn-2271-罗陀经-rādhasutta){: target="_blank" rel="noopener"}；[SN 22.82 / S iii 103](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#10-sn-2282-满月经-puṇṇamasutta){: target="_blank" rel="noopener"}；[SN 22.92 / S iii 136-137](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#10-sn-2292-罗睺罗经二-dutiyarāhulasutta){: target="_blank" rel="noopener"}；[SN 22.124 / S iii 169-170](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-113-125-dhammakathika/#12-sn-22124-劫波经-kappasutta){: target="_blank" rel="noopener"}；[SN 28.1–9 / S iii 235-238](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-28-sariputta/sn-28-sariputta/#11-sn-281-离欲经-vivekajasutta){: target="_blank" rel="noopener"}；[SN 35.69 / S iv 40-41](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#7-sn-3569-优波先那与毒蛇经-upasenaāsīvisasutta){: target="_blank" rel="noopener"}；[AN 3.32 / A i 132](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-031-040-devaduta/#2-an-332-阿难经-ānandasutta){: target="_blank" rel="noopener"}；[AN 6.104 / A iii 444](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-096-106-anisamsa/#9-an-6104-无有彼类-atammayasutta){: target="_blank" rel="noopener"}；[AN 7.49 / A iv 52-53](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#6-an-749-七想之二经-dutiyasaññāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn135)
+\[135\] 例如 [MN 72 / M i 485](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-072-aggivaccha/){: target="_blank" rel="noopener"}；[MN 109 / M iii 19](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-109-mahapunnama/){: target="_blank" rel="noopener"}；[MN 112 / M iii 32-36](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-112-chabbisodhana/){: target="_blank" rel="noopener"}；[SN 18.21 / S ii 252](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-18-rahula/sn-18-rahula/#23-sn-1821-随眠经-anusayasutta){: target="_blank" rel="noopener"}；[SN 21.2 / S ii 274-275](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-21-bhikkhu/sn-21-bhikkhu/#12-sn-212-优波低舍经-upatissasutta){: target="_blank" rel="noopener"}；[SN 22.71–72 / S iii 79-81](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-63-72-arahanta/#9-sn-2271-罗陀经-rādhasutta){: target="_blank" rel="noopener"}；[SN 22.82 / S iii 103](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#10-sn-2282-满月经-puṇṇamasutta){: target="_blank" rel="noopener"}；[SN 22.92 / S iii 136-137](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#10-sn-2292-罗睺罗经二-dutiyarāhulasutta){: target="_blank" rel="noopener"}；[SN 22.124 / S iii 169-170](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-113-125-dhammakathika/#12-sn-22124-劫波经-kappasutta){: target="_blank" rel="noopener"}；[SN 28.1–9 / S iii 235-238](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-28-sariputta/sn-28-sariputta/#11-sn-281-离欲经-vivekajasutta){: target="_blank" rel="noopener"}；[SN 35.69 / S iv 40-41](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#7-sn-3569-优波先那与毒蛇经-upasenaāsīvisasutta){: target="_blank" rel="noopener"}；[AN 3.32 / A i 132](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-031-040-devaduta/#2-an-332-阿难经-ānandasutta){: target="_blank" rel="noopener"}；[AN 6.104 / A iii 444](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-096-106-anisamsa/#9-an-6104-无有彼类-atammayasutta){: target="_blank" rel="noopener"}；[AN 7.49 / A iv 52-53](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#6-an-749-七想之二经-dutiyasaññāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn135)
 {: id="fn-fn135"}
 
-\[136\] 例如：[SN 12.61 / S ii 94](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#1-sn-1261-无闻经之一-assutavāsutta){: target="_blank" rel="noopener"}；[Snp 7 / Sn 22](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#7-snp-7-贱民经-vasalasutta){: target="_blank" rel="noopener"}；[Snp 30 / Sn 82](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#30-snp-30-孙陀利经-sundarikabhāradvājasutta){: target="_blank" rel="noopener"}；[Snp 40 / Sn 152](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#40-snp-40-洞窟八颂经-guhaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 44 / Sn 158-159](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#44-snp-44-衰老经-jarāsutta){: target="_blank" rel="noopener"}；[Snp 53 / Sn 184-185](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#53-snp-53-执杖经-attadaṇḍasutta){: target="_blank" rel="noopener"}；[Snp 59 / Sn 203](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#59-snp-59-弥德古问经-mettagūmāṇavapucchā){: target="_blank" rel="noopener"}；SA. II. 98；Nd1A. I. 16；VinA. II. 301。[&nbsp;↩&nbsp;](#fr-fn136)
+\[136\] 例如 [SN 12.61 / S ii 94](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#1-sn-1261-无闻经之一-assutavāsutta){: target="_blank" rel="noopener"}；[Snp 7 / Sn 22](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#7-snp-7-贱民经-vasalasutta){: target="_blank" rel="noopener"}；[Snp 30 / Sn 82](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#30-snp-30-孙陀利经-sundarikabhāradvājasutta){: target="_blank" rel="noopener"}；[Snp 40 / Sn 152](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#40-snp-40-洞窟八颂经-guhaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 44 / Sn 158-159](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#44-snp-44-衰老经-jarāsutta){: target="_blank" rel="noopener"}；[Snp 53 / Sn 184-185](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#53-snp-53-执杖经-attadaṇḍasutta){: target="_blank" rel="noopener"}；[Snp 59 / Sn 203](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#59-snp-59-弥德古问经-mettagūmāṇavapucchā){: target="_blank" rel="noopener"}；SA. II. 98；Nd1A. I. 16；VinA. II. 301。[&nbsp;↩&nbsp;](#fr-fn136)
 {: id="fn-fn136"}
 
-\[137\] 例如：DhA. IV. 97；SnA. II. 407, 517；Nd1A. I. 160；MA. II. 308。[&nbsp;↩&nbsp;](#fr-fn137)
+\[137\] 例如 DhA. IV. 97；SnA. II. 407, 517；Nd1A. I. 160；MA. II. 308。[&nbsp;↩&nbsp;](#fr-fn137)
 {: id="fn-fn137"}
 
-\[138\] 例如：[Snp 44 / Sn 159](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#44-snp-44-衰老经-jarāsutta){: target="_blank" rel="noopener"}；[Snp 49 / Sn 170](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#49-snp-49-争论经-kalahavivādasutta){: target="_blank" rel="noopener"}；[Snp 53 / Sn 185](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#53-snp-53-执杖经-attadaṇḍasutta){: target="_blank" rel="noopener"}；[Thag 16.1 / Thag 第 717 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-161-阿地目多长老偈-adhimuttattheragāthā){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn138)
+\[138\] 例如 [Snp 44 / Sn 159](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#44-snp-44-衰老经-jarāsutta){: target="_blank" rel="noopener"}；[Snp 49 / Sn 170](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#49-snp-49-争论经-kalahavivādasutta){: target="_blank" rel="noopener"}；[Snp 53 / Sn 185](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#53-snp-53-执杖经-attadaṇḍasutta){: target="_blank" rel="noopener"}；[Thag 16.1 / Thag 第 717 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-161-阿地目多长老偈-adhimuttattheragāthā){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn138)
 {: id="fn-fn138"}
 
-\[139\] 例如：Nd. I. 50, 121-122, 124-125, 128-129, 435, 440；Nd. II. 17。[&nbsp;↩&nbsp;](#fr-fn139)
+\[139\] 例如 Nd. I. 50, 121-122, 124-125, 128-129, 435, 440；Nd. II. 17。[&nbsp;↩&nbsp;](#fr-fn139)
 {: id="fn-fn139"}
 
 \[140\] 参见 Vbh. 383 及 Vbh. 345-346, 353-356 的相关内容。[&nbsp;↩&nbsp;](#fr-fn140)
 {: id="fn-fn140"}
 
-\[141\] 例如：[SN 22.89 / S iii 128-131](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#7-sn-2289-差摩经-khemakasutta){: target="_blank" rel="noopener"}；[AN 5.71–72 / A iii 85](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#1-an-571-心解脱果经之一-paṭhamacetovimuttiphalasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn141)
+\[141\] 例如 [SN 22.89 / S iii 128-131](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#7-sn-2289-差摩经-khemakasutta){: target="_blank" rel="noopener"}；[AN 5.71–72 / A iii 85](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#1-an-571-心解脱果经之一-paṭhamacetovimuttiphalasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn141)
 {: id="fn-fn141"}
 
-\[142\] 例如：[MV 1 / Vin i 3](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[DN 34 / D iii 273](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 22 / M i 139](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 62 / M i 424-425](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-062-maharahulovada/){: target="_blank" rel="noopener"}；[MN 122 / M iii 115](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-122-mahasunnata/){: target="_blank" rel="noopener"}；[SN 22.76 / S iii 83-84](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#4-sn-2276-阿罗汉经-arahantasutta){: target="_blank" rel="noopener"}；[SN 22.102 / S iii 156-157](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#10-sn-22102-无常想经-aniccasaññāsutta){: target="_blank" rel="noopener"}；[SN 35.241 / S iv 180-181](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#4-sn-35241-木块经之一-pathamadārukkhandhopamasutta){: target="_blank" rel="noopener"}；[AN 1.584–599 / A i 44](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#28-an-1584-599-能得十六种慧){: target="_blank" rel="noopener"}；[AN 4.38 / A ii 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#8-an-438-独处经-patilīnasutta){: target="_blank" rel="noopener"}；[AN 4.200 / A ii 216](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#10-an-4200-四类爱憎经-pemasutta){: target="_blank" rel="noopener"}；[AN 5.72 / A iii 85-86](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#2-an-572-心解脱果经之二-dutiyacetovimuttiphalasutta){: target="_blank" rel="noopener"}；[AN 6.29 / A iii 325](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#9-an-629-优陀夷六随念住经-udāyīsutta){: target="_blank" rel="noopener"}；[AN 9.1 / A iv 352](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#1-an-91-正觉-sambodhisutta){: target="_blank" rel="noopener"}；[AN 9.3 / A iv 358](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#3-an-93-弥醯经-meghiyasutta){: target="_blank" rel="noopener"}；[Ud 2.1 / Ud 10](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-02-mucalinda/#1-ud-21-目真邻陀树-mucalindasutta){: target="_blank" rel="noopener"}；[Ud 4.1 / Ud 37](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}；[Thag 6.9 / Thag 第 428 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-69-金得长老偈-purohitaputtajentattheragāthā){: target="_blank" rel="noopener"}；Nd. I. 224；Ps. I. 26；并参见 Vbh. 356 的定义。[&nbsp;↩&nbsp;](#fr-fn142)
+\[142\] 例如 [MV 1 / Vin i 3](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[DN 34 / D iii 273](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 22 / M i 139](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 62 / M i 424-425](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-062-maharahulovada/){: target="_blank" rel="noopener"}；[MN 122 / M iii 115](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-122-mahasunnata/){: target="_blank" rel="noopener"}；[SN 22.76 / S iii 83-84](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#4-sn-2276-阿罗汉经-arahantasutta){: target="_blank" rel="noopener"}；[SN 22.102 / S iii 156-157](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#10-sn-22102-无常想经-aniccasaññāsutta){: target="_blank" rel="noopener"}；[SN 35.241 / S iv 180-181](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#4-sn-35241-木块经之一-pathamadārukkhandhopamasutta){: target="_blank" rel="noopener"}；[AN 1.584–599 / A i 44](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#28-an-1584-599-能得十六种慧){: target="_blank" rel="noopener"}；[AN 4.38 / A ii 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#8-an-438-独处经-patilīnasutta){: target="_blank" rel="noopener"}；[AN 4.200 / A ii 216](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#10-an-4200-四类爱憎经-pemasutta){: target="_blank" rel="noopener"}；[AN 5.72 / A iii 85-86](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#2-an-572-心解脱果经之二-dutiyacetovimuttiphalasutta){: target="_blank" rel="noopener"}；[AN 6.29 / A iii 325](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#9-an-629-优陀夷六随念住经-udāyīsutta){: target="_blank" rel="noopener"}；[AN 9.1 / A iv 352](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#1-an-91-正觉-sambodhisutta){: target="_blank" rel="noopener"}；[AN 9.3 / A iv 358](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#3-an-93-弥醯经-meghiyasutta){: target="_blank" rel="noopener"}；[Ud 2.1 / Ud 10](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-02-mucalinda/#1-ud-21-目真邻陀树-mucalindasutta){: target="_blank" rel="noopener"}；[Ud 4.1 / Ud 37](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}；[Thag 6.9 / Thag 第 428 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-69-金得长老偈-purohitaputtajentattheragāthā){: target="_blank" rel="noopener"}；Nd. I. 224；Ps. I. 26；并参见 Vbh. 356 的定义。[&nbsp;↩&nbsp;](#fr-fn142)
 {: id="fn-fn142"}
 
 \[143\] 译者注：作者此处讨论的是泰语自称 ตัวกู（dtua goo，带强烈自我意味的“我”）；汉语中强调“我”“我的”的说法，也有类似的模糊与游移。[&nbsp;↩&nbsp;](#fr-fn143)
@@ -2539,13 +2539,13 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[144\] 关于 attā 和 attaniya 的主题，例如参见 [MN 22 / M i 138-141](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 43 / M i 297-298](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；[MN 57 / M i 388-389](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-057-kukkuravatika/){: target="_blank" rel="noopener"}；[SN 22.33 / S iii 34](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-33-42-natumhaka/#1-sn-2233-非你所有经之一-paṭhamanatumhākasutta){: target="_blank" rel="noopener"}；[SN 22.89 / S iii 128](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#7-sn-2289-差摩经-khemakasutta){: target="_blank" rel="noopener"}；[SN 35.101 / S iv 82](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#8-sn-35101-非汝所有经之一-paṭhamanatumhākasutta){: target="_blank" rel="noopener"}；[SN 35.138 / S iv 129](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-134-145-devadaha/#5-sn-35138-非你们所有经之一-paṭhamanatumhākasutta){: target="_blank" rel="noopener"}；[SN 35.234 / S iv 168](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-228-237-samudda/#7-sn-35234-优陀夷经-udāyīsutta){: target="_blank" rel="noopener"}；[SN 41.7 / S iv 296-297](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#17-sn-417-牛达多经-godattasutta){: target="_blank" rel="noopener"}；[AN 4.177 / A ii 165](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-171-180-sancetaniya/#7-an-4177-罗睺罗经-rāhulasutta){: target="_blank" rel="noopener"}；Nd. I. 222-223, 438-439；Nd. II. 43；Ps. I. 109；Ps. II. 36。[&nbsp;↩&nbsp;](#fr-fn144)
 {: id="fn-fn144"}
 
-\[145\] 例如：Nd. I. 280-281；DA. III. 721；SA. II. 269。[&nbsp;↩&nbsp;](#fr-fn145)
+\[145\] 例如 Nd. I. 280-281；DA. III. 721；SA. II. 269。[&nbsp;↩&nbsp;](#fr-fn145)
 {: id="fn-fn145"}
 
 \[146\] 义注解释例如见 MA. I. 182；MA. II. 110, 225, 279；SA. II. 213, 215；SA. II. 364；AA. II. 206, 380；AA. III. 152, 415；AA. IV. 31；VismṬ.：Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Maggāmaggavatthānakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn146)
 {: id="fn-fn146"}
 
-\[147\] 义注中有许多段落证实阿罗汉已舍弃“我慢”，例如：MA. I. 87；SA. I. 271；SA. II. 282；SA. III. 75；AA. III. 348；UdA. 102；ItA. II. 15；PsA. 116。[&nbsp;↩&nbsp;](#fr-fn147)
+\[147\] 义注中有许多段落证实阿罗汉已舍弃“我慢”，例如 MA. I. 87；SA. I. 271；SA. II. 282；SA. III. 75；AA. III. 348；UdA. 102；ItA. II. 15；PsA. 116。[&nbsp;↩&nbsp;](#fr-fn147)
 {: id="fn-fn147"}
 
 \[148\] 关于见（diṭṭhi）和慢（māna）之间的相似之处，请参见 Ps. I. 139；PsA. I. 279；DhsA. 240。关于已证得较高觉悟者身上仍有的慢（māna）和其他烦恼，请参见尊者阿那律（Anuruddha）的故事，载于 [AN 3.131 / A i 281](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-124-133-kusinara/#8-an-3131-阿那律经之二-dutiyaanuruddhasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn148)

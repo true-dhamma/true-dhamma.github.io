@@ -52,7 +52,7 @@ title: 第十六章：智慧道支 | 佛法 | Buddhadhamma
 
 > 比丘们，何为正见？了知苦，了知苦的生起，了知苦的止息，了知导向苦灭之道：这称为正见。  
 >
-> 例如：[DN 22 / D ii 311-312](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 9 / M i 48-49](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-009-sammaditthi/){: target="_blank" rel="noopener"}, [MN 10 / M i 62](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[SN 45.8 / S v 8-9](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#8-sn-458-分别经-vibhaṅgasutta){: target="_blank" rel="noopener"}；Vbh. 104, 235
+> 例如 [DN 22 / D ii 311-312](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 9 / M i 48-49](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-009-sammaditthi/){: target="_blank" rel="noopener"}, [MN 10 / M i 62](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[SN 45.8 / S v 8-9](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#8-sn-458-分别经-vibhaṅgasutta){: target="_blank" rel="noopener"}；Vbh. 104, 235
 
 其他定义包括：
 
@@ -371,15 +371,15 @@ diṭṭhi 最常被翻译为“见”，但它的含义也包括“信念”“
     
     因此，解释正思惟最好的方式是用否定，即没有贪婪、嗔恚和残酷。在思惟或沉思的过程中，如果能够戒除贪婪和嗔恚的思惟，或伤害他人的意图，那么思惟过程将是纯净的，并且很可能与真相相符。
     
-2.  按巴利语法，否定前缀“a-”有时取广义，既指所涉词语的具体反义，也指与所讨论品质不同的任何事物（意为“非此”或“缺少此”）。在其他情况下，它则特指所涉词语的反义。
+2.  按巴利语法，否定前缀 a- 有时取广义，既指所涉词语的具体反义，也指与所讨论品质不同的任何事物（意为“非此”或“缺少此”）。在其他情况下，它则特指所涉词语的反义。
     
     例如，不善（akusala）一词并非指“非善”（那可能指非善非恶的无记法），而是特指与善相对的不善。
     
     怨敌（amitta）一词并非指中立者，即并非“非朋友”，而是特指敌人。
     
-    然而，就正思惟而言，否定前缀“a-”取广义，既指反义，也指与所涉品质不同的任何事物。例如，无嗔恚思惟（abyāpāda-saṅkappa）既指慈心（与嗔恚相对），也指纯净、无偏见、无嗔恚的思惟。因此，慈爱等善法已然内在于正思惟这个道支之中。
+    然而，就正思惟而言，否定前缀 a- 取广义，既指反义，也指与所涉品质不同的任何事物。例如，无嗔恚思惟（abyāpāda-saṅkappa）既指慈心（与嗔恚相对），也指纯净、无偏见、无嗔恚的思惟。因此，慈爱等善法已然内在于正思惟这个道支之中。
     
-3.  否定前缀“a-”的含义，除了如上所述的广义之外，也比一个词的反义更确定和明确。这个前缀表示对某一对象完全彻底的否定，不留一丝痕迹。
+3.  否定前缀 a- 的含义，除了如上所述的广义之外，也比一个词的反义更确定和明确。这个前缀表示对某一对象完全彻底的否定，不留一丝痕迹。
     
     例如，无嗔恚思惟（abyāpāda-saṅkappa）指完全没有嗔恚的思惟，也就是无边无际、至高无上的慈心。这与其他一些宗教关于慈心和悲心的教导不同，那些教导声称只有特定群体的人或特定种类的众生才配得到慈爱，从而局限了这些品质。实际上，一切有情众生都值得慈爱。
     
