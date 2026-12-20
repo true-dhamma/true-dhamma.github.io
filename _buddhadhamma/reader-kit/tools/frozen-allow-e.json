@@ -160,5 +160,145 @@
   "round": "reader-e-misc1",
   "approved_by": "User 2026-12-19",
   "why": "附录主标题去巴利，与目录一致（User 2026-12-19 杂项）"
+ },
+ {
+  "kind": "headings",
+  "file": "path-factors-of-wisdom.md",
+  "before": "## 如理作意与健全人生的重要性",
+  "after": "## 导论",
+  "round": "reader-e-p095",
+  "approved_by": "User 2026-12-20",
+  "why": "P-095 A：本章首节标题系英译从第十五章复制，泰文无小标题，与第十七、十八章体例一致改「导论」"
+ },
+ {
+  "kind": "refs",
+  "file": "calm-and-insight.md",
+  "line": 370,
+  "before": [
+   "AA. III. 230",
+   "DA. III. 754",
+   "DA. III. 805",
+   "ItA. I. 169",
+   "MA. I. 239",
+   "MA. I. 301",
+   "SnA. II. 504",
+   "VibA. 215",
+   "Vism. 371, 587"
+  ],
+  "after": [
+   "AA. III. 230",
+   "DA. III. 754",
+   "DA. III. 805",
+   "ItA. I. 169",
+   "MA. I. 239",
+   "MA. I. 301",
+   "SnA. II. 504",
+   "VbhA. 215",
+   "Vism. 371, 587"
+  ],
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-096 A：VibA. → VbhA."
+ },
+ {
+  "kind": "refs",
+  "file": "calm-and-insight.md",
+  "line": 1090,
+  "before": [
+   "MA. IV 165"
+  ],
+  "after": [
+   "MA. IV. 165"
+  ],
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-096 A：MA. IV → MA. IV."
+ },
+ {
+  "kind": "refs",
+  "file": "calm-and-insight.md",
+  "line": 1132,
+  "before": [
+   "DA. III. 1057",
+   "MA. II. 174",
+   "MA. IV 158"
+  ],
+  "after": [
+   "DA. III. 1057",
+   "MA. II. 174",
+   "MA. IV. 158"
+  ],
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-096 A：MA. IV → MA. IV."
+ },
+ {
+  "kind": "refs",
+  "file": "dependent-origination.md",
+  "line": 2449,
+  "before": [
+   "Vism. 517-586"
+  ],
+  "after": [
+   "VbhA. 129-199",
+   "Vism. 517-586"
+  ],
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-096 A：VbhA: → VbhA."
+ },
+ {
+  "kind": "image_alt",
+  "file": "dependent-origination.md",
+  "before": "![烦恼灭尽之道流程图：十二缘起从无明到老死导向苦；以苦为起点，经信心、戒行、如理作意，依次生起悦、喜、轻安、乐、定、如实知见、厌离、离欲，达到解脱与烦恼灭尽](./images/diagrams/destruction-of-defilements.svg){: width=\"800\" height=\"1151\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![烦恼灭尽之道流程图：十二缘起从无明到老死导向苦；以苦为起点，经信心、戒行、如理作意，依次生起悦、喜、轻安、乐、定、如实知见、厌离、离贪，达到解脱与烦恼灭尽](./images/diagrams/destruction-of-defilements.svg){: width=\"800\" height=\"1151\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-096 A：替代文字「离欲」→「离贪」，与正文、词表一致"
+ },
+ {
+  "kind": "image_alt",
+  "file": "dependent-origination.md",
+  "before": "![从无明到解脱流程图：从无明到苦，再由苦经如理作意、信心与戒行，依次生起无悔、悦、喜、轻安、乐、定、如实知见、厌离、离欲，达到解脱与漏尽智](./images/diagrams/ignorance-to-liberation.svg){: width=\"800\" height=\"285\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![从无明到解脱流程图：从无明到苦，再由苦经如理作意、信心与戒行，依次生起无悔、悦、喜、轻安、乐、定、如实知见、厌离、离贪，达到解脱与漏尽智](./images/diagrams/ignorance-to-liberation.svg){: width=\"800\" height=\"285\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-096 A：同上"
+ },
+ {
+  "kind": "headings",
+  "file": "nibbana-supreme-peace.md",
+  "before": "## 附录二：现世与来世",
+  "after": "## 附录二：现法与后世",
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-097 A：与附录正文「现法／后世」术语一致"
+ },
+ {
+  "kind": "headings",
+  "file": "happiness.md",
+  "before": "## 智慧地受用感官之乐",
+  "after": "## 智慧地受用欲乐",
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-098 A（第 2 项 Claude 选「欲的转化」）：与下属 h3 及全章「欲乐」一致"
+ },
+ {
+  "kind": "headings",
+  "file": "happiness.md",
+  "before": "### 不受时间限制的乐",
+  "after": "### 恒常之乐",
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-098 A（第 2 项 Claude 选「欲的转化」）：与本节正文、导论列表「恒常之乐」一致"
+ },
+ {
+  "kind": "headings",
+  "file": "happiness.md",
+  "before": "### 培育感官之欲：从竞争到合作",
+  "after": "### 欲的转化：从竞争到合作",
+  "round": "reader-e-p096-098",
+  "approved_by": "User 2026-12-20",
+  "why": "P-098 A（第 2 项 Claude 选「欲的转化」）：标题与本节内容（转化带私心的欲）相符"
  }
 ]

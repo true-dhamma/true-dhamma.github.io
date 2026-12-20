@@ -16,7 +16,7 @@ core,faith/confidence,saddhā,信（saddhā）/信心；不用“信仰”除非
 core,wise reflection/wise attention,yoniso-manasikāra,如理作意；与他教外缘对举时为内缘。动作性说明可自然说自行如理思惟，不把一切内在因素等同此术语。〔T1及m-review-concepts-05〕,如理作意×470; 如理思惟×6
 core,heedfulness,appamāda,不放逸,不放逸×139; 精勤×30; 警觉×34
 core,wholesome desire,kusala-chanda,善法欲,善法欲×333; 善欲×3; 正当欲求×0
-core,desire to act,kattukamyatā-chanda,欲求行动（定义、解释处）；行欲（紧凑处）。可随善/不善心生起，不内在恒等善法欲；修道语境可由上下文限定善义〔B8-r2及m-review-concepts-01〕,
+core,desire to act,kattukamyatā-chanda,欲求行动（定义、解释处）；行欲（紧凑处）。同一章内不混用：第十章「欲」全章统一作「欲求行动」〔EP10，sp0-ch10-001〕。可随善/不善心生起，不内在恒等善法欲；修道语境可由上下文限定善义〔B8-r2及m-review-concepts-01〕,
 core,moderation in eating,bhojane-mattaññutā,食知节量（人：食知节量者）；不用饮食知量、食知量、饮食适量〔B8-r2 用户确认〕,
 core,craving,taṇhā,渴爱（taṇhā）为默认；缘起支、三爱名、戏论三法等紧凑列举中作“爱”；世间语境用“贪爱”或“贪欲”（见指南 G3-1）,渴爱×885; 贪爱×17; 爱×1593
 core,clinging/attachment,upādāna,取（缘起支）/执取；四取为欲取、见取、戒禁取、我语取。普通attachment可用执着；不混同rāga、parāmāsa或uggaha取相。upādāniya是可成为执取对象的。〔m-review-reader-02八项定向复核已落实〕,执取×368; 执着×463（全书字面频数，非错误/审阅计数）
@@ -126,7 +126,7 @@ core,suchness,tathatā,如是性（tathatā，作名称时，如 DO“如是性�
 core,life-continuum,bhavaṅga,有分（bhavaṅga）,有分×19; 有分心×7; 有分识×1; 潜意识×5
 core,mind-moment,cittakkhaṇa,心识刹那（阿毗达摩用语）。不用「心刹那」。附录四标题已于 t135u 解锁，与正文统一为「附录四：证得道果时的心识刹那」。,t135u：标题与正文均作心识刹那
 core,mind and matter/mentality-materiality,nāma-rūpa,名色,名色×95; 心物×3
-core,object/sense object,ārammaṇa,所缘。全书集合说法「六尘」可用：指六种所缘／六种外处（色、声、香、味、触、法），常与「六根」相对。它不是真常唯心或实有化用语。主译仍是「所缘」；已用「六所缘」「外六境」的定义句不因此改成「六尘」。勿把 kāmupādāna（欲取）译成六尘。〔t62u〕,所缘×462; 对象×292; 目标×527; 六尘×4
+core,object/sense object,ārammaṇa,所缘。全书集合说法「六尘」可用：指六种所缘／六种外处（色、声、香、味、触、法），常与「六根」相对。它不是真常唯心或实有化用语。主译仍是「所缘」；已用「六所缘」「外六境」的定义句不因此改成「六尘」。勿把 kāmupādāna（欲取）译成六尘。单独指第六所缘（dhamma／dhammārammaṇa）时作「法」或「法所缘」，不单作「法尘」〔EP05 sp1-ch05-002〕。〔t62u〕,所缘×462; 对象×292; 目标×527; 六尘×4
 core,Discourse/Sutta,sutta,经；具体经名用《……经》,经×1454; 经文×310
 core,verse,gāthā,偈,偈×115; 偈颂×57; 诗偈×7
 core,Bodhisatta,bodhisatta,菩萨,菩萨×28
@@ -796,7 +796,7 @@ pali-auto,,kicca,职责；四圣谛各谛应作之事（遍知、断、证、修
 pali-auto,,pañca-sīla,五戒（不作“五道德戒”）〔m-review-reader-C00〕,五戒×4; 五道德戒×1
 pali-auto,,sappurisa-dhamma,善士之法／善士法（sappurisa-dhamma）。亦用于「善士的七种品质／品德」。〔t135u〕,t135u 随主译统一
 pali-auto,,kusaladhamma-chanda,善法欲；欲求善法。与广义中性的chanda区分，按上下文也可自然释为向善的意愿〔m-review-concepts-01〕,欲求贤善品质×1; 品质×1; 欲求×1; 提到善欲×1; 欲望×1
-pali-auto,,sammati,世俗约定；sammati-niyāma为人为约定的世俗法，不与lokiya/loka-dhamma世间法混同。〔m-review-concepts-05〕,世俗约定×1; 世俗×1; 世俗谛×1
+pali-auto,,sammati,世俗约定；sammati-niyāma为人为约定的世俗法，不与lokiya/loka-dhamma世间法混同。业的法则一章 sammati-niyāma 与标题一致作「世俗规约」，正文 social／human conventions 统一作「世俗规约」「人的规约」，不作「社会规范」〔EP05 sp2-ch05-001〕。〔m-review-concepts-05〕,世俗约定×1; 世俗×1; 世俗谛×1
 pali-auto,,sappurisa-saṁseva,亲近善士／与善士交往（sappurisa-saṁseva）。〔t135u〕,t135u 随主译统一
 pali-auto,,thīna-middha,作为五盖独立列项用昏沉睡眠盖；词义解释、普通情绪/心所/子因素仍依语境，不将所有同词都限定为盖〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
 pali-auto,,samudaya-vāra,缘起的生起过程；与nirodha-vāra止息过程对举。实际轮回循环及经典此生故彼生等句依义保留，不为字数抹去法数。〔m-review-concepts-05〕,生起之轮×2; 集起循环×1; 集起支分×1
@@ -975,3 +975,9 @@ reader-e-e15,low arts,tiracchāna-vijjā,旁生术（与超自然章一致；不
 reader-e-e16,conduct,cariya,行持（一般的行为之道，如第十六章开篇「行持可以分为三个阶段」；勿与 sucarita「善行」混用；六性行语境仍作「性行」）〔reader-e-e16，sp2-ch16-002、sp2-ch16-006〕,
 reader-e-e16,affection,sineha,爱着（对个人的偏爱执着，如 putta-sineha 对子女的爱着；慈的缺陷 sinehasambhavo vipatti「生起爱着」；不作「爱恋」）〔reader-e-e16，sp0-ch16-005〕,
 reader-e-e16,ripening in the aggregates,upadhivepakka,感得五取蕴果报（MN 117 定式：「有漏、属于福德分、感得五取蕴果报的正见／正思惟」，对举「圣、无漏、出世间、属于道支的正见／正思惟」）〔reader-e-e16，sp3-ch16-004、sp0-ch16-012〕,
+reader-e-ep02,contact formula,tiṇṇaṃ saṅgati phasso,三者和合是触（经文套语；正文解说作「三者的和合」，不作会合／聚合）〔reader-e-ep02，sp0-ch02-004〕,
+reader-e-ep03,"this is mine, this I am, this is my self",etaṁ mama eso’ham asmi eso me attā,这是我的，我就是这个，这是我的自我（esohamasmi 作「我就是这个」，第四章附录三据此与慢「我是」对应；否定式作「这不是我的，这不是我，这不是我的自我」）〔reader-e-ep03／ep04 撤回改动，sp0-ch03-004〕,
+reader-e-ep04,"doctrine, view (-vāda)",vāda,作学说或宗派主张时译「论」或「学说」（常见论、断灭论、极端实在论）；不作「教义」（教义只用于宗教／佛教的教导）〔reader-e-ep04，sp1-ch04-002〕,
+reader-e-e17,eightfold precepts with livelihood as eighth,ājīvaṭṭhamaka-sīla,以正命为第八的戒（正语、正业、正命三道支细分的八项；不作「以活命为第八的戒」）〔reader-e-e17，sp2-ch17-003#2〕,
+reader-e-e17,five principles,pañca-dhamma,两义区分：早期三藏指五戒本身时作「五法」（必要时注明指五戒）；后世与五戒相配的五种善德（เบญจธรรม／pañcakalyāṇa-dhamma）作「五法」或「五善法」，行文中点明所指，免与前义混淆〔reader-e-e17，sp2-ch17-003#3〕,
+reader-e-e17,monastic duties,vatta,行仪（比丘日常起居、侍奉等规矩，区别于 vata 禁行／誓愿）〔reader-e-e17，sp6-ch17-002#2〕,

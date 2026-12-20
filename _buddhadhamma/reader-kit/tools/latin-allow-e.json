@@ -1963,7 +1963,6 @@
    "māna"
   ],
   "after": [
-   "Dhamma",
    "asmimāna",
    "asmimāna",
    "attā",
@@ -1984,8 +1983,8 @@
    "māna",
    "māna"
   ],
-  "round": "reader-e-e00",
-  "why": "T40-18（sp7-ch04-013#1、sp7-ch04-013#2）"
+  "round": "reader-e-e00+reader-e-ep04",
+  "why": "T40-18（sp7-ch04-013#1、sp7-ch04-013#2） ＋ reader-e-ep04：EP04：分号改逗号或句号（前后是承接、补充，不是并列分句）；去括注（sp0-ch04-001#22、sp1-ch04-037）"
  },
  {
   "file": "faith-and-confidence.md",
@@ -2460,12 +2459,13 @@
    "visaṅkhāra"
   ],
   "after": [
+   "Brahman",
    "paramātman",
    "saṅkhata-dhammā",
    "visaṅkhāra"
   ],
-  "round": "reader-e-e00",
-  "why": "T40-18（sp7-ch06-013）"
+  "round": "reader-e-e00+reader-e-ep06",
+  "why": "T40-18（sp7-ch06-013） ＋ reader-e-ep06：EP06：此处指印度教的梵，非梵天；「实相」直译腔（sp0-ch06-021、sp1-ch06-016、sp2-ch06-017）"
  },
  {
   "file": "nibbana-supreme-peace.md",
@@ -3395,11 +3395,10 @@
    "dukkha"
   ],
   "after": [
-   "anattā",
-   "dukkha"
+   "anattā"
   ],
-  "round": "reader-e-e00",
-  "why": "T40-18（sp7-ch03-004#2）"
+  "round": "reader-e-e00+reader-e-ep03",
+  "why": "T40-18（sp7-ch03-004#2） ＋ reader-e-ep03：EP03：同上（sp0-ch03-013#1、sp1-ch03-007）"
  },
  {
   "file": "three-characteristics.md",
@@ -4408,13 +4407,14 @@
   ],
   "after": [
    "abhiññā",
+   "abhiññā",
    "iddhi",
    "lokiya",
    "lokuttara",
    "pāṭihāriya"
   ],
-  "round": "reader-e（P-077 英文专项）",
-  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+  "round": "reader-e（P-077 英文专项）+reader-e-ep09",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论 ＋ reader-e-ep09：EP09：双冒号；abhiññā 限定为五种世间证智（漏尽智属出世间）；「作者尊者」语序；「实在」易生歧义（sp0-ch09-028#1、sp0-ch09-028#2、sp0-ch09-028#3、sp0-ch09-028#4）"
  },
  {
   "file": "three-characteristics.md",
@@ -5336,7 +5336,7 @@
    "UdA",
    "VbhA",
    "VinA",
-   "VinT",
+   "VinṬ",
    "VinṬ",
    "VismṬ",
    "VismṬ",
@@ -5344,8 +5344,8 @@
    "nbsp",
    "nbsp"
   ],
-  "round": "reader-e-pre-e08",
-  "why": "P-082③（User 2026-12-16 按推荐）：脚注〔29〕VinṬ. 复注篇名 Paṭhamapaññatti 补 t"
+  "round": "reader-e-pre-e08+reader-e-ep05",
+  "why": "P-082③（User 2026-12-16 按推荐）：脚注〔29〕VinṬ. 复注篇名 Paṭhamapaññatti 补 t ＋ reader-e-ep05：EP05：P-096 已决（User 2026-12-20，A）：VinṬ. 少下点，与同条后文一致（sp0-ch05-055）"
  },
  {
   "file": "nibbana-supreme-peace.md",
@@ -6246,5 +6246,590 @@
   ],
   "round": "reader-e-e16",
   "why": "E16：TH แตไมเกี่ยวของในกรณีที่กําลังจะพูดถึง；补 cetanā（sp0-ch16-053、sp1-ch16-054、sp3-ch16-060）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 361,
+  "before": [
+   "dukkha"
+  ],
+  "after": [
+   "dukkha",
+   "dukkha"
+  ],
+  "round": "reader-e-ep03",
+  "why": "EP03：「识蕴是苦」属第二段，移回段末（sp0-ch03-013#1、sp1-ch03-007）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 692,
+  "before": [
+   "A",
+   "B",
+   "atta-sāra",
+   "suññato"
+  ],
+  "after": [
+   "atta-sāra",
+   "suññato"
+  ],
+  "round": "reader-e-ep03",
+  "why": "EP03：中文泛称（sp0-ch03-017）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1982,
+  "before": [
+   "dukkha-dukkha",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "dukkha-dukkha",
+   "dukkha-dukkhatā",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-ep03",
+  "why": "EP03：与正文条目词形一致（sp0-ch03-031#1）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1985,
+  "before": [
+   "nbsp",
+   "nbsp",
+   "saṅkhāra-dukkha"
+  ],
+  "after": [
+   "nbsp",
+   "nbsp",
+   "saṅkhāra-dukkha",
+   "saṅkhāra-dukkhatā"
+  ],
+  "round": "reader-e-ep03",
+  "why": "EP03：同上（sp0-ch03-031#2）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2152,
+  "before": [
+   "Abhidhamma-Bhājanīya",
+   "Vbh",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Abhidhamma-bhājanīya",
+   "Vbh",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-ep04",
+  "why": "EP04：Abhidhamma-bhājanīya 拼写统一（sp0-ch04-033#1）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2251,
+  "before": [
+   "Abhidhammabhājanīya",
+   "Sammohavinodanī",
+   "VbhA",
+   "Vibhaṅga",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Abhidhamma-bhājanīya",
+   "Sammohavinodanī",
+   "VbhA",
+   "Vibhaṅga",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-ep04",
+  "why": "EP04：同上（sp0-ch04-033#2）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 1876,
+  "before": [
+   "khandha",
+   "pavatti-kāla",
+   "paṭisandhi",
+   "vipāka"
+  ],
+  "after": [
+   "pavatti-kāla",
+   "paṭisandhi",
+   "vipāka"
+  ],
+  "round": "reader-e-ep05",
+  "why": "EP05：同上（sp2-ch05-032#3）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 1453,
+  "before": [
+   "Bhāgo",
+   "Bhāgo",
+   "Dutiyo",
+   "Kammaṭṭhānaggahaṇaniddesavaṇṇanā",
+   "Pariññādippabhedakathāvaṇṇanā",
+   "Paṭhamo",
+   "Samādhicatukkavaṇṇanā",
+   "Vism",
+   "VismṬ",
+   "nbsp",
+   "nbsp",
+   "nibbedhabhāgiya-samādhi",
+   "nibbedhabhāgiya-samādhi",
+   "vipassanā-samādhi",
+   "vipassanā-samādhi",
+   "Ñāṇadassanavisuddhiniddesavaṇṇanā"
+  ],
+  "after": [
+   "Bhāgo",
+   "Bhāgo",
+   "Dutiyo",
+   "Kammaṭṭhānaggahaṇaniddesavaṇṇanā",
+   "Pariññādippabhedakathāvaṇṇanā",
+   "Paṭhamo",
+   "Samādhicatukkavaṇṇanā",
+   "Vism",
+   "VismṬ",
+   "nbsp",
+   "nbsp",
+   "nibbedhabhāgiya-samādhi",
+   "vipassanā-samādhi",
+   "Ñāṇadassanavisuddhiniddesavaṇṇanā"
+  ],
+  "round": "reader-e-ep06",
+  "why": "EP06：等号句改中文表述（sp2-ch06-025）"
+ },
+ {
+  "file": "awakened-beings.md",
+  "line": 2229,
+  "before": [],
+  "after": [
+   "Kīṭāgiri",
+   "Sutta"
+  ],
+  "round": "reader-e-ep07",
+  "why": "EP07：句子理顺（sp2-ch07-050）"
+ },
+ {
+  "file": "the-supernatural-and-the-divine.md",
+  "line": 88,
+  "before": [
+   "Brahmā"
+  ],
+  "after": [
+   "Brahmaloka"
+  ],
+  "round": "reader-e-ep09",
+  "why": "EP09：句子理顺（sp0-ch09-009）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 118,
+  "before": [],
+  "after": [
+   "yoniso-manasikāra"
+  ],
+  "round": "reader-e-ep10",
+  "why": "EP10：句子理顺（sp0-ch10-008）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 231,
+  "before": [
+   "Tattha",
+   "ayaṁ",
+   "bhikkhu",
+   "bhāveti",
+   "chandiddhipādo",
+   "chandiddhipādo",
+   "chandikatā",
+   "chando",
+   "dhammacchando",
+   "idha",
+   "jhānaṁ",
+   "katamo",
+   "kattukamyatā",
+   "kusalo",
+   "lokuttaraṁ",
+   "samaye",
+   "samaye",
+   "tasmiṁ",
+   "vuccati",
+   "yasmiṁ",
+   "yo"
+  ],
+  "after": [
+   "Idha",
+   "Tattha",
+   "ayaṁ",
+   "bhikkhu",
+   "bhāveti",
+   "chandiddhipādo",
+   "chandiddhipādo",
+   "chandikatā",
+   "chando",
+   "dhammacchando",
+   "jhānaṁ",
+   "katamo",
+   "kattukamyatā",
+   "kusalo",
+   "lokuttaraṁ",
+   "samaye",
+   "samaye",
+   "tasmiṁ",
+   "vuccati",
+   "yasmiṁ",
+   "yo"
+  ],
+  "round": "reader-e-ep10",
+  "why": "EP10：句子理顺（sp0-ch10-011）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 910,
+  "before": [
+   "nibbāna"
+  ],
+  "after": [],
+  "round": "reader-e-ep11",
+  "why": "EP11：句子理顺（sp0-ch11-027）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 219,
+  "before": [
+   "saccānubodhi",
+   "saccānupatti",
+   "saccānurakkha"
+  ],
+  "after": [
+   "saccānubodha",
+   "saccānupatti",
+   "saccānurakkha"
+  ],
+  "round": "reader-e-ep14",
+  "why": "EP14：MN 95 saccānubodha，与下文引文、词表 reader-d-d15 一致（sp2-ch14-015）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 734,
+  "before": [],
+  "after": [
+   "dhamma"
+  ],
+  "round": "reader-e-ep15",
+  "why": "EP15：E+ 专家意见：句子理顺／用词统一（sp0-ch15-026#1）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 736,
+  "before": [],
+  "after": [
+   "attha"
+  ],
+  "round": "reader-e-ep15",
+  "why": "EP15：E+ 专家意见：句子理顺／用词统一（sp0-ch15-026#2）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 1271,
+  "before": [
+   "nāma",
+   "rūpa"
+  ],
+  "after": [],
+  "round": "reader-e-ep15",
+  "why": "EP15：E+ 专家意见：句子理顺／用词统一（sp2-ch15-002#6）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 1947,
+  "before": [
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "D",
+   "DN",
+   "I",
+   "M",
+   "M",
+   "M",
+   "M",
+   "M",
+   "MN",
+   "MN",
+   "MN",
+   "MN",
+   "MN",
+   "Nd",
+   "S",
+   "S",
+   "S",
+   "SN",
+   "SN",
+   "SN",
+   "Sabbāsavasaṁvara",
+   "Sutta",
+   "bhojane-mattaññutā",
+   "i",
+   "i",
+   "i",
+   "i",
+   "ii",
+   "iii",
+   "iii",
+   "iii",
+   "iv",
+   "iv",
+   "iv",
+   "nbsp",
+   "nbsp",
+   "paṭisaṅkhā",
+   "rasa-taṇhā",
+   "v",
+   "yoniso",
+   "yoniso-manasikāra",
+   "yoniso-manasikāra"
+  ],
+  "after": [
+   "A",
+   "A",
+   "A",
+   "AN",
+   "AN",
+   "AN",
+   "D",
+   "DN",
+   "I",
+   "M",
+   "M",
+   "M",
+   "M",
+   "M",
+   "MN",
+   "MN",
+   "MN",
+   "MN",
+   "MN",
+   "Nd",
+   "S",
+   "S",
+   "S",
+   "SN",
+   "SN",
+   "SN",
+   "Sabbāsava",
+   "Sutta",
+   "bhojane-mattaññutā",
+   "i",
+   "i",
+   "i",
+   "i",
+   "ii",
+   "iii",
+   "iii",
+   "iii",
+   "iv",
+   "iv",
+   "iv",
+   "nbsp",
+   "nbsp",
+   "paṭisaṅkhā",
+   "rasa-taṇhā",
+   "v",
+   "yoniso",
+   "yoniso-manasikāra",
+   "yoniso-manasikāra"
+  ],
+  "round": "reader-e-ep15",
+  "why": "EP15：E+ 专家意见：句子理顺／用词统一；E+ 否决项复核（Kevin 12-20）：本章正文三处出处行均作 Sabbāsava Sutta，脚注一致（sp0-ch15-014#4、sp0-ch15-051）"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 370,
+  "before": [
+   "AA",
+   "DA",
+   "DA",
+   "Diṭṭhivisuddhiniddesavaṇṇanā",
+   "I",
+   "I",
+   "I",
+   "II",
+   "III",
+   "III",
+   "III",
+   "ItA",
+   "MA",
+   "MA",
+   "Nāmarūpapariggahakathāvaṇṇanā",
+   "Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā",
+   "Saṅkhārupekkhāñāṇakathāvaṇṇanā",
+   "SnA",
+   "VibA",
+   "Vism",
+   "VismṬ",
+   "VismṬ",
+   "appanā-kammaṭṭhāna",
+   "samatha-yānika",
+   "satipaṭṭhāna",
+   "upacāra-kammaṭṭhāna",
+   "vipassanā-yānika"
+  ],
+  "after": [
+   "AA",
+   "DA",
+   "DA",
+   "Diṭṭhivisuddhiniddesavaṇṇanā",
+   "I",
+   "I",
+   "I",
+   "II",
+   "III",
+   "III",
+   "III",
+   "ItA",
+   "MA",
+   "MA",
+   "Nāmarūpapariggahakathāvaṇṇanā",
+   "Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā",
+   "Saṅkhārupekkhāñāṇakathāvaṇṇanā",
+   "SnA",
+   "VbhA",
+   "Vism",
+   "VismṬ",
+   "VismṬ",
+   "appanā-kammaṭṭhāna",
+   "samatha-yānika",
+   "satipaṭṭhāna",
+   "upacāra-kammaṭṭhāna",
+   "vipassanā-yānika"
+  ],
+  "round": "reader-e-ep08",
+  "why": "EP08：P-096 已决（User 2026-12-20，A）：《分别论》义注缩写作 VbhA.（sp0-ch08-025）"
+ },
+ {
+  "file": "happiness.md",
+  "line": 2718,
+  "before": [
+   "UdA",
+   "V",
+   "VinA",
+   "VinT",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "UdA",
+   "V",
+   "VinA",
+   "VinṬ",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-ep11",
+  "why": "EP11：P-096 已决（User 2026-12-20，A）：VinṬ. 少下点（sp0-ch11-065、sp2-ch11-044）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 17,
+  "before": [
+   "adhicitta-sikkhā",
+   "adhipaññā-sikkhā",
+   "adhisīla-sikkhā",
+   "paññā",
+   "paññā",
+   "samādhi",
+   "samādhi",
+   "sīla",
+   "sīla"
+  ],
+  "after": [
+   "adhicitta-sikkhā",
+   "adhipaññā-sikkhā",
+   "adhisīla-sikkhā",
+   "paññā",
+   "samādhi",
+   "sīla"
+  ],
+  "round": "reader-e-e17",
+  "why": "E17：同句前文已括注巴利，简称处不重复（sp1-ch17-004、sp3-ch17-006、sp5-ch17-004）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 280,
+  "before": [
+   "atthasaṇhitā-vācā",
+   "samphappalāpa"
+  ],
+  "after": [
+   "atthasaṁhitā-vācā",
+   "samphappalāpa"
+  ],
+  "round": "reader-e-e17",
+  "why": "E17：巴利拼写 atthasaṁhitā（sp6-ch17-011）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 371,
+  "before": [
+   "visava-vaṇijjā"
+  ],
+  "after": [
+   "visa-vaṇijjā"
+  ],
+  "round": "reader-e-e17",
+  "why": "E17：巴利 visavaṇijjā = visa + vaṇijjā（sp6-ch17-039）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 908,
+  "before": [
+   "samparāyikattha",
+   "samparāyikatthasaṁvattanika-dhamma"
+  ],
+  "after": [
+   "samparāyikatthasaṁvattanika-dhamma"
+  ],
+  "round": "reader-e-e17",
+  "why": "E17：samparāyikattha 全书作「后世利益」（与 L247 一致），括注不再重复（sp2-ch17-013、sp6-ch17-024）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1755,
+  "before": [
+   "Mahāparinibbāna",
+   "Mayā",
+   "Sutta",
+   "ca",
+   "desito",
+   "dhammo",
+   "paññatto",
+   "vinayo"
+  ],
+  "after": [
+   "Mahāparinibbāna",
+   "Mayā",
+   "Sutta",
+   "ca",
+   "ca",
+   "desito",
+   "dhammo",
+   "paññatto",
+   "vinayo"
+  ],
+  "round": "reader-e-e17",
+  "why": "E17：按 TH：มยา ธมฺโม จ วินโย จ เทสิโต ปฺตฺโต；ในกรณีนี้ พึงทราบวา คําวาแสดงและบัญญัติ ที่ใชกับธรรมและวินัย มีความหมายตางกัน（补出两处含义不同，去自相矛盾之感）（sp0-ch17-037、sp6-ch17-063）"
  }
 ]

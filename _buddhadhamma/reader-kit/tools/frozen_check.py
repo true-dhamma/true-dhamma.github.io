@@ -99,6 +99,15 @@ for f in files:
                     if ok: f_allowed.append((f,'headings',y))
                     else: d.append(f'{x} -> {y}')
                 if d: bad.append((f,k,d[:10]))
+            elif k=='images' and len(mb[k])==len(mw[k]):
+                # User 特批改图片替代文字（frozen-allow kind=image_alt，按 file+before+after 整行核对；如 2026-12-20 P-096 离欲→离贪）
+                d=[]
+                for x,y in zip(mb[k],mw[k]):
+                    if x==y: continue
+                    ok=any(a.get('kind')=='image_alt' and a['file']==f and a['before']==x and a['after']==y for a in FALLOW)
+                    if ok: f_allowed.append((f,'image_alt',y[:60]))
+                    else: d.append(f'{x[:60]} -> {y[:60]}')
+                if d: bad.append((f,k,d[:10]))
             elif k=='urls' and len(mb[k])==len(mw[k]):
                 # User 特批改链接目标（frozen-allow kind=url_change，按 file+before+after 逐条核对；如 2026-12-14 AIPali 标题改动后的新锚点）
                 gone=collections.Counter(mb[k])-collections.Counter(mw[k]); new=collections.Counter(mw[k])-collections.Counter(mb[k])

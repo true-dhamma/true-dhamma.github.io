@@ -128,6 +128,15 @@
 - “Dhamma”**从不**译作“达摩”。经核查，目前的“达摩”只出现在“阿毗达摩”“乔达摩”“苏达摩”中，属于正确用法；修订时要防止新出错。
 - practical application 按所指用“实际运用”“落实于修行／实践”等；不硬译成“修行福祉方面的实践应用”，也不一律缩成“实修”。本批只落实已审语境，不扩展为全文替换。
 - **讲英文的内容（User 2026-12-14，P-077 起）**：英译本为英语读者写的说明，如「在英文中常译作……」「英文里用来翻译某词的各种说法……」，以及用英文词来解释法义的地方，对中文读者多半无关，还要多理解一遍英文。处理：① 讲英文译法的句子，一律作为待决交 User，由 User 给出中文改法建议；可行就去掉讲英文的内容，只留中文、巴利和作者泰文原著所说的内容。② 用英文解释法义的，查泰文原著，改用中文解释法义。改写后括号里只放巴利（T40-18 第 5 款）。实例：五蕴章 L46（想的种种说法）、L190（法所缘，E01-A-095/096）。
+- **跨段连续性（User 2026-12-20，E+ 轮）**：判断一处译文，不只看单句是否通顺，还要看它放回上下文后，跨句、跨段、跨小节的用词能否衔接，是否保障读者连续阅读的体验。单句没问题、但与前后文用词不一致而造成阅读中断的，也要改。审读专家意见时，凡意在前后统一的（专家 2 多从整章视角提出），不得以「本句无问题」「原句可读」否决，须回到同段、同节、同经、同章和全书用法核对后再定。
+- **E+ 七项检查（User 2026-12-20）**：每章校对都按以下七项过一遍：
+  1. 前后表述方式、译法、概念统一，概念对应成对（如「轮回流转」对「轮回止息」，不作「流转」对「轮回止息」），避免读者记忆断裂。
+  2. 小标题与标题前后正文的用词、译法一致。
+  3. 小标题与下属内容匹配；内容可改，标题不合理也可改标题（冻结标题走待决）。
+  4. 不把法数单体扁平化：八正道的道支、四圣谛的圣谛、七觉支的觉支等不笼统译作「因素」「要素」；某种如理作意的「作意」不笼统译作「方法」；以此类推。
+  5. 脚注与正文统一：脚注所说须与正文连得上，用语一致。
+  6. 经文前后翻译一致（同经重引、同一套语、同一偈颂）。
+  7. 去叠床（如「源于外部来源」）。
 - **t130u（Reader-Cxx）**：「即」与「之」都不算文言（style-guide RC-2、RT34-1），不为避开它们改写。
 
 
@@ -595,7 +604,7 @@
 | h3 | Wholesome States of Mind | 善心 | 善心 | 保留 |
 | h3 | Kamma-Resultant States of Mind and Functional States of Mind | 异熟心与唯作心 | 异熟心与唯作心 | 保留 |
 | h3 | Transcendent States of Mind | 出世间心 | 出世间心 | 保留 |
-| h2 | Appendix 6: Nirodha (’Cessation’) | 附录六：止息 (Nirodha) | 附录六：止息 | **修改** |
+| h2 | Appendix 6: Nirodha (’Cessation’) | 附录六：止息 (Nirodha) | 附录六：灭 | **修改**（正文现作「灭」；reader-e-ep04 同步） |
 | h2 | Appendix 7: Concise Definitions for the Factors of Dependent Origination | 附录七：缘起支的简明定义 | 附录七：缘起支的简明定义 | 保留 |
 | h2 | Appendix 8: Bhava-taṇhā and Vibhava-taṇhā | 附录八：有爱与无有爱 | 附录八：有爱与无有爱 | 保留 |
 | h2 | Appendix 9: Detailed Description of Consciousness | 附录九：心识的详细描述 | 附录九：心识的详细描述 | 保留 |
@@ -616,7 +625,7 @@
 | h3 | The Wholesome and the Unwholesome | 善与不善 | 善与不善 | 保留 |
 | h3 | Special Points on Wholesomeness and Unwholesomeness | 关于善与不善的特别须知 | 关于善与不善的特别须知 | 保留 |
 | h4 | The Wholesome and the Unwholesome Can Be Interconnected | 善与不善可相互关联 | 善与不善可相互关联 | 保留 |
-| h4 | Good and Evil, and the Wholesome and the Unwholesome | 善与恶，以及善法与不善法 | 善与恶，以及善法与不善法 | 保留 |
+| h4 | Good and Evil, and the Wholesome and the Unwholesome | 善与恶，以及善法与不善法 | 福德与恶，以及善法与不善法 | **修改**（P-082，pre-E08 已改书稿；EP05 同步） |
 | h3 | Criteria for Good and Bad Action | 善恶行为的准则 | 善恶行为的准则 | 保留 |
 | h3 | Formal Criteria for Evaluation | 正式评估标准 | 形式上的评判标准 | **修改** |
 | h2 | Fruition of Kamma | 业果 | 业果 | 保留 |
@@ -663,7 +672,7 @@
 
 | 级 | 英文 | 现译 | 定稿 | 说明 |
 |---|---|---|---|---|
-| h1 | Nibbāna | 第六章：涅槃：至上寂静 | 第六章：涅槃：至上寂静 | 保留 |
+| h1 | Nibbāna | 第六章：涅槃 | 第六章：涅槃（~~第六章：涅槃：至上寂静~~，旧名已弃） | 章名早已改定为「涅槃」；交叉引用一律作 第六章“涅槃”，勿再提「涅槃：至上寂静」（User 2026-12-20） |
 | h2 | Introduction | 导论 | 导论 | 保留 |
 | h2 | Cessation of Suffering | 苦的止息 | 苦的止息 | 保留 |
 | h3 | Long Format | 详说 | 完整式 | **本阶段修改**（m-review-reader-01） |
@@ -684,7 +693,7 @@
 | h3 | Nibbāna and the Self | 涅槃与自我 | 涅槃与自我 | 保留 |
 | h3 | What Happens After an Arahant’s Death? | 阿罗汉般涅槃后会去哪里？ | 阿罗汉般涅槃后会去哪里？ | 保留 |
 | h2 | Appendix 1: Sa-upādisesa and Anupādisesa | 附录一：有余依与无余依 | 附录一：有余依与无余依 | 保留 |
-| h2 | Appendix 2: Diṭṭhadhammika and Samparāyika | 附录二：现世与后世 | 附录二：现世与来世 | **修改** |
+| h2 | Appendix 2: Diṭṭhadhammika and Samparāyika | 附录二：现世与后世 | 附录二：现法与后世（~~附录二：现世与来世~~） | **修改**；P-097 A 改「现法与后世」，与附录正文术语一致（User 2026-12-20） |
 | h2 | Appendix 3: Final Mind | 附录三：究竟心 | 附录三：最后心 | **修改** |
 | h2 | Appendix 4: ’Attaining’ Nibbāna | 附录四：“证得”涅槃 | 附录四：“证得”涅槃 | 保留 |
 | h2 | Appendix 5: Anupāda-parinibbāna | 附录五：无取般涅槃 | 附录五：无取般涅槃 | 保留 |
@@ -864,7 +873,7 @@
 | h3 | Delight and Happiness | 喜与乐 | 喜与乐 | 保留 |
 | h3 | Dual Pathways to Happiness | 通往安乐的两条途径 | 通往乐的两条途径 | **本轮语境审改〔m-review-concepts-01〕** |
 | h3 | Wholesome Desire in Relation to Others | 对他人的善法欲 | 对他人的善法欲 | 保留 |
-| h2 | Wise Enjoyment of Sense Pleasure | 智慧地受用感官之乐 | 智慧地受用感官之乐 | 保留 |
+| h2 | Wise Enjoyment of Sense Pleasure | 智慧地受用感官之乐 | 智慧地受用欲乐（~~智慧地受用感官之乐~~） | P-098 A：与下属 h3 及全章「欲乐」一致（User 2026-12-20） |
 | h3 | Diverse Grades of Happiness | 不同层次的乐 | 不同层次的乐 | 保留 |
 | h3 | Sense Pleasure and Superior Forms of Happiness | 欲乐与更高层次的安乐 | 欲乐与更高层次的乐 | **本轮语境审改〔m-review-concepts-01〕** |
 | h3 | Dangers and Drawbacks of Sense Pleasure | 欲乐的过患 | 欲乐的过患 | 保留 |
@@ -879,7 +888,7 @@
 | h2 | Advantages and Disadvantages of Happiness | 安乐的功德与过患 | 乐味与过患 | **修改（T1-r3）** |
 | h2 | Nature Provides Happiness | 大自然带来安乐 | 大自然带来安乐 | 保留 |
 | h2 | Higher Forms of Happiness | 更高层次的安乐 | 更高层次的乐 | **本轮语境审改〔m-review-concepts-01〕** |
-| h3 | Timeless Happiness | 恒常的安乐 | 不受时间限制的乐 | **本轮语境审改〔m-review-concepts-01〕** |
+| h3 | Timeless Happiness | 恒常的安乐 | 恒常之乐（~~不受时间限制的乐~~） | **本轮语境审改〔m-review-concepts-01〕**；P-098 A：与正文「恒常之乐（nicca-sukha）」一致（User 2026-12-20） |
 | h3 | Ideal Happiness | 理想的安乐 | 理想的乐 | **本轮语境审改〔m-review-concepts-01〕** |
 | h3 | Supreme Happiness of the Buddha | 佛陀的究竟安乐 | 佛陀的究竟安乐 | 保留 |
 | h2 | Path to Supreme Happiness | 通往至上安乐之道 | 通往至上安乐之道 | 保留 |
@@ -898,7 +907,7 @@
 | h3 | Summon Wisdom to Deal With Suffering | 以智慧处理苦 | 以智慧处理苦 | 保留 |
 | h3 | Practice Being Free From Suffering | 离苦的修行 | 离苦的修行 | 保留 |
 | h3 | Happiness in the Household | 家庭中的安乐 | 家庭中的安乐 | 保留 |
-| h3 | Developing Sense Desire: from Competition to Cooperation | 培育感官之欲：从竞争到合作 | 培育感官之欲：从竞争到合作 | 保留 |
+| h3 | Developing Sense Desire: from Competition to Cooperation | 培育感官之欲：从竞争到合作 | 欲的转化：从竞争到合作（~~培育感官之欲：从竞争到合作~~） | P-098 A：标题与本节内容相符（User 2026-12-20；措辞由 Claude 在「转化欲」「欲的转化」中选定） |
 | h3 | Joy Leads to Spiritual Growth | 喜悦导向修行成长 | 喜悦导向修行成长 | 保留 |
 | h3 | A Cultivated Mind Is Easily Content | 已修习的心易于知足 | 已修习的心易于知足 | 保留 |
 | h3 | Happiness of Giving Leads to Peace in Society | 布施之乐带来社会祥和 | 布施之乐带来社会祥和 | 保留 |
@@ -1027,7 +1036,7 @@
 | 级 | 英文 | 现译 | 定稿 | 说明 |
 |---|---|---|---|---|
 | h1 | Path Factors of Wisdom | 第十六章：智慧道支 | 第十六章：智慧道支 | 保留 |
-| h2 | The Role of Reflection in a Wholesome Way of Life | 如理作意与健全人生的重要性 | 如理作意与健全人生的重要性 | 保留 |
+| h2 | The Role of Reflection in a Wholesome Way of Life | 如理作意与健全人生的重要性 | 导论 | **修改**（P-095 A，User 2026-12-20） |
 | h2 | Right View (sammā-diṭṭhi) | 正见（sammā-diṭṭhi） | 正见 | **修改** |
 | h3 | Importance of Right View | 正见的重要性 | 正见的重要性 | 保留 |
 | h3 | Definitions of Right View | 正见的定义 | 正见的定义 | 保留 |
@@ -1318,7 +1327,7 @@
 | welfare and happiness（hita-sukha） | 作者行文、AN/MN“导向福祉和安乐”＝**福祉和安乐**；“福利”一律不用（福利和安乐→福祉和安乐；福利、利益和安乐→福祉、利益和安乐）；bahujana-hitāya bahujana-sukhāya 定型句＝**（为了）许多人/多数人的利益和安乐**；今生/来世 hita-sukha＝利益安乐（R4-08 不变） | R4-14 |
 | 社会层面的乐 | **社会层面的安乐**；个人安乐与社会安乐（推翻 R4-07“社会层面的快乐”） | R4-13 |
 | 无过之乐 | anavajja-sukha＝**无过之乐**（四字，与拥有/受用/无债之乐一致；推翻 R4-10 的“无过失之乐”）；标题“无过失地受用欲乐”不在此列 | R4-15 |
-| 章节交叉引用 | 本书章节一律作 **第N章“章名”**（中文数字；章名取 h1 冒号后全名，如 第六章“涅槃：至上寂静”、第十章“佛陀关于欲望的教导”）；不写号时作 **“章名”一章**；不用“论”“关于X的第N章”“第N章关于X的内容/章节”；附录作 第N章“章名”附录二；泰文版/英文版章号（他版对照）不改 | R4-16 |
+| 章节交叉引用 | 本书章节一律作 **第N章“章名”**（中文数字；章名取 h1 冒号后全名，如 第六章“涅槃”（~~第六章“涅槃：至上寂静”~~）、第十章“佛陀关于欲望的教导”）；不写号时作 **“章名”一章**；不用“论”“关于X的第N章”“第N章关于X的内容/章节”；附录作 第N章“章名”附录二；泰文版/英文版章号（他版对照）不改 | R4-16 |
 | 欲乐 | kāma-sukha 在经文、教理处仍作**欲乐**；与“欲/欲望/欲求”紧邻（“对欲乐的欲”）或现代生活语境标题时作**感官享乐**（生育与感官享乐、对感官享乐的欲求） | R4-17 |
 | abhinandita / anabhinandita | **贪恋 / 不被贪恋**（不作喜好）；“喜好和厌恶”（anurodha-virodha、likes and dislikes）＝**好恶**；dhamma-rāga＝对法的贪恋；ālaya-rāmā＝乐于执着；attachment or delight＝执着或迷恋；个人喜好（likes, preferences）保留 | R4-18 |
 | taṇhā 定型句 | tatra-tatrābhinandinī＝**处处寻求欢愉**（复原原译；nandi-rāga 仍作喜与贪） | R4-19 |
@@ -1651,7 +1660,7 @@
   - 现代人物（泰/缅/西方）：———不受本规则影响
 
 ## B9 确认事项（第十一章 安乐，2026-10-19，用户已确认；brahmavihāra 一项见 B10-r2：四梵住）
-- 术语（按 4.1 执行到第十一章全章）：sense pleasure / sensual pleasure＝**欲乐**（不用感官之乐、感官享乐、感官欲乐；定稿标题“智慧地受用感官之乐”保留）；kāma-guṇa＝**五欲**／**五欲乐味**（按语境；T1-r2 不再保留“五欲功德”）；sensuality / sense desire＝**欲**；初禅定型句 secluded from sensual pleasures＝**远离欲**。
+- 术语（按 4.1 执行到第十一章全章）：sense pleasure / sensual pleasure＝**欲乐**（不用感官之乐、感官享乐、感官欲乐；定稿标题原作“智慧地受用感官之乐”，P-098 已改“智慧地受用欲乐”）；kāma-guṇa＝**五欲**／**五欲乐味**（按语境；T1-r2 不再保留“五欲功德”）；sensuality / sense desire＝**欲**；初禅定型句 secluded from sensual pleasures＝**远离欲**。
 - happiness of jhāna / jhāna-sukha＝**禅那之乐**；“禅悦”只保留在不带括注的修辞句（全章仅 1 处）。supreme happiness＝**至上安乐**；perfect happiness＝**圆满安乐**；“究竟安乐”只保留在定稿标题“佛陀的究竟安乐”和法句偈译文中。
 - 喜悦五支：pāmojja＝**悦**、pīti＝**喜**、passaddhi＝**轻安**、sukha＝**乐**、samādhi＝**定**（全章一致）。
 - brahmavihāra（四者合称）＝**四梵住**（B9 原译；B9-r2 曾改为“四无量心”，B10-r2 用户决定恢复“四梵住”），列举作“慈、悲、喜、舍”；muditā＝喜／喜心；非列举的 lovingkindness／compassion＝慈心／悲心。saṅgaha-vatthu＝**四摄法**（布施、爱语、利行、同事）；sārāṇīya-dhamma＝“六和敬法”。
