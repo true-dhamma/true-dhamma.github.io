@@ -82,7 +82,7 @@ Created at: 2026-12-22 05:08
 | two-kinds-of-thinking（图 15.2） | wise-reflection | 「爱……等」→「渴爱等」（taṇhā 不变） | 与 alt、正文一致 |
 | outline-spiritual-training（图 15.1 修行纲要） | wise-reflection | 增上心学说明「心的品质、心力、心理能力和心理健康」→「心的品质、心力、心的能力和心的健康」 | 与正文三学说明一致 |
 | path-groups（八道支分三蕴） | introduction-to-the-middle-way | 三个归组标签「3. 慧」「1. 戒」「2. 定」→「3. 慧蕴」「1. 戒蕴」「2. 定蕴」 | 正文：三组称为戒蕴、定蕴、慧蕴；alt 同 |
-| three-kinds-of-knowledge（表 19.1） | four-noble-truths | 文字不改，只按第一节重排换行（现有多处把词拆到下一行） | — |
+| three-kinds-of-knowledge（表 19.1） | four-noble-truths | 〔2026-12-22 新增〕表头文字不变（「真理智」「职责智」「已作智」是既定译名，不要改成谛智、作智）；只按第一节重排换行（现有多处把词拆到下一行） | Kevin 12-22 11:45：保留真理智、职责智 |
 
 ---
 

@@ -1544,7 +1544,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 
 例如，如果比丘们相互争吵，有解决争议的方法，可依律制程序来判定过失、作出裁决并加以处分。在这里，僧团会议按照既定规定行事，以解决问题。
 
-如果有待处理的诤事或犯戒，比丘们却不依律处理，他们也会被认为应受责备。佛陀不允许他们推托说在等待业的法则自行解决问题。律不拖延，而是立即依经授权的羯磨来处理。《律藏》（Vinaya Piṭaka）中有许多僧团羯磨的例子，包括谴责羯磨（niggaha-kamma）。
+如果有待处理的诤事或犯戒，比丘们却不依律处理，他们也会被认为应受责备。佛陀不允许他们推托说在等待业的法则自行解决问题。律不拖延，而是立即依经授权的羯磨来处理。律藏（Vinaya Piṭaka）中有许多僧团羯磨的例子，包括谴责羯磨（niggaha-kamma）。
 
 总而言之，存在两个主要的系统：法与律。就社会事务而言，律立即处理某些事项。律建立并实施规范，使法能在社会中得以显现。如果忽视这第二个系统，佛法修行就会有缺陷，社会就会偏离真理。
 
@@ -1752,7 +1752,7 @@ vipatti 可译为“缺陷”“弱点”或“劣势”，指种种条件的欠
 <!-- quotation-boundary -->
 
 > 如果一个人能借沐浴〔洗去恶行〕来逃脱恶业，那么青蛙、乌龟、蛇、鳄鱼和其他水生动物肯定都会投生天界。如果这些河流能够冲刷掉你过去的恶业，那么它们肯定也会冲刷掉你的善业。  
-> [Thig 12.1 / Thīg 第 240-241 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-121-富娜长老尼偈-puṇṇātherīgāthā){: target="_blank" rel="noopener"}, [Thig 12.1 / Thīg 第 243 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-121-富娜长老尼偈-puṇṇātherīgāthā){: target="_blank" rel="noopener"}
+> [Thig 12.1 / Thīg 第 240-241 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-121-富娜长老尼偈-puṇṇātherīgāthā){: target="_blank" rel="noopener"}；[Thig 12.1 / Thīg 第 243 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-121-富娜长老尼偈-puṇṇātherīgāthā){: target="_blank" rel="noopener"}
 >
 > 清净并非来自众人前往沐浴的〔圣〕水。具足真理与正法者，方为清净，方为婆罗门。  
 > [Ud 1.9 / Ud 6](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-01-bodhi/#9-ud-19-结发外道-jaṭilasutta){: target="_blank" rel="noopener"}, Jaṭila Sutta

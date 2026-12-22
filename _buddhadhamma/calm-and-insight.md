@@ -83,7 +83,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 > 随着诸漏的灭尽，他于现法中亲身证知无漏的心解脱与慧解脱。  
 > 例如 [DN 6 / D i 156](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-06-mahali/){: target="_blank" rel="noopener"}；[DN 8 / D i 167](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-08-mahasihanada/){: target="_blank" rel="noopener"}；[DN 15 / D ii 71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}；[DN 19 / D ii 251](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[DN 28 / D iii 107](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-28-sampasadaniya/){: target="_blank" rel="noopener"}；[DN 29 / D iii 132](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}；[MN 40 / M i 284](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-040-culaassapura/){: target="_blank" rel="noopener"}；[MN 54 / M i 367](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；[SN 51.11 / S v 266](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-11-20-pasadakampana/#1-sn-5111-现等觉前经-pubbasutta){: target="_blank" rel="noopener"}；[SN 51.31 / S v 289](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-21-32-ayogula/#11-sn-5131-目犍连经-moggallānasutta){: target="_blank" rel="noopener"}；[AN 3.74 / A i 220](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#3-an-374-释迦族人摩诃那摩经-mahānāmasakkasutta){: target="_blank" rel="noopener"}； 
-> [AN 5.28 / A iii 29](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#8-an-528-五正定-pañcaṅgikasutta){: target="_blank" rel="noopener"}, [AN 6.70 / A iii 425-426](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-065-074-devata-2/#6-an-670-三摩地-samādhisutta){: target="_blank" rel="noopener"}
+> [AN 5.28 / A iii 29](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#8-an-528-五正定-pañcaṅgikasutta){: target="_blank" rel="noopener"}；[AN 6.70 / A iii 425-426](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-065-074-devata-2/#6-an-670-三摩地-samādhisutta){: target="_blank" rel="noopener"}
 
 心解脱是止之果，慧解脱是观之果。[\[17\]](#fn-fn17){:id="fr-fn17"}义注认为，这两个术语成对出现，表明无论在“果”（phala）的层面还是在“道”（magga）的层面，止和观都必须结合。[\[18\]](#fn-fn18){:id="fr-fn18"}这里的止可以广义地理解为所需程度的定力，不一定指导向更高等至的深度专注。
 
@@ -367,7 +367,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > VismṬ.（Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā）描述了没有禅那的纯观乘者（suddhavipassanā-yānika），意思是他们只达到刹那定或近行定。
 >
-> 以止为乘者（samatha-yānika）和以观为乘者（vipassanā-yānika），可分别对应修四念住（satipaṭṭhāna）时的安止业处（appanā-kammaṭṭhāna）和近行业处（upacāra-kammaṭṭhāna）：DA. III. 754 = MA. I. 239 = VbhA. 215 与 DA. III. 805 = MA. I. 301 相对应。另参见 AA. III. 230；ItA. I. 169；SnA. II. 504；Vism. 371, 587；VismṬ.：Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā；VismṬ.：Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā。
+> 以止为乘者（samatha-yānika）和以观为乘者（vipassanā-yānika），可分别对应修四念住（satipaṭṭhāna）时的安止业处（appanā-kammaṭṭhāna）和近行业处（upacāra-kammaṭṭhāna）：DA. III. 754 = MA. I. 239 = VbhA. 215 与 DA. III. 805 = MA. I. 301 相对应。另参见 AA. III. 230；ItA. I. 169；SnA. II. 504；Vism. 371, 587；VismṬ.: Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā；VismṬ.: Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā。
 >
 > 未先证禅那也可以修观，其证据请参见佛陀对定根（samādhindriya）的定义：[SN 48.11 / S v 200](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-11-20-mudutara/#1-sn-4811-获得-paṭilābhasutta){: target="_blank" rel="noopener"}（对照 [SN 48.10 / S v 198-199](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#10-sn-4810-解说五根经之二-dutiyavibhaṅgasutta){: target="_blank" rel="noopener"}）。
 
@@ -376,7 +376,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.11　禅定的种类**
 > {: id="note-8-11"}
 >
-> 刹那定（khaṇika）、近行定（upacāra）和安止定（appanā）这三类禅定出自复注，三类俱全的见 NdA. I. 129；PsA. I. 183；DhsA. 117；Vism. 144。有时只见近行定（upacāra）和安止定（appanā）成对出现：Vism. 85, 126, 371。有时它们称为近行禅那（upacāra-jhāna）和安止禅那（appanā-jhāna），例如 SnA. II. 504；DhsA. 278；VismṬ.：Kammaṭṭhānaggahaṇaniddesavaṇṇanā, Samādhicatukkavaṇṇanā；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Bhāvanāvidhānavaṇṇanā；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。
+> 刹那定（khaṇika）、近行定（upacāra）和安止定（appanā）这三类禅定出自复注，三类俱全的见 NdA. I. 129；PsA. I. 183；DhsA. 117；Vism. 144。有时只见近行定（upacāra）和安止定（appanā）成对出现：Vism. 85, 126, 371。有时它们称为近行禅那（upacāra-jhāna）和安止禅那（appanā-jhāna），例如 SnA. II. 504；DhsA. 278；VismṬ.: Kammaṭṭhānaggahaṇaniddesavaṇṇanā, Samādhicatukkavaṇṇanā；VismṬ.: Pathavīkasiṇaniddesavaṇṇanā, Bhāvanāvidhānavaṇṇanā；VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。
 >
 > 虽然“安止”（appanā）一词出现在《巴利三藏》中，但它只用作寻（vitakka）和正思惟（sammā-saṅkappa）的同义词（Dhs. 10, 12, 63；Vbh. 86, 237, 257）。有关这些定的种类的进一步分析，请参阅《佛法》第十八章“禅定道支”中“正定”一节。
 
@@ -387,7 +387,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > 以止为乘者（samatha-yānika）、以观为乘者（vipassanā-yānika）、纯观乘者（suddhavipassanā-yānika）和纯观行者（sukkha-vipassaka）这些术语都出自义注。纯观行者又称“干观行者”，指修观之前未证得禅那的行者。
 >
-> 以止为乘者（samatha-yānika）、以观为乘者（vipassanā-yānika）和纯观乘者（suddhavipassanā-yānika）共同出现于：DA. III. 754；MA. I. 239；NdA. 102；\[VbhA. 280\]；Vism. 587-589；VismṬ.：Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā；以止为乘者（samatha-yānika）和纯观行者（sukkha-vipassaka）出现于 AA. III. 142；KhA. 178, 183；SnA. I. 277, \[2/448\]；NdA. II. 313；以止为乘者（samatha-yānika）单独出现于：VismṬ.：Paṭhamo Bhāgo, Nidānādikathāvaṇṇanā；纯观行者（sukkha-vipassaka）单独出现于：DA. III. 1032；PsA. I. 194；DhsA. 228；Vism. 666；VismṬ.：Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā；CompṬ.：Cittaparicchedavaṇṇanā, Vitthāragaṇanavaṇṇanā；CompṬ.：Manodvāravīthi, Appanājavanavāravaṇṇanā；CompṬ.：Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā。
+> 以止为乘者（samatha-yānika）、以观为乘者（vipassanā-yānika）和纯观乘者（suddhavipassanā-yānika）共同出现于：DA. III. 754；MA. I. 239；NdA. 102；\[VbhA. 280\]；Vism. 587-589；VismṬ.: Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā；以止为乘者（samatha-yānika）和纯观行者（sukkha-vipassaka）出现于 AA. III. 142；KhA. 178, 183；SnA. I. 277, \[2/448\]；NdA. II. 313；以止为乘者（samatha-yānika）单独出现于：VismṬ.: Paṭhamo Bhāgo, Nidānādikathāvaṇṇanā；纯观行者（sukkha-vipassaka）单独出现于：DA. III. 1032；PsA. I. 194；DhsA. 228；Vism. 666；VismṬ.: Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Saṅkhārupekkhāñāṇakathāvaṇṇanā；CompṬ.: Cittaparicchedavaṇṇanā, Vitthāragaṇanavaṇṇanā；CompṬ.: Manodvāravīthi, Appanājavanavāravaṇṇanā；CompṬ.: Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā。
 
 <!-- quotation-boundary -->
 
@@ -511,7 +511,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 该定已达到完全的平静并实现了心一境性……然后，凡是须以证智证悟的法（abhiññāsacchikaraṇīya-dhamma），他将心导向哪一种，只要条件具备，就能亲身证得。
 >
 > 如果他希望：“愿我能施展各种神通……愿我能听到两种声音，天音和人音……愿我能了知他人的心……愿我能回忆起种种过去生……愿我能看到众生生死……愿我在此生中进入并安住于无漏心解脱……”，只要条件具备，就能亲身证得。  
-> [AN 3.102 / A i 254](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#10-an-3102-洗涤尘垢-paṃsudhovakasutta){: target="_blank" rel="noopener"}；[AN 5.23 / A iii 16-17](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#3-an-523-五随烦恼-upakkilesasutta){: target="_blank" rel="noopener"}, [AN 5.28 / A iii 25](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#8-an-528-五正定-pañcaṅgikasutta){: target="_blank" rel="noopener"}, [AN 5.68 / A iii 82-83](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#8-an-568-神足五法经之二-dutiyaiddhipādasutta){: target="_blank" rel="noopener"}；[AN 9.35 / A iv 421](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#4-an-935-牛喻经-gāvīupamāsutta){: target="_blank" rel="noopener"}；[MN 119 / M iii 97](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-119-kayagatasati/){: target="_blank" rel="noopener"}
+> [AN 3.102 / A i 254](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#10-an-3102-洗涤尘垢-paṃsudhovakasutta){: target="_blank" rel="noopener"}；[AN 5.23 / A iii 16-17](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#3-an-523-五随烦恼-upakkilesasutta){: target="_blank" rel="noopener"}；[AN 5.28 / A iii 25](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-021-030-pancangika/#8-an-528-五正定-pañcaṅgikasutta){: target="_blank" rel="noopener"}；[AN 5.68 / A iii 82-83](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#8-an-568-神足五法经之二-dutiyaiddhipādasutta){: target="_blank" rel="noopener"}；[AN 9.35 / A iv 421](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#4-an-935-牛喻经-gāvīupamāsutta){: target="_blank" rel="noopener"}；[MN 119 / M iii 97](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-119-kayagatasati/){: target="_blank" rel="noopener"}
 
 达到这些成就所需的定，其层次如下：
 
@@ -552,7 +552,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.14　住**
 > {: id="note-8-14"}
 >
-> CompṬ.：Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā 提到一位阿那含是纯观行者（sukkha-vipassaka），他临终时生起等至，由此得以投生净居天（suddhāvāsa）。
+> CompṬ.: Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā 提到一位阿那含是纯观行者（sukkha-vipassaka），他临终时生起等至，由此得以投生净居天（suddhāvāsa）。
 >
 > DA. III. 1007 将“现法乐住的禅定”（[DN 33 / D iii 222-223](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}）定义为“禅那果定”（phalasamāpatti-jhāna）以及阿罗汉随后发展的禅那。
 >
@@ -643,7 +643,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 本段对三法印的观照，有时会换成类似的观照，例如“色是魔罗”[\[110\]](#fn-fn110){:id="fr-fn110"}、“受是炽热的余烬”“色是生灭法”等。[\[111\]](#fn-fn111){:id="fr-fn111"}
 
 > 比丘们，色蕴……受蕴……想蕴……行蕴……识蕴是无常（anicca）的。凡无常者即是苦（dukkha）；凡苦者即是无我（anattā）；凡无我者，应以正慧如实观见：“这不是我的，我不是这个，这不是我的自我。”如是见时，多闻圣弟子生起厌离。  
-> [SN 22.15 / S iii 22](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-12-21-anicca/#4-sn-2215-无常者经-yadaniccasutta){: target="_blank" rel="noopener"}, [SN 22.76 / S iii 82-83](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#4-sn-2276-阿罗汉经-arahantasutta){: target="_blank" rel="noopener"}
+> [SN 22.15 / S iii 22](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-12-21-anicca/#4-sn-2215-无常者经-yadaniccasutta){: target="_blank" rel="noopener"}；[SN 22.76 / S iii 82-83](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#4-sn-2276-阿罗汉经-arahantasutta){: target="_blank" rel="noopener"}
 >
 > 比丘们，色蕴是无我的。若色蕴是我，色蕴就不会导致苦恼，也可以对色蕴说：“愿我的色蕴这样，愿我的色蕴不要那样。”但因为色蕴是无我的，所以色蕴导致苦恼，也不能对色蕴说：“愿我的色蕴这样，愿我的色蕴不要那样。”
 >
@@ -1072,7 +1072,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[4\] 译者注：samuccheda 意为“断除”“摧毁”。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 尽管止（samatha）可以导向五神通（abhiññā），而神通属于智（ñāṇa）的层次，但这种成就必须以禅那为先导。心在适当的定（samādhi）支持下，运用禅那的力量来达到进一步的智。严格来说，止（samatha）以禅那为终点，不会超越非想非非想处禅那（nevasaññānāsaññāyatana-jhāna），参见 VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 尽管止（samatha）可以导向五神通（abhiññā），而神通属于智（ñāṇa）的层次，但这种成就必须以禅那为先导。心在适当的定（samādhi）支持下，运用禅那的力量来达到进一步的智。严格来说，止（samatha）以禅那为终点，不会超越非想非非想处禅那（nevasaññānāsaññāyatana-jhāna），参见 VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
 \[6\] 例如 Vism. 370-372。[&nbsp;↩&nbsp;](#fr-fn6)
@@ -1090,13 +1090,13 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[10\] MA. IV. 165。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
-\[11\] [MN 26 / M i 164-166](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}, [MN 36 / M i 240](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn11)
+\[11\] [MN 26 / M i 164-166](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[MN 36 / M i 240](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
 \[12\] [DN 1 / D i 36-37](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}, Brahmajāla Sutta。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] 阿那含拥有“圆满的”定（samādhi），例如 [AN 3.87 / A i 232](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}；[AN 9.12 / A iv 380](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#2-an-912-有余依经-saupādisesasutta){: target="_blank" rel="noopener"}；对照 Vism. 704；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。关于阿那含死后的去处，请参见附录五。[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] 阿那含拥有“圆满的”定（samādhi），例如 [AN 3.87 / A i 232](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}；[AN 9.12 / A iv 380](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#2-an-912-有余依经-saupādisesasutta){: target="_blank" rel="noopener"}；对照 Vism. 704；VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。关于阿那含死后的去处，请参见附录五。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
 \[14\] 一些义注段落断言，涅槃等同于解脱（vimutti），因为所摆脱的是一切有为法（saṅkhata-dhamma），而不仅仅是烦恼。参见 DA. III. 985。[&nbsp;↩&nbsp;](#fr-fn14)
@@ -1132,7 +1132,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[24\] 例如 DA. III. 1057；MA. II. 174；\[2/312\]。然而，MA. IV. 158 指出非暂时解脱（asāmāyika-vimutti）与 asāmāyika-vimokkha 相同，即指四道（magga）和四果（phala）。[&nbsp;↩&nbsp;](#fr-fn24)
 {: id="fn-fn24"}
 
-\[25\] 参见 [DN 33 / D iii 249](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 43 / M i 296-299](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；[SN 41.7 / S iv 297](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#17-sn-417-牛达多经-godattasutta){: target="_blank" rel="noopener"}；[AN 6.13 / A iii 292](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#3-an-613-六出离界-nissāraṇīyasutta){: target="_blank" rel="noopener"}；MA. II. 352；SA. III. 98；Vism. 700；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Phalasamāpattikathāvaṇṇanā。DA. III. 1036 认为此术语仅指阿罗汉果定（arahattaphala-samāpatti），但 AA. III. 347 则说它指成熟的观智阶段。[&nbsp;↩&nbsp;](#fr-fn25)
+\[25\] 参见 [DN 33 / D iii 249](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 43 / M i 296-299](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-043-mahavedalla/){: target="_blank" rel="noopener"}；[SN 41.7 / S iv 297](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#17-sn-417-牛达多经-godattasutta){: target="_blank" rel="noopener"}；[AN 6.13 / A iii 292](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#3-an-613-六出离界-nissāraṇīyasutta){: target="_blank" rel="noopener"}；MA. II. 352；SA. III. 98；Vism. 700；VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Phalasamāpattikathāvaṇṇanā。DA. III. 1036 认为此术语仅指阿罗汉果定（arahattaphala-samāpatti），但 AA. III. 347 则说它指成熟的观智阶段。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
 \[26\] 在 [MN 29 / M i 196](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-029-mahasaropama/){: target="_blank" rel="noopener"} 中，暂时解脱（samaya-vimutti）与同义词 samaya-vimokkha 互用，指世间解脱（lokiya-vimutti），即八定（samāpatti），参见 MA. II. 232；AA. III. 292，并对照 Ps. II. 40。在《巴利三藏》中，samaya-vimutti 有时用来指代人，就像暂时解脱者（samaya-vimutta）一词（[AN 5.149–150 / A iii 173](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-141-150-tikandaki/#9-an-5149-时解脱者之一经-paṭhamasamayavimuttasutta){: target="_blank" rel="noopener"}）一样。然而，阿毗达摩将后一个术语保留给那些证得了八定的须陀洹、斯陀含和阿那含（参见 Pug. 10；PañcA. 179）。[&nbsp;↩&nbsp;](#fr-fn26)
@@ -1234,7 +1234,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[58\] 关于能否在非想非非想处定中修观，请参见附录三。[&nbsp;↩&nbsp;](#fr-fn58)
 {: id="fn-fn58"}
 
-\[59\] 义注将法掉举（dhammuddhacca）归类为观的染污（vipassanūpakilesa）：AA. III. 143；Vism. 634。此处把术语 viggahita 译为“带偏”（被牵引而偏离），依据 VismṬ.：Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Vipassanupakkilesakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn59)
+\[59\] 义注将法掉举（dhammuddhacca）归类为观的染污（vipassanūpakilesa）：AA. III. 143；Vism. 634。此处把术语 viggahita 译为“带偏”（被牵引而偏离），依据 VismṬ.: Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Vipassanupakkilesakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn59)
 {: id="fn-fn59"}
 
 \[60\] Ps. II. 93-96；对照 Ps. I. 95, 175-176。[&nbsp;↩&nbsp;](#fr-fn60)
@@ -1270,16 +1270,16 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[70\] Ps. II. 101-102。[&nbsp;↩&nbsp;](#fr-fn70)
 {: id="fn-fn70"}
 
-\[71\] 详情参阅 Vism. 633-638；AA. III. 143；NdA. 106；VinṬ.：Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；VismṬ.：Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Vipassanupakkilesakathāvaṇṇanā；另参见《无碍解道义注》（Paṭisambhidāmagga Aṭṭhakathā）第二部分，其中包含双运论（yuganaddha-kathā）的章节（缅甸或罗马字母版，泰文字母版尚未出版）。[&nbsp;↩&nbsp;](#fr-fn71)
+\[71\] 详情参阅 Vism. 633-638；AA. III. 143；NdA. 106；VinṬ.: Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；VismṬ.: Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Vipassanupakkilesakathāvaṇṇanā；另参见《无碍解道义注》（Paṭisambhidāmagga Aṭṭhakathā）第二部分，其中包含双运论（yuganaddha-kathā）的章节（缅甸或罗马字母版，泰文字母版尚未出版）。[&nbsp;↩&nbsp;](#fr-fn71)
 {: id="fn-fn71"}
 
-\[72\] 例如：VismṬ.：Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn72)
+\[72\] 例如：VismṬ.: Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn72)
 {: id="fn-fn72"}
 
 \[73\] 例如 Vism. 588。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
-\[74\] 对照 VinA. II. 433；Vism. 289；VismṬ.：Anussatikammaṭṭhānaniddesavaṇṇanā, Ānāpānassatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn74)
+\[74\] 对照 VinA. II. 433；Vism. 289；VismṬ.: Anussatikammaṭṭhānaniddesavaṇṇanā, Ānāpānassatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn74)
 {: id="fn-fn74"}
 
 \[75\] PsA. I. 194；DhsA. 213, 228, 230；Vism. 666-667, 699-700。义注说，这样证得的禅那只持续一个心识刹那。此后，觉悟者可以随意经常进入该禅那的果定（phala-samāpatti），享受圣出世间乐（ariyalokuttara-sukha），安住于现法乐住（Vism. 700-701）。关于证得道果的刹那，参见附录四。[&nbsp;↩&nbsp;](#fr-fn75)
@@ -1297,7 +1297,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[79\] [DN 2 / D i 73-85](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}。八种智：1. 智见（ñāṇa-dassana），DA. I. 220 说这等于观智（vipassanā-ñāṇa）；2. 意生身（manomayābhinimmāna 或 manomayiddhi），即创造意所成身；3. 神足通（iddhi-vidhā），即示现种种神变；4. 天耳（dibba-sota）；5. 他心智（cetopariya-ñāṇa），即他心通；6. 宿命智；7. 死生智；8. 漏尽智。[&nbsp;↩&nbsp;](#fr-fn79)
 {: id="fn-fn79"}
 
-\[80\] [AN 5.75 / A iii 91](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#5-an-575-战士经之一-paṭhamayodhājīvasutta){: target="_blank" rel="noopener"}, [AN 5.76 / A iii 100](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#6-an-576-战士经之二-dutiyayodhājīvasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn80)
+\[80\] [AN 5.75 / A iii 91](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#5-an-575-战士经之一-paṭhamayodhājīvasutta){: target="_blank" rel="noopener"}；[AN 5.76 / A iii 100](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#6-an-576-战士经之二-dutiyayodhājīvasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn80)
 {: id="fn-fn80"}
 
 \[81\] 亦见于 [AN 9.32–61 / A iv 409-456](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#1-an-932-九次第住经-anupubbavihārasutta){: target="_blank" rel="noopener"}；[MN 25 / M i 159-160](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-025-nivapa/){: target="_blank" rel="noopener"}；[MN 26 / M i 174](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[MN 30 / M i 203-204](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-030-culasaropama/){: target="_blank" rel="noopener"}；[MN 31 / M i 208](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-031-culagosinga/){: target="_blank" rel="noopener"}；Nd. II. 44；对照 [MN 111 / M iii 25](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-111-anupada/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn81)
@@ -1312,40 +1312,40 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[84\] [SN 12.70 / S ii 120-127](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#10-sn-1270-须深游方者经-susimaparibbājakasutta){: target="_blank" rel="noopener"}, Susimaparibbājaka Sutta。[&nbsp;↩&nbsp;](#fr-fn84)
 {: id="fn-fn84"}
 
-\[85\] Dhs. 55-56；DA. II. 387, 514；VinṬ.：Catutthapārājikaṁ, Vinītavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn85)
+\[85\] Dhs. 55-56；DA. II. 387, 514；VinṬ.: Catutthapārājikaṁ, Vinītavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn85)
 {: id="fn-fn85"}
 
-\[86\] 例如 Vism. 325, 338-339；VismṬ.：Āruppaniddesavaṇṇanā, Paṭhamāruppavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn86)
+\[86\] 例如 Vism. 325, 338-339；VismṬ.: Āruppaniddesavaṇṇanā, Paṭhamāruppavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn86)
 {: id="fn-fn86"}
 
 \[87\] 参见 AA. II. 100。[&nbsp;↩&nbsp;](#fr-fn87)
 {: id="fn-fn87"}
 
-\[88\] DA. II. 514；VinṬ.：Catutthapārājikaṁ, Vinītavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn88)
+\[88\] DA. II. 514；VinṬ.: Catutthapārājikaṁ, Vinītavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn88)
 {: id="fn-fn88"}
 
-\[89\] 参见 Vism. 336-337；VinṬ.：Dutiyapārājikaṁ, Dhaniyavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn89)
+\[89\] 参见 Vism. 336-337；VinṬ.: Dutiyapārājikaṁ, Dhaniyavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn89)
 {: id="fn-fn89"}
 
 \[90\] 例如 [MN 70 / M i 477-478](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-070-kitagiri/){: target="_blank" rel="noopener"}；Pug. 72；DA. II. 514；DA. III. 889；MA. III. 188；PañcA. 190；有关原因，请参见 DA. II. 514（所有这些引用之前已提及）。[&nbsp;↩&nbsp;](#fr-fn90)
 {: id="fn-fn90"}
 
-\[91\] 须注意，有些俱解脱者（ubhatobhāga-vimutta）并未证得全部三明（vijjā）或全部六种证智（abhiññā），也就是没有证得世间的明与神通；参见 [SN 8.7 / S i 191](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-08-vangisa/sn-08-vangisa/#17-sn-87-自恣经-pavāraṇāsutta){: target="_blank" rel="noopener"}；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Āhuneyyabhāvādisiddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn91)
+\[91\] 须注意，有些俱解脱者（ubhatobhāga-vimutta）并未证得全部三明（vijjā）或全部六种证智（abhiññā），也就是没有证得世间的明与神通；参见 [SN 8.7 / S i 191](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-08-vangisa/sn-08-vangisa/#17-sn-87-自恣经-pavāraṇāsutta){: target="_blank" rel="noopener"}；VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Āhuneyyabhāvādisiddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn91)
 {: id="fn-fn91"}
 
-\[92\] VismṬ.：Iddhividhaniddesavaṇṇanā, Abhiññākathāvaṇṇanā 解释说，无色禅不能凭修习虚空遍处而证得。尽管修习光明遍处有助于证得“天眼”，但在这里，它等同于修习白遍处（odāta），因此无需区分。在义注中，证得无色禅的人必须凭修习九遍处中的某一个（不包括虚空遍处）来证得四禅（参见 Vism. 326）。[&nbsp;↩&nbsp;](#fr-fn92)
+\[92\] VismṬ.: Iddhividhaniddesavaṇṇanā, Abhiññākathāvaṇṇanā 解释说，无色禅不能凭修习虚空遍处而证得。尽管修习光明遍处有助于证得“天眼”，但在这里，它等同于修习白遍处（odāta），因此无需区分。在义注中，证得无色禅的人必须凭修习九遍处中的某一个（不包括虚空遍处）来证得四禅（参见 Vism. 326）。[&nbsp;↩&nbsp;](#fr-fn92)
 {: id="fn-fn92"}
 
-\[93\] Vism. 370-375；VismṬ.：Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn93)
+\[93\] Vism. 370-375；VismṬ.: Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn93)
 {: id="fn-fn93"}
 
-\[94\] 例如 Vism. 382-385, 404-405, 410-411, 427-428；VismṬ.：Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn94)
+\[94\] 例如 Vism. 382-385, 404-405, 410-411, 427-428；VismṬ.: Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn94)
 {: id="fn-fn94"}
 
 \[95\] Vism. 376-378。八种品质是心（1）得定，（2）清净，（3）明亮，（4）无瑕，（5）离随烦恼，（6）柔软，（7）堪用，（8）稳固而达到不动。〔译者注：参见前文“修止的基本原则”中“纲要一”下，描述四禅之后接着证得三明（vijjā）的引文。〕[&nbsp;↩&nbsp;](#fr-fn95)
 {: id="fn-fn95"}
 
-\[96\] Vism. 373-376；VismṬ.：Iddhividhaniddesavaṇṇanā, Abhiññākathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn96)
+\[96\] Vism. 373-376；VismṬ.: Iddhividhaniddesavaṇṇanā, Abhiññākathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn96)
 {: id="fn-fn96"}
 
 \[97\] 例如 [MN 26 / M i 163-166](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[MN 36 / M i 240](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn97)
@@ -1468,7 +1468,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[136\] 也称为 dhammaṭṭhiti-ñāṇa、yathābhūta-ñāṇa 和 sammādassana。[&nbsp;↩&nbsp;](#fr-fn136)
 {: id="fn-fn136"}
 
-\[137\] 复注称，集思惟（kalāpa-sammasana）是印度术语，理趣观（naya-vipassanā）是斯里兰卡术语，但这两个术语是同义的（VismṬ.：Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Sammasanañāṇakathāvaṇṇanā）。与之相对的方法是 anupadadhamma-vipassanā，也就是依诸法的次第逐一观照。髻智比丘（Ñāṇamoli）将 naya-vipassanā 译为“归纳观”，将 kalāpa-sammasana 译为“按组理解”。[&nbsp;↩&nbsp;](#fr-fn137)
+\[137\] 复注称，集思惟（kalāpa-sammasana）是印度术语，理趣观（naya-vipassanā）是斯里兰卡术语，但这两个术语是同义的（VismṬ.: Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Sammasanañāṇakathāvaṇṇanā）。与之相对的方法是 anupadadhamma-vipassanā，也就是依诸法的次第逐一观照。髻智比丘（Ñāṇamoli）将 naya-vipassanā 译为“归纳观”，将 kalāpa-sammasana 译为“按组理解”。[&nbsp;↩&nbsp;](#fr-fn137)
 {: id="fn-fn137"}
 
 \[138\] 第十八章“禅定道支”。[&nbsp;↩&nbsp;](#fr-fn138)
@@ -1489,7 +1489,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[143\] DhsA. 213 说这指的是仅持续一个心识刹那的安止定。[&nbsp;↩&nbsp;](#fr-fn143)
 {: id="fn-fn143"}
 
-\[144\] Dhs. 60；VinṬ.：Tatiyapārājikaṁ, Paṭhamapaññattinidānavaṇṇanā；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Tividhakalyāṇavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn144)
+\[144\] Dhs. 60；VinṬ.: Tatiyapārājikaṁ, Paṭhamapaññattinidānavaṇṇanā；VismṬ.: Pathavīkasiṇaniddesavaṇṇanā, Tividhakalyāṇavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn144)
 {: id="fn-fn144"}
 
 \[145\] 同上。[&nbsp;↩&nbsp;](#fr-fn145)
@@ -1513,7 +1513,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[151\] VinA. I. 229。[&nbsp;↩&nbsp;](#fr-fn151)
 {: id="fn-fn151"}
 
-\[152\] MA. II. 30；AA. III. 409；AA. V. 15；VbhA. 463；VinṬ.：Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；\[VinṬ. 4/137\]；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn152)
+\[152\] MA. II. 30；AA. III. 409；AA. V. 15；VbhA. 463；VinṬ.: Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；\[VinṬ. 4/137\]；VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn152)
 {: id="fn-fn152"}
 
 \[153\] Vism. 187-188, 371。[&nbsp;↩&nbsp;](#fr-fn153)
@@ -1522,13 +1522,13 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[154\] Vism. 371。[&nbsp;↩&nbsp;](#fr-fn154)
 {: id="fn-fn154"}
 
-\[155\] vipassanāpādaka-jhāna、vipassanāpāda-samāpatti、pādakajjhāna 等；例如 DA. III. 804；MA. V. 24；PsA. I. 193；DhsA. 228；VbhA. 121；Vism. 666-668；VinA. I. 156 = MA. I. 124 = AA. II. 100 = VinA. I. 167 = DA. I. 223 = MA. III. 265 = AA. II. 263 = PañcA. 243；VinA. I. 244 = DA. III. 897, 1002 = MA. II. 87 = SA. I. 26 = NdA. I. 120 = VinṬ.：Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā, Dibbacakkuñāṇakathā；MA. II. 146 = NdA. II. 332 = VinṬ.：Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā；MA. \[2/468\]；MA. IV. 160；\[3/571\]；VbhA. 413；MA. IV. 200；AA. I. 223；AA. II. 41；MA. I. 142；\[1/257\]；MA. II. 234。[&nbsp;↩&nbsp;](#fr-fn155)
+\[155\] vipassanāpādaka-jhāna、vipassanāpāda-samāpatti、pādakajjhāna 等；例如 DA. III. 804；MA. V. 24；PsA. I. 193；DhsA. 228；VbhA. 121；Vism. 666-668；VinA. I. 156 = MA. I. 124 = AA. II. 100 = VinA. I. 167 = DA. I. 223 = MA. III. 265 = AA. II. 263 = PañcA. 243；VinA. I. 244 = DA. III. 897, 1002 = MA. II. 87 = SA. I. 26 = NdA. I. 120 = VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā, Dibbacakkuñāṇakathā；MA. II. 146 = NdA. II. 332 = VinṬ.: Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā；MA. \[2/468\]；MA. IV. 160；\[3/571\]；VbhA. 413；MA. IV. 200；AA. I. 223；AA. II. 41；MA. I. 142；\[1/257\]；MA. II. 234。[&nbsp;↩&nbsp;](#fr-fn155)
 {: id="fn-fn155"}
 
 \[156\] AA. IV. 206。[&nbsp;↩&nbsp;](#fr-fn156)
 {: id="fn-fn156"}
 
-\[157\] 关于经教（suttanta-desanā）属于“方便说”（pariyāya），而阿毗达摩教法（abhidhamma-desanā）属于“究竟说”（nippariyāya）的论述，参见 DhsA. 307；VismṬ.：Āruppaniddesavaṇṇanā, Nevasaññānāsaññāyatanakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn157)
+\[157\] 关于经教（suttanta-desanā）属于“方便说”（pariyāya），而阿毗达摩教法（abhidhamma-desanā）属于“究竟说”（nippariyāya）的论述，参见 DhsA. 307；VismṬ.: Āruppaniddesavaṇṇanā, Nevasaññānāsaññāyatanakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn157)
 {: id="fn-fn157"}
 
 \[158\] 在《巴利三藏》中，“有分”（bhavaṅga）或“有分心”（bhavaṅga-citta）这两个术语仅出现在阿毗达摩的《发趣论》（Paṭṭhāna）中，例如 Paṭ. 159, 160, 169-170, 325-326。义注中频繁使用这些术语。[&nbsp;↩&nbsp;](#fr-fn158)
@@ -1540,10 +1540,10 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[160\] 例如 Vism. 666-667。[&nbsp;↩&nbsp;](#fr-fn160)
 {: id="fn-fn160"}
 
-\[161\] 例如：VismṬ.：Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn161)
+\[161\] 例如：VismṬ.: Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn161)
 {: id="fn-fn161"}
 
-\[162\] 例如 Vism. 189-190；VismṬ.：Anussatikammaṭṭhānaniddesavaṇṇanā, Kāyagatāsatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn162)
+\[162\] 例如 Vism. 189-190；VismṬ.: Anussatikammaṭṭhānaniddesavaṇṇanā, Kāyagatāsatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn162)
 {: id="fn-fn162"}
 
 \[163\] 例如 MA. I. 124；Vism. 371。[&nbsp;↩&nbsp;](#fr-fn163)
@@ -1564,10 +1564,10 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[168\] DA. II. 372。[&nbsp;↩&nbsp;](#fr-fn168)
 {: id="fn-fn168"}
 
-\[169\] 参见 [MN 102 / M ii 231-232](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-102-pancattaya/){: target="_blank" rel="noopener"}；[SN 14.11 / S ii 150-151](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-14-dhatu/sn-14-11-22-dutiya/#1-sn-1411-七界等至-sattadhātusutta){: target="_blank" rel="noopener"}；DA. II. 372；MA. IV. 88；SA. II. 135；DhsA. 206-211；Vism. 335-337；VismṬ.：Āruppaniddesavaṇṇanā, Nevasaññānāsaññāyatanakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn169)
+\[169\] 参见 [MN 102 / M ii 231-232](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-102-pancattaya/){: target="_blank" rel="noopener"}；[SN 14.11 / S ii 150-151](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-14-dhatu/sn-14-11-22-dutiya/#1-sn-1411-七界等至-sattadhātusutta){: target="_blank" rel="noopener"}；DA. II. 372；MA. IV. 88；SA. II. 135；DhsA. 206-211；Vism. 335-337；VismṬ.: Āruppaniddesavaṇṇanā, Nevasaññānāsaññāyatanakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn169)
 {: id="fn-fn169"}
 
-\[170\] 例如 PsA. I. 194 = DhsA. 228 = Vism. 666-667；MA. II. 146, \[2/468\]；MA. IV. 160, \[3/571\]；AA. IV. 202；VinA. I. 244；VbhA. 413；NdA. I. 120；NdA. II. 332；VinṬ.：Pārājikakaṇḍaṁ, Sikkhāsājīvapadabhājanīyavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn170)
+\[170\] 例如 PsA. I. 194 = DhsA. 228 = Vism. 666-667；MA. II. 146, \[2/468\]；MA. IV. 160, \[3/571\]；AA. IV. 202；VinA. I. 244；VbhA. 413；NdA. I. 120；NdA. II. 332；VinṬ.: Pārājikakaṇḍaṁ, Sikkhāsājīvapadabhājanīyavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn170)
 {: id="fn-fn170"}
 
 \[171\] 例如 UdA. 186。[&nbsp;↩&nbsp;](#fr-fn171)
@@ -1585,7 +1585,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[175\] 非想非非想处没有可专注的对象。要进入此定，须先专注于无所有处，再舍弃这一专注，才进入非想非非想处。例如参见 [DN 33 / D iii 265-266](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；Vbh. 245；DhsA. 208；Vism. 333-338。[&nbsp;↩&nbsp;](#fr-fn175)
 {: id="fn-fn175"}
 
-\[176\] 参见 Dhs. 55-56；DA. II. 387, 514；VinṬ.：Catutthapārājikaṁ, Vinītavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn176)
+\[176\] 参见 Dhs. 55-56；DA. II. 387, 514；VinṬ.: Catutthapārājikaṁ, Vinītavatthuvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn176)
 {: id="fn-fn176"}
 
 \[177\] VbhA. 463。[&nbsp;↩&nbsp;](#fr-fn177)
@@ -1615,22 +1615,22 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[185\] Vbh. 425；Comp.：Vīthimuttaparicchedo, Kammacatukkaṁ；Comp.：Vīthimuttaparicchedo, Bhūmicatukkaṁ。[&nbsp;↩&nbsp;](#fr-fn185)
 {: id="fn-fn185"}
 
-\[186\] CompṬ.：Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn186)
+\[186\] CompṬ.: Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn186)
 {: id="fn-fn186"}
 
-\[187\] 参见 Vism. 702 和 VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn187)
+\[187\] 参见 Vism. 702 和 VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn187)
 {: id="fn-fn187"}
 
-\[188\] CompṬ.：Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn188)
+\[188\] CompṬ.: Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn188)
 {: id="fn-fn188"}
 
-\[189\] [AN 4.124 / A ii 128](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-121-130-bhaya/#4-an-4124-殊异不共之二-dutiyanānākaraṇasutta){: target="_blank" rel="noopener"}, [AN 4.126 / A ii 130](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-121-130-bhaya/#6-an-4126-慈心遍满之二-dutiyamettāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn189)
+\[189\] [AN 4.124 / A ii 128](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-121-130-bhaya/#4-an-4124-殊异不共之二-dutiyanānākaraṇasutta){: target="_blank" rel="noopener"}；[AN 4.126 / A ii 130](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-121-130-bhaya/#6-an-4126-慈心遍满之二-dutiyamettāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn189)
 {: id="fn-fn189"}
 
 \[190\] AA. III. 126。[&nbsp;↩&nbsp;](#fr-fn190)
 {: id="fn-fn190"}
 
-\[191\] VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn191)
+\[191\] VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn191)
 {: id="fn-fn191"}
 
 \[192\] 译者注：灭尽定（nirodha-samāpatti）亦称想受灭（saññāvedayita-nirodha）。[&nbsp;↩&nbsp;](#fr-fn192)

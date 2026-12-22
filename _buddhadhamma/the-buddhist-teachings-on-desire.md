@@ -441,7 +441,7 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 > *   带来乐果（sukha-vipāka）
 > *   安稳（khema）
 >
-> 例如参见 PsA. I. 129, 206；DhsA. 38, 62；DA. II. 645；VismṬ.：Khandhaniddesavaṇṇanā, Viññāṇakkhandhakathāvaṇṇanā。
+> 例如参见 PsA. I. 129, 206；DhsA. 38, 62；DA. II. 645；VismṬ.: Khandhaniddesavaṇṇanā, Viññāṇakkhandhakathāvaṇṇanā。
 
 因此，dhamma-chanda 可以译为“向往真理”“爱乐真理”“向往善”或“爱乐善”。它包括对知识的渴望、对行动的欲求、对行动的热情。dhamma-chanda 可以简单定义为“向往真理”，上述各种解释都包含在这个定义之中。同样，单独的 chanda 一词也可以译为“向往真理”。
 
@@ -1182,7 +1182,7 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 
 佛教分化为两大传统后，一般认为上座部传统强调智慧，大乘传统强调悲心。
 
-\[1\] 参见 Nd1A. I. 17, 62；PsA. I. 117-119；DhsA. 370；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Paṭhamajjhānakathāvaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Taṇhāpaccayā-upādānapadavitthārakathāvaṇṇanā。义注最常用渴爱欲（taṇhā-chanda）、欲求行动（kattukamyatā-chanda）和欲求善法（kusaladhamma-chanda）这三个术语，区分不同场合下特定的欲。在《巴利三藏》中，单一的 chanda 一词用于不同语境，读者须自行分辨所指的是哪种欲。[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 参见 Nd1A. I. 17, 62；PsA. I. 117-119；DhsA. 370；VismṬ.: Pathavīkasiṇaniddesavaṇṇanā, Paṭhamajjhānakathāvaṇṇanā；VismṬ.: Paññābhūminiddesavaṇṇanā, Taṇhāpaccayā-upādānapadavitthārakathāvaṇṇanā。义注最常用渴爱欲（taṇhā-chanda）、欲求行动（kattukamyatā-chanda）和欲求善法（kusaladhamma-chanda）这三个术语，区分不同场合下特定的欲。在《巴利三藏》中，单一的 chanda 一词用于不同语境，读者须自行分辨所指的是哪种欲。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
 \[2\] 例如 MA. IV. 94；SA. I. 62；SA. II. 280, 307；SA. III. 258。[&nbsp;↩&nbsp;](#fr-fn2)
@@ -1227,7 +1227,7 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 \[15\] [MV 1 / Vin i 11](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 56.11 / S v 422](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#1-sn-5611-转法轮经-dhammacakkappavattanasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] Vism. 462-463, 466；Comp.：Cetasikaparicchedo, Aññasamānacetasikaṁ；CompṬ.：Cetasikaparicchedavaṇṇanā, Aññasamānacetasikavaṇṇanā。义注从相（lakkhaṇa）、作用（rasa）、现起（paccupaṭṭhāna）和近因（padaṭṭhāna）四个方面解释欲（chanda），这里不详述，有兴趣的读者可查阅这些参考资料。[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] Vism. 462-463, 466；Comp.：Cetasikaparicchedo, Aññasamānacetasikaṁ；CompṬ.: Cetasikaparicchedavaṇṇanā, Aññasamānacetasikavaṇṇanā。义注从相（lakkhaṇa）、作用（rasa）、现起（paccupaṭṭhāna）和近因（padaṭṭhāna）四个方面解释欲（chanda），这里不详述，有兴趣的读者可查阅这些参考资料。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] 四神足经常出现在经典中，例如 [DN 33 / D iii 221-222](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；Vbh. 216；[SN 51.1–86 / S v 254-293](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-01-10-capala/#1-sn-511-此岸-apārasutta){: target="_blank" rel="noopener"} 全篇；Vbh. 216-226；并参见 PañcA. 107 的解释。[&nbsp;↩&nbsp;](#fr-fn17)
@@ -1239,7 +1239,7 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 \[19\] 例如佛陀对正精进的解释：[Snp 55 / Sn 196](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#55-snp-55-序偈-vatthugāthā){: target="_blank" rel="noopener"}；[SN 56.34 / S v 440-441](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-31-40-sisapavana/#4-sn-5634-衣经-celasutta){: target="_blank" rel="noopener"}；[AN 3.62 / A i 174-175](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#1-an-362-三所依处经-titthāyatanasutta){: target="_blank" rel="noopener"}；[AN 4.93 / A ii 93-94](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-091-100-asura/#3-an-493-得定之二-dutiyasamādhisutta){: target="_blank" rel="noopener"}；[AN 4.194 / A ii 195](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#4-an-4194-沙布迦邑经-sāmugiyasutta){: target="_blank" rel="noopener"}；[AN 6.20 / A iii 306-307](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#10-an-620-修死随念之二-dutiyamaraṇassatisutta){: target="_blank" rel="noopener"}；DhA. III. 9。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
-\[20\] 关于将欲（chanda）解释为欲求行动（kattukamyatā-chanda），例如参见 MA. III. 426（对 [MN 95 / M ii 174](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-095-canki/){: target="_blank" rel="noopener"} 的解释）；AA. III. 352（对 [AN 6.20 / A iii 306-307](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#10-an-620-修死随念之二-dutiyamaraṇassatisutta){: target="_blank" rel="noopener"}；[AN 8.74 / A iv 320](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#4-an-874-死随念之二-dutiyamaraṇassatisutta){: target="_blank" rel="noopener"} 的解释）；AA. III. 412（对 [AN 6.79 / A iii 431-432](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-075-084-arahatta/#5-an-679-得达善法经-adhigamasutta){: target="_blank" rel="noopener"} 的解释）。关于也将欲分类为爱乐善法（kusala-chanda）或爱乐真理（dhamma-chanda）的解释，例如参见 DA. III. 1006（对 [DN 33 / D iii 221](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"} 的解释）；MA. III. 243（对 [MN 77 / M ii 11](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-077-mahasakuludayi/){: target="_blank" rel="noopener"} 的解释）；AA. II. 43（对 [AN 1.394–397 / A i 38-39](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#14-an-1394-397-四正勤等四经){: target="_blank" rel="noopener"} 的解释）；MA. III. 193（对 [MN 70 / M i 480](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-070-kitagiri/){: target="_blank" rel="noopener"} 的解释）；AA. II. 346（对 [AN 3.82–84 / A i 229](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#1-an-382-沙门经-samaṇasutta){: target="_blank" rel="noopener"} 的解释）；SA. III. 133（对 [SN 45.51 / S v 30](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#22-sn-4550-54-戒具足至不放逸具足等五经之一-sīlasampadādisuttapañcaka){: target="_blank" rel="noopener"} 的解释）；VinṬ.：Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；VbhA. 290（对 Vbh. 211 的解释）。这些义注还提供了欲的进一步分类，例如渴爱欲（taṇhā-chanda）、见欲（diṭṭhi-chanda）、精进欲（viriya-chanda）和法欲（dhamma-chanda），但这里不赘述此主题。[&nbsp;↩&nbsp;](#fr-fn20)
+\[20\] 关于将欲（chanda）解释为欲求行动（kattukamyatā-chanda），例如参见 MA. III. 426（对 [MN 95 / M ii 174](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-095-canki/){: target="_blank" rel="noopener"} 的解释）；AA. III. 352（对 [AN 6.20 / A iii 306-307](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-011-020-saraniya/#10-an-620-修死随念之二-dutiyamaraṇassatisutta){: target="_blank" rel="noopener"}；[AN 8.74 / A iv 320](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#4-an-874-死随念之二-dutiyamaraṇassatisutta){: target="_blank" rel="noopener"} 的解释）；AA. III. 412（对 [AN 6.79 / A iii 431-432](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-075-084-arahatta/#5-an-679-得达善法经-adhigamasutta){: target="_blank" rel="noopener"} 的解释）。关于也将欲分类为爱乐善法（kusala-chanda）或爱乐真理（dhamma-chanda）的解释，例如参见 DA. III. 1006（对 [DN 33 / D iii 221](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"} 的解释）；MA. III. 243（对 [MN 77 / M ii 11](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-077-mahasakuludayi/){: target="_blank" rel="noopener"} 的解释）；AA. II. 43（对 [AN 1.394–397 / A i 38-39](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#14-an-1394-397-四正勤等四经){: target="_blank" rel="noopener"} 的解释）；MA. III. 193（对 [MN 70 / M i 480](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-070-kitagiri/){: target="_blank" rel="noopener"} 的解释）；AA. II. 346（对 [AN 3.82–84 / A i 229](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#1-an-382-沙门经-samaṇasutta){: target="_blank" rel="noopener"} 的解释）；SA. III. 133（对 [SN 45.51 / S v 30](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#22-sn-4550-54-戒具足至不放逸具足等五经之一-sīlasampadādisuttapañcaka){: target="_blank" rel="noopener"} 的解释）；VinṬ.: Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；VbhA. 290（对 Vbh. 211 的解释）。这些义注还提供了欲的进一步分类，例如渴爱欲（taṇhā-chanda）、见欲（diṭṭhi-chanda）、精进欲（viriya-chanda）和法欲（dhamma-chanda），但这里不赘述此主题。[&nbsp;↩&nbsp;](#fr-fn20)
 {: id="fn-fn20"}
 
 \[21\] 意思是，这六件事很难同时遇到。能够遇到，是极其宝贵的机会，因为这样的人具备了一整套有助于佛法修习、在圣者之法（ariya-dhamma）中进步的因素；参见 [AN 6.96 / A iii 440](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-096-106-anisamsa/#1-an-696-六者出现-pātubhāvasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn21)
@@ -1272,13 +1272,13 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 \[30\] 在 [AN 8.83 / A iv 338-339](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-081-090-sati/#3-an-883-根本经-mūlakasutta){: target="_blank" rel="noopener"} 中只列出了前八项原则。[&nbsp;↩&nbsp;](#fr-fn30)
 {: id="fn-fn30"}
 
-\[31\] 佛陀关于五蕴和五取蕴的教导，参见 [SN 22.48 / S iii 47](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#6-sn-2248-蕴经-khandhasutta){: target="_blank" rel="noopener"}；更多解释参见 DA. III. 1006；SA. II. 243；VismṬ.：Khandhaniddesavaṇṇanā, Kamādivinicchayakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn31)
+\[31\] 佛陀关于五蕴和五取蕴的教导，参见 [SN 22.48 / S iii 47](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#6-sn-2248-蕴经-khandhasutta){: target="_blank" rel="noopener"}；更多解释参见 DA. III. 1006；SA. II. 243；VismṬ.: Khandhaniddesavaṇṇanā, Kamādivinicchayakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn31)
 {: id="fn-fn31"}
 
-\[32\] 关于把“一切法”定义为五蕴的段落，参见 AA. IV. 158。复注见 VismṬ.：Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā；Dīgha Nikāya Ṭīkā：Sīlakkhandhavaggaṭīkā, Nidānakathāvaṇṇanā, Paṭhamamahāsaṅgītikathāvaṇṇanā；Majjhima Nikāya, Mūlapaṇṇāsaṭīkā, Mūlapariyāyavaggo, Tathāgatavārasattamanayavaṇṇanā；Aṅguttara Nikāya Ṭīkā：Ekakanipātaṭīkā, Ekapuggalavaggavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn32)
+\[32\] 关于把“一切法”定义为五蕴的段落，参见 AA. IV. 158。复注见 VismṬ.: Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā；Dīgha Nikāya Ṭīkā：Sīlakkhandhavaggaṭīkā, Nidānakathāvaṇṇanā, Paṭhamamahāsaṅgītikathāvaṇṇanā；Majjhima Nikāya, Mūlapaṇṇāsaṭīkā, Mūlapariyāyavaggo, Tathāgatavārasattamanayavaṇṇanā；Aṅguttara Nikāya Ṭīkā：Ekakanipātaṭīkā, Ekapuggalavaggavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn32)
 {: id="fn-fn32"}
 
-\[33\] 只有以下段落暗示了这三种欲：“欲贪（kāma-chanda），即作为感官欲望的欲，而不是作为欲求行动（kattukamyatā-chanda）或法欲（dhamma-chanda）的欲。”例如 NdA. 17；DhsA. 370；VismṬ.：Sīlaniddesavaṇṇanā, Pātimokkhasaṁvarasīlavaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Taṇhāpaccayā-upādānapadavitthārakathāvaṇṇanā；VinṬ.：Verañjakaṇḍavaṇṇanā, Paṭhamajjhānakathā；Aṅguttara Nikāya Ṭīkā：\[1/91\]。[&nbsp;↩&nbsp;](#fr-fn33)
+\[33\] 只有以下段落暗示了这三种欲：“欲贪（kāma-chanda），即作为感官欲望的欲，而不是作为欲求行动（kattukamyatā-chanda）或法欲（dhamma-chanda）的欲。”例如 NdA. 17；DhsA. 370；VismṬ.: Sīlaniddesavaṇṇanā, Pātimokkhasaṁvarasīlavaṇṇanā；VismṬ.: Paññābhūminiddesavaṇṇanā, Taṇhāpaccayā-upādānapadavitthārakathāvaṇṇanā；VinṬ.: Verañjakaṇḍavaṇṇanā, Paṭhamajjhānakathā；Aṅguttara Nikāya Ṭīkā：\[1/91\]。[&nbsp;↩&nbsp;](#fr-fn33)
 {: id="fn-fn33"}
 
 \[34\] MA. I. 41；ItA. I. 61。[&nbsp;↩&nbsp;](#fr-fn34)
@@ -1305,13 +1305,13 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 \[41\] 有关出处，参见上文关于 kattukamyatā-chanda 的小节。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
-\[42\] VismṬ.：Khandhaniddesavaṇṇanā, Saṅkhārakkhandhakathāvaṇṇanā。如理作意（yoniso-manasikāra）亦可译作善巧思惟、正确思惟、理性思考。“起因”即“起源”（samuṭṭhāna）。[&nbsp;↩&nbsp;](#fr-fn42)
+\[42\] VismṬ.: Khandhaniddesavaṇṇanā, Saṅkhārakkhandhakathāvaṇṇanā。如理作意（yoniso-manasikāra）亦可译作善巧思惟、正确思惟、理性思考。“起因”即“起源”（samuṭṭhāna）。[&nbsp;↩&nbsp;](#fr-fn42)
 {: id="fn-fn42"}
 
-\[43\] 可以印证的一段文字是：Kattukamyatā-lakkhaṇo kusala-chando，可译为“善法欲以欲求行动为特征”，或“对善法的欲求以欲求行动为标志”（VinṬ.：Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn43)
+\[43\] 可以印证的一段文字是：Kattukamyatā-lakkhaṇo kusala-chando，可译为“善法欲以欲求行动为特征”，或“对善法的欲求以欲求行动为标志”（VinṬ.: Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn43)
 {: id="fn-fn43"}
 
-\[44\] 关于这个主题，这里可以补充对修习安般念的解释（Ps. I. 178）。这段文字描述了修习安般念、专注于入息出息时，欲（chanda）如何生起：欲生起时，呼吸变得更细微；继续专注于呼吸，喜悦就会生起等（对照 VinṬ.：Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn44)
+\[44\] 关于这个主题，这里可以补充对修习安般念的解释（Ps. I. 178）。这段文字描述了修习安般念、专注于入息出息时，欲（chanda）如何生起：欲生起时，呼吸变得更细微；继续专注于呼吸，喜悦就会生起等（对照 VinṬ.: Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn44)
 {: id="fn-fn44"}
 
 \[45\] “若比丘依欲而得定、得心一境性，这称为欲定”（[SN 51.13 / S v 268](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-11-20-pasadakampana/#3-sn-5113-欲三摩地经-chandasamādhisutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn45)
@@ -1347,7 +1347,7 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 \[55\] 参见 DhsA. 195；Vism. 318。[&nbsp;↩&nbsp;](#fr-fn55)
 {: id="fn-fn55"}
 
-\[56\] 欲求行动（kattukamyatā-chanda）是所有四梵住（brahmavihāra）的起点（ādi）：DhsA. 195；Vism. 318；VismṬ.：Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā；对照 [AN 8.83 / A iv 338-339](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-081-090-sati/#3-an-883-根本经-mūlakasutta){: target="_blank" rel="noopener"}；[AN 10.58 / A v 107](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#8-an-1058-诸法根本经-mūlakasutta){: target="_blank" rel="noopener"}。VismṬ.：Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā 指出，即使是舍（upekkhā），也不乏对他人福祉的祝愿（hita-chanda），只是这时不施加努力才是恰当的做法，就像母亲退在一旁，看着孩子自己把事情做好。[&nbsp;↩&nbsp;](#fr-fn56)
+\[56\] 欲求行动（kattukamyatā-chanda）是所有四梵住（brahmavihāra）的起点（ādi）：DhsA. 195；Vism. 318；VismṬ.: Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā；对照 [AN 8.83 / A iv 338-339](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-081-090-sati/#3-an-883-根本经-mūlakasutta){: target="_blank" rel="noopener"}；[AN 10.58 / A v 107](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#8-an-1058-诸法根本经-mūlakasutta){: target="_blank" rel="noopener"}。VismṬ.: Brahmavihāraniddesavaṇṇanā, Pakiṇṇakakathāvaṇṇanā 指出，即使是舍（upekkhā），也不乏对他人福祉的祝愿（hita-chanda），只是这时不施加努力才是恰当的做法，就像母亲退在一旁，看着孩子自己把事情做好。[&nbsp;↩&nbsp;](#fr-fn56)
 {: id="fn-fn56"}
 
 \[57\] 善法欲充沛的人追求生活品质，寻求生活中真正有价值的东西。在《巴利三藏》中，追求善法的人称为 kusalānu-esī，意指寻求圣道（ariya-magga）或寻求涅槃的人（[Snp 54 / Sn 187](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#54-snp-54-舍利弗经-sāriputtasutta){: target="_blank" rel="noopener"}；Nd. I. 486）。成佛前的菩萨寻求真理时，称为“寻求善法者”，巴利语作 kiṅkusalānu-esī（[DN 16 / D ii 151-152](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}）或 kiṅkusala-gavesī（[MN 26 / M i 163-164](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn57)
@@ -1371,7 +1371,7 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 \[63\] 这样的善行导向无过失、无瑕疵的状态（anavajja-bhāva），在这种状态下，人不会因自己的行为而给自己或他人带来任何有害后果。义注中有这样的教导：信（saddhā）以对所缘的极度明净（pasāda）为相，是欲（chanda）的特殊助缘，而后者以欲求行动为性（《导论》〔Nettipakaraṇa〕，缅甸版，第 70 页）。[&nbsp;↩&nbsp;](#fr-fn63)
 {: id="fn-fn63"}
 
-\[64\] 在某些地方，义注和复注说，渴爱（taṇhā）是对尚未获得之物的渴望，好比小偷在黑暗中伸出手（Vism. 569；CompṬ.：Paccayaparicchedavaṇṇanā, Paṭiccasamuppādanayavaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn64)
+\[64\] 在某些地方，义注和复注说，渴爱（taṇhā）是对尚未获得之物的渴望，好比小偷在黑暗中伸出手（Vism. 569；CompṬ.: Paccayaparicchedavaṇṇanā, Paṭiccasamuppādanayavaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn64)
 {: id="fn-fn64"}
 
 \[65\] 应断除法：pahātabba 或 pahātabba-dhamma。渴爱作为四圣谛中苦的起源，参见 [MV 1 / Vin i 11](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 56.11 / S v 422](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#1-sn-5611-转法轮经-dhammacakkappavattanasutta){: target="_blank" rel="noopener"}。渴爱的六种划分：[DN 34 / D iii 280](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；Ps. I. 26。有爱：[AN 4.254 / A ii 247](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-254-263-abhinna/#1-an-4254-通慧经-abhiññāsutta){: target="_blank" rel="noopener"}。其他关于渴爱的引用：[MN 105 / M ii 256](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-105-sunakkhatta/){: target="_blank" rel="noopener"}；[SN 35.103 / S iv 83-84](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-94-103-sala/#10-sn-35103-郁陀迦经-udakasutta){: target="_blank" rel="noopener"}；[AN 4.257 / A ii 249](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-254-263-abhinna/#4-an-4257-摩罗迦子经-mālukyaputtasutta){: target="_blank" rel="noopener"}；Nd. I. 432。渴爱称为欲（chanda）：[SN 22.137–145 / S iii 177-179](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-136-149-kukkula/#2-sn-22137-无常一经-aniccasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn65)
@@ -1428,7 +1428,7 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 \[82\] Dhs. 212-213；Vism. 570。[&nbsp;↩&nbsp;](#fr-fn82)
 {: id="fn-fn82"}
 
-\[83\] 参见 VinṬ.：Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā；VismṬ.：Cha-anussatiniddesavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn83)
+\[83\] 参见 VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā；VismṬ.: Cha-anussatiniddesavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn83)
 {: id="fn-fn83"}
 
 \[84\] 缅甸版，第 34 页。[&nbsp;↩&nbsp;](#fr-fn84)

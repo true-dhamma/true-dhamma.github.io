@@ -41,7 +41,7 @@ title: 第十六章：智慧道支 | 佛法 | Buddhadhamma
 > [MN 117 / M iii 76](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}, Mahācattārīsaka Sutta
 >
 > 比丘如果见解正当、修道正当，便有可能破除无明、生起明、证悟涅槃。原因何在？因为他的见解正当。  
-> [SN 45.9 / S v 10-11](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#9-sn-459-芒经-sūkasutta){: target="_blank" rel="noopener"}, [SN 45.154 / S v 49](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#86-sn-45154-芒喻经-sūkasutta){: target="_blank" rel="noopener"}
+> [SN 45.9 / S v 10-11](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#9-sn-459-芒经-sūkasutta){: target="_blank" rel="noopener"}；[SN 45.154 / S v 49](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#86-sn-45154-芒喻经-sūkasutta){: target="_blank" rel="noopener"}
 >
 > 我不见有其他任何一法能像正见那样，如此有助于未生善法的生起，或已生善法的增长广大。  
 > [AN 1.299 / A i 30-31](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#72-an-1298-307-见解的种子效应){: target="_blank" rel="noopener"}
@@ -52,7 +52,7 @@ title: 第十六章：智慧道支 | 佛法 | Buddhadhamma
 
 > 比丘们，何为正见？了知苦，了知苦集，了知苦灭，了知导向苦灭之道：这称为正见。  
 >
-> 例如 [DN 22 / D ii 311-312](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 9 / M i 48-49](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-009-sammaditthi/){: target="_blank" rel="noopener"}, [MN 10 / M i 62](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[SN 45.8 / S v 8-9](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#8-sn-458-分别经-vibhaṅgasutta){: target="_blank" rel="noopener"}；Vbh. 104, 235
+> 例如 [DN 22 / D ii 311-312](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 9 / M i 48-49](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-009-sammaditthi/){: target="_blank" rel="noopener"}；[MN 10 / M i 62](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[SN 45.8 / S v 8-9](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#8-sn-458-分别经-vibhaṅgasutta){: target="_blank" rel="noopener"}；Vbh. 104, 235
 
 其他定义包括：
 
@@ -184,7 +184,7 @@ title: 第十六章：智慧道支 | 佛法 | Buddhadhamma
 
 前面曾谈到戒与正见互为条件的关系：人们和睦、安宁、有序地共同生活，心就不必时时惊惧猜疑；品行良好、持守戒行，心就没有烦恼扰乱，于是平静，能够得定。心平静、专一而明净，思维就流畅，看事物清楚而不偏，理解透彻，智慧生起。如果这智慧认识到良好品行与持戒的价值，那就是正见。有了见解正确、理解正确的正见，人的思惟、言语和行为就会随之端正，这又回过来成就了戒。
 
-如上所述，戒行的修习只有能生起正见，至少是对戒行有了深入的认识、看到了它的价值时，才算是修学。有两种修习戒行的方式能结出正见的果实：
+如上所述，戒的修习只有能生起正见，至少是对戒行有了深入的认识、看到了它的价值时，才算是修学。有两种修习戒行的方式能结出正见的果实：
 
 1.  依靠习惯和信心修习戒行：这种方式着重于纪律，即布置环境来约束行为，并将日常作息等生活事务安排得井然有序，让人反复练习，直到熟悉并养成习惯。同时也增长信心，由老师等善友引导，使人看到这样良好守纪的行为有什么利益、价值或功德；也可以让他听到、看到品行良好、令人敬信、安乐而有成就的人作为榜样（例如老师本人）。
     
@@ -406,7 +406,7 @@ title: 第十六章：智慧道支 | 佛法 | Buddhadhamma
 图 16.2：正思惟的展现
 {: style="text-align:center"}
 
-![正思惟的三种展现：出离思惟表现为舍与同事，落实为正业；无嗔恚思惟表现为慈心、随喜与布施、爱语、利行，无害思惟表现为悲心、随喜与布施、爱语、利行，二者落实为正语与正业](./images/diagrams/right-thought-expressions.svg){: width="800" height="535" loading="lazy" style="max-width:100%;height:auto"}
+![正思惟的三种展现：出离思惟表现为舍与同事，落实为正业；无嗔恚思惟表现为慈心、随喜与布施、爱语、利行，无害思惟表现为悲心、随喜与布施、爱语、利行，二者落实为正语与正业](./images/diagrams/right-thought-expressions.svg){: width="800" height="537" loading="lazy" style="max-width:100%;height:auto"}
 
 正思惟和正见的关联，从贪、嗔、痴这三不善根（akusala-mūla）上看得尤为清楚。正见能根除最根本的烦恼，即痴（moha）。正思惟则根除其余烦恼：出离思惟根除贪欲或欲染，无嗔恚思惟和无害思惟根除嗔恚。这样，这两个道支就完全融为一体、相辅相成。
 
@@ -447,10 +447,10 @@ title: 第十六章：智慧道支 | 佛法 | Buddhadhamma
 
 例如，有位耆那教徒来见佛陀交谈，用激烈的言语批评佛陀。佛陀依道理与他对答，最后那位耆那教徒说：
 
-> 既然如此，我对尊者乔达摩有信心。尊者乔达摩确实身已修习、心已修习……
+> 既然如此，我对乔达摩大师有信心。乔达摩大师确实身已修习、心已修习……
 >
-> 尊者乔达摩，真是奇妙，真是希有！尊者乔达摩被我这样冒犯，被我用编排好的言辞步步追问，肤色依然明净，面容光彩焕发，正如阿罗汉、正自觉者应有的样子。  
-> [MN 36 / M i 239-240](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}, [MN 36 / M i 250](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}
+> 乔达摩大师，真是奇妙，真是希有！乔达摩大师被我这样冒犯，被我用编排好的言辞步步追问，肤色依然明净，面容光彩焕发，正如阿罗汉、正自觉者应有的样子。  
+> [MN 36 / M i 239-240](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}；[MN 36 / M i 250](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}
 
 邪思惟（micchā-saṅkappa）生起时，若要以智慧的方法来纠正，就不能硬来，也不能陷于纷乱烦闷，而要运用如理作意，追溯因缘，省察它的利弊，如佛陀所说：
 

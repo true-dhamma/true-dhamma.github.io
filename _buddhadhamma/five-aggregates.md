@@ -516,7 +516,7 @@ title: 第一章：五蕴 | 佛法 | Buddhadhamma
 \[18\] 关于此过程的完整顺序，请参阅第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn18)
 {: id="fn-fn18"}
 
-\[19\] 包括《清净道论》（Visuddhimagga）在内的义注有这样的比喻：身体如同碗，受如同主食，想如同配菜，行如同厨师，识如同吃饭的人。同样，身体如同监狱，受如同刑罚，想如同罪行，行如同判刑的法官，识如同囚犯。参见 Vism. 479；CompṬ.：Samuccayaparicchedavaṇṇanā, Sabbasaṅgahavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn19)
+\[19\] 包括《清净道论》（Visuddhimagga）在内的义注有这样的比喻：身体如同碗，受如同主食，想如同配菜，行如同厨师，识如同吃饭的人。同样，身体如同监狱，受如同刑罚，想如同罪行，行如同判刑的法官，识如同囚犯。参见 Vism. 479；CompṬ.: Samuccayaparicchedavaṇṇanā, Sabbasaṅgahavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
 \[20\] [MN 135 / M iii 203](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-135-culakammavibhanga/){: target="_blank" rel="noopener"}, Cūḷakammavibhaṅga Sutta。[&nbsp;↩&nbsp;](#fr-fn20)

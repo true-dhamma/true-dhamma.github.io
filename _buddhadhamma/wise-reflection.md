@@ -168,7 +168,7 @@ title: 第十五章：如理作意 | 佛法 | Buddhadhamma
 > 就外在因素而言，我没有看见任何其他一法，能像拥有善友那样带来巨大利益。
 >
 > 就内在因素而言，我没有看见任何其他一法，能像如理作意那样带来巨大利益。  
-> [AN 1.111 / A i 17](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#13-an-1110-111-恶友与善友){: target="_blank" rel="noopener"}, [AN 1.107 / A i 17](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#12-an-1102-109-大欲至正知等八经){: target="_blank" rel="noopener"}
+> [AN 1.111 / A i 17](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#13-an-1110-111-恶友与善友){: target="_blank" rel="noopener"}；[AN 1.107 / A i 17](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#12-an-1102-109-大欲至正知等八经){: target="_blank" rel="noopener"}
 
 这两种正见的前提条件也可以称为修行的先导。它们是正见的源泉，而正见是整个修行的起点和关键原则。下面更深入地回顾这两个因素：
 
@@ -453,7 +453,7 @@ manasikāra 通常译为“心的活动”“思惟”“考量”“省思”�
 
 经过反复运用并得到信心的滋养，如理的思惟会愈发敏锐，加深智慧。经过思惟，亲见自己所接受的教法确实正确而有益，便会更加确信，信心也随之增长。这样，如理作意就增强了信心。[\[13\]](#fn-fn13){:id="fr-fn13"}这又促使人更加努力学习，直到最终凭自己的思惟走向证悟和解脱。
 
-由此可见，个人的修行有赖于内外因素的配合。这正是“自己是自己的依怙”与“以自己为依怙”这两句话的一层含义。[\[14\]](#fn-fn14){:id="fr-fn14"}可见佛陀并没有排斥外部影响。事实上，外部影响和信心的品质极其重要，但关键的决定因素在于内在，即如理作意。
+由此可见，个人的修行有赖于内外因素的配合。这正是“自己才是自己的依怙”与“以自己为依怙”这两句话的一层含义。[\[14\]](#fn-fn14){:id="fr-fn14"}可见佛陀并没有排斥外部影响。事实上，外部影响和信心的品质极其重要，但关键的决定因素在于内在，即如理作意。
 
 越能运用如理作意，就越少依赖外部因素。同样地，如果有人完全不运用如理作意，善友的任何帮助都是徒劳的。
 
@@ -548,7 +548,7 @@ manasikāra 通常译为“心的活动”“思惟”“考量”“省思”�
 > 于是我心里想：“当有什么存在时，执取才会生起？执取以什么为缘？”然后，通过如理作意，我以智慧了知：“当有爱时，执取就生起；执取以爱为缘。”
 >
 > 于是我心里想：“当有什么存在时，爱才会生起？爱以什么为缘？”然后，通过如理作意，我以智慧了知：“当有受时，爱就生起；爱以受为缘……”[\[18\]](#fn-fn18){:id="fr-fn18"}  
-> [SN 12.10 / S ii 10](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#10-sn-1210-乔达摩经-gotamasutta){: target="_blank" rel="noopener"}, [SN 12.65 / S ii 104](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#5-sn-1265-诸佛古道经-nagarasutta){: target="_blank" rel="noopener"}
+> [SN 12.10 / S ii 10](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#10-sn-1210-乔达摩经-gotamasutta){: target="_blank" rel="noopener"}；[SN 12.65 / S ii 104](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#5-sn-1265-诸佛古道经-nagarasutta){: target="_blank" rel="noopener"}
 
 第四章“缘起”对缘起的解说，也可视为对这种探究因缘之作意的解说，因此这里不再多讲。
 
@@ -860,7 +860,7 @@ manasikāra 通常译为“心的活动”“思惟”“考量”“省思”�
 > [AN 7.4 / A iv 3-4](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-001-010-dhana/#4-an-74-广说七力-vitthatabalasutta){: target="_blank" rel="noopener"}, Vitthatabala Sutta
 >
 > 世间难觅法随法行之人。  
-> [AN 5.143 / A iii 168-169](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-141-150-tikandaki/#3-an-5143-娑罗达达经-sārandadasutta){: target="_blank" rel="noopener"}, [AN 5.195 / A iii 240](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#5-an-5195-宾吉亚尼婆罗门经-piṅgiyānīsutta){: target="_blank" rel="noopener"}
+> [AN 5.143 / A iii 168-169](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-141-150-tikandaki/#3-an-5143-娑罗达达经-sārandadasutta){: target="_blank" rel="noopener"}；[AN 5.195 / A iii 240](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#5-an-5195-宾吉亚尼婆罗门经-piṅgiyānīsutta){: target="_blank" rel="noopener"}
 >
 > 〔游方者：〕贤友舍利弗，在此法与律中，什么事难以做到？
 >
@@ -950,12 +950,12 @@ manasikāra 通常译为“心的活动”“思惟”“考量”“省思”�
 > [MN 13 / M i 87-88](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}, Mahādukkhakkhandha Sutta
 >
 > 比丘们，欲乐的乐味是什么？……依这五欲而生起的乐与喜，就是欲乐的乐味。欲乐的过患是什么？……此世可见的苦聚……来世的苦聚……欲乐的出离是什么？它是消除并舍弃对欲乐的欲求和贪爱（即涅槃），这就是欲乐的出离。  
-> [MN 13 / M i 85-87](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}, [MN 14 / M i 92](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}
+> [MN 13 / M i 85-87](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}；[MN 14 / M i 92](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}
 
 <!-- quotation-boundary -->
 
 > 比丘们，比丘作意诸欲（kāma）时，心不趋入、不欣喜、不安住、不倾向于诸欲；但当他作意出离时，心便趋入、欣喜、安住、倾向于出离。他的心善趣入、善修、善出、善解脱，与诸欲脱离了系缚。凡是以诸欲为缘而生起的诸漏、困苦和热恼，他都已从中解脱，不再感受那种感受。[\[44\]](#fn-fn44){:id="fr-fn44"}这称为诸欲的出离。[\[45\]](#fn-fn45){:id="fr-fn45"}  
-> [DN 33 / D iii 239-240](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}, [DN 34 / D iii 278](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；  
+> [DN 33 / D iii 239-240](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 278](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；  
 > [AN 5.200 / A iii 245](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#10-an-5200-出离五要经-nissāraṇīyasutta){: target="_blank" rel="noopener"}
 >
 > 同样，我以前过居家生活时，也曾具足五欲，尽情享受……后来，我如实了知了诸欲的集起、灭没、乐味、过患和出离，便舍弃了对欲的渴爱，平息了欲的热恼，无有渴求，内心寂静而住。
@@ -1818,16 +1818,16 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[4\] 特别是知道如何生起如理作意、防止不如理作意。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 关于如理作意（yoniso-manasikāra）定义为“善巧方法的作意”（upāya-manasikāra）、“合乎次第的作意”（patha-manasikāra）和“激发善法的作意”（uppādaka-manasikāra），参见 SA. III. 165；定义为 upāya-manasikāra 和 patha-manasikāra，参见 DA. II. 459, 643；DA. III. 777 = VbhA. 270 = MA. I. 64, 281；ItA. I. 62；SA. II. 21；仅定义为 upāya-manasikāra，参见 MA. II. 346；SA. I. 171；SA. III. 133；AA. I. 46；AA. II. 23；VinṬ.：Mahāvaggaṭīkā, Mahākhandhakaṁ, Aññatitthiyapubbavatthukathāvaṇṇanā, Dutiyamārakathāvaṇṇanā；定义为 uppādaka-manasikāra，参见 MA. I. 296；定义为“探寻原因的作意”（kāraṇa-manasikāra），即作为“合乎次第的作意”（patha-manasikāra）定义的阐述，参见《长部》（Dīgha Nikāya）的复注。关于 yoniso-manasikāra 的值得注意的普遍定义，参见 Vism. 131-132；VinṬ.：Tatiya-pārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；VismṬ.：Pathavīkasiṇaniddesavaṇṇanā, Dasavidha-appanākosallavaṇṇanā；对照 Pañcikā Abhidhammatthavibhāvinī-atthayojanā: \[1/432；2/115, 267\]。这些定义也包括作者的一些解释。[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 关于如理作意（yoniso-manasikāra）定义为“善巧方法的作意”（upāya-manasikāra）、“合乎次第的作意”（patha-manasikāra）和“激发善法的作意”（uppādaka-manasikāra），参见 SA. III. 165；定义为 upāya-manasikāra 和 patha-manasikāra，参见 DA. II. 459, 643；DA. III. 777 = VbhA. 270 = MA. I. 64, 281；ItA. I. 62；SA. II. 21；仅定义为 upāya-manasikāra，参见 MA. II. 346；SA. I. 171；SA. III. 133；AA. I. 46；AA. II. 23；VinṬ.: Mahāvaggaṭīkā, Mahākhandhakaṁ, Aññatitthiyapubbavatthukathāvaṇṇanā, Dutiyamārakathāvaṇṇanā；定义为 uppādaka-manasikāra，参见 MA. I. 296；定义为“探寻原因的作意”（kāraṇa-manasikāra），即作为“合乎次第的作意”（patha-manasikāra）定义的阐述，参见《长部》（Dīgha Nikāya）的复注。关于 yoniso-manasikāra 的值得注意的普遍定义，参见 Vism. 131-132；VinṬ.: Tatiya-pārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā；VismṬ.: Pathavīkasiṇaniddesavaṇṇanā, Dasavidha-appanākosallavaṇṇanā；对照 Pañcikā Abhidhammatthavibhāvinī-atthayojanā: \[1/432；2/115, 267\]。这些定义也包括作者的一些解释。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] 这是这句格言的真实含义：Attā hi attano nātho——“人确实是自己的依怙。”[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] 这是这句格言的真实含义：Attā hi attano nātho——“自己才是自己的依怙。”[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
 \[7\] 这称为“致力于不如理作意”（ayonisomanasikāra-bahula），它滋养五盖。反之，致力于如理作意（yonisomanasikāra-bahula）滋养七觉支。有许多段落说明了这种因果关系，例如 [SN 46.2 / S v 64-67](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#2-sn-462-身经-kāyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
-\[8\] 参见 Vism. 230；VismṬ.：Anussatikammaṭṭhānaniddesavaṇṇanā, Maraṇassatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn8)
+\[8\] 参见 Vism. 230；VismṬ.: Anussatikammaṭṭhānaniddesavaṇṇanā, Maraṇassatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn8)
 {: id="fn-fn8"}
 
 \[9\] Miln.：Manasikāralakkhaṇapañho aṭṭhamo。[&nbsp;↩&nbsp;](#fr-fn9)
@@ -1839,7 +1839,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[11\] MA. I. 65。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
-\[12\] [AN 10.61 / A v 115](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"}, [AN 10.62 / A v 118](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#2-an-1062-有爱经-taṇhāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn12)
+\[12\] [AN 10.61 / A v 115](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#1-an-1061-无明经-avijjāsutta){: target="_blank" rel="noopener"}；[AN 10.62 / A v 118](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-061-070-yamaka/#2-an-1062-有爱经-taṇhāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
 \[13\] 关于如理作意作为信心的根本原因，例如 ItA. II. 79。[&nbsp;↩&nbsp;](#fr-fn13)
@@ -1860,7 +1860,7 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[18\] 关于毗婆尸佛和所有七位正自觉佛陀的省思，参见 [DN 14 / D ii 31](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[SN 12.4–9 / S ii 5-9](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#4-sn-124-毗婆尸经-vipassīsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn18)
 {: id="fn-fn18"}
 
-\[19\] 参见 VismṬ.：Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā；VismṬ.：Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Saṅkhārapaccayāviññāṇapadavitthārakathāvaṇṇanā；VismṬ.：Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Maggāmaggavavatthānakathāvaṇṇanā。根据缘起对因缘所作的分析，也称为一种分别法（Vism. 523-524；VbhA. 129；VismṬ.：Paññābhūminiddesavaṇṇanā, Paṭiccasamuppādakathāvaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn19)
+\[19\] 参见 VismṬ.: Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā；VismṬ.: Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā；VismṬ.: Paññābhūminiddesavaṇṇanā, Saṅkhārapaccayāviññāṇapadavitthārakathāvaṇṇanā；VismṬ.: Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Maggāmaggavavatthānakathāvaṇṇanā。根据缘起对因缘所作的分析，也称为一种分别法（Vism. 523-524；VbhA. 129；VismṬ.: Paññābhūminiddesavaṇṇanā, Paṭiccasamuppādakathāvaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
 \[20\] 参见 Vism. 587；Comp.：Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo。它有时也称为名色界定（nāmarūpa-pariccheda）或行界定（saṅkhāra-pariccheda）。[&nbsp;↩&nbsp;](#fr-fn20)
@@ -1998,13 +1998,13 @@ vibhajja 一词的意思是“分离”“划分”“区分”或“分析”�
 \[64\] 例如 [MN 99 / M ii 197-198](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-099-subha/){: target="_blank" rel="noopener"}；[AN 10.94 / A v 190-191](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#4-an-1094-跋耆居士-vajjiyamāhitasutta){: target="_blank" rel="noopener"}。这些教导的要旨将在下文讨论。[&nbsp;↩&nbsp;](#fr-fn64)
 {: id="fn-fn64"}
 
-\[65\] VinA. I. 61；PañcA. 7；VismṬ.：Paññābhūminiddesavaṇṇanā, Paṭiccasamuppādakathāvaṇṇanā；对照 Vism. 522, 710（在“结论”中）；VbhA. 129；PañcA. 107；另参见 VinṬ.：Paṭhamo Bhāgo, Tatiyasaṅgītikathāvaṇṇanā；VismṬ.：Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Paṭiccasamuppādakathāvaṇṇanā；VismṬ.：Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Maggāmaggavavatthānakathāvaṇṇanā；AA. III. 405。[&nbsp;↩&nbsp;](#fr-fn65)
+\[65\] VinA. I. 61；PañcA. 7；VismṬ.: Paññābhūminiddesavaṇṇanā, Paṭiccasamuppādakathāvaṇṇanā；对照 Vism. 522, 710（在“结论”中）；VbhA. 129；PañcA. 107；另参见 VinṬ.: Paṭhamo Bhāgo, Tatiyasaṅgītikathāvaṇṇanā；VismṬ.: Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā；VismṬ.: Paññābhūminiddesavaṇṇanā, Paṭiccasamuppādakathāvaṇṇanā；VismṬ.: Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Maggāmaggavavatthānakathāvaṇṇanā；AA. III. 405。[&nbsp;↩&nbsp;](#fr-fn65)
 {: id="fn-fn65"}
 
 \[66\] 见下文圣典段落。[&nbsp;↩&nbsp;](#fr-fn66)
 {: id="fn-fn66"}
 
-\[67\] 例如 VismṬ.：Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Saṅkhārapaccayāviññāṇapadavitthārakathāvaṇṇanā；VismṬ.：Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā。这里所用的原始术语是“分别”（vibhaṅga），如界分别（dhātu-vibhaṅga）、蕴分别（khandha-vibhaṅga）等。[&nbsp;↩&nbsp;](#fr-fn67)
+\[67\] 例如 VismṬ.: Khandhaniddesavaṇṇanā, Rūpakkhandakathāvaṇṇanā；VismṬ.: Paññābhūminiddesavaṇṇanā, Saṅkhārapaccayāviññāṇapadavitthārakathāvaṇṇanā；VismṬ.: Diṭṭhivisuddhiniddesavaṇṇanā, Nāmarūpapariggahakathāvaṇṇanā。这里所用的原始术语是“分别”（vibhaṅga），如界分别（dhātu-vibhaṅga）、蕴分别（khandha-vibhaṅga）等。[&nbsp;↩&nbsp;](#fr-fn67)
 {: id="fn-fn67"}
 
 \[68\] 参见 [MN 114 / M iii 45-61](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-114-sevitabbasevitabba/){: target="_blank" rel="noopener"}；[AN 9.6 / A iv 365-366](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#6-an-96-亲近经-sevanāsutta){: target="_blank" rel="noopener"}；[AN 10.54 / A v 100](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#4-an-1054-内心寂止经-samathasutta){: target="_blank" rel="noopener"}。《巴利三藏》中的例子见下文。[&nbsp;↩&nbsp;](#fr-fn68)

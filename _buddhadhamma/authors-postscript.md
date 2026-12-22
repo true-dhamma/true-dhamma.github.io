@@ -71,7 +71,7 @@ title: 作者后记 | 佛法 | Buddhadhamma
 >
 > 参见 DA. II. 567。
 >
-> 另参见四大教法（mahāpadesa）的原则：[DN 16 / D ii 124](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[AN 4.180 / A ii 167-168](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-171-180-sancetaniya/#10-an-4180-四大教法经-mahāpadesasutta){: target="_blank" rel="noopener"}；以及《律藏》（Vinaya）中的描述 [MV 6 / Vin i 250-251](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}。
+> 另参见四大教法（mahāpadesa）的原则：[DN 16 / D ii 124](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[AN 4.180 / A ii 167-168](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-171-180-sancetaniya/#10-an-4180-四大教法经-mahāpadesasutta){: target="_blank" rel="noopener"}；以及律藏（Vinaya）中的描述 [MV 6 / Vin i 250-251](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}。
 
 即便要排斥典籍，若要做得彻底而无可指摘，也须避免含糊笼统的否定和不信。在评判乃至舍弃典籍之前，应先全面研读这些典籍，确切了解其作者所说。至于随后如何看待这些文本，或据此提出不同的观点，则由我们自己决定。那些已故的作者处于不利地位，他们无法站出来表达自己的观点或与我们辩论。因此，应当先加以研究，让这些作者通过他们的文本把话完整地说出来。无论我们是否同意他们所说的，至少我们已经给予他们应有的公正。
 
@@ -89,9 +89,9 @@ title: 作者后记 | 佛法 | Buddhadhamma
 
 许多关于佛法的通俗书籍没有给出经证，因此可能给读者造成困惑或误解。读者可能会把后世文献的记载或义注的解释当成佛陀原始而纯正的教导。有时甚至这些书的作者也存在误解。因此，注明出处以免混淆，是需要审慎对待的事。
 
-一个有趣的例子是，一些学习阿毗达摩（Abhidhamma）的人认为，缘起（paṭiccasamuppāda）或称因缘过程（paccayākāra）的教导适用于跨越三世的漫长时段，并相信这种解释符合阿毗达摩。然而，事实恰恰相反：阿毗达摩对缘起的实际呈现，也就是《论藏》（Abhidhamma Piṭaka）中的呈现，讲的是单一心识刹那中的生起过程。将缘起解释为跨越三世的过程，则完全依据《经藏》（Suttanta Piṭaka）中概述的模式。
+一个有趣的例子是，一些学习阿毗达摩（Abhidhamma）的人认为，缘起（paṭiccasamuppāda）或称因缘过程（paccayākāra）的教导适用于跨越三世的漫长时段，并相信这种解释符合阿毗达摩。然而，事实恰恰相反：阿毗达摩对缘起的实际呈现，也就是论藏（Abhidhamma Piṭaka）中的呈现，讲的是单一心识刹那中的生起过程。将缘起解释为跨越三世的过程，则完全依据经藏（Suttanta Piṭaka）中概述的模式。
 
-将缘起解释为跨越三世的阐述，见于阿毗达摩的义注和复注，它们依据经文分别（suttanta-bhājanīya）来解释这一过程，而经文分别在《论藏》中也有记述。本书第四章“缘起”对此有详细阐述。
+将缘起解释为跨越三世的阐述，见于阿毗达摩的义注和复注，它们依据经文分别（suttanta-bhājanīya）来解释这一过程，而经文分别在论藏中也有记述。本书第四章“缘起”对此有详细阐述。
 
 尽管本书收录了许多对后世文献的引证，但为了防止对原始资料的混淆和误解，《巴利三藏》与后世文献的引文，连同正文中的相应解释，都明确区分开来。
 
@@ -101,7 +101,7 @@ title: 作者后记 | 佛法 | Buddhadhamma
     
 *   在已引用主要原始资料的情况下，除非有特殊原因，例如后来的文本给出了补充说明，否则没有必要引用次要文献。
     
-*   在广泛选用原始资料时，文本通常按照类别、部类、起源时间等排列。例如，《巴利三藏》的引文先于义注的引文，义注的引文先于复注的引文。《律藏》（Vinaya Piṭaka）的引文通常先于《经藏》的引文；《经藏》的引文先于《论藏》的引文。经文中的各种引文按部（nikāya）排列；同一部中的引文按卷次排列。例如：Vin., D. I., D. II., D. III., M. I., M. II. ... Dhs.（属阿毗达摩）, Vbh.（属阿毗达摩）... VinA., DA., MA. ... VbhA. ... VinṬ. 等。例外情况是：如果某部后世文献详细论述了特定主题，从而成为重要的文献依据，便可将其放在所有引证的最前面。同样，如果同一段落出现在不同的典籍中，这些典籍的引证可以放在一起。
+*   在广泛选用原始资料时，文本通常按照类别、部类、起源时间等排列。例如，《巴利三藏》的引文先于义注的引文，义注的引文先于复注的引文。律藏（Vinaya Piṭaka）的引文通常先于经藏的引文；经藏的引文先于论藏的引文。经文中的各种引文按部（nikāya）排列；同一部中的引文按卷次排列。例如：Vin., D. I., D. II., D. III., M. I., M. II. ... Dhs.（属阿毗达摩）, Vbh.（属阿毗达摩）... VinA., DA., MA. ... VbhA. ... VinṬ. 等。例外情况是：如果某部后世文献详细论述了特定主题，从而成为重要的文献依据，便可将其放在所有引证的最前面。同样，如果同一段落出现在不同的典籍中，这些典籍的引证可以放在一起。
     
 
 与大量的经证类似，本书也包含大量的解释性脚注。有些读者可能会觉得这些脚注杂乱或令人烦恼，但我只请求你们考虑那些可能从中受益的读者。
@@ -146,12 +146,12 @@ title: 作者后记 | 佛法 | Buddhadhamma
 > dhammassa ca sudhammataṁ
 >
 > “我将亲自从村到村、从城到城游行，礼敬佛陀与殊胜的法。”[\[4\]](#fn-fn4){:id="fr-fn4"}  
-> [SN 10.12 / S i 215](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-10-yakkha/sn-10-yakkha/#112-sn-1012-旷野夜叉经-āḷavakasutta){: target="_blank" rel="noopener"}；[Snp 10 / Sn 33](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#10-snp-10-旷野夜叉经-āḷavakasutta){: target="_blank" rel="noopener"}, [Snp 9 / Sn 31](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#9-snp-9-雪山夜叉经-hemavatasutta){: target="_blank" rel="noopener"}；Ap. 48, 376；对照 [DN 18 / D ii 208](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-18-janavasabha/){: target="_blank" rel="noopener"}, [DN 19 / D ii 221](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}, [DN 19 / D ii 227](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}
+> [SN 10.12 / S i 215](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-10-yakkha/sn-10-yakkha/#112-sn-1012-旷野夜叉经-āḷavakasutta){: target="_blank" rel="noopener"}；[Snp 10 / Sn 33](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#10-snp-10-旷野夜叉经-āḷavakasutta){: target="_blank" rel="noopener"}；[Snp 9 / Sn 31](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#9-snp-9-雪山夜叉经-hemavatasutta){: target="_blank" rel="noopener"}；Ap. 48, 376；对照 [DN 18 / D ii 208](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-18-janavasabha/){: target="_blank" rel="noopener"}；[DN 19 / D ii 221](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[DN 19 / D ii 227](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}
 >
 > Passa dhammasudhammataṁ
 >
 > “请来见证法的殊胜”，或“来看吧！法（Dhamma）确实是殊胜的教导。”  
-> [Thag 1.24 / Thag 第 24 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-01-ekaka/#thag-124-苏犍陀长老偈-sugandhattheragāthā){: target="_blank" rel="noopener"}, [Thag 3.1 / Thag 第 220 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-31-安迦尼迦婆罗堕阇长老偈-aṅgaṇikabhāradvājattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.1 / Thag 第 270 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-41-龙垢长老偈-nāgasamālattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.5 / Thag 第 286 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-45-阎浮迦长老偈-jambukattheragāthā){: target="_blank" rel="noopener"}, [Thag 4.9 / Thag 第 302 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-49-旃檀长老偈-candanattheragāthā){: target="_blank" rel="noopener"}, [Thag 5.1 / Thag 第 319 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-51-王授长老偈-rājadattattheragāthā){: target="_blank" rel="noopener"}, [Thag 6.6 / Thag 第 410 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-66-萨帕达萨长老偈-sappadāsattheragāthā){: target="_blank" rel="noopener"}, [Thag 17.3 / Thag 第 1039 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-173-阿难长老偈-ānandattheragāthā){: target="_blank" rel="noopener"}
+> [Thag 1.24 / Thag 第 24 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-01-ekaka/#thag-124-苏犍陀长老偈-sugandhattheragāthā){: target="_blank" rel="noopener"}；[Thag 3.1 / Thag 第 220 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-31-安迦尼迦婆罗堕阇长老偈-aṅgaṇikabhāradvājattheragāthā){: target="_blank" rel="noopener"}；[Thag 4.1 / Thag 第 270 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-41-龙垢长老偈-nāgasamālattheragāthā){: target="_blank" rel="noopener"}；[Thag 4.5 / Thag 第 286 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-45-阎浮迦长老偈-jambukattheragāthā){: target="_blank" rel="noopener"}；[Thag 4.9 / Thag 第 302 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-49-旃檀长老偈-candanattheragāthā){: target="_blank" rel="noopener"}；[Thag 5.1 / Thag 第 319 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-51-王授长老偈-rājadattattheragāthā){: target="_blank" rel="noopener"}；[Thag 6.6 / Thag 第 410 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-06-10-chakka-dasaka/#thag-66-萨帕达萨长老偈-sappadāsattheragāthā){: target="_blank" rel="noopener"}；[Thag 17.3 / Thag 第 1039 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-173-阿难长老偈-ānandattheragāthā){: target="_blank" rel="noopener"}
 
 这种热情和启发是撰写本书的重要催化剂。作为佛法学子撰写本书，写作也促进了我个人的学习。因此，我很乐意回应建议和异议，并在得知错误时，本着相互的善意和对法（Dhamma）的共同热爱加以修改，以使本书得以完成。
 

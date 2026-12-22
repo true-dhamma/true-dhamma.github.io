@@ -108,6 +108,16 @@ for f in files:
                     if ok: f_allowed.append((f,'image_alt',y[:60]))
                     else: d.append(f'{x[:60]} -> {y[:60]}')
                 if d: bad.append((f,k,d[:10]))
+            elif k=='ids' and len(mb[k])==len(mw[k]):
+                # 图表重绘后 SVG 尺寸同步（frozen-allow kind=image_size，按 file+before+after 逐条核对；只许 width/height 数值变，如 2026-12-22 img02）
+                gone=collections.Counter(mb[k])-collections.Counter(mw[k]); new=collections.Counter(mw[k])-collections.Counter(mb[k])
+                norm=lambda s: re.sub(r'(width|height)="\d+"',r'\1="N"',s)
+                d=[]
+                for x in gone.elements():
+                    a=[a for a in FALLOW if a.get('kind')=='image_size' and a['file']==f and a['before']==x and new[a['after']]>0 and norm(x)==norm(a['after'])]
+                    if a: new[a[0]['after']]-=1; f_allowed.append((f,'image_size',a[0]['after'][:60]))
+                    else: d.append(x[:60])
+                if d or +new: bad.append((f,k,d[:10] or 'unmatched new attr'))
             elif k=='urls' and len(mb[k])==len(mw[k]):
                 # User 特批改链接目标（frozen-allow kind=url_change，按 file+before+after 逐条核对；如 2026-12-14 AIPali 标题改动后的新锚点）
                 gone=collections.Counter(mb[k])-collections.Counter(mw[k]); new=collections.Counter(mw[k])-collections.Counter(mb[k])

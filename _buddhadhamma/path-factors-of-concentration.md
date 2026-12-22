@@ -112,7 +112,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 > 比丘们，精进者有这五种品质（padhāniyaṅga）。哪五种？
 >
-> 1.  比丘有信，信如来的觉悟：“基于这些理由，世尊是阿罗汉、正自觉者……佛陀，世尊。”
+> 1.  比丘有信，信如来的觉悟：“基于这些理由，世尊是阿罗汉、正自觉者……佛、世尊。”
 > 2.  他少病少恼，消化之火均衡，既不过冷也不过热，适中，适合精进。
 > 3.  他不夸耀，不欺骗，在导师和明智的梵行同伴面前如实显露自己。
 > 4.  他精进于舍弃不善法和圆满善法，坚定、坚持、恒常，在培育善法上毫不懈怠。
@@ -216,7 +216,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 > [AN 1.99 / A i 17-18](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#11-an-198-101-放逸懈怠与精进){: target="_blank" rel="noopener"}
 >
 > 正如黎明是日出的先兆、前相，同样，成就不放逸是比丘生起八正道的先兆、前相……大力助益八正道生起的主要品质，就是成就不放逸……我未曾见过有任何其他事物，能像成就不放逸这样，使未生的八正道生起，使已生的八正道增长圆满……比丘若不放逸，可以预期他会修习、培育这八正道。  
-> [SN 45.54 / S v 30](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#22-sn-4550-54-戒具足至不放逸具足等五经之一-sīlasampadādisuttapañcaka){: target="_blank" rel="noopener"}, [SN 45.68 / S v 32-33](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#32-sn-4564-68-戒具足至不放逸具足等五经之一-sīlasampadādisuttapañcaka){: target="_blank" rel="noopener"}, [SN 45.82 / S v 35-37](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#42-sn-4578-82-戒具足至不放逸具足等五经之一-sīlasampadādisuttapañcaka){: target="_blank" rel="noopener"}, [SN 45.139–148 / S v 41-45](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#71-sn-45139-如来经-tathāgatasutta){: target="_blank" rel="noopener"}
+> [SN 45.54 / S v 30](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#22-sn-4550-54-戒具足至不放逸具足等五经之一-sīlasampadādisuttapañcaka){: target="_blank" rel="noopener"}；[SN 45.68 / S v 32-33](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#32-sn-4564-68-戒具足至不放逸具足等五经之一-sīlasampadādisuttapañcaka){: target="_blank" rel="noopener"}；[SN 45.82 / S v 35-37](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#42-sn-4578-82-戒具足至不放逸具足等五经之一-sīlasampadādisuttapañcaka){: target="_blank" rel="noopener"}；[SN 45.139–148 / S v 41-45](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#71-sn-45139-如来经-tathāgatasutta){: target="_blank" rel="noopener"}
 >
 > 比丘们，应在四件事上培养不放逸。哪四件事？
 >
@@ -637,7 +637,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 上面对正定的这一定义，应看作是在描述定达到圆满时的状态。这是因为经藏有时把定根简单地定义为“心一境性”（cittassekaggatā），例如：
 
 > 比丘们，什么是定根？在此，圣弟子获得定，获得心一境性，以舍离为专注的所缘。这称为定根。[\[32\]](#fn-fn32){:id="fr-fn32"}  
-> [SN 48.10 / S v 198](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#10-sn-4810-解说五根经之二-dutiyavibhaṅgasutta){: target="_blank" rel="noopener"}, [SN 48.11 / S v 200](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-11-20-mudutara/#1-sn-4811-获得-paṭilābhasutta){: target="_blank" rel="noopener"}
+> [SN 48.10 / S v 198](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#10-sn-4810-解说五根经之二-dutiyavibhaṅgasutta){: target="_blank" rel="noopener"}；[SN 48.11 / S v 200](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-11-20-mudutara/#1-sn-4811-获得-paṭilābhasutta){: target="_blank" rel="noopener"}
 
 论藏对“正定”给出了以下定义：
 
@@ -1771,7 +1771,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 表 18.1：禅修业处、行者类型与成就范围
 {: style="text-align:center"}
 
-![禅修业处与行者类型对照表：列出十遍、十不净、十随念、四无量心、食厌想、四界差别与四无色定，各自适合的行者类型（贪行者、嗔行者、痴行者、信行者、觉行者、寻行者）及可达成就的上限（似相、近行定、初禅至四禅、无色禅）](./images/diagrams/techniques-characters.svg){: width="800" height="879" loading="lazy" style="max-width:100%;height:auto"}
+![禅修业处与行者类型对照表：列出十遍、十不净、十随念、四无量心、食厌想、四界差别与四无色定，各自适合的行者类型（贪行者、嗔行者、痴行者、信行者、觉行者、寻行者）及可达成就的上限（似相、近行定、初禅至四禅、无色禅）](./images/diagrams/techniques-characters.svg){: width="800" height="878" loading="lazy" style="max-width:100%;height:auto"}
 
 义注对这四十种业处还有许多额外的观察。对这些细微之处感兴趣的读者，应查阅义注来源。
 
@@ -2498,7 +2498,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 \[100\] 这里的“有助于觉悟的法”（bodhipakkhiya-dhamma，又称“菩提分法”）一词指五根。还有许多其他类似的类比，例如大象的脚印比任何其他陆地动物都大，红檀香是所有香心木中最好的，阎浮树是印度所有树木中最大的，波利遮陀树是忉利天（Tāvatiṁsa）所有树木中最大的，喇叭花树是阿修罗中所有树木中最大的，而木棉树（koṭasimbalī）是金翅鸟（supaṇṇa）诸树中最大的（参见 [SN 48.55 / S v 231-232](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-51-60-sukarakhata/#5-sn-4855-核香经-sārasutta){: target="_blank" rel="noopener"}；[SN 48.67–70 / S v 237-239](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-61-70-bodhipakkhiya/#7-sn-4867-树喻之一-paṭhamarukkhasutta){: target="_blank" rel="noopener"}）。《吉祥义灯》（Maṅgalatthadīpanī）对智慧的重要性有如此优美的描述：确实，在所有有助于证得涅槃的因素中，智慧是至高无上的。所有其余的因素都组成了智慧的眷属 \[Mang. 1/152\]。[&nbsp;↩&nbsp;](#fr-fn100)
 {: id="fn-fn100"}
 
-\[101\] [SN 46.5 / S v 72](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#5-sn-465-比丘经-bhikkhusutta){: target="_blank" rel="noopener"}, [SN 46.21 / S v 83](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-21-30-udayi/#1-sn-4621-觉经-bodhāyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn101)
+\[101\] [SN 46.5 / S v 72](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#5-sn-465-比丘经-bhikkhusutta){: target="_blank" rel="noopener"}；[SN 46.21 / S v 83](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-21-30-udayi/#1-sn-4621-觉经-bodhāyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn101)
 {: id="fn-fn101"}
 
 \[102\] 参见 Vism. 678；SA. III. 138。[&nbsp;↩&nbsp;](#fr-fn102)
@@ -2663,7 +2663,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 \[155\] 四无量心（appamaññā）在《巴利三藏》中非常频繁地出现，例如 [DN 13 / D i 250-251](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-13-tevijja/){: target="_blank" rel="noopener"}；[DN 33 / D iii 223-224](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。这些素质在以下文献中称为四梵住（brahmavihāra），例如 [DN 17 / D ii 195-196](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-17-mahasudassana/){: target="_blank" rel="noopener"}；[MN 83 / M ii 82](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-083-maghadeva/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn155)
 {: id="fn-fn155"}
 
-\[156\] 在《经藏》（Sutta Piṭaka）中，这种思惟伴随着十想（saññā）中的五种不净观（asubha），例如 [AN 1.463–472 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#114-an-1463-472-修膨胀十想等十经){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn156)
+\[156\] 在经藏（Sutta Piṭaka）中，这种思惟伴随着十想（saññā）中的五种不净观（asubha），例如 [AN 1.463–472 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#114-an-1463-472-修膨胀十想等十经){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn156)
 {: id="fn-fn156"}
 
 \[157\] 这种思惟有时被缩写为界差别（dhātu-vavaṭṭhāna）、界作意（dhātu-manasikāra）或界业处（dhātu-kammaṭṭhāna）；它出现在 [DN 22 / D ii 294](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 57-58](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}（即关于身念住〔kāyānupassanā-satipaṭṭhāna〕的部分）。[&nbsp;↩&nbsp;](#fr-fn157)

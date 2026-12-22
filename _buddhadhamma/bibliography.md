@@ -142,11 +142,11 @@ title: 参考书目 | 佛法 | Buddhadhamma
 
 #### 律藏
 
-*   《律藏》义注为《善见律毗婆沙》（Samantapāsādikā Vinayaṭṭhakathā），由觉音阿阇梨撰写。《戒律之始》（The Inception of Discipline，仅含《外因缘》〔Bāhiranidāna〕部分），N.A. Jayawickrama 译（牛津：巴利圣典协会，1962, 1986, 2010）。
+*   律藏义注为《善见律毗婆沙》（Samantapāsādikā Vinayaṭṭhakathā），由觉音阿阇梨撰写。《戒律之始》（The Inception of Discipline，仅含《外因缘》〔Bāhiranidāna〕部分），N.A. Jayawickrama 译（牛津：巴利圣典协会，1962, 1986, 2010）。
     
-*   《律藏》复注为《精义律疏》（Sāratthadīpanī Vinayaṭīkā），由斯里兰卡舍利弗长老撰写。
+*   律藏复注为《精义律复注》（Sāratthadīpanī Vinayaṭīkā），由斯里兰卡舍利弗长老撰写。
     
-*   《除疑律疏》（Vimativinodanī Ṭīkā），由南印度拘罗国迦叶长老撰写。
+*   《除疑律复注》（Vimativinodanī Ṭīkā），由南印度拘罗国迦叶长老撰写。
     
 *   《善见律注解》（Samantapāsādikāya Atthayojanā），约佛历两千余年由泰国清迈的尊者智称（Ñāṇakitti）撰写。
     

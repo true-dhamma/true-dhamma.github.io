@@ -118,23 +118,23 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 
 应当知道，这两种回答其实都正确，意思也可以合而为一：缘起是四圣谛的重要内容，而四圣谛的含义涵盖了缘起。为什么这样说，可以先从经典的记载来考察：
 
-《律藏》（Vinaya Piṭaka）讲述佛陀觉悟的经过，从刚觉悟时讲起：他体验解脱之乐一周之后出定，在初夜、中夜、后夜三时思惟所觉悟的缘起，依次作顺观（苦的生起）、逆观（苦的止息）以及顺逆观。[\[6\]](#fn-fn6){:id="fr-fn6"}在体验解脱之乐七周之后，佛陀考虑向他人宣说正法，心想：
+律藏（Vinaya Piṭaka）讲述佛陀觉悟的经过，从刚觉悟时讲起：他体验解脱之乐一周之后出定，在初夜、中夜、后夜三时思惟所觉悟的缘起，依次作顺观（苦的生起）、逆观（苦的止息）以及顺逆观。[\[6\]](#fn-fn6){:id="fr-fn6"}在体验解脱之乐七周之后，佛陀考虑向他人宣说正法，心想：
 
 > “我已证得的这个法（Dhamma）是甚深难见、难证得的……对这些乐于执着的众生来说，难以见到这个真理，也就是此缘性、缘起。这一真理，也就是……涅槃（nibbāna），同样难以见到。”  
 > [MV 1 / Vin i 1-5](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, Mahākhandhaka
 
-《经藏》（Sutta Piṭaka）以类似的方式描述佛陀的生平故事，始于促使他出离宫殿的念头，接着是他出家为沙门，随苦行者阿罗罗（Āḷāra）和郁陀迦（Uddaka）学习，修习并最终放弃极端苦行，恢复进食，然后证得禅那（jhāna），并在觉悟时证得三明：
+经藏（Sutta Piṭaka）以类似的方式描述佛陀的生平故事，始于促使他出离宫殿的念头，接着是他出家为沙门，随苦行者阿罗罗（Āḷāra）和郁陀迦（Uddaka）学习，修习并最终放弃极端苦行，恢复进食，然后证得禅那（jhāna），并在觉悟时证得三明：
 
 > 我进食粗食、恢复体力后，便完全远离欲、远离不善法，安住于初禅……二禅……三禅……四禅，不苦不乐，由舍而念清净……
 >
 > 我的心已得定、清净、明晰、无染、离于烦恼、柔顺、堪任、稳定、不动摇之后，我将心导向宿命智（pubbenivāsānussati-ñāṇa），即第一明（vijjā），忆念我的多生多世……我将心导向死生智（cutūpapāta-ñāṇa），即第二明，看见众生逝去与再生……我将心导向漏尽智（āsavakkhaya-ñāṇa），即第三明。我如实证知：“这是苦，这是苦集，这是苦灭，这是导向苦灭之道。”我如实证知：“这是漏，这是漏集，这是漏灭，这是导向漏灭之道。”我如此了知、照见之后，心便从欲漏、有漏、无明漏中解脱。  
-> [MN 26 / M i 163-173](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}, [MN 36 / M i 240-249](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}；[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}, [MN 100 / M ii 211-212](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-100-sangarava/){: target="_blank" rel="noopener"}
+> [MN 26 / M i 163-173](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[MN 36 / M i 240-249](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}；[MN 85 / M ii 93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}；[MN 100 / M ii 211-212](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-100-sangarava/){: target="_blank" rel="noopener"}
 
-接下来，经文记述佛陀考虑宣说正法时的思惟，文句与上面所引的《律藏》相同。
+接下来，经文记述佛陀考虑宣说正法时的思惟，文句与上面所引的律藏相同。
 
-可以看到，《律藏》讲的是佛陀刚觉悟后体验解脱之乐的时期（义注说是七周），从反复思惟缘起讲起，一直讲到佛陀因为缘起和涅槃甚深难解而起意不宣说正法。《经藏》则依次讲述觉悟之前的经过，直到证得三明（vijjā），然后略过整个体验解脱之乐的时期，直接接到佛陀因同样理由而起意不宣说正法。
+可以看到，律藏讲的是佛陀刚觉悟后体验解脱之乐的时期（义注说是七周），从反复思惟缘起讲起，一直讲到佛陀因为缘起和涅槃甚深难解而起意不宣说正法。经藏则依次讲述觉悟之前的经过，直到证得三明（vijjā），然后略过整个体验解脱之乐的时期，直接接到佛陀因同样理由而起意不宣说正法。
 
-着眼于《律藏》中佛陀反复思惟缘起的一段，以及《律藏》和《经藏》中佛陀考虑宣说正法的一段，可以说佛陀觉悟了缘起。只看《经藏》中觉悟三明的经过，又只取真正构成觉悟的第三明，就会说佛陀觉悟了四圣谛，从而从诸漏中解脱——因为单是前两明还不能算觉悟，也不是证得涅槃所必需的。
+着眼于律藏中佛陀反复思惟缘起的一段，以及律藏和经藏中佛陀考虑宣说正法的一段，可以说佛陀觉悟了缘起。只看经藏中觉悟三明的经过，又只取真正构成觉悟的第三明，就会说佛陀觉悟了四圣谛，从而从诸漏中解脱——因为单是前两明还不能算觉悟，也不是证得涅槃所必需的。
 
 不过，这两种回答虽然都正确，这两种法义却各有侧重、各有其较为广泛的涵盖面，我们应当了解这些差异，才能明白为什么要分作两项来讲。
 
@@ -258,7 +258,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 表 19.1：三种智
 {: style="text-align:center"}
 
-![四圣谛三转十二行相表：苦、集、灭、道四谛各自的真理智、职责智与已作智](./images/diagrams/three-kinds-of-knowledge.svg){: width="800" height="396" loading="lazy" style="max-width:100%;height:auto"}
+![四圣谛三转十二行相表：苦、集、灭、道四谛各自的真理智、职责智与已作智](./images/diagrams/three-kinds-of-knowledge.svg){: width="800" height="486" loading="lazy" style="max-width:100%;height:auto"}
 
 另请注意以下几点：
 
@@ -542,7 +542,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 >
 > 遗憾的是，人们往往只把戒（sīla）看作消极的东西，即一套禁令或一种约束，例如不违犯五戒。
 >
-> 人们没有看到经文中所描述的这个词更广阔的含义。例如，就僧团而言，戒涵盖了师生之间正确的相互关系，如“大犍度”（Mahākhandhaka）和《律藏》（Vinaya Piṭaka）的其他章节所描述的。
+> 人们没有看到经文中所描述的这个词更广阔的含义。例如，就僧团而言，戒涵盖了师生之间正确的相互关系，如“大犍度”（Mahākhandhaka）和律藏（Vinaya Piṭaka）的其他章节所描述的。
 >
 > 就居士而言，戒包括父母与子女、夫妻、朋友等之间的正确关系，也包括《善生经》（Siṅgālaka Sutta）中在家戒律所列的四摄事（saṅgaha-vatthu）。
 
@@ -556,7 +556,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 
 现代人类发展理论认同这三个层面的培育是相互关联、相互支持的。例如，这些理论证实了理性的智力有助于整体心境的发展，增强人的自律，并提升社会责任感。因此，这三学或这三种人类发展形式必须同步进行（参见附注 19.4“身修习”）。
 
-请注意，佛法关于四种修习（bhāvanā）的教导中还包含身修习（kāya-bhāvanā）这一项。[\[16\]](#fn-fn16){:id="fr-fn16"}然而，这里的“身修习”与现代用法有所不同。在佛法中，此术语是指通过身体来发展自己与环境的关系，从而产生有利的结果。它并非现代所说的锻炼身体或改善体质。此外，这个概念也用来衡量修行的进度。在实际修习中，身修习归入增上戒学（adhisīla-sikkhā）。
+请注意，佛法关于四种修习（bhāvanā）的教导中还包含身的修习（kāya-bhāvanā）这一项。[\[16\]](#fn-fn16){:id="fr-fn16"}然而，这里的“身的修习”与现代用法有所不同。在佛法中，此术语是指通过身体来发展自己与环境的关系，从而产生有利的结果。它并非现代所说的锻炼身体或改善体质。此外，这个概念也用来衡量修行的进度。在实际修习中，身的修习归入增上戒学（adhisīla-sikkhā）。
 
 总而言之，三学是一个循序渐进的系统，先关注外在的、粗显的、相对容易的因素，然后将注意力转向内在的、细致的、困难或深奥的品质。
 
@@ -571,9 +571,9 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 > **附注 19.4　身修习**
 > {: id="note-19-4"}
 >
-> 请注意，在佛法修习的语境中，身修习并未被列为独立的一项，因为它被归入戒行（sīla）的阶段。佛法的生活方式不与自然冲突或疏离，而是与自然保持着健康、和谐的关系。此外，在守护根门戒（indriyasaṁvara-sīla）的道德原则中，佛陀强调了身体与外部环境之间的联系；他还强调了人的内心生活与受用物质资具之间的联系，这在四资具依止戒（paccayasannissita-sīla）、食知节量（bhojane-mattaññutā）以及适宜条件（sappāya）等教导中都有说明。
+> 请注意，在佛法修习的语境中，身的修习并未被列为独立的一项，因为它被归入戒行（sīla）的阶段。佛法的生活方式不与自然冲突或疏离，而是与自然保持着健康、和谐的关系。此外，在守护根门戒（indriyasaṁvara-sīla）的道德原则中，佛陀强调了身体与外部环境之间的联系；他还强调了人的内心生活与受用物质资具之间的联系，这在四资具依止戒（paccayasannissita-sīla）、食知节量（bhojane-mattaññutā）以及适宜条件（sappāya）等教导中都有说明。
 >
-> 佛法不把身体的修习与一般的贤善行为分开，因为单单身体的成长、强壮与健康，本身并不具有修学（sikkhā）的意义。此外，单纯的身体锻炼往往助长渴爱去追求、放纵欲乐，这与修行背道而驰。尽管三学中没有单独列出身修习，但它是四种修习（bhāvanā）之一，参见  
+> 佛法不把身体的修习与一般的贤善行为分开，因为单单身体的成长、强壮与健康，本身并不具有修学（sikkhā）的意义。此外，单纯的身体锻炼往往助长渴爱去追求、放纵欲乐，这与修行背道而驰。尽管三学中没有单独列出身的修习，但它是四种修习（bhāvanā）之一，参见  
 > [AN 5.79 / A iii 105-106](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#9-an-579-未来怖畏经之三-tatiyaanāgatabhayasutta){: target="_blank" rel="noopener"}
 
 ## 佛法解决问题的方式
@@ -719,6 +719,7 @@ title: 第十九章：四圣谛 | 佛法 | Buddhadhamma
 > 第十三章：善友  
 > 第十四章：信心  
 > 第十五章：如理作意  
+> 第七篇：道支  
 > 第十六章：智慧道支  
 > 第十七章：戒行道支  
 > 第十八章：禅定道支  

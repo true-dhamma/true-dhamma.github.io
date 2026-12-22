@@ -26,7 +26,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > imassuppādā idaṁ uppajjati.  
 > Imasmiṁ asati idaṁ na hoti,  
 > imassa nirodhā idaṁ nirujjhati.[\[1\]](#fn-fn1){:id="fr-fn1"}  
-> [SN 12.21–22 / S ii 28](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#1-sn-1221-十力经-dasabalasutta){: target="_blank" rel="noopener"}, [SN 12.37 / S ii 65](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#7-sn-1237-非汝之物经-natumhasutta){: target="_blank" rel="noopener"}
+> [SN 12.21–22 / S ii 28](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#1-sn-1221-十力经-dasabalasutta){: target="_blank" rel="noopener"}；[SN 12.37 / S ii 65](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#7-sn-1237-非汝之物经-natumhasutta){: target="_blank" rel="noopener"}
 
 ### 详说
 
@@ -107,7 +107,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 >
 > 如此，这是整个苦蕴的灭。  
 > evametassa kevalassa dukkhakkhandhassa nirodho hoti  
-> [MV 1 / Vin i 1-2](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 12.1 / S ii 1-2](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#1-sn-121-法说经-paṭiccasamuppādasutta){: target="_blank" rel="noopener"}, [SN 12.37 / S ii 65](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#7-sn-1237-非汝之物经-natumhasutta){: target="_blank" rel="noopener"}
+> [MV 1 / Vin i 1-2](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 12.1 / S ii 1-2](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#1-sn-121-法说经-paṭiccasamuppādasutta){: target="_blank" rel="noopener"}；[SN 12.37 / S ii 65](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#7-sn-1237-非汝之物经-natumhasutta){: target="_blank" rel="noopener"}
 
 这两种表述都包含生起与止息两个过程。前一个序列是生起过程（samudaya-vāra），又称顺观缘起（anuloma-paṭiccasamuppāda），对应第二圣谛苦集（dukkha-samudaya）。后一个序列是止息过程（nirodha-vāra），又称逆观缘起（paṭiloma-paṭiccasamuppāda），对应第三圣谛苦灭（dukkha-nirodha）。
 
@@ -154,7 +154,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 一般来说，佛陀开示包含全部十二支的详说、把缘起原理运用于实际生命过程时，通常只把顺序的讲法当作引言；要强调人对苦的直接体验，则最常用逆序来开示，从老死回溯到无明：
 
 > 老死 ← 生 ← 有 ← 取 ← 爱 ← 受 ← 触 ← 六处 ← 名色 ← 识 ← 行 ← 无明。  
-> [SN 12.4–10 / S ii 5-11](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#4-sn-124-毗婆尸经-vipassīsutta){: target="_blank" rel="noopener"}, [SN 12.51 / S ii 81](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}
+> [SN 12.4–10 / S ii 5-11](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-01-10-buddha/#4-sn-124-毗婆尸经-vipassīsutta){: target="_blank" rel="noopener"}；[SN 12.51 / S ii 81](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}
 
 佛陀要强调某一支时，有时会从中间切入详说，例如从生（jāti）[\[3\]](#fn-fn3){:id="fr-fn3"}、受（vedanā）[\[4\]](#fn-fn4){:id="fr-fn4"}或识（viññāṇa）[\[5\]](#fn-fn5){:id="fr-fn5"}讲起，顺着推到老死，或者逆着追溯到无明。也有时从十二支以外的某个因素或问题讲起，再接到缘起过程。[\[6\]](#fn-fn6){:id="fr-fn6"}总之，缘起的开示方式并不固定，也不一定要讲全十二支。
 
@@ -178,7 +178,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > [SN 12.49 / S ii 78-79](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#9-sn-1249-圣弟子经-ariyasāvakasutta){: target="_blank" rel="noopener"}, Ariyasāvaka Sutta
 >
 > 凡是了知这些法（各缘起支）及其生起、止息与导向止息之道的沙门和婆罗门……这些人才堪称沙门中真正的沙门、婆罗门中真正的婆罗门；他们以自己的证智亲证沙门与婆罗门所追求的目标，并在今生安住其中。  
-> [SN 12.14 / S ii 16](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#4-sn-1214-沙门婆罗门经之二-dutiyasamaṇabrāhmaṇasutta){: target="_blank" rel="noopener"}, [SN 12.29 / S ii 45-46](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#9-sn-1229-沙门婆罗门经-samaṇabrāhmaṇasutta){: target="_blank" rel="noopener"}, [SN 12.71 / S ii 129](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-71-73-nidanapeyyala/#11-sn-1271-老死经-jarāmaraṇasutta){: target="_blank" rel="noopener"}
+> [SN 12.14 / S ii 16](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#4-sn-1214-沙门婆罗门经之二-dutiyasamaṇabrāhmaṇasutta){: target="_blank" rel="noopener"}；[SN 12.29 / S ii 45-46](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#9-sn-1229-沙门婆罗门经-samaṇabrāhmaṇasutta){: target="_blank" rel="noopener"}；[SN 12.71 / S ii 129](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-71-73-nidanapeyyala/#11-sn-1271-老死经-jarāmaraṇasutta){: target="_blank" rel="noopener"}
 
 有一次，佛陀告诫尊者阿难（Ānanda），不要把缘起看得太简单：
 
@@ -189,7 +189,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 
 熟悉佛陀生平的读者会记得，佛陀觉悟后不久，曾经不愿说法：
 
-> 比丘们，我心中生起这样的念头：“我所证得的佛法深奥、难见、难证、寂静、殊胜、非逻辑可及、唯智者能知。然而，众生乐于执着，喜于执着，悦于执着。[\[10\]](#fn-fn10){:id="fr-fn10"}对这样乐于执着的众生来说，要看见此真理，即此缘性、缘起，是困难的。而要看见此真理，即一切行的寂止、一切苦依（upadhi，苦所依托的诸蕴、烦恼等）的舍弃、渴爱的灭尽、离贪、止息、涅槃，也是困难的。如果我宣说佛法，而他人不能领会，那只会使我疲累、困扰。”  
+> 比丘们，我心中生起这样的念头：“我所证得的佛法深奥、难见、难证、寂静、殊胜、非推理所能及、唯智者能知。然而，众生乐于执着，喜于执着，悦于执着。[\[10\]](#fn-fn10){:id="fr-fn10"}对这样乐于执着的众生来说，要看见此真理，即此缘性、缘起，是困难的。而要看见此真理，即一切行的寂止、一切苦依（upadhi，苦所依托的诸蕴、烦恼等）的舍弃、渴爱的灭尽、离贪、止息、涅槃，也是困难的。如果我宣说佛法，而他人不能领会，那只会使我疲累、困扰。”  
 > [MV 1 / Vin i 4-5](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MN 26 / M i 167-168](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}
 
 这段话提到缘起和涅槃，强调这两个真理十分重要，又很难证悟。佛陀觉悟了这两个真理，并为他人讲解。
@@ -621,12 +621,12 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 图 4.3：三世二重因果
 {: style="text-align:center"}
 
-![三世二重因果示意图：过去因（无明、行，含爱、取、有）生现在果（识至受）；现在因（爱、取、有，含无明、行）生未来果（生、老死），烦恼、业、果报轮转不息](./images/diagrams/past-present-future-stages.svg){: width="800" height="452" loading="lazy" style="max-width:100%;height:auto"}
+![三世二重因果示意图：过去因（无明、行，含爱、取、有）生现在果（识至受）；现在因（爱、取、有，含无明、行）生未来果（生、老死），烦恼、业、果报轮转不息](./images/diagrams/past-present-future-stages.svg){: width="800" height="451" loading="lazy" style="max-width:100%;height:auto"}
 
 图 4.4：三世十二因缘轮转图
 {: style="text-align:center"}
 
-![三世十二因缘轮转同心圆图：以过去、现在、未来为中心，向外依次标出因与果、烦恼业果报和十二支，以及第一、第二、第三连结](./images/diagrams/past-present-future-cycles.svg){: width="800" height="732" loading="lazy" style="max-width:100%;height:auto"}
+![三世十二因缘轮转同心圆图：以过去、现在、未来为中心，向外依次标出因与果、烦恼业果报和十二支，以及第一、第二、第三连结](./images/diagrams/past-present-future-cycles.svg){: width="800" height="731" loading="lazy" style="max-width:100%;height:auto"}
 
 注：因的部分对应四圣谛中的“集”（samudaya），因为这些支是苦的成因；果的部分对应四圣谛中的“苦”（dukkha）。
 
@@ -991,7 +991,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > 迦旃延，这世间大多依赖二元对立：依赖存在的观念和非存在的观念。但对以正确智慧如实看到世间集起的人，就不会有世间不存在的观念。而对以正确智慧如实看到世间灭去的人，就不会有世间存在的观念。这世间大多执着于各种理论，并被教条所束缚。但圣弟子不涉入、不执取、不固守这些理论、见解和教条，也不执持“这是我的自我”这一潜在偏见。生起的只是苦在生起，灭去的只是苦在灭去，他对此没有困惑或怀疑。圣弟子对此的知见不依赖他人。至此，才有了正见。
 >
 > “一切存在”，迦旃延，这是一个极端。“一切不存在”，这是第二个极端。如来不偏向这两个极端中的任何一个，而是以中道教导法：“无明缘行；行缘识……但随着无明无余离贪而灭尽，则行灭；行灭则识灭……”  
-> [SN 12.15 / S ii 17](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#5-sn-1215-迦旃延经-kaccānagottasutta){: target="_blank" rel="noopener"}, [SN 12.47 / S ii 76](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#7-sn-1247-生闻婆罗门经-jāṇussoṇisutta){: target="_blank" rel="noopener"}；[SN 22.90 / S iii 134-135](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#8-sn-2290-阐陀经-channasutta){: target="_blank" rel="noopener"}
+> [SN 12.15 / S ii 17](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-11-20-ahara/#5-sn-1215-迦旃延经-kaccānagottasutta){: target="_blank" rel="noopener"}；[SN 12.47 / S ii 76](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#7-sn-1247-生闻婆罗门经-jāṇussoṇisutta){: target="_blank" rel="noopener"}；[SN 22.90 / S iii 134-135](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#8-sn-2290-阐陀经-channasutta){: target="_blank" rel="noopener"}
 >
 > 一位顺世派婆罗门走近世尊，对他说：
 >
@@ -1093,7 +1093,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 > 有身体，便因身思而在内生起乐和苦；有言语，便因语思而在内生起乐和苦；有意，便因意思而在内生起乐和苦。
 >
 > 以无明为条件，人自发地造作那缘生内在乐和苦的身行，或者在他人促使下造作那缘生内在乐和苦的身行。人要么故意造作那缘生内在乐和苦的身行，要么非故意地造作那缘生内在乐和苦的身行……人自发地造作那语行……人自发地造作那意行……或者在他人促使下……要么故意……要么非故意地造作那缘生内在乐和苦的意行。在所有这些情况下都有无明参与。  
-> 例如 [SN 12.25 / S ii 39-40](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#5-sn-1225-浮弥经-bhūmijasutta){: target="_blank" rel="noopener"}；对照 [DN 2 / D i 53-54](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[DN 29 / D iii 137](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}；[SN 5.9 / S i 134](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-05-bhikkhuni/sn-05-bhikkhuni/#19-sn-59-世罗经-selāsutta){: target="_blank" rel="noopener"}；[AN 6.37 / A iii 336-337](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-031-042-devata/#7-an-637-六支施物-chaḷaṅgadānasutta){: target="_blank" rel="noopener"}, [AN 6.95 / A iii 440](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-085-095-siti/#11-an-695-不可能处经之四-catutthaabhabbaṭṭhānasutta){: target="_blank" rel="noopener"}；[Ud 6.5 / Ud 69-70](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#5-ud-65-戏论二-dutiyanānātitthiyasutta){: target="_blank" rel="noopener"}；Vbh. 376-377
+> 例如 [SN 12.25 / S ii 39-40](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#5-sn-1225-浮弥经-bhūmijasutta){: target="_blank" rel="noopener"}；对照 [DN 2 / D i 53-54](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[DN 29 / D iii 137](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-29-pasadika/){: target="_blank" rel="noopener"}；[SN 5.9 / S i 134](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-05-bhikkhuni/sn-05-bhikkhuni/#19-sn-59-世罗经-selāsutta){: target="_blank" rel="noopener"}；[AN 6.37 / A iii 336-337](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-031-042-devata/#7-an-637-六支施物-chaḷaṅgadānasutta){: target="_blank" rel="noopener"}；[AN 6.95 / A iii 440](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-085-095-siti/#11-an-695-不可能处经之四-catutthaabhabbaṭṭhānasutta){: target="_blank" rel="noopener"}；[Ud 6.5 / Ud 69-70](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#5-ud-65-戏论二-dutiyanānātitthiyasutta){: target="_blank" rel="noopener"}；Vbh. 376-377
 
 ### 二元论之四
 
@@ -1356,7 +1356,7 @@ title: 第四章：缘起 | 佛法 | Buddhadhamma
 图 4.5：烦恼的灭尽之道
 {: style="text-align:center"}
 
-![烦恼灭尽之道流程图：十二缘起从无明到老死导向苦；以苦为起点，经信心、戒行、如理作意，依次生起悦、喜、轻安、乐、定、如实知见、厌离、离贪，达到解脱与烦恼灭尽](./images/diagrams/destruction-of-defilements.svg){: width="800" height="1151" loading="lazy" style="max-width:100%;height:auto"}
+![烦恼灭尽之道流程图：十二缘起从无明到老死导向苦；以苦为起点，经信心、戒行、如理作意，依次生起悦、喜、轻安、乐、定、如实知见、厌离、离贪，达到解脱与烦恼灭尽](./images/diagrams/destruction-of-defilements.svg){: width="800" height="1150" loading="lazy" style="max-width:100%;height:auto"}
 
 这些止息过程说明了修行之道及人应完成的任务，却还不足以构成完整的修行指引：要使它们得以实现并达到圆满，具体还须怎样修行？
 
@@ -2004,29 +2004,29 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 
 《如是语》中的另一部经描述了两种“见解”，即有见（bhava-diṭṭhi）和无有见（vibhava-diṭṭhi），从而也间接描述了有爱（bhava-taṇhā）和无有爱（vibhava-taṇhā）：
 
-> 比丘们，天人和人都受两种见解支配。有些人滞留，有些人逾越，而有洞察力者则能看见。
+> 比丘们，天人和人都受两种见解束缚。有些人滞留其中，有些人走过了头，而具洞察力者则能看见。
 >
-> 比丘们，有些人是如何滞留的呢？
+> 比丘们，有些人是如何滞留其中的呢？
 >
-> 天人和人乐于有（bhavārāmā），喜于有（bhava-ratā），欣于有（bhava-sammuditā）。当如来（Tathāgata）教导有灭（bhava-nirodha）的法（Dhamma）时，这些天人和人的心不趋入，不生净信，不安住，不信解。因此，有些人滞留了。
+> 天人和人乐于有（bhavārāmā），喜于有（bhava-ratā），欢悦于有（bhava-sammuditā）。当有人为他们教导有灭（bhava-nirodha）之法时，这些天人和人的心不踊跃，不生净信，不安住，不信解。这就是有些人滞留其中的方式。
 >
-> 比丘们，有些人是如何逾越的呢？
+> 比丘们，有些人是如何走过头的呢？
 >
-> 有些天人和人对“有”感到苦恼、沮丧和厌恶。他们乐于无有[\[159\]](#fn-fn159){:id="fr-fn159"}，说：“诸位，身体死亡坏灭之后，这个自我就断灭、毁灭，不再存在。这种状态是至高无上、殊胜而真实的。”因此，有些人逾越了。
+> 有些天人和人因有而苦恼、沮丧、厌恶。他们乐于无有[\[159\]](#fn-fn159){:id="fr-fn159"}，说：“朋友们，这个自我在身坏命终之后断灭、毁坏，死后不再存在，这才是寂静的、殊胜的、真实的。”这就是有些人走过头的方式。
 >
-> 比丘们，那些有洞察力者如何看见呢？
+> 比丘们，具洞察力者是如何看见的呢？
 >
-> 在此，比丘见存在状态就是存在状态。[\[160\]](#fn-fn160){:id="fr-fn160"}他既见存在状态就是存在状态，便对存在状态修习厌离（nibbidā）、离贪（virāga）和灭（nirodha）。因此，那些有洞察力者看见了。
+> 在此，比丘如实地看见存在状态就是存在状态。[\[160\]](#fn-fn160){:id="fr-fn160"}如此看见之后，他便修习对存在状态的厌离（nibbidā）、离贪（virāga）和灭（nirodha）。这就是具洞察力者看见的方式。
 >
-> > 无论谁见存在状态即是存在状态，  
-> > 并且看见超越存在状态的境地，  
-> > 凭对存在之欲的耗尽，  
-> > 其心便笃定倾向真实。  
-> > 彻底理解了存在状态，  
-> > 人就能摆脱爱，  
-> > 无论是对存在还是对灭尽。  
-> > 随着存在状态中“有”的终结，  
-> > 比丘不再有进一步的出生。
+> > 凡是看见存在状态就是存在状态，  
+> > 并且看见超越存在状态之道的人，  
+> > 便依如实而得解脱，  
+> > 因为对有的渴爱已经灭尽。  
+> > 彻底了知存在状态之后，  
+> > 他就摆脱了渴爱，  
+> > 无论是对有还是对无有。  
+> > 随着存在状态的止息，  
+> > 比丘不再有后有。
 >
 > [Iti 2.22 / It 43-44](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-02-duka/#212-iti-222-见经){: target="_blank" rel="noopener"}, Diṭṭhi Sutta
 
@@ -2107,7 +2107,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 
 佛陀所处的时代，人们热衷于这些问题，许多教派的领袖都参与这类辩论。可以说，这些是当时人们的标志性问题和观念。然而，人们过于沉溺其中，以致与自身存在的现实疏远了。与这些人在这个层面上辩论没有益处，所以佛陀的策略是保持沉默，不助长辩论，而是引导人们转向他所教导的主题。请参阅《佛法》第十九章“四圣谛”。[\[173\]](#fn-fn173){:id="fr-fn173"}
 
-\[1\] VismṬ.：《般若地品说》（Paññābhūminiddesavaṇṇanā），《缘起说》（Paṭiccasamuppādakathā-vaṇṇanā）指出，这种普遍的呈现有时也用于缘起的单一支（例如 [SN 12.62 / S ii 96-97](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#2-sn-1262-无闻经之二-dutiyaassutavāsutta){: target="_blank" rel="noopener"} 中的“触”），这时称为“单一主题缘起”（ekaṅga-paṭiccasamuppāda）。这种普遍的呈现与“此缘性”（idappaccayatā）一词相对应。[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] VismṬ.: 《般若地品说》（Paññābhūminiddesavaṇṇanā），《缘起说》（Paṭiccasamuppādakathā-vaṇṇanā）指出，这种普遍的呈现有时也用于缘起的单一支（例如 [SN 12.62 / S ii 96-97](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#2-sn-1262-无闻经之二-dutiyaassutavāsutta){: target="_blank" rel="noopener"} 中的“触”），这时称为“单一主题缘起”（ekaṅga-paṭiccasamuppāda）。这种普遍的呈现与“此缘性”（idappaccayatā）一词相对应。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
 \[2\] \[本条脚注待删除\]译者注：名色（nāma-rūpa）有“心与身”“心识与物质”“名与形”等多种译法。[&nbsp;↩&nbsp;](#fr-fn2)
@@ -2428,7 +2428,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[107\] [AN 10.179 / A v 274](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-178-188-sadhu/#2-an-10179-圣法经-ariyadhammasutta){: target="_blank" rel="noopener"}；也可译为“导向高贵的品质”。[&nbsp;↩&nbsp;](#fr-fn107)
 {: id="fn-fn107"}
 
-\[108\] 也可译为“人道品质”。例如 MA. II. 21；SA. III. 101；AA. I. 58；VinṬ.：Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VismṬ.：Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn108)
+\[108\] 也可译为“人道品质”。例如 MA. II. 21；SA. III. 101；AA. I. 58；VinṬ.: Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VismṬ.: Iddhividhaniddesavaṇṇanā, Dasa-iddhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn108)
 {: id="fn-fn108"}
 
 \[109\] [MN 117 / M iii 71-78](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}。〔译者注：八正道可分为三部分，对应于三学：第 3、4、5 项构成增上戒学；第 6、7、8 项（包括正精进和正念）构成增上心学，这一部分整体上有时简称为定；第 1、2 项构成增上慧学。〕[&nbsp;↩&nbsp;](#fr-fn109)
@@ -2485,7 +2485,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[126\] Ps. I. 50。[&nbsp;↩&nbsp;](#fr-fn126)
 {: id="fn-fn126"}
 
-\[127\] 例如 DA. III. 1062；SA. II. 68, 126；PsA. I. 128；VbhA. 422；Vism. 604-605；VismṬ.：Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Vuṭṭhānagāminīvipassanākathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn127)
+\[127\] 例如 DA. III. 1062；SA. II. 68, 126；PsA. I. 128；VbhA. 422；Vism. 604-605；VismṬ.: Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā, Vuṭṭhānagāminīvipassanākathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn127)
 {: id="fn-fn127"}
 
 \[128\] [MV 1 / Vin i 4-5](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}。按三藏所述的事件顺序，这发生在佛陀觉悟后的第五周；义注的记载多出三周，因此是在第八周初。[&nbsp;↩&nbsp;](#fr-fn128)
@@ -2542,7 +2542,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[145\] 例如 Nd. I. 280-281；DA. III. 721；SA. II. 269。[&nbsp;↩&nbsp;](#fr-fn145)
 {: id="fn-fn145"}
 
-\[146\] 义注解释例如见 MA. I. 182；MA. II. 110, 225, 279；SA. II. 213, 215；SA. II. 364；AA. II. 206, 380；AA. III. 152, 415；AA. IV. 31；VismṬ.：Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Maggāmaggavatthānakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn146)
+\[146\] 义注解释例如见 MA. I. 182；MA. II. 110, 225, 279；SA. II. 213, 215；SA. II. 364；AA. II. 206, 380；AA. III. 152, 415；AA. IV. 31；VismṬ.: Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Maggāmaggavatthānakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn146)
 {: id="fn-fn146"}
 
 \[147\] 义注中有许多段落证实阿罗汉已舍弃“我慢”，例如 MA. I. 87；SA. I. 271；SA. II. 282；SA. III. 75；AA. III. 348；UdA. 102；ItA. II. 15；PsA. 116。[&nbsp;↩&nbsp;](#fr-fn147)
@@ -2572,19 +2572,19 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[155\] Vism. 494-495。[&nbsp;↩&nbsp;](#fr-fn155)
 {: id="fn-fn155"}
 
-\[156\] VismṬ.：Indriyasaccaniddesavaṇṇanā, Saccavitthārakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn156)
+\[156\] VismṬ.: Indriyasaccaniddesavaṇṇanā, Saccavitthārakathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn156)
 {: id="fn-fn156"}
 
 \[157\] [MV 1 / Vin i 10](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 56.11 / S v 421](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-11-20-dhammacakkappavattana/#1-sn-5611-转法轮经-dhammacakkappavattanasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn157)
 {: id="fn-fn157"}
 
-\[158\] [DN 33 / D iii 215-216](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}, [DN 34 / D iii 275](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn158)
+\[158\] [DN 33 / D iii 215-216](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 275](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn158)
 {: id="fn-fn158"}
 
 \[159\] Vibhavaṁ abhinandanti；\[ItA. 233\] 将无有（vibhava）解释为断灭（uccheda）。[&nbsp;↩&nbsp;](#fr-fn159)
 {: id="fn-fn159"}
 
-\[160\] “存在状态” = bhūta；义注说这指的是五蕴。“见存在状态就是存在状态” = “如实见事物”。[&nbsp;↩&nbsp;](#fr-fn160)
+\[160\] “存在状态” = bhūta；义注说这指的是五蕴。“看见存在状态就是存在状态” = “如实见事物”。[&nbsp;↩&nbsp;](#fr-fn160)
 {: id="fn-fn160"}
 
 \[161\] Bhavāya vibhavāya vā taṇhā = 对存在的渴望或对断灭的渴望。[&nbsp;↩&nbsp;](#fr-fn161)
@@ -2620,7 +2620,7 @@ nirodha 历来通常译作“灭”，几乎已成定式。[\[153\]](#fn-fn153){
 \[171\] VbhA. 111。在当代泰文字母版本中，这段文字有部分缺失，不如《无碍解道》（Paṭisambhidāmagga）义注中的完整。[&nbsp;↩&nbsp;](#fr-fn171)
 {: id="fn-fn171"}
 
-\[172\] 对照 VismṬ.：Indriyasaccaniddesavaṇṇanā, Saccavitthārakathāvaṇṇanā；VismṬ.：Paññābhūminiddesavaṇṇanā, Vedanāpaccayātaṇhāpadavitthārakathāvaṇṇanā。另参见 MA. I. 219 和 SA. II. 15，两处解释相似，但用语不同。[&nbsp;↩&nbsp;](#fr-fn172)
+\[172\] 对照 VismṬ.: Indriyasaccaniddesavaṇṇanā, Saccavitthārakathāvaṇṇanā；VismṬ.: Paññābhūminiddesavaṇṇanā, Vedanāpaccayātaṇhāpadavitthārakathāvaṇṇanā。另参见 MA. I. 219 和 SA. II. 15，两处解释相似，但用语不同。[&nbsp;↩&nbsp;](#fr-fn172)
 {: id="fn-fn172"}
 
 \[173\] 另请参见关于此主题的其他经文，例如 [MN 63 / M i 426-432](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-063-culamalukya/){: target="_blank" rel="noopener"}；[MN 72 / M i 484-486](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-072-aggivaccha/){: target="_blank" rel="noopener"}；[SN 16.12 / S ii 222](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-16-kassapa/sn-16-kassapa/#112-sn-1612-如来死后经-paraṃmaraṇasutta){: target="_blank" rel="noopener"}；[AN 7.54 / A iv 67-68](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-054-064-abyakata/#1-an-754-无记经-abyākatasutta){: target="_blank" rel="noopener"}；[AN 10.95–96 / A v 193-198](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-091-100-upasaka/#5-an-1095-郁低迦-uttiyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn173)

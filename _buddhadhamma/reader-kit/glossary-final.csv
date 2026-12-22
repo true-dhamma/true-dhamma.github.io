@@ -12,7 +12,7 @@ core,Pali,,巴利语,巴利语×170; 巴利文×14
 core,happiness,sukha,分类总称、层次比较及第十一章总题用乐；不限善乐或乐受。日常叙述可依句法自然用快乐，明确安稳自在状态、祝愿及惯用句可用安乐。欲乐、禅那之乐、涅槃之乐、至上安乐、利益安乐依对象保留；不可按一切善乐=安乐套用。避免音乐义乐感、乐章〔m-review-concepts-01完成〕,安乐×833; 快乐×623; 幸福×4; 乐×3429
 core,suffering,dukkha,技术总名用苦，辨明四谛苦、三法印之苦与苦受；不得缩成身心疼痛。具体痛感、悲伤及日常困境可自然用疼痛/痛苦。四谛总称苦，三苦为苦苦、坏苦、行苦；解释英译suffering时可提痛苦而注明语义限制。〔m-review-concepts-05〕,苦×2597; 痛苦×544; 苦难×33
 core,virtuous friend/good friend,kalyāṇamitta,善友（章名与正文统一，不用“善知识”）,善知识×0; 善友×194; 良师益友×1
-core,faith/confidence,saddhā,信（saddhā）/信心；不用“信仰”除非指他宗教,信心×569; 信仰×139; 信×1558
+core,faith/confidence,saddhā,信（saddhā）/信心；法数列名（五根、五力、七圣财、遍一切美心所等）作「信」，行文与解说作「信心」；不用“信仰”除非指他宗教〔Q-E-030，2026-12-22〕,信心×569; 信仰×139; 信×1558
 core,wise reflection/wise attention,yoniso-manasikāra,如理作意；与他教外缘对举时为内缘。动作性说明可自然说自行如理思惟，不把一切内在因素等同此术语。〔T1及m-review-concepts-05〕；反义 ayoniso-manasikāra 作「不如理作意」，不作「缺乏如理作意」（EN lack of wise reflection）〔reader-e-epp18，sp1-ch18-005〕,如理作意×470; 如理思惟×6
 core,heedfulness,appamāda,不放逸,不放逸×139; 精勤×30; 警觉×34
 core,wholesome desire,kusala-chanda,善法欲,善法欲×333; 善欲×3; 正当欲求×0
@@ -156,11 +156,11 @@ core,danger/drawback/disadvantage,ādīnava,过患（ādīnava）；与乐味、
 core,escape/release,nissaraṇa,出离（nissaraṇa）；与乐味、过患成组,出离×137; 解脱×1102; 摆脱×171
 core,cessation,nirodha,灭／止息。寂灭专留 nibbuta、vūpasama。固定偈「其止息是究竟之乐」保留。〔reader-d-s1〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
 core,supernatural,,泛称（supernatural phenomena／powers），以及涵盖天人、鬼神、祈求、圣物等非 iddhi 之事时，作「超自然现象」「超自然力量」；确指修定所得能力（iddhi、abhiññā）作「神通」，pāṭihāriya 作「神变」。第九章 h1「神通与天人」、附录三 h2 为既定标题，保留。不以「超越世间的」解说（易混出世间 lokuttara）。〔Q-D-011；D10 sp2-ch09-004／sp4-ch09-006；原 G3-8〕,
-core,Gotama,gotama,乔达摩（人名，保留）,
+core,Gotama,gotama,乔达摩（人名，保留）；外道、婆罗门称佛陀 bho Gotama 作「乔达摩大师」，不作「尊者乔达摩」〔Q-E-031，2026-12-22〕,
 core,Somdet Phra Buddhaghosacariya,,颂德·帕·菩陀构萨迦利雅（Somdet Phra Buddhaghosacariya）,
 core,recollection of past lives,pubbenivāsānussati-ñāṇa,宿命智（六神通中作“宿命通”）；三明经文同作“宿命智”，不作“宿命随念智”〔reader-d-d20，sp2-ch19-005〕,宿命智×9; 宿命通×10
 core,destruction of the taints,āsavakkhaya-ñāṇa,漏尽智（六证智之第六，出世间智，与前五种世间神通区分；列举六证智时也作“漏尽智”）〔reader-d-d19，sp2-ch18-006〕。列举六神通、前五项均作「X通」时，第六项可随例作「漏尽通」；三明及单独出现时作「漏尽智」〔reader-e-e07，sp0-ch07-003〕,漏尽智×27; 漏尽通×1
-reader-d-s1,,kāya-bhāvanā,身修／戒修／心修（kāya-/sīla-/citta-bhāvanā）。一般论述可作身修习／修习身等〔reader-d-s1〕,修习×11; 修行×3; 身体发展×1; 身修×1
+reader-d-s1,,kāya-bhāvanā,身的修习／戒的修习／心的修习／智慧的修习（kāya-/sīla-/citta-/paññā-bhāvanā）；bhāvita-kāya 等作「身的修习圆满／戒的修习圆满／心的修习圆满／智慧的修习圆满」，谓语式作「身已修习圆满、戒已修习圆满」；sīla-bhāvanā 不作「戒行的修习」（身、戒、心同为一字；与 sīla 行「具体条目作戒」一致）〔Q-E-046，Kevin 2026-12-22 14:12；取代 reader-d-s1「身修／戒修／心修」〕,修习×11; 修行×3; 身体发展×1; 身修×1
 reader-d-s1,,dhammānudhamma-paṭipatti,法随法行。不用顿号割裂「如法、随法行」。句中拆解可作「依法随法行」。〔reader-d-s1〕,法随法行×3; 依法随法行者×2; 修行中×1; 正确地修行法×1; 随法行×1; 下一步×1
 reader-d-s1,,bhāvita-kāya,身／戒行／心／智慧的修习圆满（bhāvita-kāya/-sīla/-citta/-paññā）〔reader-d-s1〕,修习圆满×3; 修习成就×2; 身已成就×1; 身成就×1; 身体自制×1; 身已圆满成就×1
 reader-d-s1,,kāma-guṇa,定义及独立作境：五欲境。经文既定短语或带修饰语：五欲。不用五欲功德／五妙欲／五欲之绳。〔reader-d-s1〕,五欲境×; 五欲×
@@ -558,8 +558,8 @@ manual-concepts05,,loka,有情生命经验、业偈、悲悯众生及经典范�
 manual-concepts05,,mama / mamanti / mamāyita / attaniya,分析所有/归属之执用我所，必要释为我的、归我所有；直接说这是我的/这不是我的仍自然保留。mamāyita偶亦涵盖我执，须按作者释义；attaniya我所不等同attā我。〔m-review-concepts-05〕,本轮语境定名；精确候选与保留理由见m-review-concepts-05审计清单
 manual-concepts05,,asmimāna,主目「“我是”之慢」；行文可用「我是之慢」。同一译名的两种标点，不是两个译名。一般 māna 仍作慢／我慢。〔reader-d-s1〕,本轮语境定名；精确候选与保留理由见m-review-concepts-05审计清单
 manual-concepts05,,cattāri purisayugāni aṭṭha purisapuggalā,四双八辈：四道四果的四双、八类圣者；唱诵固定语统一，解释性八种圣者可保留。〔m-review-concepts-05〕,本轮语境定名；精确候选与保留理由见m-review-concepts-05审计清单
-manual-numbering01,knowledge of truth,sacca-ñāṇa,真理智；首次完整定义附常见对应名谛智。,P1221；不声称唯一古译。
-manual-numbering01,knowledge of duty,kicca-ñāṇa,职责智；首次完整定义附常见对应名作智。,P1221；区别已作智及四谛具体应履行的职责。
+manual-numbering01,knowledge of truth,sacca-ñāṇa,真理智；首次完整定义附常见对应名谛智。〔Q-E-045 不改：Kevin 2026-12-22 11:45 定保留既定译名；正文用本名，不改谛智、作智〕,P1221；不声称唯一古译。
+manual-numbering01,knowledge of duty,kicca-ñāṇa,职责智；首次完整定义附常见对应名作智。〔Q-E-045 不改：Kevin 2026-12-22 11:45 定保留既定译名；正文用本名，不改谛智、作智〕,P1221；区别已作智及四谛具体应履行的职责。
 manual-numbering01,knowledge of accomplishment,kata-ñāṇa,已作智。,P1221；沿用既定译名，不机械换证智。
 manual-terms-diagrams-01,,carita,性行（抽象性情/惯常倾向）；说具有此性行的人则用X行者。〔m-review-terms-diagrams-01〕,本轮新增规范；非全书词频
 manual-terms-diagrams-01,,buddhi-carita,觉行者（以智慧为主要倾向，并非已觉悟的果位）；抽象觉行/觉性行。六类依叶均《清净道论》《摄阿毗达摩义论》；不再用智行作人物标签。〔m-review-terms-diagrams-01〕,本轮新增规范；非全书词频
@@ -914,7 +914,7 @@ reader-d-d02,universal mental factors,sabbacittasādhāraṇa-cetasika,遍一切
 reader-d-d02,ethically variable mental factors,aññasamāna-cetasika,通一切心所（十三通一切心所；行蕴中列十一种）。不作「通他心所」〔reader-d-d02，sp2-ch01-004、sp2-ch01-031〕,
 reader-d-d02,disintegration (of matter),aniccatā,（二十八色之一）无常性；与轻快性、柔软性等同列。不作「灭」〔reader-d-d02，sp2-ch01-028〕,
 reader-d-d02,sense objects (as derived matter),gocara-rūpa,境（色境、声境、香境、味境；触境）。不作「尘」〔reader-d-d02，sp4-ch01-063#1〕,
-reader-d-d03,really existing ultimate (Kvu),sacchikattha-paramattha,真实胜义（与 sammati-sacca 世俗谛对举）。不作「实相胜义」（负面清单）〔reader-d-d03，sp4-ch02-046、sp2-ch02-037〕,
+reader-d-d03,really existing ultimate (Kvu),saccikaṭṭha-paramattha,真实胜义（与 sammati-sacca 世俗谛对举；拼写依 VRI《论事》Kv 1 saccikaṭṭhaparamattha，EN/TH 作 sacchikattha 为误拼，Q-E-023 已改）。不作「实相胜义」（负面清单）〔reader-d-d03，sp4-ch02-046、sp2-ch02-037〕,
 reader-d-d03,"seen, heard, sensed, cognized",diṭṭha / suta / muta / viññāta,所见／所闻／所感／所知。「所感」指香、味、触（经鼻、舌、身所知）〔reader-d-d03，sp2-ch02-005#1〕,
 reader-d-d03,cognize (function of consciousness),vijānāti / viññāṇa,识的作用作「识知／了别」，不作「觉知」；英文 cognition 一般作「认知」；awareness 义仍可作「觉知」。第二章题注「觉知过程」暂留，图文统改见 Q-D-085〔reader-d-d03，sp2-ch02-004#1〕,
 reader-d-d03,path wisdom,magga-paññā,道慧；magga-ñāṇa 作「道智」，同段并举时分开〔reader-d-d03，sp2-ch02-038#2〕,
@@ -1003,3 +1003,10 @@ reader-e-epp14,mental phenomena / subtle aspects of the mind,nāma-dhamma,名法
 reader-e-epp18,factors of awakening (37),bodhipakkhiya-dhamma,三十七道品（确指三十七项时）；泛指助觉悟之法时可作「菩提分法」或「有助于觉悟的法」，同一经文与对应脚注前后一致；不作「觉悟品」（易混 vagga 品）〔reader-e-epp18，sp1-ch18-006、sp3-ch18-004、sp6-ch18-004#1〕,
 reader-e-epp19,kammic process / kammic conditionality,kamma (ปัจจยาการแห่งกรรม),业的因缘（过程／模式）；不作“业报因缘”（无 vipāka 义）。第十九章附录一模式二至四,
 reader-e-fb01,"Perfectly Self-Awakened One / perfect self-awakening",sammāsambuddha；sammāsambodhi,正自觉者（sammāsambuddha）；无上正自觉（anuttarā sammāsambodhi）。不作「正等正觉者」「正等觉者」「等正觉者」「圆满正等正觉者」；经名、链接锚点里的旧译不动〔User 2026-12-22，reader-e-fb01〕,
+reader-e-q01,"beyond the sphere of reasoning",atakkāvacara,非推理所能及（MN 26、MN 72、MN 47 套语全书一致）〔Q-E-031，2026-12-22〕,
+reader-e-q01,"oneself is one's own protector",attā hi attano nātho,自己才是自己的依怙（Dhp 160 全偈：自己才是自己的依怙，还有谁能做自己的依怙呢？善于调伏自己的人，便得到难得的依怙）；nātha 作「依怙」（atta-nātha 自己的依怙、loka-nātha 世间的依怙）〔Q-E-032，2026-12-22〕,
+reader-e-q01,the become (It 2.22),bhūta,存在状态（Iti 2.22「看见存在状态就是存在状态」；与 bhava「有」分开）〔Q-E-031，2026-12-22，第四、六章同译〕,
+reader-e-q01,recollection of the Sangha,saṅghānussati,僧随念九德定式：世尊的声闻僧团是善行道者、直行道者、正行道者、如法行道者，即四双八辈，这就是世尊的声闻僧团；是应受供养者、应受奉献者、应受布施者、应受尊敬者，是世间无上的福田。佛随念：世尊是阿罗汉、正自觉者、明行具足、善逝、世间解、无上士、调御丈夫、天人师、佛、世尊（略写作「……佛、世尊」）。法随念：法是世尊善说的、现见的、无时的、来见的、引导向内的、智者应各自证知的〔Q-E-036，2026-12-22〕,
+reader-e-q01,inherent nature / natural phenomenon,sabhāva,作者行文按语境作「自然现象」「自身的性质」（sabhāva-dhamma 同）；与 paññatti（概念）对举、指实有之法时可作「真实之法」。全书现有用法均属前者，未改〔Q-E-043，2026-12-22〕,
+reader-e-q01,heart-base,hadaya-rūpa；hadaya-vatthu,心所依色（hadaya-rūpa，第二章十六细色）＝心所依处（hadaya-vatthu，第一章），两章注明同指〔Q-E-022〕,
+reader-e-q01,subcommentary (book titles),ṭīkā,复注（书名一律作「……复注」，如《律藏义注复注》《除疑律复注》《精义律复注》；不作「……疏」）〔Q-E-041，2026-12-22〕,

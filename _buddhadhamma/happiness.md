@@ -842,7 +842,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 >
 > “虎路啊，有这四件事，能使善男子在来世获得利益安乐。哪四件事？信心具足、戒具足、布施具足和智慧具足。
 >
-> “什么是信心具足？在这里，善男子具备信心。他对如来（Tathāgata）的觉悟充满信心，如下：‘世尊是阿罗汉……觉悟者，世尊。’[\[46\]](#fn-fn46){:id="fr-fn46"}
+> “什么是信心具足？在这里，善男子具备信心。他对如来（Tathāgata）的觉悟充满信心，如下：‘世尊是阿罗汉……佛、世尊。’[\[46\]](#fn-fn46){:id="fr-fn46"}
 >
 > “这称为信心具足。什么是戒具足？在这里，善男子戒除杀生……戒除酒类，即烈酒和酒精饮料，它们是放逸的基础。这称为戒具足。
 >
@@ -1977,7 +1977,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 
 考察比丘的生活与律（Vinaya）的关系，人们可以看到这种生活的社群性，也可以看到它与在家生活有所区别。比丘的社群生活由律引导，其核心与佛法基本原则相连，因为律的要旨与作为真理原则的佛法相符。然而，这种联系需要准确辨识。比丘的社群生活建立在和谐的基础上，这种和谐是通过律来产生和维持的。一旦我们在此专注于和谐，我们就立即与佛法联系起来了。此时，我们可以审视那些作为和谐基础的原则。
 
-在《经藏》（Suttanta Piṭaka）和《律藏》（Vinaya Piṭaka）中反复提及的教导是关于有助于社群生活的六和敬法（sārāṇīya-dhamma），这些法直接用来维持僧团的稳定。这是一项实用性教导。例如，获得慈心这一内在美德，并在日常生活中将其外显。这六和敬法在僧团生活中受到极大的重视。下面回顾这六项：
+在经藏（Suttanta Piṭaka）和律藏（Vinaya Piṭaka）中反复提及的教导是关于有助于社群生活的六和敬法（sārāṇīya-dhamma），这些法直接用来维持僧团的稳定。这是一项实用性教导。例如，获得慈心这一内在美德，并在日常生活中将其外显。这六和敬法在僧团生活中受到极大的重视。下面回顾这六项：
 
 1.  慈身业（mettā-kāyakamma）：相互体谅与合作的身体行为。
     
@@ -2502,7 +2502,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[25\] 另一种解释这个比喻的方式如下：欲乐之物就像树的果实，而树干正被无常和不稳定所砍伐。例如，衰败和死亡不断侵蚀树干，将其磨损并最终导致其倒塌。沉溺于欲乐的人不断受到这种不稳定和不确定所带来的恐惧和忧虑的威胁。越是沉迷于欲而无法舍弃，就越有被倒下的树严重伤害的风险。[&nbsp;↩&nbsp;](#fr-fn25)
 {: id="fn-fn25"}
 
-\[26\] 前七个比喻的描述参见 [MN 54 / M i 364-367](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；其他所引经文则只列出全部十个比喻的名目，例如 [CV 1 / Vin ii 25-26](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[BV 5.7.8 / Vin iv 134](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-07-sappanaka/#8-单堕六十八邪见障道-ariṭṭhasikkhāpada){: target="_blank" rel="noopener"}；[MN 22 / M i 130](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[AN 5.76 / A iii 96-97](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#6-an-576-战士经之二-dutiyayodhājīvasutta){: target="_blank" rel="noopener"}。这些比喻的简要解释参见 Nd. I. 6-7, 19；Nd. II. 67；VinA. IV. 869；AA. III. 269；NdA. I. 32；VinṬ.：Sappāṇakavaggo, Ariṭṭhasikkhāpadavaṇṇanā；这些比喻某些方面的描述参见 [SN 35.244 / S iv 189](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#7-sn-35244-苦法经-dukkhadhammasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn26)
+\[26\] 前七个比喻的描述参见 [MN 54 / M i 364-367](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-054-potaliya/){: target="_blank" rel="noopener"}；其他所引经文则只列出全部十个比喻的名目，例如 [CV 1 / Vin ii 25-26](https://aipali.true-dhamma.com/vinaya/cv/cv-01-kamma/){: target="_blank" rel="noopener"}；[BV 5.7.8 / Vin iv 134](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-07-sappanaka/#8-单堕六十八邪见障道-ariṭṭhasikkhāpada){: target="_blank" rel="noopener"}；[MN 22 / M i 130](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[AN 5.76 / A iii 96-97](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#6-an-576-战士经之二-dutiyayodhājīvasutta){: target="_blank" rel="noopener"}。这些比喻的简要解释参见 Nd. I. 6-7, 19；Nd. II. 67；VinA. IV. 869；AA. III. 269；NdA. I. 32；VinṬ.: Sappāṇakavaggo, Ariṭṭhasikkhāpadavaṇṇanā；这些比喻某些方面的描述参见 [SN 35.244 / S iv 189](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#7-sn-35244-苦法经-dukkhadhammasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn26)
 {: id="fn-fn26"}
 
 \[27\] 对照 [MN 13 / M i 85-86](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}, Mahādukkhakkhandha Sutta。[&nbsp;↩&nbsp;](#fr-fn27)
@@ -2616,7 +2616,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[63\] 禅那中的受（vedanā）没有压力，因此被认为是受中最积极或最有利的形式（[MN 13 / M i 89-90](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn63)
 {: id="fn-fn63"}
 
-\[64\] 参见 Vism. 705；VismṬ.：Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā；亦参见《中部》（Majjhima Nikāya）复注的缅甸版 \[2/184\]。[&nbsp;↩&nbsp;](#fr-fn64)
+\[64\] 参见 Vism. 705；VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā；亦参见《中部》（Majjhima Nikāya）复注的缅甸版 \[2/184\]。[&nbsp;↩&nbsp;](#fr-fn64)
 {: id="fn-fn64"}
 
 \[65\] [AN 9.34 / A iv 415](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#3-an-934-涅槃是乐经-nibbānasukhasutta){: target="_blank" rel="noopener"}, Nibbānasukha Sutta。[&nbsp;↩&nbsp;](#fr-fn65)
@@ -2721,7 +2721,7 @@ title: 第十一章：乐 | 佛法 | Buddhadhamma
 \[98\] AA. I. 53 = AA. III. 2。[&nbsp;↩&nbsp;](#fr-fn98)
 {: id="fn-fn98"}
 
-\[99\] 参见《小义释义注》（Cūḷaniddesa Aṭṭhakathā）106；Vism. 636-637；VinṬ.：Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn99)
+\[99\] 参见《小义释义注》（Cūḷaniddesa Aṭṭhakathā）106；Vism. 636-637；VinṬ.: Tatiyapārājikaṁ, Ānāpānassatisamādhikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn99)
 {: id="fn-fn99"}
 
 \[100\] SnA. I. 331。[&nbsp;↩&nbsp;](#fr-fn100)

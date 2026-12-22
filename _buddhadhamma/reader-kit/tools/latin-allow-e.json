@@ -7802,5 +7802,47 @@
   ],
   "round": "reader-e-fb01",
   "why": "P-104 A（User 2026-12-22）：脚注删去讲英译的两句，sukha 少一次、Bodhi 无涉；巴利拼写不变"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 453,
+  "before": [
+   "Kathāvatthu",
+   "Kvu",
+   "Kvu",
+   "paramattha",
+   "sacchikattha-paramattha",
+   "sammati-sacca"
+  ],
+  "after": [
+   "Kathāvatthu",
+   "Kvu",
+   "Kvu",
+   "paramattha",
+   "saccikaṭṭha-paramattha",
+   "sammati-sacca"
+  ],
+  "round": "reader-e-q01",
+  "why": "T40-17 第二级拼写更正：sacchikattha-paramattha → saccikaṭṭha-paramattha，已对勘 VRI《论事》Kv 1（Q-E-023，User 2026-12-22 嘱自行核对）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 2011,
+  "before": [
+   "Dhamma",
+   "Tathāgata",
+   "bhava-nirodha",
+   "bhava-ratā",
+   "bhava-sammuditā",
+   "bhavārāmā"
+  ],
+  "after": [
+   "bhava-nirodha",
+   "bhava-ratā",
+   "bhava-sammuditā",
+   "bhavārāmā"
+  ],
+  "round": "reader-e-q01",
+  "why": "Q-E-031：Iti 2.22 两章同一译文；巴利为被动句，删去英文版补出的「如来（Tathāgata）」与「法（Dhamma）」括注"
  }
 ]

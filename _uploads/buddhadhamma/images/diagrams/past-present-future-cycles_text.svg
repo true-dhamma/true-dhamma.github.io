@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="732" viewBox="0.0 51.0 800 732" role="img" aria-label="三世十二因缘轮转图" font-family="'Noto Sans CJK SC','Noto Sans CJK',sans-serif" fill="#2c3e50">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="731" viewBox="0.0 51.0 800 731" role="img" aria-label="三世十二因缘轮转图" font-family="'PaliLatin','Noto Serif SC',serif" fill="#000000">
 <title>三世十二因缘轮转图</title>
-<rect x="0.0" y="51.0" width="800" height="732" fill="#FFFFFF"/>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5866"/></marker></defs>
+<rect x="0.0" y="51.0" width="800" height="731" fill="#FFFFFF"/>
+<defs><style>@font-face{font-family:'PaliLatin';src:local('Noto Serif Light'),local('NotoSerif-Light');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:local('Noto Serif'),local('Noto Serif Regular'),local('NotoSerif-Regular');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:local('Noto Serif Light Italic'),local('NotoSerif-LightItalic');font-weight:100 900;unicode-range:U+0000-024F,U+1E00-1EFF;}</style><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5866"/></marker></defs>
 <rect width="800" height="830" fill="#ffffff"/>
 <path d="M400.0,74.0 A336,336 0 0 1 568.0,119.0 L532.0,181.4 A264,264 0 0 0 400.0,146.0 Z" fill="#f6f1e7" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M568.0,119.0 A336,336 0 0 1 691.0,242.0 L628.6,278.0 A264,264 0 0 0 532.0,181.4 Z" fill="#f6f1e7" stroke="#4a5866" stroke-width="1.4"/>
@@ -50,21 +50,21 @@
 <text x="225.3" y="556.6" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="central">无明</text>
 <text x="175.5" y="370.4" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="central">行</text>
 <path id="p1" d="M208.0,299.1 A221.7,221.7 0 0 1 400.0,188.3" fill="none"/><text font-size="18" font-weight="400"><textPath href="#p1" startOffset="50%" text-anchor="middle">识、名色、六处、触、受</textPath></text>
-<text x="441.4" y="255.5" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">烦恼</text>
-<text x="513.1" y="296.9" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">业</text>
-<text x="522.6" y="512.8" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">果报</text>
-<text x="277.4" y="512.8" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">烦恼</text>
-<text x="242.4" y="382.2" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">业</text>
-<text x="320.0" y="271.4" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">果报</text>
-<text x="450.5" y="322.5" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">因</text>
-<text x="477.4" y="474.9" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">果</text>
-<text x="305.1" y="444.5" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">因</text>
-<text x="349.5" y="322.5" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">果</text>
+<text x="441.4" y="255.5" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">烦恼</text>
+<text x="513.1" y="296.9" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">业</text>
+<text x="522.6" y="512.8" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">果报</text>
+<text x="277.4" y="512.8" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">烦恼</text>
+<text x="242.4" y="382.2" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">业</text>
+<text x="320.0" y="271.4" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">果报</text>
+<text x="450.5" y="322.5" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">因</text>
+<text x="477.4" y="474.9" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">果</text>
+<text x="305.1" y="444.5" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">因</text>
+<text x="349.5" y="322.5" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">果</text>
 <text x="627.1" y="429.9" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="central">生</text>
 <text x="459.0" y="630.2" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="central">老死</text>
-<text x="422.0" y="371.9" font-size="15" font-weight="500" text-anchor="middle" dominant-baseline="central">过去</text>
-<text x="378.0" y="371.9" font-size="15" font-weight="500" text-anchor="middle" dominant-baseline="central">未来</text>
-<text x="400.0" y="444.0" font-size="18" font-weight="500" text-anchor="middle" dominant-baseline="central">现在</text>
+<text x="422.0" y="371.9" font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="central">过去</text>
+<text x="378.0" y="371.9" font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="central">未来</text>
+<text x="400.0" y="444.0" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">现在</text>
 <line x1="400" y1="410" x2="400.0" y2="336.0" stroke="#4a5866" stroke-width="1.4"/>
 <line x1="400" y1="410" x2="464.1" y2="373.0" stroke="#4a5866" stroke-width="1.4"/>
 <line x1="400" y1="410" x2="335.9" y2="373.0" stroke="#4a5866" stroke-width="1.4"/>
@@ -72,7 +72,7 @@
 <line x1="464.1" y1="373.0" x2="706.6" y2="233.0" stroke="#8a96a3" stroke-width="5" stroke-linecap="round"/>
 <line x1="374.7" y1="479.5" x2="278.9" y2="742.7" stroke="#8a96a3" stroke-width="5" stroke-linecap="round"/>
 <line x1="335.9" y1="373.0" x2="93.4" y2="233.0" stroke="#8a96a3" stroke-width="5" stroke-linecap="round"/>
-<text x="721.0" y="227.0" font-size="17" font-weight="500" text-anchor="start" dominant-baseline="central">第一连结</text>
-<text x="270.8" y="753.9" font-size="17" font-weight="500" text-anchor="end" dominant-baseline="central">第二连结</text>
-<text x="79.0" y="227.0" font-size="17" font-weight="500" text-anchor="end" dominant-baseline="central">第三连结</text>
+<text x="721.0" y="227.0" font-size="17" font-weight="700" text-anchor="start" dominant-baseline="central">第一连结</text>
+<text x="270.8" y="753.9" font-size="17" font-weight="700" text-anchor="end" dominant-baseline="central">第二连结</text>
+<text x="79.0" y="227.0" font-size="17" font-weight="700" text-anchor="end" dominant-baseline="central">第三连结</text>
 </svg>

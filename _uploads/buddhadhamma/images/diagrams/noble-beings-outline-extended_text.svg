@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="564" viewBox="0.0 0.0 800 564" role="img" aria-label="圣者道次第详解" font-family="'PaliLatin','Noto Sans CJK SC',sans-serif" fill="#2c3e50">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="564" viewBox="0.0 -0.5 800 564" role="img" aria-label="圣者道次第详解" font-family="'PaliLatin','Noto Serif SC',serif" fill="#000000">
 <title>圣者道次第详解</title>
-<rect x="0.0" y="0.0" width="800" height="564" fill="#FFFFFF"/>
-<defs><style>@font-face{font-family:'PaliLatin';src:local('Source Sans 3'),local('SourceSans3-Regular');font-weight:200 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:local('Source Sans 3 Italic'),local('SourceSans3-Italic');font-weight:200 900;unicode-range:U+0000-024F,U+1E00-1EFF;}</style><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5866"/></marker></defs>
-<rect width="800" height="565" fill="#ffffff"/>
-<g transform="translate(9.0,4.5)">
-<text x="30.0" y="24.0" font-size="16" font-weight="500" text-anchor="start" dominant-baseline="central">止</text>
-<text x="30.0" y="46.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785" font-style="italic">samatha</text>
-<text x="190.0" y="24.0" font-size="16" font-weight="500" text-anchor="start" dominant-baseline="central">观</text>
-<text x="190.0" y="46.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785" font-style="italic">vipassanā</text>
-<text x="300.0" y="24.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">1. 须陀洹向</text>
-<text x="424.0" y="24.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">2. 须陀洹</text>
-<text x="424.0" y="44.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">3. 斯陀含向</text>
-<text x="424.0" y="64.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">4. 斯陀含</text>
-<text x="424.0" y="84.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">5. 阿那含向</text>
-<text x="424.0" y="104.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">6. 阿那含</text>
-<text x="424.0" y="124.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">7. 阿罗汉向</text>
-<text x="600.0" y="24.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">8. 阿罗汉</text>
-<text x="600.0" y="44.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">五种慧解脱者与</text>
-<text x="600.0" y="64.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">五种俱解脱者</text>
+<rect x="0.0" y="-0.5" width="800" height="564" fill="#FFFFFF"/>
+<defs><style>@font-face{font-family:'PaliLatin';src:local('Noto Serif Light'),local('NotoSerif-Light');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:local('Noto Serif'),local('Noto Serif Regular'),local('NotoSerif-Regular');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:local('Noto Serif Light Italic'),local('NotoSerif-LightItalic');font-weight:100 900;unicode-range:U+0000-024F,U+1E00-1EFF;}</style><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5866"/></marker></defs>
+<rect width="800" height="563" fill="#ffffff"/>
+<g transform="translate(9.0,3.0)">
+<text x="30.0" y="24.0" font-size="16" font-weight="700" text-anchor="start" dominant-baseline="central">止</text>
+<text x="30.0" y="46.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d" font-style="italic">samatha</text>
+<text x="190.0" y="24.0" font-size="16" font-weight="700" text-anchor="start" dominant-baseline="central">观</text>
+<text x="190.0" y="46.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d" font-style="italic">vipassanā</text>
+<text x="300.0" y="24.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">1. 须陀洹向</text>
+<text x="424.0" y="24.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">2. 须陀洹</text>
+<text x="424.0" y="44.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">3. 斯陀含向</text>
+<text x="424.0" y="64.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">4. 斯陀含</text>
+<text x="424.0" y="84.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">5. 阿那含向</text>
+<text x="424.0" y="104.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">6. 阿那含</text>
+<text x="424.0" y="124.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">7. 阿罗汉向</text>
+<text x="600.0" y="24.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">8. 阿罗汉</text>
+<text x="600.0" y="44.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">五种慧解脱者与</text>
+<text x="600.0" y="64.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">五种俱解脱者</text>
 <line x1="20.0" y1="150.0" x2="780.0" y2="150.0" stroke="#4a5866" stroke-width="1"/>
 <text x="12.0" y="330.0" font-size="1" font-weight="400" text-anchor="middle" dominant-baseline="central"></text>
-<text x="14" y="330" font-size="14" text-anchor="middle" transform="rotate(-90 14 330)" fill="#6b7785">法的修行者</text><text x="30.0" y="190.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">毗婆舍那定</text>
+<text x="14" y="330" font-size="14" text-anchor="middle" transform="rotate(-90 14 330)" fill="#4b535d">法的修行者</text><text x="30.0" y="190.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">毗婆舍那定</text>
 <text x="30.0" y="216.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">初禅</text>
 <text x="30.0" y="242.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">二禅</text>
 <text x="30.0" y="268.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">三禅</text>
@@ -76,10 +76,10 @@
 <path d="M500.2,365 C548.1,365 548.1,418 596,418" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M550,395 C573.0,395 573.0,444 596,444" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <line x1="20.0" y1="470.0" x2="780.0" y2="470.0" stroke="#4a5866" stroke-width="1"/>
-<text x="424.0" y="490.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">须陀洹：已断三结</text>
-<text x="424.0" y="512.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">斯陀含：贪、嗔、痴已薄弱</text>
-<text x="424.0" y="534.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">阿那含：再断二结</text>
-<text x="600.0" y="490.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">阿罗汉：断除最后五结，</text>
-<text x="600.0" y="512.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#6b7785">即全部十结</text>
+<text x="424.0" y="490.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">须陀洹：已断三结</text>
+<text x="424.0" y="512.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">斯陀含：贪、嗔、痴已薄弱</text>
+<text x="424.0" y="534.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">阿那含：再断二结</text>
+<text x="600.0" y="490.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">阿罗汉：断除最后五结，</text>
+<text x="600.0" y="512.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">即全部十结</text>
 </g>
 </svg>

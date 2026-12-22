@@ -105,11 +105,11 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 > 3.  他将精进不懈地断除不善法，圆满善法。他将勤奋、坚定、坚毅，不懈怠地履行善法的职责。
 > 4.  他将具足智慧，拥有圣慧，能洞察生灭、穿透烦恼、导向苦的完全止息。
 >
-> [AN 9.1 / A iv 352-353](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#1-an-91-正觉-sambodhisutta){: target="_blank" rel="noopener"}, [AN 9.3 / A iv 357-358](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#3-an-93-弥醯经-meghiyasutta){: target="_blank" rel="noopener"}；[Ud 4.1 / Ud 36-37](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}
+> [AN 9.1 / A iv 352-353](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#1-an-91-正觉-sambodhisutta){: target="_blank" rel="noopener"}；[AN 9.3 / A iv 357-358](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#3-an-93-弥醯经-meghiyasutta){: target="_blank" rel="noopener"}；[Ud 4.1 / Ud 36-37](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}
 
 上述教导是佛陀向比丘开示的，因而强调善友对比丘的重要性。不过，佛陀也有许多面向一般人或居士的普遍开示，强调与贤德之人交往的重要性。其中就包括：善友是实现现法利益（diṭṭhadhammikattha）的因素之一；[\[5\]](#fn-fn5){:id="fr-fn5"}与恶人交往是衰败之门（apāya-mukha）；[\[6\]](#fn-fn6){:id="fr-fn6"}如何与朋友往来、恰当对待朋友，是礼敬六方教导中的一项；[\[7\]](#fn-fn7){:id="fr-fn7"}依真假朋友的特质来择友，自成一套重要的准则；[\[8\]](#fn-fn8){:id="fr-fn8"}亲近善士是通往繁荣的四种车轮（cakka）[\[9\]](#fn-fn9){:id="fr-fn9"}之一、四种增长法（vuḍḍhi-dhamma）[\[10\]](#fn-fn10){:id="fr-fn10"}之一，也是四入流支（sotāpattiyaṅga）之一；[\[11\]](#fn-fn11){:id="fr-fn11"}善友是十种带来保护的美德（nāthakaraṇa-dhamma）之一。[\[12\]](#fn-fn12){:id="fr-fn12"}《本生经》（Jātaka）面向社会各阶层的人，特别是居士，其中包含大量关于人际交往与友谊的故事和格言。[\[13\]](#fn-fn13){:id="fr-fn13"}
 
-此外，关于此主题的教导散布于《经藏》（Suttanta Piṭaka）各处，例如：
+此外，关于此主题的教导散布于经藏（Suttanta Piṭaka）各处，例如：
 
 > 不与愚者交往，  
 > 而与智者交往，  
@@ -308,7 +308,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 > [AN 4.115 / A ii 118-119](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-111-120-kesi/#5-an-4115-处经-ṭhānasutta){: target="_blank" rel="noopener"}
 >
 > 坚定不移、终能获得所求之利的人，被称为有智慧之人。[\[19\]](#fn-fn19){:id="fr-fn19"}  
-> [SN 3.17 / S i 87](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#27-sn-317-不放逸经-appamādasutta){: target="_blank" rel="noopener"}, [SN 3.18 / S i 89](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#28-sn-318-善友经-kalyāṇamittasutta){: target="_blank" rel="noopener"}；[AN 4.42 / A ii 46](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-041-050-rohitassa/#2-an-442-四种回答经-pañhabyākaraṇasutta){: target="_blank" rel="noopener"}；[AN 5.43 / A iii 48-49](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#3-an-543-五法可爱-iṭṭhasutta){: target="_blank" rel="noopener"}；[Iti 1.23 / It 16-17](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#33-iti-123-两利经){: target="_blank" rel="noopener"}
+> [SN 3.17 / S i 87](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#27-sn-317-不放逸经-appamādasutta){: target="_blank" rel="noopener"}；[SN 3.18 / S i 89](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#28-sn-318-善友经-kalyāṇamittasutta){: target="_blank" rel="noopener"}；[AN 4.42 / A ii 46](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-041-050-rohitassa/#2-an-442-四种回答经-pañhabyākaraṇasutta){: target="_blank" rel="noopener"}；[AN 5.43 / A iii 48-49](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#3-an-543-五法可爱-iṭṭhasutta){: target="_blank" rel="noopener"}；[Iti 1.23 / It 16-17](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#33-iti-123-两利经){: target="_blank" rel="noopener"}
 >
 > 凡在信、戒、闻、施、慧上有所增长者，这样的善士明辨有智，并为自己获得了此世的真正利益。  
 > [AN 5.63 / A iii 80](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-061-070-sanna/#3-an-563-五增长经之一-paṭhamavaḍḍhisutta){: target="_blank" rel="noopener"}, Paṭhamavaḍḍhi Sutta
@@ -371,7 +371,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 > 5.  言辞悦耳可爱，优雅、清晰、明了，使听者能明白所说的要旨。
 > 6.  能够开示、劝导、激励并使梵行同伴欢喜。
 >
-> [AN 8.62 / A iv 296](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-061-070-bhumicala/#2-an-862-有能比丘-alaṃsutta){: target="_blank" rel="noopener"}, [AN 8.78 / A iv 328](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#8-an-878-有能-alaṃsutta){: target="_blank" rel="noopener"}
+> [AN 8.62 / A iv 296](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-061-070-bhumicala/#2-an-862-有能比丘-alaṃsutta){: target="_blank" rel="noopener"}；[AN 8.78 / A iv 328](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#8-an-878-有能-alaṃsutta){: target="_blank" rel="noopener"}
 
 <!-- quotation-boundary -->
 
@@ -691,7 +691,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 
 义注对正见作了更详细的分析，将其分为五种：[\[60\]](#fn-fn60){:id="fr-fn60"}知业为己有正见（kammassakatā-sammādiṭṭhi）、禅那正见（jhāna-sammādiṭṭhi）、观正见（vipassanā-sammādiṭṭhi）、道正见（magga-sammādiṭṭhi）和果正见（phala-sammādiṭṭhi）。[\[61\]](#fn-fn61){:id="fr-fn61"}前三种属世间，后两种属出世间。在上文“善友的职责”一节提到的两种正见中，第一种等同于知业为己有正见，第二种则归为观正见，因此这两种正见都属世间。区别在于观正见导向出世间的道正见和果正见，因此称为“通往出世间的正见”。
 
-知业为己有之智（kammassakatā-ñāṇa 或 kammassakatā-sammādiṭṭhi）的一个常见例子是法行（dhamma-cariyā）或十善业道（kusala-kammapatha）教法中的正见要素。[\[62\]](#fn-fn62){:id="fr-fn62"}这种正见在佛教内外都有，甚至在佛陀时代之前就已存在，也就是说，它是所有倡导业论的宗教学说的一部分。无论属于哪一个宗教传统，只要其教导符合真理，佛教都会承认并接纳。关于这个主题的更多论述，请参阅《律藏》（Vinaya Piṭaka）和《中部》（Majjhima Nikāya）的义注。[\[63\]](#fn-fn63){:id="fr-fn63"}其中《中部》义注重申，知业为己有之智与随顺真理之智（saccānulomika-ñāṇa）都属于世间正见；而随顺真理之智[\[64\]](#fn-fn64){:id="fr-fn64"}等同于观智（vipassanā-ñāṇa）。[\[65\]](#fn-fn65){:id="fr-fn65"}
+知业为己有之智（kammassakatā-ñāṇa 或 kammassakatā-sammādiṭṭhi）的一个常见例子是法行（dhamma-cariyā）或十善业道（kusala-kammapatha）教法中的正见要素。[\[62\]](#fn-fn62){:id="fr-fn62"}这种正见在佛教内外都有，甚至在佛陀时代之前就已存在，也就是说，它是所有倡导业论的宗教学说的一部分。无论属于哪一个宗教传统，只要其教导符合真理，佛教都会承认并接纳。关于这个主题的更多论述，请参阅律藏（Vinaya Piṭaka）和《中部》（Majjhima Nikāya）的义注。[\[63\]](#fn-fn63){:id="fr-fn63"}其中《中部》义注重申，知业为己有之智与随顺真理之智（saccānulomika-ñāṇa）都属于世间正见；而随顺真理之智[\[64\]](#fn-fn64){:id="fr-fn64"}等同于观智（vipassanā-ñāṇa）。[\[65\]](#fn-fn65){:id="fr-fn65"}
 
 此外，《中部》义注的另一段文字对五种正见（sammādiṭṭhi）作了不同的划分：观正见、知业为己有正见、道正见、果正见和省察正见（paccavekkhaṇa-sammādiṭṭhi）。[\[66\]](#fn-fn66){:id="fr-fn66"}这里去掉了禅那正见，代之以省察正见。禅那正见也是一种世间正见，但属于已证得禅那的人，与当前的主题没有直接关系。省察正见即源于省察的正见，等同于正智（sammā-ñāṇa），属于已证得道果的人，也归为世间正见。
 
@@ -844,7 +844,7 @@ title: 第十三章：善友 | 佛法 | Buddhadhamma
 \[49\] 译者注：参见第十四章“信心”。[&nbsp;↩&nbsp;](#fr-fn49)
 {: id="fn-fn49"}
 
-\[50\] [DN 30 / D iii 152-153](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target="_blank" rel="noopener"}, [DN 33 / D iii 232](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 4.32 / A ii 32-33](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#2-an-432-四摄事-saṅgahasutta){: target="_blank" rel="noopener"}, [AN 4.256 / A ii 248](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-254-263-abhinna/#3-an-4256-摄事经-saṅgahavatthusutta){: target="_blank" rel="noopener"}；[AN 8.24 / A iv 219](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#4-an-824-呵哆优婆塞经之二-dutiyahatthakasutta){: target="_blank" rel="noopener"}, [AN 9.5 / A iv 363-364](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#5-an-95-力经四力与五怖-balasutta){: target="_blank" rel="noopener"}；J. V. 330-331。[&nbsp;↩&nbsp;](#fr-fn50)
+\[50\] [DN 30 / D iii 152-153](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-30-lakkhana/){: target="_blank" rel="noopener"}；[DN 33 / D iii 232](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 4.32 / A ii 32-33](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#2-an-432-四摄事-saṅgahasutta){: target="_blank" rel="noopener"}；[AN 4.256 / A ii 248](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-254-263-abhinna/#3-an-4256-摄事经-saṅgahavatthusutta){: target="_blank" rel="noopener"}；[AN 8.24 / A iv 219](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#4-an-824-呵哆优婆塞经之二-dutiyahatthakasutta){: target="_blank" rel="noopener"}；[AN 9.5 / A iv 363-364](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#5-an-95-力经四力与五怖-balasutta){: target="_blank" rel="noopener"}；J. V. 330-331。[&nbsp;↩&nbsp;](#fr-fn50)
 {: id="fn-fn50"}
 
 \[51\] [AN 1.251 / A i 25-26](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#56-an-1248-257-优婆塞第一){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn51)

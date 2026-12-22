@@ -51,9 +51,9 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 
 佛陀结合五蕴阐述三法印，有一段关键的教导如下：
 
-> “比丘们，色蕴是无我的。假如色蕴是‘我’，它就不会导致苦患，人也就能够随愿支配它：‘愿我的色蕴如此；愿它不要那样。’但色蕴是无我的，会导致苦患，也无法随愿支配它：‘愿我的色蕴如此；愿它不要那样。’
+> “比丘们，色蕴是无我的。假如色蕴是‘我’，它就不会导致苦患，人也就能够随愿支配它：‘愿我的色蕴如此，愿它不要那样。’但色蕴是无我的，会导致苦患，也无法随愿支配它：‘愿我的色蕴如此，愿它不要那样。’
 >
-> “受蕴是无我的……想蕴是无我的……行蕴是无我的……识蕴是无我的。假如识蕴是‘我’，它就不会导致苦患，也就能够随愿支配它：‘愿我的识蕴如此；愿它不要那样。’但识蕴是无我的，会导致苦患，也无法随愿支配它：‘愿我的识蕴如此；愿它不要那样。’
+> “受蕴是无我的……想蕴是无我的……行蕴是无我的……识蕴是无我的。假如识蕴是‘我’，它就不会导致苦患，也就能够随愿支配它：‘愿我的识蕴如此，愿它不要那样。’但识蕴是无我的，会导致苦患，也无法随愿支配它：‘愿我的识蕴如此，愿它不要那样。’
 >
 > “你们认为如何，比丘们，色蕴是常的还是无常的？”
 >
@@ -134,7 +134,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 3.  不见有变异。
     
 
-总而言之，无为法（即涅槃）超越无常和苦，但仍是无我的；其余一切有为法，则都是无常、苦、无我的，正如《律藏》（Vinaya Piṭaka）的这段话所证实：
+总而言之，无为法（即涅槃）超越无常和苦，但仍是无我的；其余一切有为法，则都是无常、苦、无我的，正如律藏（Vinaya Piṭaka）的这段话所证实：
 
 > “一切有为法无常、苦、无我；涅槃和概念（paññatti，又译‘施设’）皆无我。”[\[15\]](#fn-fn15){:id="fr-fn15"}  
 > [PV 3 / Vin v 86](https://aipali.true-dhamma.com/vinaya/pv/pv-03-samutthanasisa/){: target="_blank" rel="noopener"}, Samuṭṭhānasīsasaṅkhepa
@@ -147,11 +147,11 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 
 *   那伽（nāga）：此词可指神蛇、战象或崇高之人。
     
-*   相（nimitta）：在《律藏》[\[17\]](#fn-fn17){:id="fr-fn17"}中，此词指界标，而在禅修方面，它指禅相。
+*   相（nimitta）：在律藏[\[17\]](#fn-fn17){:id="fr-fn17"}中，此词指界标，而在禅修方面，它指禅相。
     
-*   部（nikāya）：此词指《经藏》（Suttanta Piṭaka）[\[18\]](#fn-fn18){:id="fr-fn18"}的一部分；在其他场合，它指宗教派别。
+*   部（nikāya）：此词指经藏（Suttanta Piṭaka）[\[18\]](#fn-fn18){:id="fr-fn18"}的一部分；在其他场合，它指宗教派别。
     
-*   缘（paccaya）：在《律藏》中，此词指出家人的生活必需品，例如饮食；而在佛法中，它更广义地指“原因”或“条件”。
+*   缘（paccaya）：在律藏中，此词指出家人的生活必需品，例如饮食；而在佛法中，它更广义地指“原因”或“条件”。
     
 
 再看下面这些词在不同经文中的用法：
@@ -730,7 +730,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 > 3.  “我以自我认识自我”；
 > 4.  “我以自我认识无我”；
 > 5.  “我以无我认识自我”；
-> 6.  或者他有这样的见解：“正是我的这个自我在此处彼处言说、感受和体验善恶业的果报。”
+> 6.  或者他有这样的见解：“正是我的这个自我，在此处彼处言说、感受和体验善恶业的果报……”
 >
 > [MN 2 / M i 8](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}, Sabbāsava Sutta
 
@@ -926,7 +926,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 >
 > 参见 [SN 22.59 / S iii 66](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#7-sn-2259-无我相经-anattalakkhaṇasutta){: target="_blank" rel="noopener"}, Anattalakkhaṇa Sutta。
 >
-> 圆满觉悟的佛陀在经文中用无常和苦两者来解释无我相，例如：“比丘们，色蕴是无常。凡是无常的，就是苦。凡是苦的，就是无我。凡是无我的，都应以正确的智慧如实观照：‘这不是我的，我不是这个，这不是我的自我。’”
+> 圆满觉悟的佛陀在经文中用无常和苦两者来解释无我相，例如：“比丘们，色蕴是无常的。凡是无常的，就是苦的；凡是苦的，就是无我的。凡是无我的，都应以正确的智慧如实观照：‘这不是我的，我不是这个，这不是我的自我。’”
 >
 > 例如参见 [SN 22.15 / S iii 22](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-12-21-anicca/#4-sn-2215-无常者经-yadaniccasutta){: target="_blank" rel="noopener"}, Yadanicca Sutta。
 >
@@ -965,7 +965,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 引用佛陀的话：
 
 > 了知一切法无我者，能根除“我是”之慢（asmi-māna），并于此生此世证得涅槃。  
-> [AN 9.1 / A iv 353](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#1-an-91-正觉-sambodhisutta){: target="_blank" rel="noopener"}, [AN 9.3 / A iv 358](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#3-an-93-弥醯经-meghiyasutta){: target="_blank" rel="noopener"}；[Ud 4.1 / Ud 37](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}
+> [AN 9.1 / A iv 353](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#1-an-91-正觉-sambodhisutta){: target="_blank" rel="noopener"}；[AN 9.3 / A iv 358](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#3-an-93-弥醯经-meghiyasutta){: target="_blank" rel="noopener"}；[Ud 4.1 / Ud 37](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-04-meghiya/#1-ud-41-尊者弥醯-meghiyasutta){: target="_blank" rel="noopener"}
 
 ## 实践价值
 
@@ -1355,7 +1355,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 >
 > 比丘们，任何以各种方式看待自我的沙门和婆罗门，都将五取蕴，或其中某一蕴，视为自我。是哪五蕴？
 >
-> 在这里，未受教导的凡夫……将色蕴视为自我，或将自我视为拥有色蕴，或将色蕴视为在自我中，或将自我视为在色蕴中。他将受蕴……想蕴……行蕴……识蕴视为自我，或将自我视为拥有识蕴，或将识蕴视为在自我中，或将自我视为在识蕴中。这种看法成为他坚定的信念：“我存在”。  
+> 在这里，未受教导的凡夫……视色蕴为自我，或视自我为拥有色蕴，或视色蕴为在自我中，或视自我为在色蕴中。他视受蕴……想蕴……行蕴……识蕴为自我，或视自我为拥有识蕴，或视识蕴为在自我中，或视自我为在识蕴中。这种看法成为他坚定的信念：“我存在”。  
 > [SN 22.47 / S iii 46](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#5-sn-2247-观见经-samanupassanāsutta){: target="_blank" rel="noopener"}, Samanupassanā Sutta
 >
 > 比丘们，色蕴是无常的。凡是无常的，就是苦的；凡是苦的，就是无我的。凡是无我的，都应以正确的智慧如实观照：“这不是我的，我不是这个，这不是我的自我。”（受蕴、想蕴、行蕴、识蕴亦复如是。）  
@@ -1364,7 +1364,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 > 比丘们，色蕴是无常（anicca）的……是苦（dukkha）的……是无我（anattā）的。同样，色蕴生起的因也是无常的……是苦的……是无我的。既然色蕴是由无常的……苦的……无我的因所生，它怎可能是常的、乐的或有我的呢？（受蕴、想蕴、行蕴、识蕴亦复如是。）  
 > [SN 22.18–20 / S iii 23-24](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-12-21-anicca/#7-sn-2218-无常因经-sahetuaniccasutta){: target="_blank" rel="noopener"}
 >
-> 然而，贤友，多闻圣弟子见过圣者，善巧于圣者之法，善受其法调伏；见过善士，善巧于善士之法，善受其法调伏，他不视色蕴为自我，也不视自我为拥有色蕴，不视色蕴为在自我中，不视自我为在色蕴中。他不视受蕴为自我……不视想蕴为自我……不视行蕴为自我……不视识蕴为自我，也不视自我拥有识蕴，不视识蕴在自我中，不视自我在识蕴中。
+> 然而，贤友，多闻圣弟子见过圣者，善巧于圣者之法，善受其法调伏；见过善士，善巧于善士之法，善受其法调伏，他不视色蕴为自我，也不视自我为拥有色蕴，不视色蕴为在自我中，不视自我为在色蕴中。他不视受蕴为自我……不视想蕴为自我……不视行蕴为自我……不视识蕴为自我，也不视自我为拥有识蕴，不视识蕴为在自我中，不视自我为在识蕴中。
 >
 > 他如实地理解无常（anicca）的色蕴为“无常的色蕴”……无常的识蕴为“无常的识蕴”。他如实地理解苦（dukkha）的色蕴为“苦的色蕴”……苦的识蕴为“苦的识蕴”。他如实地理解无我（anattā）的色蕴为“无我的色蕴”……无我的识蕴为“无我的识蕴”。他如实地理解有为（saṅkhata）的色蕴为“有为的色蕴”……有为的识蕴为“有为的识蕴”。他如实地理解杀手般（vadhaka）的色蕴为“杀手般的色蕴”……杀手般的识蕴为“杀手般的识蕴”。
 >
@@ -1380,7 +1380,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 
 <!-- quotation-boundary -->
 
-> 比丘们，怎样以不执取而无躁动呢？在这里，一位多闻圣弟子……他不视色蕴为自我，不视自我为拥有色蕴，不视自我为在色蕴中，也不视色蕴为在自我中。他的色蕴改变和变异。尽管色蕴改变和变异，他的心并不被色蕴的变化所占据。由沉溺于色蕴的变化而生的躁动等心态（dhamma-samuppāda），也不再支配他的心。
+> 比丘们，怎样以不执取而无躁动呢？在这里，一位多闻圣弟子……他不视色蕴为自我，不视自我为拥有色蕴，不视色蕴为在自我中，也不视自我为在色蕴中。他的色蕴改变和变异。尽管色蕴改变和变异，他的心并不被色蕴的变化所占据。由沉溺于色蕴的变化而生的躁动等心态（dhamma-samuppāda），也不再支配他的心。
 >
 > 由于心不被支配，他没有恐惧、痛苦或焦虑；因为不执取，他不会躁动。（受蕴、想蕴、行蕴、识蕴亦复如是。）  
 > [SN 22.7 / S iii 17-18](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#7-sn-227-执取与恐慌经之一-upādāparitassanāsutta){: target="_blank" rel="noopener"}, Upādāparitassanā Sutta
@@ -1630,7 +1630,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 > J. II. 260
 >
 > 生命日夜都在消逝。  
-> [SN 1.58 / S i 38](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-51-60-jara/#8-sn-158-非道经-uppathasutta){: target="_blank" rel="noopener"}, [SN 1.76 / S i 43](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-71-81-chetva/#6-sn-176-不老经-najīratisutta){: target="_blank" rel="noopener"}
+> [SN 1.58 / S i 38](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-51-60-jara/#8-sn-158-非道经-uppathasutta){: target="_blank" rel="noopener"}；[SN 1.76 / S i 43](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-71-81-chetva/#6-sn-176-不老经-najīratisutta){: target="_blank" rel="noopener"}
 >
 > 时光飞逝，岁月匆匆；生命的阶段接连结束。
 >
@@ -1817,7 +1817,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 
 ## 附录二：义注对概念的解释
 
-《除疑律疏》（Vimativinodanī Ṭīkā，Samuṭṭhānasīsavaṇṇanā）对 [PV 3 / Vin v 86](https://aipali.true-dhamma.com/vinaya/pv/pv-03-samutthanasisa/){: target="_blank" rel="noopener"} 处的偈颂解释如下：
+《除疑律复注》（Vimativinodanī Ṭīkā，Samuṭṭhānasīsavaṇṇanā）对 [PV 3 / Vin v 86](https://aipali.true-dhamma.com/vinaya/pv/pv-03-samutthanasisa/){: target="_blank" rel="noopener"} 处的偈颂解释如下：
 
 > 概念（paññatti），例如“人”这个名称，属于世俗谛，是人为施设的，并非胜义实有，所以不具无常相和苦相，因为这两种相表示有生有灭。然而，概念应当说是无我的，因为其中没有任何主体，例如作者或受者。因此，概念与涅槃一同被说为无我——尽管涅槃确实存在——因为二者都是无为（asaṅkhata）的……不由因缘生起。涅槃是无为而真实存在的；概念是无为而非胜义实有。所以，唯一真实的无为法是涅槃，但涅槃和概念都是无我的。
 
@@ -2009,7 +2009,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 \[51\] Nd. I. 17-18, 45-47；Nd. II. 7, 14, 54。[&nbsp;↩&nbsp;](#fr-fn51)
 {: id="fn-fn51"}
 
-\[52\] [MN 13 / M i 83-90](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}, [MN 14 / M i 91-95](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn52)
+\[52\] [MN 13 / M i 83-90](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-013-mahadukkhakkhandha/){: target="_blank" rel="noopener"}；[MN 14 / M i 91-95](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-014-culadukkhakkhandha/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn52)
 {: id="fn-fn52"}
 
 \[53\] 例如 Vism. 531；VbhA. 145, 149；泰文字母版《小义释》有几处，例如 Nd. II. 7，作 saṁsāra-dukkha，这是误印，应作 saṅkhāra-dukkha。[&nbsp;↩&nbsp;](#fr-fn53)

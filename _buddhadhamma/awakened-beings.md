@@ -27,7 +27,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 第一道，即须陀洹道，也称为“见”（dassana），因为它指初见涅槃。其余三道，即斯陀含道、阿那含道和阿罗汉道，统称为“修习”（bhāvanā），因为它们是对初证须陀洹时所见之法的进一步修习。[\[1\]](#fn-fn1){:id="fr-fn1"}
 
-已完全证悟涅槃者，以及已初窥终极目标、必将抵达的人，都属于佛陀的真实弟子。他们被称为“声闻僧团”（sāvaka-saṅgha），赞颂僧团功德的颂文中就说：“世尊的声闻僧团善行道。”
+已完全证悟涅槃者，以及已初窥终极目标、必将抵达的人，都属于佛陀的真实弟子。他们被称为“声闻僧团”（sāvaka-saṅgha），赞颂僧团功德的颂文中就说：“世尊的声闻僧团是善行道者。”
 
 有许多专门的称谓用来形容这些真实弟子。最常用的是“圣者”（ariya-puggala 或 ariya），意为“有教养的”“高尚的”或“远离怨敌者”（即远离烦恼）。[\[2\]](#fn-fn2){:id="fr-fn2"}“圣者”一词最初用于广义，后来才专门用来指证悟的阶位。《巴利三藏》（Tipiṭaka）中用来区分证悟阶位的原始术语是“应受供养者”（dakkhiṇeyya 或 dakkhiṇeyya-puggala）。不过，“圣者”和“应受供养者”这两个词原本都借自婆罗门教，佛陀改变了它们的含义，也同样改变了其他许多词语的含义，例如梵天（brahmā）、婆罗门（brāhmaṇa）、沐浴者（nahātaka，意为“已洗净”）和明达者（vedagū）。
 
@@ -163,7 +163,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 >
 > 现今人们常把这四对圣者分别称为“须陀洹果”（sotāpatti-phala）、“须陀洹道”（sotāpatti-magga）、“斯陀含果”（sakadāgāmi-phala）、“斯陀含道”（sakadāgāmi-magga）等。这种称呼沿用义注术语：关于住于道者（maggaṭṭha）和住于果者（phalaṭṭha），请参见 Nd1A. II. 254；Nd2A. 15；KhA. 183；DhA. I. 334；VinṬ.: Pārājikakaṇḍaṁ, Bhikkhupadabhājanīyavaṇṇanā；DA. II. 515 = AA. IV. 3 = PañcA. 191；MA. II. 120；UdA. 306。“须陀洹道”（sotāpatti-magga）、“斯陀含道”（sakadāgāmi-magga）和“阿那含道”（anāgāmi-magga）这些术语并未出现在早期三藏文献中，而是首次出现在《义释》（Niddesa）、《无碍解道》（Paṭisambhidāmagga）和阿毗达摩（Abhidhamma）中。在早期文献中，阿罗汉道（arahatta-magga）这一术语仅见于以下段落：arahā vā assasi arahattamaggaṁ vā samāpanno 和 arahanto vā arahattamaggaṁ vā samāpannā：[MV 1 / Vin i 32](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 39](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[DN 5 / D i 144](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[SN 3.11 / S i 78](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-03-kosala/sn-03-kosala/#21-sn-311-结发行者经-sattajaṭilasutta){: target="_blank" rel="noopener"}；[AN 4.39 / A ii 42](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#9-an-439-郁阇耶婆罗门-ujjayasutta){: target="_blank" rel="noopener"}；[AN 6.59 / A iii 391](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#5-an-659-木材商经-dārukammikasutta){: target="_blank" rel="noopener"}；[Ud 1.10 / Ud 7](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-01-bodhi/#10-ud-110-婆醯-bāhiyasutta){: target="_blank" rel="noopener"}；[Ud 6.2 / Ud 65](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-06-jaccandha/#2-ud-62-外道-sattajaṭilasutta){: target="_blank" rel="noopener"}。而在《义释》《无碍解道》和阿毗达摩等后期文献中，这些术语则被广泛使用。
 
-这四对圣者被称为声闻僧团，是佛陀的弟子，被视为人的典范，也是佛教三宝之一。赞颂僧团的诵文中就说：“这四双八辈，就是世尊的声闻僧团”（yadidaṁ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvaka-saṅgho）。[\[37\]](#fn-fn37){:id="fr-fn37"}
+这四对圣者被称为声闻僧团，是佛陀的弟子，被视为人的典范，也是佛教三宝之一。赞颂僧团的诵文中就说：“即四双八辈，这就是世尊的声闻僧团”（yadidaṁ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvaka-saṅgho）。[\[37\]](#fn-fn37){:id="fr-fn37"}
 
 在经典中，佛陀的这些弟子后来被称为“圣僧团”（ariya-saṅgha）。在较早的经文中，“圣僧团”一词仅在《增支部》（Aṅguttara-Nikāya）的一首偈颂中作为“声闻僧团”的同义词出现过一次。[\[38\]](#fn-fn38){:id="fr-fn38"}在义注中，它被频繁使用，尤其是在《清净道论》（Visuddhimagga）中。[\[39\]](#fn-fn39){:id="fr-fn39"}当“圣僧团”一词比“声闻僧团”更通行后，比丘僧团便改称“约定僧团”或“授权僧团”（sammati-saṅgha），指任何四位或以上比丘的集会。这些术语通常成对出现：声闻僧团与比丘僧团，圣僧团与约定僧团。不过，圣僧团和约定僧团这两个名称与早先的名称并不矛盾，也有助于理解“僧团”一词的含义。
 
@@ -273,7 +273,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 这里不妨问一个问题：在散文中，是用什么术语和短语来代替“修行圆满者”这个词的呢？要回答这个问题，可以看看三藏中的解释。三藏第三十卷《小义释》（Cūḷaniddesa）相传是“法将”兼上首弟子尊者舍利弗（Sāriputta）的教法集，用以阐释《经集》（Suttanipāta）中的若干经文。《小义释》中有一段解释了“修行圆满者”一词，这个词出现在上文所引婆罗门学生梅达古的提问中：
 
-> 世尊是如何成为修行圆满者（bhāvitatta）的？在此，世尊的身已修习圆满、戒行已修习圆满、心已修习圆满、智慧已修习圆满。
+> 世尊是如何成为修行圆满者（bhāvitatta）的？在此，世尊的身已修习圆满、戒已修习圆满、心已修习圆满、智慧已修习圆满。
 >
 > （他已修习四念住、四正勤、四神足、五根、五力、七觉支、八正道。他已断除烦恼，彻见不动摇的真理，亲证灭。）[\[46\]](#fn-fn46){:id="fr-fn46"}
 >
@@ -291,17 +291,17 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 佛陀上述的教法与一些基本法义原则相关联：
 
-“修行圆满者”（bhāvitatta）[\[49\]](#fn-fn49){:id="fr-fn49"}是一个赞叹之词（guṇa-pada），用来称赞佛陀和阿罗汉的美德或殊胜功德，指已自我培育并完成修行的人。若将这个词的含义展开为身的修习圆满（bhāvita-kāya）、戒行的修习圆满（bhāvita-sīla）、心的修习圆满（bhāvita-citta）和智慧的修习圆满（bhāvita-paññā）这四重成就，便与四种修习（bhāvanā）的教导相对应：身的修习（kāya-bhāvanā）、戒行的修习（sīla-bhāvanā）、心的修习（citta-bhāvanā）和智慧的修习（paññā-bhāvanā）。
+“修行圆满者”（bhāvitatta）[\[49\]](#fn-fn49){:id="fr-fn49"}是一个赞叹之词（guṇa-pada），用来称赞佛陀和阿罗汉的美德或殊胜功德，指已自我培育并完成修行的人。若将这个词的含义展开为身的修习圆满（bhāvita-kāya）、戒的修习圆满（bhāvita-sīla）、心的修习圆满（bhāvita-citta）和智慧的修习圆满（bhāvita-paññā）这四重成就，便与四种修习（bhāvanā）的教导相对应：身的修习（kāya-bhāvanā）、戒的修习（sīla-bhāvanā）、心的修习（citta-bhāvanā）和智慧的修习（paññā-bhāvanā）。
 
-这里需要略知一点巴利语语法。“修习圆满”（bhāvita）这个词用来描述一个人的品质，可作形容词，也可作修饰语。“修习”（bhāvanā）则是名词，描述一种行动、原则或修行形式。两者彼此相应，bhāvita 指的是已充分从事 bhāvanā 的人。因此，身已修习圆满（bhāvita-kāya）的人已完成身的修习（kāya-bhāvanā），戒行已修习圆满（bhāvita-sīla）的人已完成戒行的修习（sīla-bhāvanā），心已修习圆满（bhāvita-citta）的人已完成心的修习（citta-bhāvanā），智慧已修习圆满（bhāvita-paññā）的人已完成智慧的修习（paññā-bhāvanā）。
+这里需要略知一点巴利语语法。“修习圆满”（bhāvita）这个词用来描述一个人的品质，可作形容词，也可作修饰语。“修习”（bhāvanā）则是名词，描述一种行动、原则或修行形式。两者彼此相应，bhāvita 指的是已充分从事 bhāvanā 的人。因此，身已修习圆满（bhāvita-kāya）的人已完成身的修习（kāya-bhāvanā），戒已修习圆满（bhāvita-sīla）的人已完成戒的修习（sīla-bhāvanā），心已修习圆满（bhāvita-citta）的人已完成心的修习（citta-bhāvanā），智慧已修习圆满（bhāvita-paññā）的人已完成智慧的修习（paññā-bhāvanā）。
 
-这等同于说，阿罗汉是已完成四种修习的人：他在身的修习、戒行的修习、心的修习和智慧的修习四方面皆已圆满。
+这等同于说，阿罗汉是已完成四种修习的人：他在身的修习、戒的修习、心的修习和智慧的修习四方面皆已圆满。
 
 为了说明这一点，下面简要介绍四种修习（bhāvanā）：
 
 1.  身的修习（kāya-bhāvanā）：身体方面的培育，即培育自己与周围物质事物（包括科技）或身体本身的关系。特别是通过五根（眼、耳、鼻、舌和身）善巧地接触事物，以有益、不造成伤害、增长善法、驱除不善法的方式与它们相处。
     
-2.  戒行的修习（sīla-bhāvanā）：指培育戒行，即通过遵守戒行规范，不辱骂或伤害他人、不引起冲突，并与他人和谐相处、相互支持，来培育自己的行为和社交关系。
+2.  戒的修习（sīla-bhāvanā）：指培育戒行，即通过遵守戒行规范，不辱骂或伤害他人、不引起冲突，并与他人和谐相处、相互支持，来培育自己的行为和社交关系。
     
 3.  心的修习（citta-bhāvanā）：培育心；强化和稳定心；培养善法，如慈爱、悲悯、热情、精进和忍耐；使心专注、光明、喜悦和清澈。
     
@@ -312,7 +312,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 1.  身的修习圆满（bhāvita-kāya）：指已完成身的修习的人，即已妥善培育了自己与物质环境及自身身体的关系，与事物和自然保持健康、知足而尊重的关系。特别是，他们通过五根体验事物（例如看或听）时，都能保持正念，使这些体验有助于培养智慧。他们适度地受用事物，从中获得真正的利益和价值，不被好恶所迷惑或误导。他们不放逸，不让感官刺激造成伤害，而是借此获取利益；不被不善心所主导，而是培养善心。
     
-2.  戒行的修习圆满（bhāvita-sīla）：指已完成戒行的修习的人。他们遵守戒行规范，与他人和谐相处，在社会中行为端正。他们不以身语行为或谋生方式压迫他人、制造冲突，而是将这些活动用于自身修行、帮助他人和建设健康的社会。
+2.  戒的修习圆满（bhāvita-sīla）：指已完成戒的修习的人。他们遵守戒行规范，与他人和谐相处，在社会中行为端正。他们不以身语行为或谋生方式压迫他人、制造冲突，而是将这些活动用于自身修行、帮助他人和建设健康的社会。
     
 3.  心的修习圆满（bhāvita-citta）：指已完成心的修习的人。因此，他们的心是清澈、光明、开阔、喜悦和安乐的。他们的内心充满了各种善法品质，如善意、悲悯、信心、感恩、慷慨、坚毅、忍耐、平静、稳定、正念和定。
     
@@ -415,11 +415,11 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 这尤其适用于当今的信息技术时代。人们在这一方面的修习，决定了是直接培育智慧，还是陷入愚痴的泥沼。这条“身的修习”的原则可以作为警示标志，提醒人们不要迷失方向，并鼓励人们抓紧利用信息技术，将文明推向正确的方向。
 
-在衡量人的修行成就时，第二项辅助条件是通过业门（kamma-dvāra）与世间互动，这构成了“戒行的修习圆满”（bhāvita-sīla），相当于增上戒学（adhisīla-sikkhā）的第二部分。“心的修习圆满”（bhāvita-citta）和“智慧的修习圆满”（bhāvita-paññā）则分别对应于增上心学（adhicitta-sikkhā）和增上慧学（adhipaññā-sikkhā）。
+在衡量人的修行成就时，第二项辅助条件是通过业门（kamma-dvāra）与世间互动，这构成了“戒的修习圆满”（bhāvita-sīla），相当于增上戒学（adhisīla-sikkhā）的第二部分。“心的修习圆满”（bhāvita-citta）和“智慧的修习圆满”（bhāvita-paññā）则分别对应于增上心学（adhicitta-sikkhā）和增上慧学（adhipaññā-sikkhā）。
 
 请注意，“身的修习圆满”（bhāvita-kāya）在这里定义为培育通过五根与世间的互动，但有时也有不同的解释，即按“身”（kāya）的字面义理解为“身体”，或指物质对象。
 
-如果换一种方式来扩展“身的修习圆满”（bhāvita-kāya）的含义，那么第二个方面“戒行的修习圆满”（bhāvita-sīla）的定义也会相应调整，如下所示：“戒行的修习圆满”是指培育自己与他人之间的关系或参与社会，以促进和平共处、合作、和谐与相互支持。
+如果换一种方式来扩展“身的修习圆满”（bhāvita-kāya）的含义，那么第二个方面“戒的修习圆满”（bhāvita-sīla）的定义也会相应调整，如下所示：“戒的修习圆满”是指培育自己与他人之间的关系或参与社会，以促进和平共处、合作、和谐与相互支持。
 
 这两个方面的另一种定义，与四遍净戒（pārisuddhi-sīla）的教导相关：
 
@@ -432,7 +432,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 4.  资具依止戒（paccayapaṭisevana-sīla 或 paccayasannissita-sīla）：即明智地受用四资具，理解它们的真实用途和价值而从中受益，适度地生活与受用，不随渴爱而贪取。
     
 
-那些通过身体与世间建立关系，或与物质对象和自然互动相关的方面，属于“身的修习圆满”（bhāvita-kāya）这一项；那些与社会或群体关系相关的方面，则属于“戒行的修习圆满”（bhāvita-sīla）这一项。[\[51\]](#fn-fn51){:id="fr-fn51"}
+那些通过身体与世间建立关系，或与物质对象和自然互动相关的方面，属于“身的修习圆满”（bhāvita-kāya）这一项；那些与社会或群体关系相关的方面，则属于“戒的修习圆满”（bhāvita-sīla）这一项。[\[51\]](#fn-fn51){:id="fr-fn51"}
 
 在介绍了这些原则之后，以下对阿罗汉特质的描述，与四种修习成就（bhāvita）的教导相符：在身、戒、心和慧方面都得到圆满培育。
 
@@ -444,11 +444,11 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 例如，《大萨遮迦经》（Mahāsaccaka Sutta）就记载了这样一段对话，其中讨论了“身的修习圆满”（bhāvita-kāya）和“心的修习圆满”（bhāvita-citta）这两个词：
 
-一天早上，著名的尼乾陀派教徒萨遮迦（Saccaka，跋祇地区离车王子的老师）来到佛陀住处，与佛陀交谈。他首先谈到身的修习（kāya-bhāvanā）和心的修习（citta-bhāvanā）。他告诉佛陀，在他看来，佛陀的弟子们只在心修方面精进，而不修身。义注中提到，萨遮迦之所以持这种观点，是因为他观察到比丘们去僻静处修行，但并没有实行严格的苦行。
+一天早上，著名的尼乾陀派教徒萨遮迦（Saccaka，跋祇地区离车王子的老师）来到佛陀住处，与佛陀交谈。他首先谈到身的修习（kāya-bhāvanā）和心的修习（citta-bhāvanā）。他告诉佛陀，在他看来，佛陀的弟子们只在心的修习方面精进，而不修身。义注中提到，萨遮迦之所以持这种观点，是因为他观察到比丘们去僻静处修行，但并没有实行严格的苦行。
 
 在萨遮迦表达了他的观点后，佛陀反问他，根据他所学的教法，“身的修习”（kāya-bhāvanā）是什么意思。萨遮迦回答说，他将其定义为实行严格的苦行与自我折磨（atta-kilamathānuyoga）。
 
-佛陀接着问他对“心的修习”（citta-bhāvanā）的理解，但萨遮迦答不上来。佛陀继续说，萨遮迦对身修的理解与圣者律（ariya-vinaya）中的修行不符。如果连身修的含义都无法理解，又怎能理解心修呢？然后他请萨遮迦听他解释什么不是身修和心修，什么才是真正的身修和心修：
+佛陀接着问他对“心的修习”（citta-bhāvanā）的理解，但萨遮迦答不上来。佛陀继续说，萨遮迦对身的修习的理解与圣者律（ariya-vinaya）中的修行不符。如果连身的修习的含义都无法理解，又怎能理解心的修习呢？然后他请萨遮迦听他解释什么不是身的修习和心的修习，什么才是真正的身的修习和心的修习：
 
 > 火种[\[52\]](#fn-fn52){:id="fr-fn52"}，一个人如何是身已修习、心已修习的？在此，一个多闻的圣弟子生起乐受。虽然他受到那乐受触动，但他不贪着于乐，不会成为贪着乐受的人。那乐受便会止息。随着乐受的止息，苦受生起。他受到那苦受触动，不忧愁、不疲困、不哀叹，不捶胸哭泣，不陷入迷乱。
 >
@@ -591,7 +591,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 身的修习（kāya-bhāvanā）始于初阶的修行，直到修行完成、证得智慧修习的果实时，才真正圆满。当修行圆满时，身的修习圆满（bhāvita-kāya）这一特质就会十分显著，容易被他人察觉。不过，觉悟还有其他相伴而来的表现，可能会令那些尚未在身、戒、心、慧上修习自身的人产生误解。[\[60\]](#fn-fn60){:id="fr-fn60"}
 
-### 戒行的修习圆满
+### 戒的修习圆满
 
 戒行（sīla）是修行的起始阶段，并在须陀洹（sotāpanna）的层次上得以圆满。[\[61\]](#fn-fn61){:id="fr-fn61"}对已证得解脱的人来说，不可能做出破戒（dussīla）之事或故意造成伤害。[\[62\]](#fn-fn62){:id="fr-fn62"}因此，经文中关于觉悟者戒行的记载很少。这里要讨论的问题因此仅限于阿罗汉如何生活并在社会中行动。
 
@@ -702,11 +702,11 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 觉悟者内心的主要特征是自在，这是智慧的结果。如实看待事物，完全理解有为法时，心就从烦恼的控制中解脱出来。经文通常这样描述自由的圆满：
 
 > 心，已由智慧完全修习，解脱了诸漏（āsava）。  
-> [DN 16 / D ii 81](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}, [DN 16 / D ii 91](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}, [DN 16 / D ii 123](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}
+> [DN 16 / D ii 81](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[DN 16 / D ii 91](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[DN 16 / D ii 123](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}
 >
 > 当一个人如此知见时，心便从欲漏、有漏和无明漏中解脱。  
 >
-> 例如 [BV 1.0 / Vin iii 5](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-00-veranjaka/){: target="_blank" rel="noopener"}；[DN 2 / D i 84](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[MN 4 / M i 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}, [MN 27 / M i 183-184](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-027-culahatthipadopama/){: target="_blank" rel="noopener"}；[AN 3.59 / A i 165](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#8-an-359-提坎那婆罗门经-tikaṇṇasutta){: target="_blank" rel="noopener"}；[AN 8.11 / A iv 174-175](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#1-an-811-鞞兰若婆罗门经-verañjasutta){: target="_blank" rel="noopener"}
+> 例如 [BV 1.0 / Vin iii 5](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-00-veranjaka/){: target="_blank" rel="noopener"}；[DN 2 / D i 84](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}；[MN 4 / M i 23](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}；[MN 27 / M i 183-184](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-027-culahatthipadopama/){: target="_blank" rel="noopener"}；[AN 3.59 / A i 165](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#8-an-359-提坎那婆罗门经-tikaṇṇasutta){: target="_blank" rel="noopener"}；[AN 8.11 / A iv 174-175](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#1-an-811-鞞兰若婆罗门经-verañjasutta){: target="_blank" rel="noopener"}
 
 解脱烦恼的一个方面是摆脱对诱人或撩拨心绪的感官所缘的奴役。佛陀说感官对象是贪、嗔、痴生起的依处。[\[100\]](#fn-fn100){:id="fr-fn100"}此外，没有不公正或有害行为的冲动，保证了戒行上的正直。[\[101\]](#fn-fn101){:id="fr-fn101"}自由的另一方面是没有恐惧、惊慌和恐怖。[\[102\]](#fn-fn102){:id="fr-fn102"}
 
@@ -761,7 +761,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 > [MN 75 / M i 509](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-075-magandiya/){: target="_blank" rel="noopener"}；[Dhp 202-204](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-197-289-sukha-piya-kodha-mala-dhammattha-magga/#154-dhp-202-欲望之火-aññatarakuladārikāvatthu){: target="_blank" rel="noopener"}
 >
 > 涅槃确实是大安乐  
-> [Ud 2.8 / Ud 15](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-02-mucalinda/#8-ud-28-苏巴瓦沙-suppavāsāsutta){: target="_blank" rel="noopener"}；[Thag 3.3 / Thag 第 227 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-33-婆拘罗长老偈-bākulattheragāthā){: target="_blank" rel="noopener"}, [Thag 3.15 / Thag 第 263 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-315-哈利得长老偈-hāritattheragāthā){: target="_blank" rel="noopener"}
+> [Ud 2.8 / Ud 15](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-02-mucalinda/#8-ud-28-苏巴瓦沙-suppavāsāsutta){: target="_blank" rel="noopener"}；[Thag 3.3 / Thag 第 227 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-33-婆拘罗长老偈-bākulattheragāthā){: target="_blank" rel="noopener"}；[Thag 3.15 / Thag 第 263 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-02-05-duka-pancaka/#thag-315-哈利得长老偈-hāritattheragāthā){: target="_blank" rel="noopener"}
 >
 > 没有比涅槃之乐更高的安乐了  
 > [Thig 16.1 / Thīg 第 476 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-13-16-visati-maha/#thig-161-善慧长老尼偈-sumedhātherīgāthā){: target="_blank" rel="noopener"}, Sumedhātherīgāthā
@@ -973,7 +973,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 > 我等待我的时机，  
 > 就像仆人完成工作  
 > 等待工资一样。  
-> [Thag 17.2 / Thag 第 1002-1003 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-172-舍利弗长老偈-sāriputtattheragāthā){: target="_blank" rel="noopener"}；例如可对照 [Thag 14.1 / Thag 第 654-655 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-141-离婆多长老偈-khadiravaniyarevatattheragāthā){: target="_blank" rel="noopener"}, [Thag 15.1 / Thag 第 685-686 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-151-憍陈如长老偈-aññāsikoṇḍaññattheragāthā){: target="_blank" rel="noopener"}
+> [Thag 17.2 / Thag 第 1002-1003 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-172-舍利弗长老偈-sāriputtattheragāthā){: target="_blank" rel="noopener"}；例如可对照 [Thag 14.1 / Thag 第 654-655 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-141-离婆多长老偈-khadiravaniyarevatattheragāthā){: target="_blank" rel="noopener"}；[Thag 15.1 / Thag 第 685-686 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-151-憍陈如长老偈-aññāsikoṇḍaññattheragāthā){: target="_blank" rel="noopener"}
 
 有一次，尊者优波先那（Upasena）在尸陀林（Sītavana）的一个山洞里打坐。两条毒蛇互相追逐时，其中一条蛇落到优波先那身上并咬了他。毒液迅速蔓延。他知道自己快要死了，但他的举止没有改变。他请同住的比丘们把他安置在床上，抬到外面，以便他在露天进入般涅槃。[\[134\]](#fn-fn134){:id="fr-fn134"}
 
@@ -988,7 +988,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 >
 > “首领，不执着生命的人，心中没有苦恼。已断除诸结的人，超越了所有对痛苦的恐惧……我并不惧怕死亡，就像一个人不会惧怕放下重担一样……一个达到究竟的人，于世间已无所求。他不因死亡而悲伤；他就像逃离火宅的人。佛陀说过，世间万物以及众生可达的一切境界都是依缘而生……我没有‘我曾经存在’‘我将存在’或‘我将不存在’的念头，也没有‘我的诸行将消失’的念头。我为何要为这些诸行哭喊呢？首领，一个如实看到只有现象生起、只有诸行相续的人，是不会感到恐惧的。当一个人以智慧看待世间，如同草木一般，那么他就无需执取任何事物为‘我的’；他不会悲伤：‘我的失去了。’
 >
-> “我不再需要这个身体，也不渴望任何生存境界；这个身体将会瓦解，不会再有下一个身体。无论你们要对我的身体做什么，请随心所欲。我不会因你们的行为而感到愤怒或喜悦。”
+> “我不再需要这个身体，也不渴望任何“有”；这个身体将会瓦解，不会再有下一个身体。无论你们要对我的身体做什么，请随心所欲。我不会因你们的行为而感到愤怒或喜悦。”
 >
 > 听了长老的话，强盗们毛骨悚然，放下武器。经过进一步的询问，他们请求成为弟子。他们中的一些人甚至请求受戒成为佛教比丘。  
 > [Thag 16.1 / Thag 第 705-719 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-161-阿地目多长老偈-adhimuttattheragāthā){: target="_blank" rel="noopener"}, Adhimuttattheragāthā
@@ -999,7 +999,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 > [MN 28 / M i 186](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-028-mahahatthipadopama/){: target="_blank" rel="noopener"}, Mahāhatthipadopama Sutta
 >
 > 只要阿罗汉活着，他们就已断除杀害众生……他们对一切众生、对一切有情都慈爱悲悯地住着。  
-> [AN 3.71 / A i 211](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target="_blank" rel="noopener"}；[AN 8.41 / A iv 248-249](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-041-050-uposatha/#1-an-841-布萨略说经-saṃkhittūposathasutta){: target="_blank" rel="noopener"}, [AN 8.43 / A iv 255-256](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-041-050-uposatha/#3-an-843-毗舍佉经-visākhāsutta){: target="_blank" rel="noopener"}, [AN 9.18 / A iv 388-390](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#8-an-918-九分布萨经-navaṅguposathasutta){: target="_blank" rel="noopener"}
+> [AN 3.71 / A i 211](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#10-an-371-布萨经-uposathasutta){: target="_blank" rel="noopener"}；[AN 8.41 / A iv 248-249](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-041-050-uposatha/#1-an-841-布萨略说经-saṃkhittūposathasutta){: target="_blank" rel="noopener"}；[AN 8.43 / A iv 255-256](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-041-050-uposatha/#3-an-843-毗舍佉经-visākhāsutta){: target="_blank" rel="noopener"}；[AN 9.18 / A iv 388-390](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#8-an-918-九分布萨经-navaṅguposathasutta){: target="_blank" rel="noopener"}
 >
 > > 愿一切众生，在快乐和安全中，安乐自在……  
 > > 犹如母亲以生命护卫她唯一的孩子，  
@@ -1065,7 +1065,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 图 7.1：禅修成就的次第
 {: style="text-align:center"}
 
-![八解脱与九次第定对照图：第一至第八解脱对应四色界禅那与四无色界禅那（合为八定），加上灭尽定即为九次第定](./images/diagrams/gradual-stages.svg){: width="800" height="420" loading="lazy" style="max-width:100%;height:auto"}
+![八解脱与九次第定对照图：第一至第八解脱对应四色界禅那与四无色界禅那（合为八定），加上灭尽定即为九次第定](./images/diagrams/gradual-stages.svg){: width="800" height="421" loading="lazy" style="max-width:100%;height:auto"}
 
 诸根（indriya）与解脱之间的联系如下：修行之初，必定以信根或慧根之一为主导根。如果修行者将定修习到超越第三种解脱的层次（即证得无色禅），那么定根（samādhindriya）就会成为主导根。那些主导根仍是信根或慧根的修行者可能证得四种色界禅那，但他们将无法证得无色禅。就世间法而言，他们并未证得这里所说的解脱（vimokkha）。然而，定根作为主导根，最终必须让位于智慧，转而作为智慧的基础。在此之前，定将有助于证得更高的解脱（vimokkha）。
 
@@ -1097,14 +1097,14 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 图 7.2：圣者之道与根之主导
 {: style="text-align:center"}
 
-![八圣者与七圣者对照图：列出七圣者各自的主导根（信、慧或定），以及是否证得第四至第八解脱，并与须陀洹向至阿罗汉的八圣者对应](./images/diagrams/noble-beings-faculties.svg){: width="800" height="531" loading="lazy" style="max-width:100%;height:auto"}
+![八圣者与七圣者对照图：列出七圣者各自的主导根（信、慧或定），以及是否证得第四至第八解脱，并与须陀洹向至阿罗汉的八圣者对应](./images/diagrams/noble-beings-faculties.svg){: width="800" height="532" loading="lazy" style="max-width:100%;height:auto"}
 
 图 7.3“七圣者次第”显示了这个修行次第。
 
 图 7.3：七圣者次第
 {: style="text-align:center"}
 
-![七圣者次第图：随信行者、随法行者成为信解脱者、见至者，进而成为慧解脱者；加上解脱（vimokkha）则成为身证者，进而成为俱解脱者](./images/diagrams/noble-beings-sequential.svg){: width="800" height="177" loading="lazy" style="max-width:100%;height:auto"}
+![七圣者次第图：随信行者、随法行者成为信解脱者、见至者，进而成为慧解脱者；加上解脱（vimokkha）则成为身证者，进而成为俱解脱者](./images/diagrams/noble-beings-sequential.svg){: width="800" height="176" loading="lazy" style="max-width:100%;height:auto"}
 
 关于上述两张图中概述的应受供养者（dakkhiṇeyya-puggala）和圣者（ariya-puggala），这里有几点值得注意：
 
@@ -1124,7 +1124,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 图 7.4：圣者道次第关系详图
 {: style="text-align:center"}
 
-![八种圣者（四向四果）与七种圣者的对应图：随信行者、随法行者加上定或无色界禅那的解脱，依次成为信解脱者、见至者、身证者、慧解脱者、俱解脱者，并附巴利语名称](./images/diagrams/noble-beings-outline-connections.svg){: width="800" height="600" loading="lazy" style="max-width:100%;height:auto"}
+![八种圣者（四向四果）与七种圣者的对应图：随信行者、随法行者加上定或无色界禅那的解脱，依次成为信解脱者、见至者、身证者、慧解脱者、俱解脱者，并附巴利语名称](./images/diagrams/noble-beings-outline-connections.svg){: width="800" height="601" loading="lazy" style="max-width:100%;height:auto"}
 
 图 7.5“圣者道次第详解”显示了《巴利三藏》、义注和复注中的概要。[\[150\]](#fn-fn150){:id="fr-fn150"}
 
@@ -1303,7 +1303,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 >
 > 〔佛陀：〕在此，火种，任何色蕴（受蕴、想蕴、行蕴、识蕴），无论是过去、未来或现在，内在或外在……远或近，我的弟子都以正慧如实看待所有这些色蕴（受蕴、想蕴、行蕴、识蕴），作如是思惟：“这不是我的，我不是这个，这不是我的自我。”正是以这种方式，我的弟子是遵行我教导者，回应我忠告者，已超越疑惑、摆脱困惑、获得无畏，并在导师的教法中不依赖他人者。
 >
-> 〔火种：〕尊者乔达摩，比丘在何种意义上是漏已尽的阿罗汉……并以究竟智而完全解脱者？
+> 〔火种：〕乔达摩大师，比丘在何种意义上是漏已尽的阿罗汉……并以究竟智而完全解脱者？
 >
 > 〔佛陀：〕在此，火种，任何色蕴（受蕴、想蕴、行蕴、识蕴），无论是过去、未来或现在……比丘都以正慧如实看待所有这些色蕴（受蕴、想蕴、行蕴、识蕴），作如是思惟：“这不是我的，我不是这个，这不是我的自我”，并以不执取而解脱。正是以这种方式，一位比丘是漏已尽的阿罗汉……并以究竟智而完全解脱者。  
 > [MN 35 / M i 234-235](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-035-culasaccaka/){: target="_blank" rel="noopener"}, Cūḷasaccaka Sutta
@@ -1540,17 +1540,17 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 > [SN 55.5 / S v 347-348](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#5-sn-555-舍利弗经之二-dutiyasāriputtasutta){: target="_blank" rel="noopener"}, Dutiyasāriputta Sutta
 >
 > 这位圣弟子被称为具足正见者（diṭṭhi-sampanna），具足洞见者（dassana-sampanna），已达此真实法者，已见此真实法者，具足有学之智、具足有学之明者，已入法流者，具穿透性智慧的圣者，一位直接站在不死之门前的人。[\[202\]](#fn-fn202){:id="fr-fn202"}  
-> [SN 12.28 / S ii 45](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#8-sn-1228-比丘经-bhikkhusutta){: target="_blank" rel="noopener"}, [SN 12.33 / S ii 58](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#3-sn-1233-智事经-ñāṇavatthusutta){: target="_blank" rel="noopener"}, [SN 12.50 / S ii 79-80](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#10-sn-1250-圣弟子经之二-dutiyaariyasāvakasutta){: target="_blank" rel="noopener"}
+> [SN 12.28 / S ii 45](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-21-30-dasabala/#8-sn-1228-比丘经-bhikkhusutta){: target="_blank" rel="noopener"}；[SN 12.33 / S ii 58](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-31-40-kalarakhattiya/#3-sn-1233-智事经-ñāṇavatthusutta){: target="_blank" rel="noopener"}；[SN 12.50 / S ii 79-80](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#10-sn-1250-圣弟子经之二-dutiyaariyasāvakasutta){: target="_blank" rel="noopener"}
 >
 > 一位多闻圣弟子（sutavā ariyasāvaka），他曾见圣者，善巧于圣法（ariya-dhamma），善受圣法调伏；曾见善士（sappurisa），善巧于善士之法，善受善士之法调伏。[\[203\]](#fn-fn203){:id="fr-fn203"}
 >
-> 例如 [MN 2 / M i 8](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}, [MN 22 / M i 135](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}, [MN 44 / M i 300](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}, [MN 46 / M i 310](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-046-mahadhammasamadana/){: target="_blank" rel="noopener"}, [MN 64 / M i 433](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target="_blank" rel="noopener"}；[MN 109 / M iii 17-18](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-109-mahapunnama/){: target="_blank" rel="noopener"}, [MN 131 / M iii 188-189](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-131-bhaddekaratta/){: target="_blank" rel="noopener"}；[SN 22.1 / S iii 3-4](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#1-sn-221-那拘罗父经-nakulapitusutta){: target="_blank" rel="noopener"}, [SN 22.7 / S iii 16-17](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#7-sn-227-执取与恐慌经之一-upādāparitassanāsutta){: target="_blank" rel="noopener"}, [SN 22.43–47 / S iii 42-46](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target="_blank" rel="noopener"}, [SN 22.81 / S iii 96](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}, [SN 22.82 / S iii 102](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#10-sn-2282-满月经-puṇṇamasutta){: target="_blank" rel="noopener"}, [SN 22.85 / S iii 113-114](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#3-sn-2285-焰摩迦经-yamakasutta){: target="_blank" rel="noopener"}, [SN 22.93 / S iii 137-138](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#1-sn-2293-河流经-nadīsutta){: target="_blank" rel="noopener"}, [SN 22.99 / S iii 151](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#7-sn-2299-绳系经-gaddulabaddhasutta){: target="_blank" rel="noopener"}, [SN 22.117 / S iii 164-165](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-113-125-dhammakathika/#5-sn-22117-缚经-bandhanasutta){: target="_blank" rel="noopener"}；[SN 41.3 / S iv 287](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#13-sn-413-伊西达多经之二-dutiyaisidattasutta){: target="_blank" rel="noopener"}
+> 例如 [MN 2 / M i 8](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-002-sabbasava/){: target="_blank" rel="noopener"}；[MN 22 / M i 135](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-022-alagaddupama/){: target="_blank" rel="noopener"}；[MN 44 / M i 300](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}；[MN 46 / M i 310](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-046-mahadhammasamadana/){: target="_blank" rel="noopener"}；[MN 64 / M i 433](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target="_blank" rel="noopener"}；[MN 109 / M iii 17-18](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-109-mahapunnama/){: target="_blank" rel="noopener"}；[MN 131 / M iii 188-189](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-131-bhaddekaratta/){: target="_blank" rel="noopener"}；[SN 22.1 / S iii 3-4](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#1-sn-221-那拘罗父经-nakulapitusutta){: target="_blank" rel="noopener"}；[SN 22.7 / S iii 16-17](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-01-11-nakulapitu/#7-sn-227-执取与恐慌经之一-upādāparitassanāsutta){: target="_blank" rel="noopener"}；[SN 22.43–47 / S iii 42-46](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target="_blank" rel="noopener"}；[SN 22.81 / S iii 96](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}；[SN 22.82 / S iii 102](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#10-sn-2282-满月经-puṇṇamasutta){: target="_blank" rel="noopener"}；[SN 22.85 / S iii 113-114](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#3-sn-2285-焰摩迦经-yamakasutta){: target="_blank" rel="noopener"}；[SN 22.93 / S iii 137-138](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#1-sn-2293-河流经-nadīsutta){: target="_blank" rel="noopener"}；[SN 22.99 / S iii 151](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#7-sn-2299-绳系经-gaddulabaddhasutta){: target="_blank" rel="noopener"}；[SN 22.117 / S iii 164-165](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-113-125-dhammakathika/#5-sn-22117-缚经-bandhanasutta){: target="_blank" rel="noopener"}；[SN 41.3 / S iv 287](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#13-sn-413-伊西达多经之二-dutiyaisidattasutta){: target="_blank" rel="noopener"}
 
 <!-- quotation-boundary -->
 
 > 他们已见、已得、已证、已洞察法，超越疑惑，消除困惑，获得完全的信心，并且在导师的教法中，不再依赖他人。[\[204\]](#fn-fn204){:id="fr-fn204"}
 >
-> 例如 [MV 1 / Vin i 12](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, [MV 1 / Vin i 16](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, [MV 1 / Vin i 19](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, [MV 1 / Vin i 20](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, [MV 1 / Vin i 23](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, [MV 1 / Vin i 37](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}, [MV 5 / Vin i 181](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}, [MV 6 / Vin i 225-226](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}, [MV 6 / Vin i 242](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}, [MV 6 / Vin i 248](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 157](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}, [CV 7 / Vin ii 192](https://aipali.true-dhamma.com/vinaya/cv/cv-07-sanghabheda/){: target="_blank" rel="noopener"}；[DN 3 / D i 110](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}, [DN 5 / D i 148](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[DN 14 / D ii 41](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[MN 56 / M i 379-380](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}, [MN 74 / M i 501](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-074-dighanakha/){: target="_blank" rel="noopener"}；[MN 91 / M ii 145](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[AN 8.12 / A iv 186-187](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#2-an-812-狮子将军经-sīhasutta){: target="_blank" rel="noopener"}, [AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#1-an-821-郁伽居士经之一-paṭhamauggasutta){: target="_blank" rel="noopener"}；[Ud 5.3 / Ud 49](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target="_blank" rel="noopener"}
+> 例如 [MV 1 / Vin i 12](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 16](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 19](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 20](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 23](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 37](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 5 / Vin i 181](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}；[MV 6 / Vin i 225-226](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}；[MV 6 / Vin i 242](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}；[MV 6 / Vin i 248](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 157](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；[CV 7 / Vin ii 192](https://aipali.true-dhamma.com/vinaya/cv/cv-07-sanghabheda/){: target="_blank" rel="noopener"}；[DN 3 / D i 110](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[DN 5 / D i 148](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[DN 14 / D ii 41](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[MN 56 / M i 379-380](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}；[MN 74 / M i 501](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-074-dighanakha/){: target="_blank" rel="noopener"}；[MN 91 / M ii 145](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[AN 8.12 / A iv 186-187](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#2-an-812-狮子将军经-sīhasutta){: target="_blank" rel="noopener"}；[AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#1-an-821-郁伽居士经之一-paṭhamauggasutta){: target="_blank" rel="noopener"}；[Ud 5.3 / Ud 49](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target="_blank" rel="noopener"}
 >
 > 此段落的变体是：行持佛陀教诲者，回应其忠告者，已超越疑惑者……在导师的教法中。  
 > [MN 35 / M i 234](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-035-culasaccaka/){: target="_blank" rel="noopener"}；[MN 73 / M i 491](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-073-mahavaccha/){: target="_blank" rel="noopener"} （这也指斯陀含）
@@ -1566,14 +1566,14 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 >
 > 不再堕入恶趣，必定解脱，趣向觉悟。  
 >
-> 例如 [BV 1.0 / Vin iii 10](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-00-veranjaka/){: target="_blank" rel="noopener"}；[DN 16 / D ii 92-93](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}, [DN 16 / D ii 155](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[MN 6 / M i 34](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-006-akankheyya/){: target="_blank" rel="noopener"}；[SN 48.2–3 / S v 193](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#2-sn-482-入流经之一-paṭhamasotāpannasutta){: target="_blank" rel="noopener"}；[AN 3.87 / A i 231-232](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}
+> 例如 [BV 1.0 / Vin iii 10](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-00-veranjaka/){: target="_blank" rel="noopener"}；[DN 16 / D ii 92-93](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[DN 16 / D ii 155](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[MN 6 / M i 34](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-006-akankheyya/){: target="_blank" rel="noopener"}；[SN 48.2–3 / S v 193](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-01-10-suddhika/#2-sn-482-入流经之一-paṭhamasotāpannasutta){: target="_blank" rel="noopener"}；[AN 3.87 / A i 231-232](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}
 
 ### 一般准则
 
 > 居士〔给孤独〕，当圣弟子的五种怖畏与怨仇已经止息，具足四入流支，并且以智慧清楚地见到、善加洞察了圣理，他若愿意，便可自己宣称：“我已经脱离了地狱，脱离了畜生道，脱离了饿鬼道，脱离了恶趣、恶道、险难。我是须陀洹，不再堕入恶趣，必定解脱，趣向觉悟……”
 >
 > 1.  止息五种怖畏与怨仇：由于其行为，杀生者在现世和来世都会招致怖畏与怨仇，并感到内心的痛苦和悲伤。对戒除杀生者，这种怖畏与怨仇就止息了……不与取者在现世和来世都会招致怖畏与怨仇……对戒除不与取者，这种怖畏与怨仇就止息了……犯性邪行者在现世和来世都会招致怖畏与怨仇……对戒除性邪行者，这种怖畏与怨仇就止息了……说妄语者在现世和来世都会招致怖畏与怨仇……对戒除妄语者，这种怖畏与怨仇就止息了……沉溺于酒、烈酒和麻醉品者在现世和来世都会招致怖畏与怨仇……对戒除麻醉品者，这种怖畏与怨仇就止息了……
-> 2.  具足四入流支：[\[207\]](#fn-fn207){:id="fr-fn207"}在此，圣弟子对佛具有坚定的智慧信心：“世尊是阿罗汉，正自觉者，明行具足，善逝，世间解，无上士、调御丈夫，天人师，佛，世尊。”（参见附注 7.7“不可动摇的信心”）他对法具有坚定的智慧信心：“法是世尊善说的、现见的、无时的、来见的、引导向内的、智者应各自证知的。”他对僧具有坚定的智慧信心：“世尊的声闻僧团是善行道者，直行道者，正行道者，如法行道者；亦即四双八辈；这世尊的声闻僧团是应受供养者，应受奉献者，应受布施者，应受尊敬者，世间无上的福田。”他具足圣者所爱的戒行——无破、无穿、无瑕、无疵、自在、为智者所赞叹、未被执取（参见附注 7.8“无可指责的”），并且导向定。
+> 2.  具足四入流支：[\[207\]](#fn-fn207){:id="fr-fn207"}在此，圣弟子对佛具有坚定的智慧信心：“世尊是阿罗汉、正自觉者、明行具足、善逝、世间解、无上士、调御丈夫、天人师、佛、世尊。”（参见附注 7.7“不可动摇的信心”）他对法具有坚定的智慧信心：“法是世尊善说的、现见的、无时的、来见的、引导向内的、智者应各自证知的。”他对僧具有坚定的智慧信心：“世尊的声闻僧团是善行道者、直行道者、正行道者、如法行道者，即四双八辈，这就是世尊的声闻僧团；是应受供养者、应受奉献者、应受布施者、应受尊敬者，是世间无上的福田。”他具足圣者所爱的戒行——无破、无穿、无瑕、无疵、自在、为智者所赞叹、未被执取（参见附注 7.8“无可指责的”），并且导向定。
 > 3.  以智慧洞察圣理：圣弟子如此仔细分析缘起：“此有故彼有；此生故彼生。此无故彼无；此灭故彼灭。即以无明为缘生行；以行为缘生识……如是，此整个苦聚生起。但无明无余灭尽故行灭；行灭故识灭……如是，此整个苦聚止息。”当圣弟子的五种怖畏与怨仇已经止息，具足四入流支，并且以智慧清楚地见到、善加洞察了圣理，他若愿意，便可自己宣称……“我是须陀洹……趣向觉悟。”[\[208\]](#fn-fn208){:id="fr-fn208"}
 >
 > [SN 12.41 / S ii 68-70](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-41-50-gahapati/#1-sn-1241-五畏罪经-pañcaverabhayasutta){: target="_blank" rel="noopener"}；[SN 55.28 / S v 387-389](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#8-sn-5528-怖畏与怨仇息止经之一-paṭhamabhayaverūpasantasutta){: target="_blank" rel="noopener"}
@@ -1590,7 +1590,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 > **附注 7.8　无可指责的**
 > {: id="note-7-8"}
 >
-> 根据 DA. II. 537；AA. III. 345；VinṬ.：Parivāra-ṭīkā, Antarapeyyālaṁ, Katipucchāvāravaṇṇanā 等，“无可指责的”（aparāmaṭṭha）一词可作两种理解：第一，作“无可指责的”，即行为完美，无人能挑出过失。第二，指行为不被渴爱和邪见所染污，纯净无杂，按戒行本来的意义去实践，不带隐藏的动机，例如借此谋取个人利益或地位。这种戒行正是圣者所爱的戒行（ariyakanta-sīla），佛陀说这是最高的行为模式（[AN 5.32 / A iii 36](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#2-an-532-准提王童女经-cundīsutta){: target="_blank" rel="noopener"}）。
+> 根据 DA. II. 537；AA. III. 345；VinṬ.: Parivāra-ṭīkā, Antarapeyyālaṁ, Katipucchāvāravaṇṇanā 等，“无可指责的”（aparāmaṭṭha）一词可作两种理解：第一，作“无可指责的”，即行为完美，无人能挑出过失。第二，指行为不被渴爱和邪见所染污，纯净无杂，按戒行本来的意义去实践，不带隐藏的动机，例如借此谋取个人利益或地位。这种戒行正是圣者所爱的戒行（ariyakanta-sīla），佛陀说这是最高的行为模式（[AN 5.32 / A iii 36](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#2-an-532-准提王童女经-cundīsutta){: target="_blank" rel="noopener"}）。
 
 在这三项准则中，四入流支是须陀洹直接的特质。其余两项准则分别是四入流支的因和果。理解“圣理”（缘起之法）是入流支的因，因为当智慧洞察此自然法则时，信心就稳定且基于理性，行为也符合道德原则。第一项准则则是果，因为当信心和行为达到此阶段时，“怖畏与怨仇”就止息了。因此，《巴利三藏》通常只提及四入流支，作为须陀洹不变的特质：
 
@@ -1604,7 +1604,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 > 一位具足四法的圣弟子，就是须陀洹……一位圣弟子对佛……法……僧……具有坚定的智慧信心。他居于家中，没有悭吝之污垢，乐于布施，慷慨大方，乐于舍弃，致力于回应他人的请求，乐于给予和分享……
 >
 > 凡是家中适合布施的物品，都毫无保留地与有德行和品格高尚的人分享。  
-> [SN 55.6 / S v 351-352](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#6-sn-556-工匠经-thapatisutta){: target="_blank" rel="noopener"}, [SN 55.39 / S v 396-397](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#9-sn-5539-沙陀-kāḷigodhasutta){: target="_blank" rel="noopener"}；[SN 41.10 / S iv 304](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#110-sn-4110-探病经-gilānadassanasutta){: target="_blank" rel="noopener"}
+> [SN 55.6 / S v 351-352](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-01-10-veludvara/#6-sn-556-工匠经-thapatisutta){: target="_blank" rel="noopener"}；[SN 55.39 / S v 396-397](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-31-40-punnabhisanda/#9-sn-5539-沙陀-kāḷigodhasutta){: target="_blank" rel="noopener"}；[SN 41.10 / S iv 304](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#110-sn-4110-探病经-gilānadassanasutta){: target="_blank" rel="noopener"}
 
 须陀洹的所有特质都属于信、戒、闻、施、慧的范畴。因此，佛陀经常鼓励他的弟子们培养这些特质，并将其作为衡量觉悟者进步的标尺。同样，他也建议将它们用于衡量所有弟子（包括尚未觉悟的弟子）的进步：
 
@@ -1634,9 +1634,9 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 1.  信心（saddhā）：除了在四入流支中发现的对三宝的坚定智慧信心外，佛陀常给出另一个定义：
     
-    > 那么什么是信的圆满呢？在此，一位圣弟子有信心；他对如来的觉悟有信心：“世尊是阿罗汉……佛陀，世尊。”[\[219\]](#fn-fn219){:id="fr-fn219"}  
+    > 那么什么是信的圆满呢？在此，一位圣弟子有信心；他对如来的觉悟有信心：“世尊是阿罗汉……佛、世尊。”[\[219\]](#fn-fn219){:id="fr-fn219"}  
     >
-    > 例如 [AN 4.61 / A ii 66](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-061-070-pattakamma/#1-an-461-能作四业-pattakammasutta){: target="_blank" rel="noopener"}；[AN 5.47 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#7-an-547-五财-dhanasutta){: target="_blank" rel="noopener"}；[AN 8.54 / A iv 284](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}, [AN 8.55 / A iv 288](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#5-an-855-郁阇迦经-ujjayasutta){: target="_blank" rel="noopener"}, [AN 8.76 / A iv 324-325](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#6-an-876-具足之二-dutiyasampadāsutta){: target="_blank" rel="noopener"}, [AN 9.5 / A iv 363-364](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#5-an-95-力经四力与五怖-balasutta){: target="_blank" rel="noopener"}
+    > 例如 [AN 4.61 / A ii 66](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-061-070-pattakamma/#1-an-461-能作四业-pattakammasutta){: target="_blank" rel="noopener"}；[AN 5.47 / A iii 53](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-041-050-mundaraja/#7-an-547-五财-dhanasutta){: target="_blank" rel="noopener"}；[AN 8.54 / A iv 284](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}；[AN 8.55 / A iv 288](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#5-an-855-郁阇迦经-ujjayasutta){: target="_blank" rel="noopener"}；[AN 8.76 / A iv 324-325](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#6-an-876-具足之二-dutiyasampadāsutta){: target="_blank" rel="noopener"}；[AN 9.5 / A iv 363-364](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-001-010-sambodha/#5-an-95-力经四力与五怖-balasutta){: target="_blank" rel="noopener"}
     
     
     
@@ -1756,7 +1756,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 >
 > 〔摩诃那摩：〕世尊，怎样才算是居士在信心上圆满呢？
 >
-> 〔佛陀：〕在此，一位居士有信心；他对如来的觉悟有信心：“世尊是阿罗汉……佛陀，世尊。”如此，这位居士就在信心上圆满。
+> 〔佛陀：〕在此，一位居士有信心；他对如来的觉悟有信心：“世尊是阿罗汉……佛、世尊。”如此，这位居士就在信心上圆满。
 >
 > 〔摩诃那摩：〕世尊，怎样才算是居士在布施上圆满呢？
 >
@@ -1910,7 +1910,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 以任何形式——指导、鼓励、建议或学习——获得的多闻（suta），都能促进其他美德的发展并带来更大的成就，但所需的多闻程度与成就高低，取决于以智慧思惟省察的能力。
 
-现在回到信（saddhā）这一首要德行，看看它在修行初期为何是关键因素。通常，信心分为三类：对佛的信心、对法的信心和对僧的信心。偶尔，会给出单一而精确的定义，特别是在描述圣弟子证得须陀洹果之前的信心时：〔一个人〕对如来的觉悟有信心，如是说：“世尊是阿罗汉……是觉悟者。”这种形式的信心被称为“对如来菩提的信心”（tathāgatabodhi-saddhā；参见附注 7.13“对如来菩提的信心”）。这是对佛陀智慧的信心，佛陀被看作一切人的典范、代表或先行者。
+现在回到信（saddhā）这一首要德行，看看它在修行初期为何是关键因素。通常，信心分为三类：对佛的信心、对法的信心和对僧的信心。偶尔，会给出单一而精确的定义，特别是在描述圣弟子证得须陀洹果之前的信心时：〔一个人〕对如来的觉悟有信心，如是说：“世尊是阿罗汉……佛、世尊。”这种形式的信心被称为“对如来菩提的信心”（tathāgatabodhi-saddhā；参见附注 7.13“对如来菩提的信心”）。这是对佛陀智慧的信心，佛陀被看作一切人的典范、代表或先行者。
 
 佛陀的觉悟证实了所有人都能通过正念、智慧和精进的努力证悟真理，达到最高善。佛陀将自己比作第一只啄破无明蛋壳的小鸡，[\[247\]](#fn-fn247){:id="fr-fn247"}又比作古道的发现者，将这条道路揭示给世人。[\[248\]](#fn-fn248){:id="fr-fn248"}因此，对佛陀觉悟的信心等同于对人的能力和智慧的信心。或者更简洁地说，它是自信或相信自己。这种自信并非自私的妄信或骄慢，而是基于人之为人的自信，是对人客观的信赖——相信人拥有智慧的潜能，每个人都能通过修学达成终极目标，实现人类最崇高的理想。[\[249\]](#fn-fn249){:id="fr-fn249"}佛陀是自信的象征，他是第一位肯定人拥有这种潜能的先行者，也是第一位不将觉悟归因于神圣或超自然力量的人。
 
@@ -2016,25 +2016,25 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 
 ## 附录二：四种修习成就与四种修习的关联
 
-在《巴利三藏》中，佛陀虽在许多经文里提到阿罗汉圆满修行的四个方面——即身的修习圆满（bhāvita-kāya）、戒行的修习圆满（bhāvita-sīla）、心的修习圆满（bhāvita-citta）和智慧的修习圆满（bhāvita-paññā）——却未在任何一处将这四个方面一并加以定义。只有在特定情况下，例如为纠正对这些修行的一个或几个方面的误解，才会有对其中一个或几个方面的定义。这可能是因为在佛陀时代，他的弟子们熟悉这些术语，因此无需定义它们。包含定义的段落，往往是佛陀回答游方者、外道沙门等非佛教徒的提问，或向他们开示时所说。
+在《巴利三藏》中，佛陀虽在许多经文里提到阿罗汉圆满修行的四个方面——即身的修习圆满（bhāvita-kāya）、戒的修习圆满（bhāvita-sīla）、心的修习圆满（bhāvita-citta）和智慧的修习圆满（bhāvita-paññā）——却未在任何一处将这四个方面一并加以定义。只有在特定情况下，例如为纠正对这些修行的一个或几个方面的误解，才会有对其中一个或几个方面的定义。这可能是因为在佛陀时代，他的弟子们熟悉这些术语，因此无需定义它们。包含定义的段落，往往是佛陀回答游方者、外道沙门等非佛教徒的提问，或向他们开示时所说。
 
-同样，导向修习成就（bhāvita）的四种修习（bhāvanā）在《巴利三藏》中也没有作为一个整体出现，除非算上缅甸版《巴利三藏》，因为其中收录了《藏释》（Peṭakopadesa）。该文本包含以下段落：“以八正道，一个人也获得了四种修习：戒行的修习（sīla-bhāvanā）、身的修习（kāya-bhāvanā）、心的修习（citta-bhāvanā）和智慧的修习（paññā-bhāvanā）。”[\[287\]](#fn-fn287){:id="fr-fn287"}
+同样，导向修习成就（bhāvita）的四种修习（bhāvanā）在《巴利三藏》中也没有作为一个整体出现，除非算上缅甸版《巴利三藏》，因为其中收录了《藏释》（Peṭakopadesa）。该文本包含以下段落：“以八正道，一个人也获得了四种修习：戒的修习（sīla-bhāvanā）、身的修习（kāya-bhāvanā）、心的修习（citta-bhāvanā）和智慧的修习（paññā-bhāvanā）。”[\[287\]](#fn-fn287){:id="fr-fn287"}
 
-《巴利三藏》中的其他段落最多只提及三种修习。继三学之后，《众集经》（Saṅgīti Sutta）将三种修习安排如下：“三学包括增上戒学（adhisīla-sikkhā）、增上心学（adhicitta-sikkhā）和增上慧学（adhipaññā-sikkhā）；三种修习包括身的修习、心的修习和智慧的修习。”[\[288\]](#fn-fn288){:id="fr-fn288"}另请注意，“戒行的修习”（sīla-bhāvanā）这一术语根本没有出现在《巴利三藏》中（除了前面提到的《藏释》）。因此，sīla-bhāvanā 仅隐含在“戒行的修习圆满”（bhāvita-sīla）这一术语中。
+《巴利三藏》中的其他段落最多只提及三种修习。继三学之后，《众集经》（Saṅgīti Sutta）将三种修习安排如下：“三学包括增上戒学（adhisīla-sikkhā）、增上心学（adhicitta-sikkhā）和增上慧学（adhipaññā-sikkhā）；三种修习包括身的修习、心的修习和智慧的修习。”[\[288\]](#fn-fn288){:id="fr-fn288"}另请注意，“戒的修习”（sīla-bhāvanā）这一术语根本没有出现在《巴利三藏》中（除了前面提到的《藏释》）。因此，sīla-bhāvanā 仅隐含在“戒的修习圆满”（bhāvita-sīla）这一术语中。
 
 相比之下，义注经常将四种修习成就（bhāvita）和四种修习（bhāvanā）作为一个统一的整体提及，并对这些术语提供了相当多的解释。然而，这些解释有时相互矛盾。
 
-“心的修习”（citta-bhāvanā）和“智慧的修习”（paññā-bhāvanā）这两个术语通常没有问题，且广为人知。混淆和矛盾往往出现在“身的修习”（kāya-bhāvanā）和“戒行的修习”（sīla-bhāvanā）这两个术语上，以及由此引申出的“身的修习圆满”（bhāvita-kāya）和“戒行的修习圆满”（bhāvita-sīla）上。
+“心的修习”（citta-bhāvanā）和“智慧的修习”（paññā-bhāvanā）这两个术语通常没有问题，且广为人知。混淆和矛盾往往出现在“身的修习”（kāya-bhāvanā）和“戒的修习”（sīla-bhāvanā）这两个术语上，以及由此引申出的“身的修习圆满”（bhāvita-kāya）和“戒的修习圆满”（bhāvita-sīla）上。
 
 《藏释》（如上文所引）似乎对所有四种修习（bhāvanā）给出了与其他文本不同的定义。请注意以下段落：“关于四种修习，以正业和正命，身得以完善；以正语和正精进，戒得以完善；以正思惟和正定，心得以完善；以正见和正念，慧得以完善。以这四种修习，这两项得以圆满：心（citta）和慧（paññā）。”[\[289\]](#fn-fn289){:id="fr-fn289"}
 
-现将此段落与同样收入缅甸《巴利三藏》的《导论》（Nettipakaraṇa）对照。在此，四种修习（bhāvanā）没有被解释，但与修习本质相关的四种修习成就（bhāvita）却得到了解释。可见这里的解释与《藏释》相矛盾：“三聚（khandha）之中，戒蕴（sīla-khandha）和定蕴（samādhi-khandha）构成止（samatha），而慧蕴（paññā-khandha）构成观（vipassanā）……那位比丘身的修习圆满，戒行的修习圆满，心的修习圆满，智慧的修习圆满。当身的修习圆满时，两种道支得以完善：正业和正精进；当戒行的修习圆满时，两种道支得以完善：正语和正命；当心的修习圆满时，两种道支得以完善：正念和正定；当智慧的修习圆满时，两种道支得以完善：正见和正思惟。”[\[290\]](#fn-fn290){:id="fr-fn290"}
+现将此段落与同样收入缅甸《巴利三藏》的《导论》（Nettipakaraṇa）对照。在此，四种修习（bhāvanā）没有被解释，但与修习本质相关的四种修习成就（bhāvita）却得到了解释。可见这里的解释与《藏释》相矛盾：“三聚（khandha）之中，戒蕴（sīla-khandha）和定蕴（samādhi-khandha）构成止（samatha），而慧蕴（paññā-khandha）构成观（vipassanā）……那位比丘身的修习圆满，戒的修习圆满，心的修习圆满，智慧的修习圆满。当身的修习圆满时，两种道支得以完善：正业和正精进；当戒的修习圆满时，两种道支得以完善：正语和正命；当心的修习圆满时，两种道支得以完善：正念和正定；当智慧的修习圆满时，两种道支得以完善：正见和正思惟。”[\[290\]](#fn-fn290){:id="fr-fn290"}
 
-请注意，“修习”（bhāvanā）和“修习成就”（bhāvita）也可以译为“培育”或“（圆满）培育”。经文使用“增长”（vaḍḍhanā）一词作为这些术语的同义词，例如：“身的修习圆满，即身已增长”（bhāvita-kāyoti vaḍḍhita-kāyo）[\[291\]](#fn-fn291){:id="fr-fn291"}和“戒行的修习圆满，即戒已增长”（bhāvita-sīloti vaḍḍhita-sīlo）。[\[292\]](#fn-fn292){:id="fr-fn292"}
+请注意，“修习”（bhāvanā）和“修习成就”（bhāvita）也可以译为“培育”或“（圆满）培育”。经文使用“增长”（vaḍḍhanā）一词作为这些术语的同义词，例如：“身的修习圆满，即身已增长”（bhāvita-kāyoti vaḍḍhita-kāyo）[\[291\]](#fn-fn291){:id="fr-fn291"}和“戒的修习圆满，即戒已增长”（bhāvita-sīloti vaḍḍhita-sīlo）。[\[292\]](#fn-fn292){:id="fr-fn292"}
 
 大多数义注的解释都与《导论》一致，这似乎与《藏释》相悖。例如，取自《导论》义注的一段话：“随着增上威仪戒（abhisamācārika-sīla）的圆满，其身便修习圆满（bhāvita-kāya）；随着梵行初阶戒（ādibrahmacariyaka-sīla）的圆满，其戒便修习圆满（bhāvita-sīla）。此外，以根律仪（indriya-saṁvara），其〔五根门之〕身修习圆满（bhāvita-kāya）；以其余诸戒，其戒修习圆满。”[\[293\]](#fn-fn293){:id="fr-fn293"}
 
-《增支部》的义注提供了一个类似但独特的解释：“以身的修习（kāya-bhāvanā），即以身随观（kāyānupassanā），其人被称为身的修习圆满（bhāvita-kāya）……此外，以完善五根门（pañcadvāra），其身便修习圆满。这里的术语‘身的修习圆满’指的是作为根律仪（indriyasaṁvara-sīla）的戒；术语‘戒行的修习圆满’（bhāvita-sīla）指的是其余三种戒。”[\[294\]](#fn-fn294){:id="fr-fn294"}其他义注和复注中也有对“修习”（bhāvanā）和“修习成就”（bhāvita）这两个术语的零星解释。例如，《相应部》（Saṁyutta Nikāya）的义注指出：“‘身的修习圆满’（bhāvita-kāya）一词指的是具足五根门的身。”[\[295\]](#fn-fn295){:id="fr-fn295"}这段话与上面引用的两段义注内容一致。
+《增支部》的义注提供了一个类似但独特的解释：“以身的修习（kāya-bhāvanā），即以身随观（kāyānupassanā），其人被称为身的修习圆满（bhāvita-kāya）……此外，以完善五根门（pañcadvāra），其身便修习圆满。这里的术语‘身的修习圆满’指的是作为根律仪（indriyasaṁvara-sīla）的戒；术语‘戒的修习圆满’（bhāvita-sīla）指的是其余三种戒。”[\[294\]](#fn-fn294){:id="fr-fn294"}其他义注和复注中也有对“修习”（bhāvanā）和“修习成就”（bhāvita）这两个术语的零星解释。例如，《相应部》（Saṁyutta Nikāya）的义注指出：“‘身的修习圆满’（bhāvita-kāya）一词指的是具足五根门的身。”[\[295\]](#fn-fn295){:id="fr-fn295"}这段话与上面引用的两段义注内容一致。
 
 此外，一些义注和复注书强调，在四种修习中，“修习”（bhāvanā）一词并非指正在进行中、为达到目标而应用的修行，而是指阿罗汉已完成或已达到目标的修行。例如：“它是已修习圆满所成的修习。”[\[296\]](#fn-fn296){:id="fr-fn296"}
 
@@ -2448,7 +2448,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[67\] 译者注：五盖即贪欲盖、嗔恚盖、昏沉睡眠盖、掉举恶作盖、疑盖。[&nbsp;↩&nbsp;](#fr-fn67)
 {: id="fn-fn67"}
 
-\[68\] [AN 1.45–46 / A i 9](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-001-050-pathamapannasaka/#55-an-145-浑水之喻){: target="_blank" rel="noopener"}；[AN 3.72 / A i 216](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#1-an-372-游方者阐陀经-channasutta){: target="_blank" rel="noopener"}；[SN 46.55 / S v 121](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#5-sn-4655-伤歌逻水钵喻经-saṅgāravasutta){: target="_blank" rel="noopener"}；[AN 5.51 / A iii 63-64](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#1-an-551-五盖障碍经-āvaraṇasutta){: target="_blank" rel="noopener"}, [AN 5.193 / A iii 230](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#3-an-5193-桑迦罗婆婆罗门经-saṅgāravasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn68)
+\[68\] [AN 1.45–46 / A i 9](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-001-050-pathamapannasaka/#55-an-145-浑水之喻){: target="_blank" rel="noopener"}；[AN 3.72 / A i 216](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#1-an-372-游方者阐陀经-channasutta){: target="_blank" rel="noopener"}；[SN 46.55 / S v 121](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#5-sn-4655-伤歌逻水钵喻经-saṅgāravasutta){: target="_blank" rel="noopener"}；[AN 5.51 / A iii 63-64](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#1-an-551-五盖障碍经-āvaraṇasutta){: target="_blank" rel="noopener"}；[AN 5.193 / A iii 230](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#3-an-5193-桑迦罗婆婆罗门经-saṅgāravasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn68)
 {: id="fn-fn68"}
 
 \[69\] [MV 1 / Vin i 20-21](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[SN 4.5 / S i 105-106](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-04-mara/sn-04-mara/#15-sn-45-繫蹄经其二-dutiyamārapāsasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn69)
@@ -2466,7 +2466,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[73\] [DN 16 / D ii 119-120](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[DN 33 / D iii 211-212](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
-\[74\] [AN 5.88 / A iii 114-115](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-081-090-thera/#8-an-588-邪见长老-therasutta){: target="_blank" rel="noopener"}, [AN 6.46 / A iii 355-356](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#4-an-646-摩诃周那经-mahācundasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn74)
+\[74\] [AN 5.88 / A iii 114-115](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-081-090-thera/#8-an-588-邪见长老-therasutta){: target="_blank" rel="noopener"}；[AN 6.46 / A iii 355-356](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#4-an-646-摩诃周那经-mahācundasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn74)
 {: id="fn-fn74"}
 
 \[75\] 佛陀：[DN 18 / D ii 211-212](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-18-janavasabha/){: target="_blank" rel="noopener"}；[DN 19 / D ii 222](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[MN 4 / M i 21](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-004-bhayabherava/){: target="_blank" rel="noopener"}；[MN 12 / M i 83](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-012-mahasihanada/){: target="_blank" rel="noopener"}；[SN 21.2 / S ii 275](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-21-bhikkhu/sn-21-bhikkhu/#12-sn-212-优波低舍经-upatissasutta){: target="_blank" rel="noopener"}；[AN 1.170 / A i 22](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#41-an-1170-174-如来出世的稀有与利益){: target="_blank" rel="noopener"}。佛陀、阿罗汉和“有学”（sekha）：[Iti 3.35 / It 78-79](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#45-iti-335-多人利益经){: target="_blank" rel="noopener"}。佛陀和转轮圣王：[AN 2.53 / A i 76](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-053-118-dutiyapannasaka/#11-an-253-两种出世之人){: target="_blank" rel="noopener"}。比丘和具有戒行及善法（kalyāṇa-dhamma）的婆罗门：[DN 23 / D ii 331-332](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-23-payasi/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn75)
@@ -2484,7 +2484,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[79\] 作为后代的榜样：[AN 2.45 / A i 71](https://aipali.true-dhamma.com/sutta/an/nipata-02/an-02-001-052-pathamapannasaka/#53-an-245-无上与有上){: target="_blank" rel="noopener"}；[AN 3.96 / A i 242-243](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#4-an-396-三众-parisāsutta){: target="_blank" rel="noopener"}；[AN 4.160 / A ii 147](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-151-160-indriya/#10-an-4160-善逝之律-sugatavinayasutta){: target="_blank" rel="noopener"}；[AN 5.79 / A iii 105-106](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-071-080-yodhajiva/#9-an-579-未来怖畏经之三-tatiyaanāgatabhayasutta){: target="_blank" rel="noopener"}；[AN 5.156 / A iii 178-179](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-151-160-saddhamma/#6-an-5156-忘失正法经之三-tatiyasaddhammasammosasutta){: target="_blank" rel="noopener"}；[AN 5.218 / A iii 255-256](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-211-220-akkosaka/#8-an-5218-端正五德之二-dutiyaapāsādikasutta){: target="_blank" rel="noopener"}；[PV 7 / Vin v 132](https://aipali.true-dhamma.com/vinaya/pv/pv-07-ekuttarikanaya/){: target="_blank" rel="noopener"}；作为普遍的榜样：[AN 3.27 / A i 127](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-021-030-puggala/#7-an-327-厌弃经-jigucchitabbasutta){: target="_blank" rel="noopener"}；[AN 3.92 / A i 239](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#11-an-392-崩伽阇邑经-saṅkavāsutta){: target="_blank" rel="noopener"}；[AN 3.100 / A i 246-247](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#8-an-3100-树皮衣-potthakasutta){: target="_blank" rel="noopener"}；[AN 5.88 / A iii 114-115](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-081-090-thera/#8-an-588-邪见长老-therasutta){: target="_blank" rel="noopener"}；[AN 6.67 / A iii 422](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-065-074-devata-2/#3-an-667-善人为友-mittasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn79)
 {: id="fn-fn79"}
 
-\[80\] [CV 5 / Vin ii 108](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}, [CV 5 / Vin ii 128-129](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}；[BV 1.2 / Vin iii 42](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-02-dutiya/){: target="_blank" rel="noopener"}；[AN 5.209 / A iii 251](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-201-210-kimila/#9-an-5209-歌音诵法经-gītassarasutta){: target="_blank" rel="noopener"}；[MN 85 / M ii 92-93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn80)
+\[80\] [CV 5 / Vin ii 108](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}；[CV 5 / Vin ii 128-129](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}；[BV 1.2 / Vin iii 42](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-02-dutiya/){: target="_blank" rel="noopener"}；[AN 5.209 / A iii 251](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-201-210-kimila/#9-an-5209-歌音诵法经-gītassarasutta){: target="_blank" rel="noopener"}；[MN 85 / M ii 92-93](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn80)
 {: id="fn-fn80"}
 
 \[81\] [AN 1.188–197 / A i 23](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#51-an-1188-197-比丘第一其一){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn81)
@@ -2556,7 +2556,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[103\] [MN 152 / M iii 300-301](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-05-salayatana/mn-152-indriyabhavana/){: target="_blank" rel="noopener"}, Indriyabhāvanā Sutta。[&nbsp;↩&nbsp;](#fr-fn103)
 {: id="fn-fn103"}
 
-\[104\] [Snp 25 / Sn 65](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#25-snp-25-正游行经-sammāparibbājanīyasutta){: target="_blank" rel="noopener"}, [Snp 32 / Sn 95](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#32-snp-32-娑毗耶经-sabhiyasutta){: target="_blank" rel="noopener"}；[Dhp 321-323](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-290-359-pakinnaka-niraya-naga-tanha/#231-dhp-320-322-佛陀忍受毁谤-attadantavatthu){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn104)
+\[104\] [Snp 25 / Sn 65](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#25-snp-25-正游行经-sammāparibbājanīyasutta){: target="_blank" rel="noopener"}；[Snp 32 / Sn 95](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#32-snp-32-娑毗耶经-sabhiyasutta){: target="_blank" rel="noopener"}；[Dhp 321-323](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-290-359-pakinnaka-niraya-naga-tanha/#231-dhp-320-322-佛陀忍受毁谤-attadantavatthu){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn104)
 {: id="fn-fn104"}
 
 \[105\] [Dhp 103-105](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-076-128-pandita-arahanta-sahassa-papa/#83-dhp-102-103-军荼罗吉尸富家女嫁小偷-kuṇḍalakesitherīvatthu){: target="_blank" rel="noopener"}, Sahassavagga。[&nbsp;↩&nbsp;](#fr-fn105)
@@ -2568,7 +2568,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[107\] [Dhp 95](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-076-128-pandita-arahanta-sahassa-papa/#76-dhp-95-比丘控诉舍利弗-sāriputtattheravatthu){: target="_blank" rel="noopener"}；[AN 9.11 / A iv 374-375](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-011-020-sihanada/#1-an-911-狮子吼经-sīhanādasutta){: target="_blank" rel="noopener"}；（在修行层面：[MN 21 / M i 127](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-021-kakacupama/){: target="_blank" rel="noopener"}；[MN 62 / M i 423](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-062-maharahulovada/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn107)
 {: id="fn-fn107"}
 
-\[108\] [Snp 32 / Sn 101](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#32-snp-32-娑毗耶经-sabhiyasutta){: target="_blank" rel="noopener"}, [Snp 44 / Sn 160](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#44-snp-44-衰老经-jarāsutta){: target="_blank" rel="noopener"}；[Dhp 401](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-360-423-bhikkhu-brahmana/#2618-dhp-401-阿罗汉不染诸欲-uppalavaṇṇāttherīvatthu){: target="_blank" rel="noopener"}；[AN 4.36 / A ii 39](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#6-an-436-头那婆罗门经-doṇasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn108)
+\[108\] [Snp 32 / Sn 101](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#32-snp-32-娑毗耶经-sabhiyasutta){: target="_blank" rel="noopener"}；[Snp 44 / Sn 160](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#44-snp-44-衰老经-jarāsutta){: target="_blank" rel="noopener"}；[Dhp 401](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-360-423-bhikkhu-brahmana/#2618-dhp-401-阿罗汉不染诸欲-uppalavaṇṇāttherīvatthu){: target="_blank" rel="noopener"}；[AN 4.36 / A ii 39](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-031-040-cakka/#6-an-436-头那婆罗门经-doṇasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn108)
 {: id="fn-fn108"}
 
 \[109\] [DN 34 / D iii 275](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}, Dasuttara Sutta。[&nbsp;↩&nbsp;](#fr-fn109)
@@ -2694,7 +2694,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[149\] 慧解脱者（paññā-vimutta）和俱解脱者（ubhatobhāga-vimutta）的比较见 [DN 15 / D ii 68-71](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-15-mahanidana/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn149)
 {: id="fn-fn149"}
 
-\[150\] 一些藏外及后世文献将解脱分为三种，结合对三法印（tilakkhaṇa）各相的辨别以及主导根（indriya）的差异，将其进一步扩展为不同类别。这三种解脱是空解脱（suññata-vimokkha）、无相解脱（animitta-vimokkha）和无愿解脱（appaṇihita-vimokkha）。为避免读者负担过重，此处不列出这些类别。参见 Ps. II. 35-71；Vism. 657-659；Comp.: Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo。《律藏》（Vinaya Piṭaka）列出了这三种解脱，但义注的解释不同；参见 [BV 1.4 / Vin iii 92-93](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-04-catuttha/){: target="_blank" rel="noopener"}；[BV 5.1.8 / Vin iv 25-26](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/#8-单堕八证上人法-bhūtārocanasikkhāpada){: target="_blank" rel="noopener"}；VinA. II. 493。此外，义注将这里的五种慧解脱者（paññā-vimutta）和五种俱解脱者（ubhatobhāga-vimutta）按止禅（samatha）的基础来分类，例如 DA. II. 512；DA. III. 889；MA. III. 188；PañcA. 191。[&nbsp;↩&nbsp;](#fr-fn150)
+\[150\] 一些藏外及后世文献将解脱分为三种，结合对三法印（tilakkhaṇa）各相的辨别以及主导根（indriya）的差异，将其进一步扩展为不同类别。这三种解脱是空解脱（suññata-vimokkha）、无相解脱（animitta-vimokkha）和无愿解脱（appaṇihita-vimokkha）。为避免读者负担过重，此处不列出这些类别。参见 Ps. II. 35-71；Vism. 657-659；Comp.: Kammaṭṭhānaparicchedo, Vipassanākammaṭṭhānaṁ, Visuddhibhedo。律藏（Vinaya Piṭaka）列出了这三种解脱，但义注的解释不同；参见 [BV 1.4 / Vin iii 92-93](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-04-catuttha/){: target="_blank" rel="noopener"}；[BV 5.1.8 / Vin iv 25-26](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/#8-单堕八证上人法-bhūtārocanasikkhāpada){: target="_blank" rel="noopener"}；VinA. II. 493。此外，义注将这里的五种慧解脱者（paññā-vimutta）和五种俱解脱者（ubhatobhāga-vimutta）按止禅（samatha）的基础来分类，例如 DA. II. 512；DA. III. 889；MA. III. 188；PañcA. 191。[&nbsp;↩&nbsp;](#fr-fn150)
 {: id="fn-fn150"}
 
 \[151\] 参见 [MN 64 / M i 437](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target="_blank" rel="noopener"}；MA. III. 191。[&nbsp;↩&nbsp;](#fr-fn151)
@@ -2814,7 +2814,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[189\] [SN 25.1 / S iii 225](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-25-okkanta/sn-25-okkanta/#11-sn-251-眼经-cakkhusutta){: target="_blank" rel="noopener"}；[AN 6.90 / A iii 438](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-085-095-siti/#6-an-690-已断经-pahīnasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn189)
 {: id="fn-fn189"}
 
-\[190\] [SN 13.1–11 / S ii 133-140](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-13-abhisamaya/sn-13-abhisamaya/#11-sn-131-爪尖经-nakhasikhāsutta){: target="_blank" rel="noopener"}；[SN 55.28 / S v 388](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#8-sn-5528-怖畏与怨仇息止经之一-paṭhamabhayaverūpasantasutta){: target="_blank" rel="noopener"}, [SN 56.36 / S v 441-442](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-31-40-sisapavana/#6-sn-5636-生类经-pāṇasutta){: target="_blank" rel="noopener"}, [SN 56.49–60 / S v 457-465](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-41-50-papata/#9-sn-5649-须弥之一经-paṭhamasinerupabbatarājasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn190)
+\[190\] [SN 13.1–11 / S ii 133-140](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-13-abhisamaya/sn-13-abhisamaya/#11-sn-131-爪尖经-nakhasikhāsutta){: target="_blank" rel="noopener"}；[SN 55.28 / S v 388](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-21-30-saranani/#8-sn-5528-怖畏与怨仇息止经之一-paṭhamabhayaverūpasantasutta){: target="_blank" rel="noopener"}；[SN 56.36 / S v 441-442](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-31-40-sisapavana/#6-sn-5636-生类经-pāṇasutta){: target="_blank" rel="noopener"}；[SN 56.49–60 / S v 457-465](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-56-sacca/sn-56-41-50-papata/#9-sn-5649-须弥之一经-paṭhamasinerupabbatarājasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn190)
 {: id="fn-fn190"}
 
 \[191\] [AN 6.54 / A iii 371-374](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-043-054-dhammika/#12-an-654-昙弥经-dhammikasutta){: target="_blank" rel="noopener"}；对照 [AN 7.73 / A iv 135-136](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-065-074-maha/#9-an-773-善眼经-sunettasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn191)
@@ -2859,7 +2859,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[204\] 此段落通常紧接在某人证得“法眼”的描述之后。“不依他”（aparappaccaya）也可翻译为“无需相信他人”。[&nbsp;↩&nbsp;](#fr-fn204)
 {: id="fn-fn204"}
 
-\[205\] 括号中的词语仅见于《律藏》。[&nbsp;↩&nbsp;](#fr-fn205)
+\[205\] 括号中的词语仅见于律藏。[&nbsp;↩&nbsp;](#fr-fn205)
 {: id="fn-fn205"}
 
 \[206\] 此段落提到了二十一位在家弟子的名字，其中一些是阿那含。[&nbsp;↩&nbsp;](#fr-fn206)
@@ -2988,7 +2988,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[247\] [BV 1.0 / Vin iii 3-4](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-00-veranjaka/){: target="_blank" rel="noopener"}, Pārājika 1, Verañjakaṇḍa。[&nbsp;↩&nbsp;](#fr-fn247)
 {: id="fn-fn247"}
 
-\[248\] [SN 12.65 / S ii 106](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#5-sn-1265-诸佛古道经-nagarasutta){: target="_blank" rel="noopener"}；[SN 22.58 / S iii 66](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#6-sn-2258-正觉者经-sammāsambuddhasutta){: target="_blank" rel="noopener"}, [SN 22.84 / S iii 108-109](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#2-sn-2284-低舍经-tissasutta){: target="_blank" rel="noopener"}；[MN 107 / M iii 4](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn248)
+\[248\] [SN 12.65 / S ii 106](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#5-sn-1265-诸佛古道经-nagarasutta){: target="_blank" rel="noopener"}；[SN 22.58 / S iii 66](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#6-sn-2258-正觉者经-sammāsambuddhasutta){: target="_blank" rel="noopener"}；[SN 22.84 / S iii 108-109](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-83-92-thera/#2-sn-2284-低舍经-tissasutta){: target="_blank" rel="noopener"}；[MN 107 / M iii 4](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn248)
 {: id="fn-fn248"}
 
 \[249\] 至于人的知识是否有限这一问题，可以回答：修学有成者的智慧，正是人类智识所能达到的最高境界。如果这种知识有局限，那么其他地方就不存在超越和增进它的知识，连最高神祇的知识也是由人赋予他们的（参见 Kevaṭṭa Sutta, [DN 11 / D i 215-223](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-11-kevatta/){: target="_blank" rel="noopener"}；Brahmanimantanika Sutta, [MN 49 / M i 326-331](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-049-brahmanimantanika/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn249)
@@ -3009,13 +3009,13 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[254\] “家长”译自 kula-pati。kula 通常译作“家族”或“血统”，但此词最初意为“团体”“同伴”或“群体”，可以指社会地位相同的人，也可引申为从事相同活动或有共同利益的人所组成的团体，例如组织、机构或企业。例如，于公元 1193 年被毁的印度那烂陀大学（Nālandā University），其校长就被称为 kula-pati。[&nbsp;↩&nbsp;](#fr-fn254)
 {: id="fn-fn254"}
 
-\[255\] [Snp 13 / Sn 41](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#13-snp-13-三宝经-ratanasutta){: target="_blank" rel="noopener"}, [Snp 42 / Sn 155-156](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#42-snp-42-净八颂经-suddhaṭṭhakasutta){: target="_blank" rel="noopener"}, [Snp 47 / Sn 164-165](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#47-snp-47-摩根提耶经-māgaṇḍiyasutta){: target="_blank" rel="noopener"}, [Snp 62 / Sn 208-209](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#62-snp-62-难陀问经-nandamāṇavapucchā){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn255)
+\[255\] [Snp 13 / Sn 41](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#13-snp-13-三宝经-ratanasutta){: target="_blank" rel="noopener"}；[Snp 42 / Sn 155-156](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#42-snp-42-净八颂经-suddhaṭṭhakasutta){: target="_blank" rel="noopener"}；[Snp 47 / Sn 164-165](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#47-snp-47-摩根提耶经-māgaṇḍiyasutta){: target="_blank" rel="noopener"}；[Snp 62 / Sn 208-209](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#62-snp-62-难陀问经-nandamāṇavapucchā){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn255)
 {: id="fn-fn255"}
 
 \[256\] 例如 Nd. I. 88-89, 188；Nd. II 29。[&nbsp;↩&nbsp;](#fr-fn256)
 {: id="fn-fn256"}
 
-\[257\] [MN 16 / M i 103](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-016-cetokhila/){: target="_blank" rel="noopener"}, [MN 57 / M i 388](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-057-kukkuravatika/){: target="_blank" rel="noopener"}；[SN 35.241 / S iv 180](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#4-sn-35241-木块经之一-pathamadārukkhandhopamasutta){: target="_blank" rel="noopener"}；[AN 5.206 / A iii 250](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-201-210-kimila/#6-an-5206-心缚经-vinibandhasutta){: target="_blank" rel="noopener"}；[AN 7.50 / A iv 55](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#7-an-750-婬欲偶合经-methunasutta){: target="_blank" rel="noopener"}, [AN 9.72 / A iv 461](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-063-072-satipatthana/#10-an-972-五心缚经-cetasovinibandhasutta){: target="_blank" rel="noopener"}；Nd. I. 34, 215。[&nbsp;↩&nbsp;](#fr-fn257)
+\[257\] [MN 16 / M i 103](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-02-sihanada/mn-016-cetokhila/){: target="_blank" rel="noopener"}；[MN 57 / M i 388](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-057-kukkuravatika/){: target="_blank" rel="noopener"}；[SN 35.241 / S iv 180](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/#4-sn-35241-木块经之一-pathamadārukkhandhopamasutta){: target="_blank" rel="noopener"}；[AN 5.206 / A iii 250](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-201-210-kimila/#6-an-5206-心缚经-vinibandhasutta){: target="_blank" rel="noopener"}；[AN 7.50 / A iv 55](https://aipali.true-dhamma.com/sutta/an/nipata-07/an-07-044-053-mahayanna/#7-an-750-婬欲偶合经-methunasutta){: target="_blank" rel="noopener"}；[AN 9.72 / A iv 461](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-063-072-satipatthana/#10-an-972-五心缚经-cetasovinibandhasutta){: target="_blank" rel="noopener"}；Nd. I. 34, 215。[&nbsp;↩&nbsp;](#fr-fn257)
 {: id="fn-fn257"}
 
 \[258\] 例如 [Snp 51 / Sn 175-176](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#51-snp-51-大集积经-mahābyūhasutta){: target="_blank" rel="noopener"}；[Snp 62 / Sn 208-209](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#62-snp-62-难陀问经-nandamāṇavapucchā){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn258)
@@ -3105,7 +3105,7 @@ title: 第七章：觉悟者 | 佛法 | Buddhadhamma
 \[286\] 例如 [AN 3.87 / A i 231](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-082-092-samana/#6-an-387-学处之一-paṭhamasikkhāsutta){: target="_blank" rel="noopener"}, Paṭhamasikkhā Sutta。[&nbsp;↩&nbsp;](#fr-fn286)
 {: id="fn-fn286"}
 
-\[287\] Peṭakopadesapāḷi \[p. 290\]；这里将戒行的修习置于身的修习之前。[&nbsp;↩&nbsp;](#fr-fn287)
+\[287\] Peṭakopadesapāḷi \[p. 290\]；这里将戒的修习置于身的修习之前。[&nbsp;↩&nbsp;](#fr-fn287)
 {: id="fn-fn287"}
 
 \[288\] [DN 33 / D iii 219-220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}, Saṅgīti Sutta。[&nbsp;↩&nbsp;](#fr-fn288)

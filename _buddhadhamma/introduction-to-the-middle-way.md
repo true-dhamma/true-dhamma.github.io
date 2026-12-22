@@ -172,7 +172,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 > “贤友，常说‘梵行，梵行’。什么是梵行？谁是梵行者？梵行的终极目标是什么？”
 >
 > “这八正道即是梵行，即正见……正定。具足这八正道者，称为梵行者。贪的止息、嗔的止息、痴的止息，这就是梵行的终极目标。”  
-> [SN 45.6 / S v 7-8](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#6-sn-456-某比丘之一经-paṭhamaaññatarabhikkhusutta){: target="_blank" rel="noopener"}, [SN 45.20 / S v 16-17](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-11-20-vihara/#10-sn-4520-鸡林精舍之三-tatiyakukkuṭārāmasutta){: target="_blank" rel="noopener"}, [SN 45.40 / S v 26-27](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-31-40-patipatti/#10-sn-4540-梵行经之二-dutiyabrahmacariyasutta){: target="_blank" rel="noopener"}
+> [SN 45.6 / S v 7-8](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#6-sn-456-某比丘之一经-paṭhamaaññatarabhikkhusutta){: target="_blank" rel="noopener"}；[SN 45.20 / S v 16-17](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-11-20-vihara/#10-sn-4520-鸡林精舍之三-tatiyakukkuṭārāmasutta){: target="_blank" rel="noopener"}；[SN 45.40 / S v 26-27](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-31-40-patipatti/#10-sn-4540-梵行经之二-dutiyabrahmacariyasutta){: target="_blank" rel="noopener"}
 >
 > 梵行的果是什么？须陀洹果、斯陀含果、阿那含果、阿罗汉果，这就是梵行的果。  
 > [SN 45.39 / S v 26](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-31-40-patipatti/#9-sn-4539-梵行经之一-paṭhamabrahmacariyasutta){: target="_blank" rel="noopener"}, Paṭhamabrahmacariya Sutta
@@ -335,7 +335,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
     
 3.  修习（bhāvanā）：修心与修慧，即培育德行，强化和稳定心，生起真正辨别有为法的智慧，并拥有正确的世界观或人生观。
     
-    这里所说的修习，是指禅定和智慧两者，在三学中，这两者分别称为定修（samādhi-bhāvanā）或心修（citta-bhāvanā），以及慧修（paññā-bhāvanā）。在此不着重区分两者，因此将两者合并为一项。这一项涵盖范围广泛，既包括在八正道中属定蕴的正精进（sammā-vāyāma），即努力断除心的烦恼并培育善法，也包括属慧蕴的正见（sammā-diṭṭhi）与正思惟（sammā-saṅkappa），特别是修习作为个人与社会福祉之源的慈心。
+    这里所说的修习，是指禅定和智慧两者，在三学中，这两者分别称为定的修习（samādhi-bhāvanā）或心的修习（citta-bhāvanā），以及智慧的修习（paññā-bhāvanā）。在此不着重区分两者，因此将两者合并为一项。这一项涵盖范围广泛，既包括在八正道中属定蕴的正精进（sammā-vāyāma），即努力断除心的烦恼并培育善法，也包括属慧蕴的正见（sammā-diṭṭhi）与正思惟（sammā-saṅkappa），特别是修习作为个人与社会福祉之源的慈心。
     
     经文建议培育这种结合定与慧的修习，方法包括：通过听闻佛法（dhamma-savana，包括阅读佛法书籍）以增长智慧、净化内心；背诵或教授佛法；讨论佛法；修正自己的信念、见解和理解；培养慈心；以及调伏心中烦恼的种种一般方法。
     
@@ -476,7 +476,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 >
 > 与“学”（sikkhā）非常相似的巴利词是 bhāvanā，通常译为“生成”“发展”“培育”“成长”或“修习”。
 >
-> 有时，人们会发现修习（bhāvanā）也有类似的三重划分：身修（kāya-bhāvanā）、心修（citta-bhāvanā）和慧修（paññā-bhāvanā），参见 [DN 33 / D iii 219-220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。然而，义注说这段经文指的是阿罗汉所完成的身、心和智慧的培育（DA. III. 1003）。通常，阿罗汉的圆满发展分为四个方面，其中戒修（sīla-bhāvanā）是第二项，此时最常用的是“已修习的”（bhāvita）这个词，即身的修习圆满（bhāvita-kāya）、戒行的修习圆满（bhāvita-sīla）、心的修习圆满（bhāvita-citta）和智慧的修习圆满（bhāvita-paññā）。
+> 有时，人们会发现修习（bhāvanā）也有类似的三重划分：身的修习（kāya-bhāvanā）、心的修习（citta-bhāvanā）和智慧的修习（paññā-bhāvanā），参见 [DN 33 / D iii 219-220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}。然而，义注说这段经文指的是阿罗汉所完成的身、心和智慧的培育（DA. III. 1003）。通常，阿罗汉的圆满发展分为四个方面，其中戒的修习（sīla-bhāvanā）是第二项，此时最常用的是“已修习的”（bhāvita）这个词，即身的修习圆满（bhāvita-kāya）、戒的修习圆满（bhāvita-sīla）、心的修习圆满（bhāvita-citta）和智慧的修习圆满（bhāvita-paññā）。
 
 三学的简要定义如下：[\[21\]](#fn-fn21){:id="fr-fn21"}
 
@@ -560,7 +560,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 图 12.1：三学的运用
 {: style="text-align:center"}
 
-![三学的运用示意图：戒、定、慧三学与布施、戒行、修习（修心、修慧、慈心修习）三种修行方式的对应关系](./images/diagrams/applying-training.svg){: width="800" height="323" loading="lazy" style="max-width:100%;height:auto"}
+![三学的运用示意图：戒、定、慧三学与布施、戒行、修习（修心、修慧、慈心修习）三种修行方式的对应关系](./images/diagrams/applying-training.svg){: width="800" height="322" loading="lazy" style="max-width:100%;height:auto"}
 
 如上所述，为居士讲授的福业教导，强调个人的外在环境和基本的修行形式。这与针对僧团的教导形成对比，后者强调个人的内在生活和更高层次的修行。
 
@@ -895,7 +895,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[13\] 参见第六章“涅槃”附录二“现法与后世”。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
-\[14\] 例如 Nd. II. 57, 66, 72；对照 SnA. I. 74；NdA. II. 296；VismṬ.：Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn14)
+\[14\] 例如 Nd. II. 57, 66, 72；对照 SnA. I. 74；NdA. II. 296；VismṬ.: Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
 \[15\] [AN 8.54 / A iv 281-284](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}, Dīghajāṇu Sutta。[&nbsp;↩&nbsp;](#fr-fn15)
@@ -907,10 +907,10 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[17\] 这里的贪欲（rāga）与贪（lobha）相同。[&nbsp;↩&nbsp;](#fr-fn17)
 {: id="fn-fn17"}
 
-\[18\] 另一部相似但较短的经文是 [AN 3.55 / A i 157-158](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#4-an-355-遍历者经-paribbājakasutta){: target="_blank" rel="noopener"}。在 [SN 46.55 / S v 124](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#5-sn-4655-伤歌逻水钵喻经-saṅgāravasutta){: target="_blank" rel="noopener"}、[AN 5.51 / A iii 64](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#1-an-551-五盖障碍经-āvaraṇasutta){: target="_blank" rel="noopener"} 和 [AN 5.193 / A iii 234-235](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#3-an-5193-桑迦罗婆婆罗门经-saṅgāravasutta){: target="_blank" rel="noopener"} 中说明，五盖（nīvaraṇa）是使人未能认识这三种利益的根源。[&nbsp;↩&nbsp;](#fr-fn18)
+\[18\] 另一部相似但较短的经文是 [AN 3.55 / A i 157-158](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#4-an-355-遍历者经-paribbājakasutta){: target="_blank" rel="noopener"}。在 [SN 46.55 / S v 124](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#5-sn-4655-伤歌逻水钵喻经-saṅgāravasutta){: target="_blank" rel="noopener"}；[AN 5.51 / A iii 64](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#1-an-551-五盖障碍经-āvaraṇasutta){: target="_blank" rel="noopener"} 和 [AN 5.193 / A iii 234-235](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#3-an-5193-桑迦罗婆婆罗门经-saṅgāravasutta){: target="_blank" rel="noopener"} 中说明，五盖（nīvaraṇa）是使人未能认识这三种利益的根源。[&nbsp;↩&nbsp;](#fr-fn18)
 {: id="fn-fn18"}
 
-\[19\] 此处的出处与前一组三种利益，即现法利益（diṭṭhadhammikattha）、后世利益（samparāyikattha）和究竟利益（paramattha）的出处相同，参见上文所引经文。另参见 VismṬ.：Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā（两处）和 VinṬ.：Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā 中关于佛陀功德（buddha-guṇa）的解释，其中指出自身利益（attattha）与智慧（paññā）的关系，以及他人利益（parattha）与慈悲（karuṇā）的关系。[&nbsp;↩&nbsp;](#fr-fn19)
+\[19\] 此处的出处与前一组三种利益，即现法利益（diṭṭhadhammikattha）、后世利益（samparāyikattha）和究竟利益（paramattha）的出处相同，参见上文所引经文。另参见 VismṬ.: Cha-anussatiniddesavaṇṇanā, Buddhānussatikathāvaṇṇanā（两处）和 VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā 中关于佛陀功德（buddha-guṇa）的解释，其中指出自身利益（attattha）与智慧（paññā）的关系，以及他人利益（parattha）与慈悲（karuṇā）的关系。[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}
 
 \[20\] 请注意，将三学称为戒（sīla）、定（samādhi）、慧（paññā）是非正式的；在《巴利三藏》中，戒学（sīla-sikkhā）、定学（samādhi-sikkhā）和慧学（paññā-sikkhā）这些术语并不存在。在某些典籍中，三法蕴和三学是按顺序排列的，但它们的原始名称（如增上戒学〔adhisīla-sikkhā〕等）是严格保留的（例如 VbhA. 122；PsA. 196）。[&nbsp;↩&nbsp;](#fr-fn20)
@@ -996,7 +996,7 @@ title: 第十二章：中道导论 | 佛法 | Buddhadhamma
 \[46\] 关于此主题的更多信息，例如参见 VinA. V. 993；UdA. 253；AA. II. 362；AA. III. 357。[&nbsp;↩&nbsp;](#fr-fn46)
 {: id="fn-fn46"}
 
-\[47\] 参见 VinA. I. 22 = DA. I. 19 = DhsA. 21；Vism. 5-6；VinṬ.：Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VismṬ.：Paṭhamo Bhāgo, Nidānādikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn47)
+\[47\] 参见 VinA. I. 22 = DA. I. 19 = DhsA. 21；Vism. 5-6；VinṬ.: Paṭhamo Bhāgo, Paṭhamamahāsaṅgītikathāvaṇṇanā；VismṬ.: Paṭhamo Bhāgo, Nidānādikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn47)
 {: id="fn-fn47"}
 
 \[48\] VbhA. 122；PsA. I. 196。[&nbsp;↩&nbsp;](#fr-fn48)

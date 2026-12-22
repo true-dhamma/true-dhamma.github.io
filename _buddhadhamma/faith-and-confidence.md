@@ -430,7 +430,7 @@ title: 第十四章：信心 | 佛法 | Buddhadhamma
 只要缺乏慧根，信、精进、念、定这其余四根，无论单独还是结合起来，都无法带来觉悟：
 
 > 比丘们，正如陆地动物的足迹都能容纳在大象的足迹中，而大象的足迹因其巨大而被称为其中之首，同样，在一切导向觉悟的足迹中，慧根被称为其中之首，这是就导向觉悟而言。[\[20\]](#fn-fn20){:id="fr-fn20"}  
-> [SN 48.54 / S v 231-232](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-51-60-sukarakhata/#4-sn-4854-足迹经-padasutta){: target="_blank" rel="noopener"}, [SN 48.67–70 / S v 237-239](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-61-70-bodhipakkhiya/#7-sn-4867-树喻之一-paṭhamarukkhasutta){: target="_blank" rel="noopener"}
+> [SN 48.54 / S v 231-232](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-51-60-sukarakhata/#4-sn-4854-足迹经-padasutta){: target="_blank" rel="noopener"}；[SN 48.67–70 / S v 237-239](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-61-70-bodhipakkhiya/#7-sn-4867-树喻之一-paṭhamarukkhasutta){: target="_blank" rel="noopener"}
 
 ## 中道的准备
 

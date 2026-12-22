@@ -171,7 +171,7 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
 >
 > 这个主题包括圣物和法术物品、神秘力量，以及佛陀所称的低劣之术，即“旁生术”（tiracchāna-vijjā）。所谓低劣之术，是指佛法之外的技艺，它们阻碍通往天界和涅槃之道，或与佛法的目标不符。它们主要关乎占卜、预言和治病。比丘若为谋生或私利而从事这些技艺，在戒行上就是错误的、有害的。
 >
-> “旁生术”不同于神通神变（iddhi-pāṭihāriya）。《长部》[DN 1 / D i 9-12](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"} 对它有所讨论，《长部》的《戒蕴品》（Sīlakkhandhavagga）也反复提及。《律藏》（Vinaya Piṭaka）中有禁止学习和教授这些技艺的学处，例如 [CV 5 / Vin ii 140](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}；[NV 4.5.10 / Vin iv 306](https://aipali.true-dhamma.com/vinaya/nv/kanda-04-pacittiya/nv-04-05-cittagara/#10-单堕五十教畜生咒-dasamasikkhāpada){: target="_blank" rel="noopener"}；相关解释例如 DA. I. 131；Nd1A. II. 402。
+> “旁生术”不同于神通神变（iddhi-pāṭihāriya）。《长部》[DN 1 / D i 9-12](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"} 对它有所讨论，《长部》的《戒蕴品》（Sīlakkhandhavagga）也反复提及。律藏（Vinaya Piṭaka）中有禁止学习和教授这些技艺的学处，例如 [CV 5 / Vin ii 140](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}；[NV 4.5.10 / Vin iv 306](https://aipali.true-dhamma.com/vinaya/nv/kanda-04-pacittiya/nv-04-05-cittagara/#10-单堕五十教畜生咒-dasamasikkhāpada){: target="_blank" rel="noopener"}；相关解释例如 DA. I. 131；Nd1A. II. 402。
 
 即使没有沦为自称拥有神通者的受害者，迷恋或沉溺于这些事物也与两条重要的佛法原则背道而驰：
 
@@ -565,7 +565,7 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
     
 *   一只雏鸟以谛语使自己免遭森林火灾（JA. I. 213.）。
     
-*   助人在掷骰子中获胜（JA. I. 293., Aṇḍabhūta Jātaka）。
+*   助人在掷骰子中获胜（JA. I. 293, Aṇḍabhūta Jātaka）。
     
 *   治愈被蛇咬伤的孩子（JA. IV. 30.）。
     
@@ -573,7 +573,7 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
     
 *   释放被囚禁的鸟类（JA. IV. 341.）。
     
-*   献出双眼后，双眼复生（JA. IV. 410；参见 Miln. Chapter 8, Sīvirañño Cakkhudāna-pañhā.）。
+*   献出双眼后，双眼复生（JA. IV. 410；参见 Miln. Chapter 8, Sīvirañño Cakkhudāna-pañhā）。
     
 *   拯救一名即将代父受祭的王子，这个故事中略有依赖天人的情节（JA. V. 25.）。
     
@@ -585,7 +585,7 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
     
 *   儿子被毒箭射中后治愈（JA. VI. 91.）。
     
-*   拯救即将被献祭的国王丈夫（JA. VI. 219., Candakumāra Jātaka）。
+*   拯救即将被献祭的国王丈夫（JA. VI. 219, Candakumāra Jātaka）。
     
 *   一名妓女使恒河倒流（Miln. Chapter 8, Sīvirañño Cakkhudāna-pañhā）。
     
@@ -872,7 +872,7 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
 \[68\] [SN 22.80 / S iii 92-93](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#8-sn-2280-乞食经-piṇḍolyasutta){: target="_blank" rel="noopener"}, Piṇḍolya Sutta。[&nbsp;↩&nbsp;](#fr-fn68)
 {: id="fn-fn68"}
 
-\[69\] [DN 3 / D i 105-106](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}, [DN 3 / D i 109](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[MN 91 / M ii 135](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}, [MN 92 / M ii 146](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-092-sela/){: target="_blank" rel="noopener"}；[Snp 33 / Sn 108](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#33-snp-33-赛罗经-selasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn69)
+\[69\] [DN 3 / D i 105-106](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[DN 3 / D i 109](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[MN 91 / M ii 135](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[MN 92 / M ii 146](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-092-sela/){: target="_blank" rel="noopener"}；[Snp 33 / Sn 108](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#33-snp-33-赛罗经-selasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn69)
 {: id="fn-fn69"}
 
 \[70\] [CV 7 / Vin ii 195](https://aipali.true-dhamma.com/vinaya/cv/cv-07-sanghabheda/){: target="_blank" rel="noopener"}。这是一种间接展现神通的方式。[&nbsp;↩&nbsp;](#fr-fn70)
@@ -971,10 +971,10 @@ title: 第九章：神通与天人 | 佛法 | Buddhadhamma
 \[101\] [AN 3.40 / A i 148-149](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-031-040-devaduta/#10-an-340-增上经-ādhipateyyasutta){: target="_blank" rel="noopener"}, Ādhipateyya Sutta。[&nbsp;↩&nbsp;](#fr-fn101)
 {: id="fn-fn101"}
 
-\[102\] 例如 Lomasakassapa Jātaka：JA. III. 514；Alambusā Jātaka：JA. V. 152；Naḷinikā Jātaka：JA. V. 193。[&nbsp;↩&nbsp;](#fr-fn102)
+\[102\] 例如 Lomasakassapa Jātaka, JA. III. 514；Alambusā Jātaka, JA. V. 152；Naḷinikā Jātaka, JA. V. 193。[&nbsp;↩&nbsp;](#fr-fn102)
 {: id="fn-fn102"}
 
-\[103\] 例如 Mahāsuvarāja Jātaka：JA. III. 490；Kaṇha Jātaka：JA. IV. 7；Akitti Jātaka：JA. IV. 236；Suruci Jātaka：JA. IV. 318；Sīvirāja Jātaka：JA. IV. 401；Sambulā Jātaka：JA. V. 88；Kusa Jātaka：JA. V. 278；Temiya Jātaka：JA. VI. 1；Vessantara Jātaka：JA. VI. 568；尊者护眼（Cakkhupāla）的故事：DhA. I. 17；一位沙弥的故事：DhA. IV. 176。[&nbsp;↩&nbsp;](#fr-fn103)
+\[103\] 例如 Mahāsuvarāja Jātaka, JA. III. 490；Kaṇha Jātaka, JA. IV. 7；Akitti Jātaka, JA. IV. 236；Suruci Jātaka, JA. IV. 318；Sīvirāja Jātaka, JA. IV. 401；Sambulā Jātaka, JA. V. 88；Kusa Jātaka, JA. V. 278；Temiya Jātaka, JA. VI. 1；Vessantara Jātaka, JA. VI. 568；尊者护眼（Cakkhupāla）的故事，DhA. I. 17；一位沙弥的故事，DhA. IV. 176。[&nbsp;↩&nbsp;](#fr-fn103)
 {: id="fn-fn103"}
 
 \[104\] JA. VI. 34。这是菩萨（bodhisatta）最后十世中的一世。[&nbsp;↩&nbsp;](#fr-fn104)
