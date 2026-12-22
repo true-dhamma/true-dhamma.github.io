@@ -1091,7 +1091,7 @@ dhamma-chanda 译为爱乐真理或对真理的欲求。dhamma 一词通常有�
 表 10.1：渴爱与善法欲
 {: style="text-align:center"}
 
-![渴爱与善法欲对照表：从基本定义、教义定义、生起过程、对象与目标、特质、心理后果等方面比较渴爱（taṇhā）与善法欲（chanda）](./images/diagrams/craving-and-wholesome-desire.svg){: width="800" height="1024" loading="lazy" style="max-width:100%;height:auto"}
+![渴爱与善法欲对照表：从基本定义、佛法定义、生起过程、对象与目标、特质、心理后果等方面比较渴爱（taṇhā）与善法欲（chanda）](./images/diagrams/craving-and-wholesome-desire.svg){: width="800" height="1024" loading="lazy" style="max-width:100%;height:auto"}
 
 ### 培养对真相的热爱
 

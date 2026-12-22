@@ -979,7 +979,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 > 比丘们，一切有为法皆是坏灭法，当不放逸以成道业。[\[81\]](#fn-fn81){:id="fr-fn81"}  
 > [DN 16 / D ii 120](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}, Mahāparinibbāna Sutta
 
-第一偈说的是有为法（saṅkhāra）寂止的状态，也就是涅槃：涅槃不受变化的影响，不受生灭、瓦解和离散的影响，是真正安乐的境界。这一偈（aniccā vata saṅkhārā……）诵读、引用得非常频繁，已成为上座部传统的重要组成部分。对普通人来说，这偈与切身的修行实践相联系；为了让一般人也能从中受益，可以把指向涅槃的义理，联系到日常生活中能够体会、实践的诸行寂静。
+第一偈说的是有为法（saṅkhāra）寂止的状态，也就是涅槃：涅槃不受变化的影响，不受生灭、瓦解和离散的影响，是真正安乐的境界。这一偈（aniccā vata saṅkhārā...）诵读、引用得非常频繁，已成为上座部传统的重要组成部分。对普通人来说，这偈与切身的修行实践相联系；为了让一般人也能从中受益，可以把指向涅槃的义理，联系到日常生活中能够体会、实践的诸行寂静。
 
 因此，第一偈提倡对世界和人生整体抱持正确的态度，其价值在于：彻底理解万物都是因缘和合而成、不稳定而易变、无法随心所欲地控制、依因缘而生，“如是”而存在。有了这种认识，人就能对生活保持恰当的态度，执着便会止息。即使珍爱的事物改变、衰败、消失，心也不会被压倒、扰乱，而能凭着内在的智慧保持清明、光明和喜悦，从而导向真正的平静。这一偈着重心的解脱（出世间的法益），这是修行的成果。
 
@@ -2093,7 +2093,7 @@ title: 第三章：三法印 | 佛法 | Buddhadhamma
 \[79\] 译者注：汉语口语说某人“很自我”“自我很强”“以自我为中心”，也是这种用法。[&nbsp;↩&nbsp;](#fr-fn79)
 {: id="fn-fn79"}
 
-\[80\] 此偈颂称为“阿罗汉的箴言”（[SN 1.11 / S i 6](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-11-20-nandana/#1-sn-111-欢喜园经-nandanasutta){: target="_blank" rel="noopener"}）。“止息”和“究竟之乐”都指涅槃。此偈颂常在葬礼上唱诵：Aniccā vata saṅkhārā……[&nbsp;↩&nbsp;](#fr-fn80)
+\[80\] 此偈颂称为“阿罗汉的箴言”（[SN 1.11 / S i 6](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-11-20-nandana/#1-sn-111-欢喜园经-nandanasutta){: target="_blank" rel="noopener"}）。“止息”和“究竟之乐”都指涅槃。此偈颂常在葬礼上唱诵：Aniccā vata saṅkhārā...[&nbsp;↩&nbsp;](#fr-fn80)
 {: id="fn-fn80"}
 
 \[81\] 第二句另可译作：圆满不放逸。此偈是佛陀的最后遗教，意义重大。见于 [DN 16 / D ii 120](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[DN 16 / D ii 156](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-16-mahaparinibbana/){: target="_blank" rel="noopener"}；[SN 6.15 / S i 157-158](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-06-brahma/sn-06-brahma/#25-sn-615-般涅槃经-parinibbānasutta){: target="_blank" rel="noopener"}；尊者离婆多和舍利弗在 [Thag 14.1 / Thag 第 658 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-11-16-ekadasaka-visati/#thag-141-离婆多长老偈-khadiravaniyarevatattheragāthā){: target="_blank" rel="noopener"} 和 [Thag 17.2 / Thag 第 1017 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-172-舍利弗长老偈-sāriputtattheragāthā){: target="_blank" rel="noopener"} 中也说过类似的偈颂。[&nbsp;↩&nbsp;](#fr-fn81)
