@@ -6,7 +6,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
 
 ![image](./images/illustrations/wat-chai-trade.jpg)
 
-本参考书目主要是为希望了解三藏典籍、藏外文献及其现有英译本的读者而设。所列文本以《佛法》中引用者为主，但也有一些未被引用。此外，英文译本列表并非详尽无遗。[\[1\]](#fn-fn1){:id="fr-fn1"}
+本参考书目主要是为希望了解三藏典籍、藏外文献及其现有英译本的读者而设。所列文献以《佛法》中引用者为主，但也有一些未被引用。此外，英文译本列表并非详尽无遗。[\[1\]](#fn-fn1){:id="fr-fn1"}
 
 ### 巴利三藏
 
@@ -44,13 +44,13 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
     *   《自说经：感兴之偈》（Udāna: Verses of Uplift）（收录于《巴利三藏小部集》〔Minor Anthologies of the Pali Canon〕，第二部分），F.L. Woodward 译（牛津：巴利圣典协会）。
     
-    *   《自说经》（Udāna），P. Masefield 译，1994，与《如是语》（Itivuttaka）一同出版（牛津：巴利圣典协会 2013）。
+    *   《自说经》（Udāna），P. Masefield 译，1994，与《如是语》（Itivuttaka）一同出版（牛津：巴利圣典协会，2013）。
     
     *   《自说经和如是语》（The Udana and the Itivuttaka），John D. Ireland 译（康提：佛教出版社，1998）。
     
 *   《如是语》（Itivuttaka）
     
-    *   《如是语》（Itivuttaka），P. Masefield 译，1994，与《自说经》（Udāna）一同出版（牛津：巴利圣典协会 2013）。
+    *   《如是语》（Itivuttaka），P. Masefield 译，1994，与《自说经》（Udāna）一同出版（牛津：巴利圣典协会，2013）。
     
     *   《自说经和如是语》（The Udana and the Itivuttaka），John D. Ireland 译（康提：佛教出版社，1998）。
     
@@ -80,9 +80,9 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
 *   《本生经》（Jātaka），《本生经或佛陀前生故事》（The Jataka or Stories of the Buddha’s Former Births），多位译者合译，E.B. Cowell 主编（牛津：巴利圣典协会，6 卷，1895-1907，另有 1913 年索引，1990 年全部重印，现合为 3 卷）。
     
-*   《义释》（Niddesa），根据传说，此文本（《大义释》和《小义释》）由佛陀的首要弟子尊者舍利弗撰写。尚无已知的英文印刷译本。
+*   《义释》（Niddesa），相传这部典籍（《大义释》和《小义释》）由佛陀的首要弟子尊者舍利弗撰写。尚无已知的英文印刷译本。
     
-*   《无碍解道》（Paṭisambhidāmagga），根据传说，此文本由尊者舍利弗撰写。《辨析之路》（The Path of Discrimination），髻智比丘译（牛津：巴利圣典协会，1982, 1991，新版 1997, 2014）。
+*   《无碍解道》（Paṭisambhidāmagga），相传这部典籍由尊者舍利弗撰写。《辨析之路》（The Path of Discrimination），髻智比丘译（牛津：巴利圣典协会，1982, 1991，新版 1997, 2014）。
     
 *   《譬喻经》（Apadāna），英文印刷译本只有部分摘录，收录于巴利圣典协会出版的各类卷册中。
     
@@ -101,7 +101,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
 *   《人施设论》（Puggalapaññatti），《人类类型之指定》（A Designation of Human Types），B.C. Law 从巴利语翻译（牛津：巴利圣典协会，1922）。
     
-*   《论事》（Kathāvatthu），根据传说，此文本由目犍连子帝须长老在第三次结集时（约佛历 236 年，也就是公元前 307 年）撰写。《争议点》（Points of Controversy），S.Z. Aung 和 C.A.F. Rhys Davids 从巴利语翻译（牛津：巴利圣典协会，1915）。
+*   《论事》（Kathāvatthu），相传这部典籍由目犍连子帝须长老在第三次结集时（约佛历 236 年，也就是公元前 307 年）撰写。《争议点》（Points of Controversy），S.Z. Aung 和 C.A.F. Rhys Davids 从巴利语翻译（牛津：巴利圣典协会，1915）。
     
 *   《双论》（Yamaka），尚无已知英译本。
     
@@ -131,7 +131,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
 
 ### 义注、复注及其他藏外文献
 
-义注、复注及其他藏外文献数量庞大，此处仅选列一部分，尤其是本书引用过的。这些文本中的大部分尚未被翻译成英文，并以贝叶手稿形式保存。后经典时期（这些文本从僧伽罗语重新翻译成巴利语的“翻译时代”）被认为始于觉音阿阇梨，略早于佛历 1000 年（公元 457 年）。[\[3\]](#fn-fn3){:id="fr-fn3"}
+义注、复注及其他藏外文献数量庞大，此处仅选列一部分，尤其是本书引用过的。这些文献大多尚未译成英文，仍以贝叶写本形式保存。后经典时期（这些文献从僧伽罗语重新翻译成巴利语的“翻译时代”）被认为始于觉音阿阇梨，略早于佛历 1000 年（公元 457 年）。[\[3\]](#fn-fn3){:id="fr-fn3"}
 
 #### 重要典籍及相关文献
 
@@ -142,9 +142,9 @@ title: 参考书目 | 佛法 | Buddhadhamma
 
 #### 律藏
 
-*   义注标题为《善见律毗婆沙》（Samantapāsādikā Vinayaṭṭhakathā），由觉音阿阇梨撰写。《戒律之始》（The Inception of Discipline，仅含《外因缘》〔Bāhiranidāna〕部分），N.A. Jayawickrama 译（牛津：巴利圣典协会，1962, 1986, 2010）。
+*   《律藏》义注为《善见律毗婆沙》（Samantapāsādikā Vinayaṭṭhakathā），由觉音阿阇梨撰写。《戒律之始》（The Inception of Discipline，仅含《外因缘》〔Bāhiranidāna〕部分），N.A. Jayawickrama 译（牛津：巴利圣典协会，1962, 1986, 2010）。
     
-*   复注标题为《精义律疏》（Sāratthadīpanī Vinayaṭīkā），由斯里兰卡舍利弗长老撰写。
+*   《律藏》复注为《精义律疏》（Sāratthadīpanī Vinayaṭīkā），由斯里兰卡舍利弗长老撰写。
     
 *   《除疑律疏》（Vimativinodanī Ṭīkā），由南印度拘罗国迦叶长老撰写。
     
@@ -238,8 +238,8 @@ title: 参考书目 | 佛法 | Buddhadhamma
 \[3\] 义注在斯里兰卡存在已久，远早于这一时期。觉音阿阇梨只是将它们从僧伽罗语翻译回巴利语。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
-\[4\] 译者注：PTS 拼写：Sāratthappakāsinī。[&nbsp;↩&nbsp;](#fr-fn4)
+\[4\] 译者注：PTS 版拼作 Sāratthappakāsinī。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
-\[5\] 译者注：PTS 拼写：Pañcappakaraṇa-aṭṭhakathā。[&nbsp;↩&nbsp;](#fr-fn5)
+\[5\] 译者注：PTS 版拼作 Pañcappakaraṇa-aṭṭhakathā。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}

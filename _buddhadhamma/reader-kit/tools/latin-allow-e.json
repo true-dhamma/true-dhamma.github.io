@@ -2195,13 +2195,10 @@
   ],
   "after": [
    "Dhamma",
-   "Dhamma",
-   "Vinaya",
-   "vinaya",
-   "vinaya"
+   "Vinaya"
   ],
-  "round": "reader-e-e00",
-  "why": "T40-18（sp7-ch19-005）"
+  "round": "reader-e-e00+reader-e-e19",
+  "why": "T40-18（sp7-ch19-005） ＋ reader-e-e19：E19：TH ความเปนอยู สภาพแวดลอม สังคม ความสัมพันธ；同段词头已有「律（Vinaya）」「法（Dhamma）」，不再复注；衔接补主语（sp0-ch19-059、sp1-ch19-076、sp3-ch19-073#1、sp3-ch19-073#2、sp3-ch19-073#3、sp3-ch19-073#4、sp6-ch19-043）"
  },
  {
   "file": "introduction-to-the-middle-way.md",
@@ -2235,11 +2232,10 @@
    "Brahman",
    "neti",
    "neti",
-   "ātman",
    "ātman"
   ],
-  "round": "reader-e-e00",
-  "why": "T40-18（sp7-intr-001）"
+  "round": "reader-e-e00+reader-e-e20",
+  "why": "T40-18（sp7-intr-001） ＋ reader-e-e20：E20：同段前文已括注 ātman，不再复注（sp3-k4m8-012）"
  },
  {
   "file": "law-of-kamma.md",
@@ -4121,11 +4117,12 @@
   "after": [
    "nbsp",
    "nbsp",
+   "sammā-vāyāma",
    "viriya",
    "vāyāma"
   ],
-  "round": "reader-e（P-077 英文专项）",
-  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+  "round": "reader-e（P-077 英文专项）+reader-e-epp18",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论 ＋ reader-e-epp18：EPP18：语句顺畅，去英文腔（sp3-ch18-002#11）"
  },
  {
   "file": "path-factors-of-concentration.md",
@@ -4144,11 +4141,10 @@
    "nbsp",
    "nbsp",
    "sati",
-   "sati",
    "sati"
   ],
-  "round": "reader-e（P-077 英文专项）",
-  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论"
+  "round": "reader-e（P-077 英文专项）+reader-e-epp18",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论 ＋ reader-e-epp18：EPP18：语句顺畅，去英文腔（sp1-ch18-068）"
  },
  {
   "file": "path-factors-of-concentration.md",
@@ -4407,14 +4403,13 @@
   ],
   "after": [
    "abhiññā",
-   "abhiññā",
    "iddhi",
    "lokiya",
    "lokuttara",
    "pāṭihāriya"
   ],
-  "round": "reader-e（P-077 英文专项）+reader-e-ep09",
-  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论 ＋ reader-e-ep09：EP09：双冒号；abhiññā 限定为五种世间证智（漏尽智属出世间）；「作者尊者」语序；「实在」易生歧义（sp0-ch09-028#1、sp0-ch09-028#2、sp0-ch09-028#3、sp0-ch09-028#4）"
+  "round": "reader-e（P-077 英文专项）+reader-e-ep09+reader-e-epp09",
+  "why": "英文专项 EN-A（english-sweep + Kevin 回复 2026-12-15）：删英文讨论 ＋ reader-e-ep09：EP09：双冒号；abhiññā 限定为五种世间证智（漏尽智属出世间）；「作者尊者」语序；「实在」易生歧义（sp0-ch09-028#1、sp0-ch09-028#2、sp0-ch09-028#3、sp0-ch09-028#4） ＋ reader-e-epp09：EPP09：尊者作者（敬称前置）；括号内不重复 abhiññā；括号内不重复 abhiññā（sp1-ch09-012、sp6-ch09-015、sp6-ch09-015#1、sp6-ch09-015#2）"
  },
  {
   "file": "three-characteristics.md",
@@ -5451,10 +5446,15 @@
   "line": 247,
   "before": [],
   "after": [
-   "adhimokkha"
+   "adhimokkha",
+   "chanda",
+   "manasikāra",
+   "sati",
+   "upekkhā",
+   "viriya"
   ],
-  "round": "reader-e-e08",
-  "why": "E08 sp0-ch08-029#2/030：MN 111 心所“胜解”补括注 adhimokkha（同经同句同译）"
+  "round": "reader-e-e08+reader-e-epp08",
+  "why": "E08 sp0-ch08-029#2/030：MN 111 心所“胜解”补括注 adhimokkha（同经同句同译） ＋ reader-e-epp08：EPP08：MN 111 列举各项对称补注巴利（T40-11）（sp1-ch08-007）"
  },
  {
   "file": "calm-and-insight.md",
@@ -6831,5 +6831,976 @@
   ],
   "round": "reader-e-e17",
   "why": "E17：按 TH：มยา ธมฺโม จ วินโย จ เทสิโต ปฺตฺโต；ในกรณีนี้ พึงทราบวา คําวาแสดงและบัญญัติ ที่ใชกับธรรมและวินัย มีความหมายตางกัน（补出两处含义不同，去自相矛盾之感）（sp0-ch17-037、sp6-ch17-063）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 191,
+  "before": [
+   "sati",
+   "sati"
+  ],
+  "after": [
+   "sati"
+  ],
+  "round": "reader-e-e18",
+  "why": "E18：句首已出现「念（sati）」，后文不再裸用巴利（sp0-ch18-001#3、sp0-ch18-029）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 577,
+  "before": [
+   "nimitta"
+  ],
+  "after": [
+   "nimitta",
+   "saññā"
+  ],
+  "round": "reader-e-e18",
+  "why": "E18：按 TH：จิตนอมดิ่งแนวแนอยูกับนิมิต หรือมโนภาพของสิ่งที่กําหนด ซึ่งเปนเพียงสัญญาที่อยูในใจของผูกําหนดเอง；「心相（nimitta，亦称“相”）」重复（sp0-ch18-005#3、sp1-ch18-025、sp2-ch18-013、sp5-ch18-002#22、sp6-ch18-018#2）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 595,
+  "before": [
+   "paññā",
+   "yoniso-manasikāra"
+  ],
+  "after": [],
+  "round": "reader-e-e18",
+  "why": "E18：无「一方面」；两术语前文均已括注巴利（sp0-ch18-001#12、sp1-ch18-001#9、sp5-ch18-002#2、sp6-ch18-018#4）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 622,
+  "before": [
+   "cittassekaggatā",
+   "ekaggatā",
+   "samādhi",
+   "samādhi"
+  ],
+  "after": [
+   "cittassekaggatā",
+   "ekaggatā",
+   "samādhi"
+  ],
+  "round": "reader-e-e18",
+  "why": "E18：中文词头领起，不裸用巴利（sp0-ch18-001#15、sp5-ch18-031、sp6-ch18-019#1）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 902,
+  "before": [
+   "appanā-samādhi",
+   "samāpatti"
+  ],
+  "after": [
+   "appanā-samādhi",
+   "jhāna",
+   "samāpatti"
+  ],
+  "round": "reader-e-e18",
+  "why": "E18：词表 jhāna 作禅那，去英文义释；「决定…的其余心所」不通（sp0-ch18-055、sp3-ch18-031、sp6-ch18-026#1）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 1066,
+  "before": [
+   "saṅkhāra-khandha",
+   "upekkhā"
+  ],
+  "after": [
+   "saṅkhāra-khandha",
+   "tatramajjhattatā",
+   "upekkhā"
+  ],
+  "round": "reader-e-e18",
+  "why": "E18：TH ตัตรมัชฌัตตตา (บางทีเรียกอุเบกขา)：行蕴中的舍心所正名为 tatramajjhattatā（sp3-ch18-048、sp6-ch18-039）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2705,
+  "before": [
+   "A",
+   "AN",
+   "CompṬ",
+   "Gocarabhedavaṇṇanā",
+   "I",
+   "I",
+   "Javananiyamavaṇṇanā",
+   "Kammaṭṭhānaparicchedavaṇṇanā",
+   "Manodvāravīthi",
+   "Ps",
+   "PsA",
+   "Vism",
+   "adhiṭṭhāna-vasī",
+   "bhavaṅga",
+   "iv",
+   "jhāna-citta",
+   "nbsp",
+   "nbsp",
+   "paccavekkhaṇa-vasī",
+   "samāpajjana-vasī",
+   "vasī",
+   "vuṭṭhāna-vasī",
+   "āvajjana-vasī",
+   "āvajjana-vasī"
+  ],
+  "after": [
+   "A",
+   "AN",
+   "CompṬ",
+   "Gocarabhedavaṇṇanā",
+   "I",
+   "I",
+   "Javananiyamavaṇṇanā",
+   "Kammaṭṭhānaparicchedavaṇṇanā",
+   "Manodvāravīthi",
+   "Ps",
+   "PsA",
+   "Vism",
+   "adhiṭṭhāna-vasī",
+   "bhavaṅga",
+   "iv",
+   "jhāna-citta",
+   "nbsp",
+   "nbsp",
+   "paccavekkhaṇa-vasī",
+   "samāpajjana-vasī",
+   "vasī",
+   "vuṭṭhāna-vasī",
+   "āvajjana-vasī"
+  ],
+  "round": "reader-e-e18",
+  "why": "E18：五自在名称与其余四项同式（sp2-ch18-045、sp5-ch18-080、sp6-ch18-044#9）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 73,
+  "before": [
+   "Arahant",
+   "Tathāgata"
+  ],
+  "after": [
+   "Tathāgata",
+   "arahant",
+   "sammāsambuddha"
+  ],
+  "round": "reader-e-e19+reader-e-epp19",
+  "why": "E19：巴利词小写（词表）（sp3-ch19-015） ＋ reader-e-epp19：EPP19：补巴利，与前二称号并列（sp6-ch19-005）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 133,
+  "before": [
+   "Dhamma"
+  ],
+  "after": [],
+  "round": "reader-e-e19",
+  "why": "E19：按 TH ตอจากนี้ ก็มีคําบรรยายพุทธดําริในการที่จะทรงประกาศธรรม ซึ่งมีขอความอยางเดียวกับในวินัยปฎก（sp5-ch19-018、sp6-ch19-008）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 169,
+  "before": [
+   "nirodha"
+  ],
+  "after": [
+   "magga",
+   "nirodha"
+  ],
+  "round": "reader-e-e19",
+  "why": "E19：按 TH 重写：ประกาศธรรม 作宣说正法；补「道」（sp0-ch19-001#3、sp1-ch19-002#6、sp3-ch19-028、sp3-ch19-032#1、sp5-ch19-002#2、sp6-ch19-003#3）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 183,
+  "before": [
+   "deseti",
+   "dhammaṁ",
+   "magga",
+   "magga",
+   "majjhena"
+  ],
+  "after": [
+   "majjhena-dhammadesanā",
+   "majjhimā-paṭipadā"
+  ],
+  "round": "reader-e-e19",
+  "why": "E19：按 TH 重写；majjhena-dhammadesanā 按词表定译中道法义；中道（majjhimā-paṭipadā）与 magga 不再混括注（sp1-ch19-029、sp3-ch19-030、sp5-ch19-022#4、sp5-ch19-022#5、sp5-ch19-027、sp6-ch19-013#1、sp6-ch19-013#2）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 373,
+  "before": [
+   "Buddha-Dhamma"
+  ],
+  "after": [],
+  "round": "reader-e-e19",
+  "why": "E19：按 TH 重写：冒号后悬垂定语与「作为性格特征储存起来」直译（sp1-ch19-001#5、sp1-ch19-043#1、sp1-ch19-043#2、sp1-ch19-043#3、sp3-ch19-002#6、sp5-ch19-042、sp5-ch19-044#1、sp6-ch19-022#3）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 403,
+  "before": [],
+  "after": [
+   "karuṇā"
+  ],
+  "round": "reader-e-e19",
+  "why": "E19：按 TH 重写：กรุณา 按词表作悲心（karuṇā）；去 when 从句（sp1-ch19-002#12、sp3-ch19-048#3、sp5-ch19-002#8）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 451,
+  "before": [],
+  "after": [
+   "lokadhamma"
+  ],
+  "round": "reader-e-e19",
+  "why": "E19：TH ลอยเหนือโลกธรรม；与第三章一致（sp1-ch19-051）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 463,
+  "before": [],
+  "after": [
+   "lokadhamma"
+  ],
+  "round": "reader-e-e19",
+  "why": "E19：TH เสียงชักจูงภายนอก…ที่เรียกวาโลกธรรม หรือที่ชาวบานเรียกกันวาโชคเคราะห；「外部的看法」误译（sp1-ch19-053、sp5-ch19-056）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 609,
+  "before": [
+   "Asoka"
+  ],
+  "after": [
+   "Asoka",
+   "dhammavijaya"
+  ],
+  "round": "reader-e-e19",
+  "why": "E19：「巩固法与律」误译；TH เมื่อจะทรงสถาปนาธรรมวิชัยในราชอาณาจักร（sp1-ch19-002#18、sp5-ch19-002#10）"
+ },
+ {
+  "file": "anumodana.md",
+  "line": 21,
+  "before": [
+   "Beyond",
+   "Bruce",
+   "Bruce",
+   "Buddha’s",
+   "Buddhist",
+   "Conditionality",
+   "Dependent",
+   "Evans",
+   "Evans",
+   "Evil",
+   "Good",
+   "Kamma",
+   "Law",
+   "Origination",
+   "Paṭiccasamuppāda",
+   "Teaching",
+   "The",
+   "and",
+   "in",
+   "of",
+   "the"
+  ],
+  "after": [
+   "Beyond",
+   "Bruce",
+   "Buddha’s",
+   "Buddhist",
+   "Conditionality",
+   "Dependent",
+   "Evans",
+   "Evil",
+   "Good",
+   "Kamma",
+   "Law",
+   "Origination",
+   "Paṭiccasamuppāda",
+   "Teaching",
+   "The",
+   "and",
+   "in",
+   "of",
+   "the"
+  ],
+  "round": "reader-e-e20",
+  "why": "E20：同句已括注，不再复注（sp3-k4m8-004）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 565,
+  "before": [
+   "Brahman",
+   "Paramātman"
+  ],
+  "after": [
+   "Brahman",
+   "paramātman"
+  ],
+  "round": "reader-e-ef",
+  "why": "Ef：与涅槃章两处「至上我（paramātman）」统一；梵语术语小写（Q-E-033）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 871,
+  "before": [
+   "Brahman",
+   "Paramātman"
+  ],
+  "after": [
+   "Brahman",
+   "paramātman"
+  ],
+  "round": "reader-e-ef",
+  "why": "Ef：与涅槃章两处「至上我（paramātman）」统一；梵语术语小写（Q-E-033）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 896,
+  "before": [
+   "A",
+   "Bhikkhu",
+   "Bodhi",
+   "Buddha",
+   "Connected",
+   "Discourses",
+   "New",
+   "Nikāya",
+   "Nikāya",
+   "Publications",
+   "Saṁyutta",
+   "Saṁyutta",
+   "Translation",
+   "Vism",
+   "Wisdom",
+   "ariya",
+   "nbsp",
+   "nbsp",
+   "of",
+   "of",
+   "the",
+   "the"
+  ],
+  "after": [
+   "Vism",
+   "ariya",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-enm",
+  "why": "Enm：P-102 A：删去关于英译本的译者注句，脚注其余保留（User 2026-12-22 按推荐）（P-102）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 73,
+  "before": [],
+  "after": [
+   "purisathāma"
+  ],
+  "round": "reader-e-enm",
+  "why": "Enm：purisathāma/purisavīriya/purisaparakkama 不作「丈夫」（今义多指配偶），依 TH เรี่ยวแรง/ความเพียร/ความบากบั่นของบุรุษ 作人的力量、精进、奋发；大丈夫专用于 mahāpurisa（K-1222-purisathama）"
+ },
+ {
+  "file": "six-sense-spheres.md",
+  "line": 427,
+  "before": [
+   "anumāna",
+   "naya",
+   "takka",
+   "takka",
+   "ākāraparivitakka"
+  ],
+  "after": [
+   "anumāna",
+   "naya",
+   "takka",
+   "takka",
+   "ākāraparivitakka",
+   "ākāraparivitakka"
+  ],
+  "round": "reader-e-epp02",
+  "why": "EPP02：三种推理各标巴利，依理推度与 ākāraparivitakka 对应（sp6-ch02-009）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 169,
+  "before": [
+   "saṅkhāra"
+  ],
+  "after": [
+   "saṅkhāra",
+   "saṅkhāra"
+  ],
+  "round": "reader-e-epp03",
+  "why": "EPP03：“行蕴”补注 saṅkhāra，解说句与引文两处“行”对应（sp6-ch03-010）"
+ },
+ {
+  "file": "dependent-origination.md",
+  "line": 234,
+  "before": [
+   "dukkha",
+   "dukkha",
+   "dukkha"
+  ],
+  "after": [
+   "dukkha"
+  ],
+  "round": "reader-e-epp04",
+  "why": "EPP04：苦已注巴利，后文不再重复括注（sp6-ch04-008）"
+ },
+ {
+  "file": "law-of-kamma.md",
+  "line": 52,
+  "before": [
+   "anattā",
+   "dhamma-niyāma"
+  ],
+  "after": [
+   "anattā",
+   "anicca",
+   "dhamma-niyāma",
+   "dukkha"
+  ],
+  "round": "reader-e-epp05",
+  "why": "EPP05：三法印对举均注巴利（sp6-ch05-006）"
+ },
+ {
+  "file": "nibbana-supreme-peace.md",
+  "line": 145,
+  "before": [
+   "santi",
+   "saṁsāra-vaṭṭa",
+   "vijjā",
+   "vimutti",
+   "visuddhi",
+   "vivaṭṭa"
+  ],
+  "after": [
+   "nibbāna",
+   "santi",
+   "saṁsāra-vaṭṭa",
+   "vijjā",
+   "vimutti",
+   "visuddhi",
+   "vivaṭṭa"
+  ],
+  "round": "reader-e-epp06",
+  "why": "EPP06：句子连贯；五苦列全；涅槃补注巴利与并列四项对称（sp6-ch06-020、sp6-ch06-020#1、sp6-ch06-020#2、sp6-ch06-020#3）"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 291,
+  "before": [
+   "Paṭisambhidāmagga",
+   "abyāpāda",
+   "anussati",
+   "asubha",
+   "avikkhepa",
+   "dhamma-vavatthāna",
+   "nekkhamma",
+   "nevasaññānāsaññāyatana",
+   "pāmojja",
+   "viññāṇañcāyatana",
+   "ñāṇa",
+   "ākiñcaññāyatana",
+   "ākāsānañcāyatana",
+   "āloka-saññā"
+  ],
+  "after": [
+   "Paṭisambhidāmagga",
+   "abyāpāda",
+   "anussati",
+   "asubha",
+   "avikkhepa",
+   "dhamma-vavatthāna",
+   "kasiṇa",
+   "nekkhamma",
+   "nevasaññānāsaññāyatana",
+   "pāmojja",
+   "viññāṇañcāyatana",
+   "ñāṇa",
+   "ākiñcaññāyatana",
+   "ākāsānañcāyatana",
+   "āloka-saññā"
+  ],
+  "round": "reader-e-epp08",
+  "why": "EPP08：十遍处补注 kasiṇa，与并列三项对称（sp6-ch08-008）"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 636,
+  "before": [],
+  "after": [
+   "anicca"
+  ],
+  "round": "reader-e-epp08",
+  "why": "EPP08：三法印首现补注 anicca（sp1-ch08-009#1、sp6-ch08-011）"
+ },
+ {
+  "file": "calm-and-insight.md",
+  "line": 645,
+  "before": [
+   "dukkha"
+  ],
+  "after": [
+   "anattā",
+   "anicca",
+   "dukkha"
+  ],
+  "round": "reader-e-epp08",
+  "why": "EPP08：三法印对称补注（T40-11）（sp1-ch08-009#2、sp6-ch08-012）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 259,
+  "before": [
+   "Chandamūlakā",
+   "dhammā",
+   "sabbe"
+  ],
+  "after": [
+   "chandamūlakā",
+   "dhammā",
+   "sabbe"
+  ],
+  "round": "reader-e-epp10",
+  "why": "EPP10：语句顺畅，去英文腔（sp6-ch10-008）"
+ },
+ {
+  "file": "the-buddhist-teachings-on-desire.md",
+  "line": 1290,
+  "before": [
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "guṇa",
+   "kāma-guṇa",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-epp10",
+  "why": "EPP10：语句顺畅，去英文腔（sp1-ch10-035）"
+ },
+ {
+  "file": "faith-and-confidence.md",
+  "line": 49,
+  "before": [
+   "passaddhi",
+   "pīti"
+  ],
+  "after": [
+   "passaddhi",
+   "paññā",
+   "pīti",
+   "samādhi",
+   "sukha"
+  ],
+  "round": "reader-e-epp14",
+  "why": "EPP14：语句顺畅，去英文腔（sp1-ch14-011）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 390,
+  "before": [
+   "yoniso-manasikāra",
+   "yoniso-manasikāra"
+  ],
+  "after": [
+   "yoniso-manasikāra"
+  ],
+  "round": "reader-e-epp15",
+  "why": "EPP15：语句顺畅，去英文腔（sp6-ch15-031）"
+ },
+ {
+  "file": "wise-reflection.md",
+  "line": 933,
+  "before": [
+   "assāda",
+   "ādīnava"
+  ],
+  "after": [],
+  "round": "reader-e-epp15",
+  "why": "EPP15：语句顺畅，去英文腔（sp1-ch15-020）"
+ },
+ {
+  "file": "path-factors-of-wisdom.md",
+  "line": 74,
+  "before": [
+   "sāsava"
+  ],
+  "after": [
+   "lokuttara",
+   "sāsava"
+  ],
+  "round": "reader-e-epp16",
+  "why": "EPP16：语句顺畅，去英文腔（sp1-ch16-009）"
+ },
+ {
+  "file": "path-factors-of-virtuous-conduct.md",
+  "line": 1227,
+  "before": [
+   "carācara",
+   "jarahjawn",
+   "sīla",
+   "vinai",
+   "vinai",
+   "vinai",
+   "vinaya"
+  ],
+  "after": [
+   "carācara",
+   "jarahjawn",
+   "sīla",
+   "vinai",
+   "vinai",
+   "vinai",
+   "vinaya",
+   "vinaya"
+  ],
+  "round": "reader-e-epp17",
+  "why": "EPP17：语句顺畅，去英文腔（sp1-ch17-033）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 47,
+  "before": [
+   "anurakkhanā-padhāna"
+  ],
+  "after": [
+   "anurakkhaṇā-padhāna"
+  ],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp6-ch18-005#1）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 803,
+  "before": [
+   "sammā"
+  ],
+  "after": [
+   "sammā-samādhi"
+  ],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp3-ch18-024）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 906,
+  "before": [
+   "ekaggatā",
+   "paṭhama-jhāna",
+   "pīti",
+   "sukha",
+   "vicāra",
+   "vitakka"
+  ],
+  "after": [],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp1-ch18-003#1）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 908,
+  "before": [
+   "dutiya-jhāna",
+   "ekaggatā",
+   "pīti",
+   "sukha"
+  ],
+  "after": [],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp1-ch18-003#2）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 910,
+  "before": [
+   "ekaggatā",
+   "sukha",
+   "tatiya-jhāna"
+  ],
+  "after": [],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp1-ch18-003#3）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 912,
+  "before": [
+   "catuttha-jhāna",
+   "ekaggatā",
+   "upekkhā"
+  ],
+  "after": [],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp1-ch18-003#4）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 931,
+  "before": [
+   "ekaggatā",
+   "jhāna-pañcakanaya",
+   "pañcakajjhāna",
+   "pañcama-jhāna",
+   "pīti",
+   "sukha",
+   "vicāra"
+  ],
+  "after": [
+   "jhāna-pañcakanaya",
+   "pañcakajjhāna",
+   "pañcama-jhāna"
+  ],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp2-ch18-001#9）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 1030,
+  "before": [
+   "Vism",
+   "Vism",
+   "ekaggatā",
+   "upacāra-samādhi",
+   "upekkhā",
+   "vicāra",
+   "vitakka"
+  ],
+  "after": [
+   "Vism",
+   "Vism",
+   "upacāra-samādhi"
+  ],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp2-ch18-001#11、sp2-ch18-001#12）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2408,
+  "before": [
+   "AA",
+   "AA",
+   "Ap",
+   "DhA",
+   "DhA",
+   "I",
+   "I",
+   "I",
+   "II",
+   "II",
+   "III",
+   "IV",
+   "JA",
+   "M",
+   "M",
+   "MN",
+   "MN",
+   "SA",
+   "SnA",
+   "i",
+   "iii",
+   "jhāna-kīḷā",
+   "jhāna-kīḷā",
+   "jhāna-kīḷā",
+   "kīḷā",
+   "nbsp",
+   "nbsp",
+   "paccekabuddha"
+  ],
+  "after": [
+   "AA",
+   "AA",
+   "Ap",
+   "DhA",
+   "DhA",
+   "I",
+   "I",
+   "I",
+   "II",
+   "II",
+   "III",
+   "IV",
+   "JA",
+   "M",
+   "M",
+   "MN",
+   "MN",
+   "SA",
+   "SnA",
+   "i",
+   "iii",
+   "jhāna-kīḷā",
+   "jhāna-kīḷā",
+   "kīḷā",
+   "nbsp",
+   "nbsp",
+   "paccekabuddha"
+  ],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp1-ch18-076、sp3-ch18-008#3、sp4-ch18-068）"
+ },
+ {
+  "file": "path-factors-of-concentration.md",
+  "line": 2534,
+  "before": [
+   "appamaññā",
+   "cetovimutti",
+   "mettā",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "appamaññā",
+   "mettā",
+   "nbsp",
+   "nbsp",
+   "subha-nimitta"
+  ],
+  "round": "reader-e-epp18",
+  "why": "EPP18：语句顺畅，去英文腔（sp3-ch18-002#14）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 81,
+  "before": [
+   "Tipiṭaka",
+   "Vism",
+   "Visuddhimagga",
+   "ariya",
+   "ariya",
+   "ariya-sacca"
+  ],
+  "after": [
+   "Tipiṭaka",
+   "Vism",
+   "ariya",
+   "ariya",
+   "ariya-sacca"
+  ],
+  "round": "reader-e-epp19",
+  "why": "EPP19：语句顺畅，去英文腔（sp3-ch19-008）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 332,
+  "before": [
+   "Saddhammappakāsinī",
+   "Sammohavinodanī"
+  ],
+  "after": [
+   "Saddhammappakāsinī",
+   "Sammohavinodanī",
+   "Visuddhimagga"
+  ],
+  "round": "reader-e-epp19",
+  "why": "EPP19：三书并列格式统一（sp1-ch19-025、sp6-ch19-021）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 890,
+  "before": [
+   "Sīsapā",
+   "nbsp",
+   "nbsp"
+  ],
+  "after": [
+   "Siṁsapā",
+   "Sīsapā",
+   "nbsp",
+   "nbsp"
+  ],
+  "round": "reader-e-epp19",
+  "why": "EPP19：说明正文与原著拼写的差别（sp3-ch19-056）"
+ },
+ {
+  "file": "four-noble-truths.md",
+  "line": 923,
+  "before": [
+   "A",
+   "AN",
+   "J",
+   "J",
+   "J",
+   "JA",
+   "M",
+   "MN",
+   "V",
+   "V",
+   "V",
+   "VI",
+   "Vbh",
+   "VbhA",
+   "i",
+   "ii",
+   "issarakaraṇa-vāda",
+   "issarakutti-vāda",
+   "issaranimmita-vāda",
+   "issaranimmāna-vāda",
+   "nbsp",
+   "nbsp",
+   "nigaṇṭhā",
+   "pubbekata-vāda",
+   "uccheda-vāda",
+   "Ājīvaka"
+  ],
+  "after": [
+   "A",
+   "AN",
+   "J",
+   "J",
+   "J",
+   "JA",
+   "M",
+   "MN",
+   "V",
+   "V",
+   "V",
+   "VI",
+   "Vbh",
+   "VbhA",
+   "i",
+   "ii",
+   "issarakaraṇa-vāda",
+   "issarakutti-vāda",
+   "issaranimmita-vāda",
+   "issaranimmāna-vāda",
+   "nbsp",
+   "nbsp",
+   "nigaṇṭhā",
+   "pubbekata-vāda",
+   "uccheda-vāda",
+   "ājīvaka"
+  ],
+  "round": "reader-e-epp19",
+  "why": "EPP19：语句顺畅，去英文腔（sp1-ch19-069、sp6-ch19-066）"
+ },
+ {
+  "file": "three-characteristics.md",
+  "line": 1883,
+  "before": [
+   "dukkha",
+   "nbsp",
+   "nbsp",
+   "sukha",
+   "sukha",
+   "sukha"
+  ],
+  "after": [
+   "dukkha",
+   "nbsp",
+   "nbsp",
+   "sukha",
+   "sukha"
+  ],
+  "round": "reader-e-fb01",
+  "why": "P-104 A（User 2026-12-22）：脚注删去讲英译的两句，sukha 少一次、Bodhi 无涉；巴利拼写不变"
  }
 ]

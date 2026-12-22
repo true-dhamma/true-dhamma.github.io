@@ -20,7 +20,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 ### 僧侣教育
 
-1951 年（5 月 10 日）：在是巴詹县 Wat Ban Krang 受沙弥戒出家，由帕·古·美提达玛沙恩（Phra Kru Medhi-Dhammasarn）担任戒和尚。
+1951 年（5 月 10 日）：在是巴詹县 Wat Ban Krang 受沙弥戒出家，由帕·古·美提达玛沙恩（Phra Kru Medhi-Dhammasarn）担任戒师。
 
 1952 年：居住在素攀武里府首府县的 Wat Prasat Thong。从事教理（pariyatti-dhamma）的学习并修习观禅（vipassanā）。他的禅修老师敦促他住在观禅中心，但他父亲未予同意。
 
@@ -252,9 +252,9 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 *   通向真理的忆念——2010 年
     
 
-此外，自 1987 年起，尊者巴育陀（P. A. Payutto）受玛希隆大学邀请，担任国际多文字版《巴利三藏》（Tipiṭaka）电脑版（BUDSIR for Windows）的顾问；该项目现已完成，是世界上首个此类计算机程序。
+此外，自 1987 年起，尊者巴育陀（P. A. Payutto）受玛希隆大学邀请，担任国际多文字版《巴利三藏》（Tipiṭaka）电脑版（BUDSIR for Windows）的顾问。该项目现已完成，是世界上首个此类计算机程序。
 
-附注：尽管许多大学和机构曾邀请尊者作者接受荣誉博士学位、勋章和奖项，但由于健康欠佳，又住在外府，自 2004 年获世界佛教大学授予“最杰出学者”荣誉起，尊者巴育陀便已请求不再亲自出席相关授予典礼。他转而向各方致谢，感谢他们的好意以及对求知事业的赞赏与支持。
+附注：尽管许多大学和机构曾邀请尊者作者接受荣誉博士学位、勋章和奖项，但由于健康欠佳，又住在外府，自 2004 年获世界佛教大学授予“最杰出学者”荣誉起，尊者巴育陀便已请求不再亲自出席相关颁授典礼。他转而向各方致谢，感谢他们的好意以及对求知事业的赞赏与支持。
 
 \[1\] 全称：Somdet Phra Buddhaghosacariya Ñāṇa-adulyasundaranāyaka Pāvacanatilaka Varānusāsana Arayangkoon Vilāsanāmānukkama Gambhīrañāṇa-uttamavisiṭṭha Tipiṭaka-paṇḍita Mahāgaṇissara Bowonsaṅghārāma Gāmavāsī Araññavāsī。〔译者注：以上依巴利语转写，泰语实际读音与此差别很大，因为泰语常采用词的梵语形式，且常将巴利语和梵语词缩略。僧衔中的“菩陀构萨迦利雅”意为“觉音阿阇梨”，名称仿照公元五世纪的大义注师觉音长老。〕[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}

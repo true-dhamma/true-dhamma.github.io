@@ -1,0 +1,669 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Reader-E EPP02 审阅（six-sense-spheres.md）</title><style>
+:root{--bg:#16181c;--card:#1e2127;--card2:#23272e;--fg:#d6d9de;--mut:#8b929c;--line:#333842;--acc:#7aa2f7;
+--ins:#163d24;--insf:#8fe0a6;--del:#47201f;--delf:#f2a19a;--old:#1f1b1b;--new:#19211b}
+html{background:var(--bg)} body{font:15px/1.75 "PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;background:var(--bg);color:var(--fg);margin:0}
+a{color:var(--acc)} main{max-width:1280px;margin:auto;padding:16px 20px 120px} h1{font-size:22px;color:#e8eaed} h2{display:inline;font-size:18px} h3{color:#c9ccd1}
+table{border-collapse:separate;border-spacing:0;margin:8px 0 16px;font-size:13px} td,th{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:3px 8px;text-align:left}
+th{background:#2a2f37;color:#e2e5e9;font-weight:600} td.n{text-align:right;font-variant-numeric:tabular-nums}
+td.pair,th.pair{background:rgba(122,162,247,.08)} td.pair2,th.pair2{background:rgba(122,162,247,.16);font-weight:600} th.grp{text-align:center;background:#2f3b52}
+.tblwrap{max-height:72vh;overflow:auto;border:1px solid var(--line);border-radius:4px;display:inline-block;max-width:100%}
+.tblwrap thead{position:sticky;top:0;z-index:2} .tblwrap table{margin:0}
+.bar{position:sticky;top:0;background:#1b1e23;border-bottom:1px solid var(--line);padding:6px 20px;z-index:5;font-size:13px}
+.bar fieldset{display:inline-block;border:1px solid var(--line);margin:2px 6px 2px 0;padding:1px 8px} .bar legend{color:var(--mut)} .bar label{margin-right:8px;white-space:nowrap}
+button{background:#2a2f37;color:var(--fg);border:1px solid var(--line);border-radius:3px;padding:2px 8px;cursor:pointer}
+.item{background:var(--card);border:1px solid var(--line);border-left:5px solid #666;border-radius:4px;margin:10px 0;padding:8px 12px;scroll-margin-top:calc(var(--barh,60px) + 12px)}
+.c-采纳{border-left-color:#3fa66b} .c-部分{border-left-color:#d9a03a} .c-否决{border-left-color:#e06055}
+.item.focus{outline:2px solid var(--acc);outline-offset:2px} .item.rel{box-shadow:0 0 0 1px rgba(122,162,247,.45)}
+.item header span,.item header a{margin-right:8px;font-size:13px} .id{font-family:ui-monospace,monospace;font-weight:600}
+.px{padding:0 5px;border-radius:3px;background:#333} .px-P0{background:#5a2a26;color:#ffc9c2} .px-P1{background:#54451d;color:#ffe3a1} .px-待核{background:#3d3462;color:#d9cfff}
+.typ,.sub,.exp{color:var(--mut)} .loc{color:#a9b4c6} .badge{padding:0 6px;border-radius:3px;color:#0f1113;font-weight:600}
+.b-采纳{background:#5cc287} .b-部分{background:#e5b75a} .b-否决{background:#ef7d73} .dup{background:#2a3247;padding:0 5px;border-radius:3px}
+.reason{margin:6px 0} .chk{color:var(--mut);font-size:12px;margin-left:6px}
+.rec{border-top:1px dashed var(--line);padding:6px 0} .rhead{font-size:12px;color:var(--mut)}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:6px} .diff div,.q{white-space:pre-wrap;word-break:break-all;padding:4px 8px;margin:2px 0;border-radius:3px}
+.old{background:var(--old);color:#b7b3b3} .new{background:var(--new);color:#e6ebe7}
+del{background:var(--del);color:var(--delf);text-decoration:line-through;text-decoration-color:rgba(242,161,154,.6)} ins{background:var(--ins);color:var(--insf);text-decoration:none;font-weight:600}
+.lab,.lab2{display:inline-block;font-size:11px;color:#111;background:#9aa3ad;border-radius:2px;padding:0 4px;margin-right:6px}
+.why{font-size:13px;color:#c3c7cd;margin:2px 6px} .cmp{font-size:12px;color:#aeb8cc;background:#1c2230;padding:2px 6px;margin:2px 0}
+body.nocmp .cmp,body.nocmp .chk{display:none} .note{font-size:12px;color:#e0b46a} .spec{background:#22241d}
+details.raw summary{cursor:pointer;color:var(--mut);font-size:12px}
+.md{font-size:13px;background:#1a1d22;border:1px solid var(--line);padding:4px 12px;border-radius:4px} .md code{background:#2a2f37;padding:0 3px;border-radius:2px;color:#e6d3a3}
+.md h4{margin:6px 0;font-size:14px} .md ul,.md ol{padding-left:22px} .md blockquote{border-left:3px solid var(--line);margin:4px 0;padding-left:10px;color:var(--mut)}
+details.block>summary{cursor:pointer;margin-top:18px} .hide{display:none} .count{color:var(--mut)}
+.notes{background:var(--card)!important;border-color:var(--line)!important}
+a.idl{cursor:pointer;text-decoration:none;border-bottom:1px dotted var(--acc)}
+#nav{position:fixed;right:16px;bottom:16px;background:#232838;border:2px solid var(--acc);border-radius:6px;padding:6px 10px;font-size:14px;z-index:9;display:none;box-shadow:0 4px 16px rgba(0,0,0,.6)}
+#nav button{margin-left:4px} #nav .hint{display:block;font-size:11px;color:var(--mut);margin-top:2px}
+#nav b{font-family:ui-monospace,monospace}
+</style></head><body>
+<div class="bar"><fieldset><legend>处置</legend><label><input type="checkbox" data-f="cl" value="采纳" checked>采纳</label><label><input type="checkbox" data-f="cl" value="部分" checked>部分</label><label><input type="checkbox" data-f="cl" value="否决" checked>否决</label></fieldset>
+<fieldset><legend>卡片类型</legend><label><input type="checkbox" data-f="typ" value="全局核查+非机械替换" checked>全局核查+非机械替换</label><label><input type="checkbox" data-f="typ" value="定点改" checked>定点改</label><label><input type="checkbox" data-f="typ" value="批量清单" checked>批量清单</label><label><input type="checkbox" data-f="typ" value="词表/指南修订" checked>词表/指南修订</label></fieldset>
+<fieldset><legend>专家</legend><label><input type="checkbox" data-f="exp" value="E++/专家6" checked>E++/专家6</label></fieldset>
+<fieldset><legend>优先级</legend><label><input type="checkbox" data-f="px" value="P0" checked>P0</label><label><input type="checkbox" data-f="px" value="P1" checked>P1</label><label><input type="checkbox" data-f="px" value="P2" checked>P2</label></fieldset>
+<label><input type="checkbox" id="cmp" checked>显示 TH／EN 对勘</label>
+<button id="rawall">展开全部专家原文</button> <span class="count" id="cnt"></span></div>
+<div id="nav"><b id="navid"></b> <span id="navpos"></span> <button id="prev">◀ 上一条</button> <button id="next">下一条 ▶</button> <button id="back">↩ 返回</button> <button id="close">✕</button><span class="hint">浏览器后退键＝返回上一个位置；Esc 关闭</span></div>
+<main><h1>Reader-E EPP02 审阅：six-sense-spheres.md</h1>
+<p>底稿 reader-e-epp01。E++/专家6 23 张卡，共 23 张，原子化后 45 个点；
+同改法跨专家重复 0 个（标「重复于」，不进分母），同位置不同改法 0 个（分别计），去重后 45 个。
+<b>有采纳率 100.0%</b>，全认同率 100.0%（§14 触发线 80%：未触发）。书稿改动记录 35 条。点击任一意见编号，会跳到它所在的卡，右上角出现「上一条／下一条／返回」浮动条，可在所有提到它的卡之间来回翻；浏览器后退键或「返回」回到跳转前的位置。</p>
+<details class="block pend" open><summary><h2>本批待决（全文）</h2></summary><div class="md"><h1>EPP02 待决</h1>
+
+<p>本章无新增待决。</p>
+</div></details>
+<h3>采纳率（去重后）</h3><table><tr><th>范围</th><th>点数</th><th>采纳</th><th>部分</th><th>否决</th><th>有采纳率</th><th>全认同率</th></tr><tr><td>合计（去重，§14）</td><td>45</td><td>45</td><td>0</td><td>0</td><td>100.0%</td><td>100.0%</td></tr><tr><td>E++/专家6</td><td>45</td><td>45</td><td>0</td><td>0</td><td>100.0%</td><td>100.0%</td></tr><tr><td>全局核查+非机械替换</td><td>12</td><td>12</td><td>0</td><td>0</td><td>100.0%</td><td>100.0%</td></tr><tr><td>定点改</td><td>16</td><td>16</td><td>0</td><td>0</td><td>100.0%</td><td>100.0%</td></tr><tr><td>批量清单</td><td>15</td><td>15</td><td>0</td><td>0</td><td>100.0%</td><td>100.0%</td></tr><tr><td>词表/指南修订</td><td>2</td><td>2</td><td>0</td><td>0</td><td>100.0%</td><td>100.0%</td></tr></table>
+<h3>专家估算与实际（全局核查卡）</h3><p class="count">每组左列是专家估算，右列（深色）是实际。「实际改」是底稿与现稿该对象的出现数之差，含其他卡顺带改的（如分号）。估算仅供参考，不凑数。「按子点计」的卡没有配检索式：实际出现＝专家列出的子点数，实际改＝该卡及子点的改动记录数，实际留＝处置为认同不改或否决的子点数。</p>
+<div class="tblwrap"><table><thead><tr><th rowspan="2">卡</th><th rowspan="2">对象</th><th colspan="2" class="grp">出现</th><th colspan="2" class="grp">应改</th><th colspan="2" class="grp">应留</th></tr>
+<tr><th class="pair">预计</th><th class="pair2">实际</th><th class="pair">预计</th><th class="pair2">实际</th><th class="pair">预计</th><th class="pair2">实际</th></tr></thead><tbody><tr><td><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></td><td>全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如…（按子点计）</td><td class="n pair">22</td><td class="n pair2">12</td><td class="n pair">7</td><td class="n pair2">7</td><td class="n pair">15</td><td class="n pair2">5</td></tr></tbody></table></div>
+<details><summary><h3 style="display:inline">专家意见总表（23 张卡，书稿顺序；表头固定）</h3></summary>
+<div class="tblwrap"><table><thead><tr><th rowspan="2">编号</th><th rowspan="2">类型</th><th rowspan="2">Px</th><th rowspan="2">点数</th><th rowspan="2">约出现</th><th rowspan="2">预计应留</th><th colspan="2" class="grp">应改</th><th rowspan="2">处置</th></tr>
+<tr><th class="pair">预计</th><th class="pair2">实际改动</th></tr></thead><tbody><tr><td><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></td><td>全局核查+非机械替换</td><td>P1</td><td class="n">12</td><td class="n">22</td><td class="n">15</td><td class="n pair">7</td><td class="n pair2">7</td><td>认同并改7；认同不改5</td></tr><tr><td><a class="idl" data-id="sp6-ch02-005">sp6-ch02-005</a></td><td>批量清单</td><td>P1</td><td class="n">3</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">3</td><td>认同并改3</td></tr><tr><td><a class="idl" data-id="sp6-ch02-004">sp6-ch02-004</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-006">sp6-ch02-006</a></td><td>定点改</td><td>P2</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-007">sp6-ch02-007</a></td><td>批量清单</td><td>P0</td><td class="n">7</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">7</td><td>认同并改7</td></tr><tr><td><a class="idl" data-id="sp6-ch02-008">sp6-ch02-008</a></td><td>定点改</td><td>P0</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">0</td><td>认同不改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-009">sp6-ch02-009</a></td><td>定点改</td><td>P0</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-010">sp6-ch02-010</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-011">sp6-ch02-011</a></td><td>批量清单</td><td>P2</td><td class="n">2</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">2</td><td>认同并改2</td></tr><tr><td><a class="idl" data-id="sp6-ch02-012">sp6-ch02-012</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-013">sp6-ch02-013</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">0</td><td>认同不改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-014">sp6-ch02-014</a></td><td>批量清单</td><td>P0</td><td class="n">3</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">3</td><td>认同并改3</td></tr><tr><td><a class="idl" data-id="sp6-ch02-015">sp6-ch02-015</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-016">sp6-ch02-016</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-017">sp6-ch02-017</a></td><td>定点改</td><td>P2</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-018">sp6-ch02-018</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-019">sp6-ch02-019</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-020">sp6-ch02-020</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-021">sp6-ch02-021</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-022">sp6-ch02-022</a></td><td>定点改</td><td>P0</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-023">sp6-ch02-023</a></td><td>定点改</td><td>P1</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">1</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-002">sp6-ch02-002</a></td><td>词表/指南修订</td><td>P0</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">0</td><td>认同并改1</td></tr><tr><td><a class="idl" data-id="sp6-ch02-003">sp6-ch02-003</a></td><td>词表/指南修订</td><td>P2</td><td class="n">1</td><td class="n"></td><td class="n"></td><td class="n pair"></td><td class="n pair2">0</td><td>认同并改1</td></tr></tbody></table></div>
+<p class="count">「实际改动」是该卡（含子点）书稿改动记录条数；一条记录可能改多处同类问题，重复条目的改动算在主条上。</p></details>
+<details class="block"><summary><h2>已改／认同（45）</h2></summary><article class="item c-采纳" id="u-sp6-ch02-001#1" data-rel="sp6-ch02-001 sp6-ch02-001#1" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#1">sp6-ch02-001#1</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">正向案例</span><span class="exp">E++/专家6</span><span class="loc">L45 六处的性质 / 第 4 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-001</b> · L45 · </div><div class="diff"><div class="old"><span class="lab">原</span>一般来说，色、声、香、味、触、法这六种外境称为<del>“</del>所缘<del>”</del>（ārammaṇa），字面意思是“束缚心之物”或“抓住注意力之物”，简单说就是注意的对象。</div><div class="new"><span class="lab">现</span>一般来说，色、声、香、味、触、法这六种外境称为所缘（ārammaṇa），字面意思是“束缚心之物”或“抓住注意力之物”，简单说就是注意的对象。</div></div><div class="why">T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#K1" data-rel="sp6-ch02-001 sp6-ch02-001#K1" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#K1">sp6-ch02-001#K1</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">反向案例（核对保留）</span><span class="exp">E++/专家6</span><span class="loc">L45 导论 / 第 3 段</span><span class="badge b-采纳">认同不改</span></header><div class="reason"><b>理由：</b>保留例／余量核查：未改<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div><div class="q"><span class="lab">议</span>`[导论 / 第 3 段]` `两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：`（说明：单字名相易与普通用字混读，依 `T40-16` 第 3 款例外保留引号）</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#K2" data-rel="sp6-ch02-001 sp6-ch02-001#K2" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#K2">sp6-ch02-001#K2</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">反向案例（核对保留）</span><span class="exp">E++/专家6</span><span class="loc">L45 补充说明（图 2.4 后）/ 第 2 段</span><span class="badge b-采纳">认同不改</span></header><div class="reason"><b>理由：</b>保留例／余量核查：未改<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div><div class="q"><span class="lab">议</span>`[补充说明（图 2.4 后）/ 第 2 段]` `“根”（indriya）一词通常用来指根的积极运作`（说明：属讨论词语本身之元语言用法，依 `P-070` 例外二必须保留引号）</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#K3" data-rel="sp6-ch02-001 sp6-ch02-001#K3" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#K3">sp6-ch02-001#K3</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">反向案例（核对保留）</span><span class="exp">E++/专家6</span><span class="loc">L45 实践应用 / 第 15 段</span><span class="badge b-采纳">认同不改</span></header><div class="reason"><b>理由：</b>保留例／余量核查：未改<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div><div class="q"><span class="lab">议</span>`[实践应用 / 第 15 段]` `这就是“培育诸根”（indriya-bhāvanā）的含义。`（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 `P-070` 例外二、三必须保留引号）</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#K4" data-rel="sp6-ch02-001 sp6-ch02-001#K4" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#K4">sp6-ch02-001#K4</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">反向案例（核对保留）</span><span class="exp">E++/专家6</span><span class="loc">L45 脚注 [45]</span><span class="badge b-采纳">认同不改</span></header><div class="reason"><b>理由：</b>保留例／余量核查：未改<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div><div class="q"><span class="lab">议</span>`[脚注 [45]]` `在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。`（说明：属词名对照之元语言用法，不可删引号）</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#R" data-rel="sp6-ch02-001 sp6-ch02-001#R" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#R">sp6-ch02-001#R</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">案例外全章同类处</span><span class="exp">E++/专家6</span><span class="loc">L45 范围：全章正文、附注、附录及全部脚注</span><span class="badge b-采纳">认同不改</span></header><div class="reason"><b>理由：</b>保留例／余量核查：未改<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-005#1" data-rel="sp6-ch02-005 sp6-ch02-005#1" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-005#1">sp6-ch02-005#1</a><span class="px px-P1">P1</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L72 六处的性质 / 第 8 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>脚注锚点紧随所注成分，置于逗号前<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-007</b> · L72 · </div><div class="diff"><div class="old"><span class="lab">原</span>识的生起虽然依赖根与相应所缘的接触<del>，</del>[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}但所缘出现在根门前，并不一定会生起识，还必须有注意、用心和兴趣等伴随因素。[\[6\]](#fn-fn6){:id=&quot;fr-fn6&quot;}比如，人在睡着、烦躁、心不在焉、忙于做事或高度专注时，种种形色和声音即使就在可觉知的范围内，也会视而不见、听而不闻。同样，专心写信或写书时，可能意识不到身体与椅子、手指与笔的接触。在这种情况下，根与所缘虽然已经相接，却没有识生起，“认知”也就没有发生。</div><div class="new"><span class="lab">现</span>识的生起虽然依赖根与相应所缘的接触[\[5\]](#fn-fn5){:id=&quot;fr-fn5&quot;}<ins>，</ins>但所缘出现在根门前，并不一定会生起识，还必须有注意、用心和兴趣等伴随因素。[\[6\]](#fn-fn6){:id=&quot;fr-fn6&quot;}比如，人在睡着、烦躁、心不在焉、忙于做事或高度专注时，种种形色和声音即使就在可觉知的范围内，也会视而不见、听而不闻。同样，专心写信或写书时，可能意识不到身体与椅子、手指与笔的接触。在这种情况下，根与所缘虽然已经相接，却没有识生起，“认知”也就没有发生。</div></div><div class="why">脚注锚点紧随所注成分，置于逗号前</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-005）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-005">sp6-ch02-005</a></code> | <code>P1</code> | 批量主题：句中脚注锚点误置于逗号之后，应调至逗号之前（紧随所注成分）</h4>
+<ol>
+  <li><code>[六处的性质 / 第 8 段]</code> <code>识的生起虽然依赖根与相应所缘的接触，[5]但所缘出现在根门前，并不一定会生起识</code> → <code>识的生起虽然依赖根与相应所缘的接触[5]，但所缘出现在根门前，并不一定会生起识</code></li>
+  <li><code>[六处的性质 / 第 12 段列表第 3 项]</code> <code>不苦不乐（adukkhamasukha）：也称“舍”（upekkhā），[8]中性的、不乐也不苦的。</code> → <code>不苦不乐（adukkhamasukha）：也称“舍”（upekkhā）[8]，中性的、不乐也不苦的。</code></li>
+  <li><code>[附录一：三种智慧 / 第 4 段]</code> <code>无论是经藏（Sutta Piṭaka）[56]还是阿毗达摩（Abhidhamma），[57]思所成慧（cintāmaya-paññā）都排在第一位。</code> → <code>无论是经藏（Sutta Piṭaka）[56]还是阿毗达摩（Abhidhamma）[57]，思所成慧（cintāmaya-paññā）都排在第一位。</code>
+* <strong>理由</strong>：全章共此 3 处句中脚注锚点落在逗号后（同一句中的 <code>[56]</code> 及全章其余句内注码均紧随所注词语、置于逗号前），按中文出版物标点规范调整为「词[N]，」。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-005#2" data-rel="sp6-ch02-005 sp6-ch02-005#2" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-005#2">sp6-ch02-005#2</a><span class="px px-P1">P1</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L86 六处的性质 / 第 12 段列表第 3 项</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>脚注锚点紧随所注成分，置于逗号前<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-008</b> · L86 · </div><div class="diff"><div class="old"><span class="lab">原</span>3.  不苦不乐（adukkhamasukha）：也称“舍”（upekkhā）<del>，</del>[\[8\]](#fn-fn8){:id=&quot;fr-fn8&quot;}中性的、不乐也不苦的。</div><div class="new"><span class="lab">现</span>3.  不苦不乐（adukkhamasukha）：也称“舍”（upekkhā）[\[8\]](#fn-fn8){:id=&quot;fr-fn8&quot;}<ins>，</ins>中性的、不乐也不苦的。</div></div><div class="why">脚注锚点紧随所注成分，置于逗号前</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-005）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-005">sp6-ch02-005</a></code> | <code>P1</code> | 批量主题：句中脚注锚点误置于逗号之后，应调至逗号之前（紧随所注成分）</h4>
+<ol>
+  <li><code>[六处的性质 / 第 8 段]</code> <code>识的生起虽然依赖根与相应所缘的接触，[5]但所缘出现在根门前，并不一定会生起识</code> → <code>识的生起虽然依赖根与相应所缘的接触[5]，但所缘出现在根门前，并不一定会生起识</code></li>
+  <li><code>[六处的性质 / 第 12 段列表第 3 项]</code> <code>不苦不乐（adukkhamasukha）：也称“舍”（upekkhā），[8]中性的、不乐也不苦的。</code> → <code>不苦不乐（adukkhamasukha）：也称“舍”（upekkhā）[8]，中性的、不乐也不苦的。</code></li>
+  <li><code>[附录一：三种智慧 / 第 4 段]</code> <code>无论是经藏（Sutta Piṭaka）[56]还是阿毗达摩（Abhidhamma），[57]思所成慧（cintāmaya-paññā）都排在第一位。</code> → <code>无论是经藏（Sutta Piṭaka）[56]还是阿毗达摩（Abhidhamma）[57]，思所成慧（cintāmaya-paññā）都排在第一位。</code>
+* <strong>理由</strong>：全章共此 3 处句中脚注锚点落在逗号后（同一句中的 <code>[56]</code> 及全章其余句内注码均紧随所注词语、置于逗号前），按中文出版物标点规范调整为「词[N]，」。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-004" data-rel="sp6-ch02-004" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-004">sp6-ch02-004</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L129 位置：六处的性质 / 第 18 段（“轮回流转”第 4 段）</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>“思想和造作”改“想法和作为”，与凡夫日常语境相合<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-009</b> · L129 · </div><div class="diff"><div class="old"><span class="lab">原</span>然而，在“轮回流转”中，受却是主导因素，决定了整个过程。可以说，受（vedanā）塑造了凡夫的一切<del>思</del>想和<del>造</del>作，凡夫的生活由受决定。在这个过程中，人体验感官印象，已不只是为了了解世间、健康地与世间互动，也开始把世间当作可供受用的对象。</div><div class="new"><span class="lab">现</span>然而，在“轮回流转”中，受却是主导因素，决定了整个过程。可以说，受（vedanā）塑造了凡夫的一切想<ins>法</ins>和作<ins>为</ins>，凡夫的生活由受决定。在这个过程中，人体验感官印象，已不只是为了了解世间、健康地与世间互动，也开始把世间当作可供受用的对象。</div></div><div class="why">“思想和造作”改“想法和作为”，与凡夫日常语境相合</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-004）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-004">sp6-ch02-004</a></code> | <code>P1</code> | 位置：六处的性质 / 第 18 段（“轮回流转”第 4 段）</h4>
+<ul>
+  <li><strong>原文</strong>：<code>可以说，受（vedanā）塑造了凡夫的一切思想和造作，凡夫的生活由受决定。</code></li>
+  <li><strong>改为</strong>：<code>可以说，受（vedanā）塑造了凡夫的一切想法和作为，凡夫的生活由受决定。</code></li>
+  <li><strong>理由</strong>：违背 <code>glossary-final.csv</code>（<code>thinking/thought</code> 条）「不用『思想』指心中的念头或意图（易读成思潮学说）」；此处指一般人在受的驱动下产生的念头与言行，改作「想法和作为」（或「思维和造作」）更贴近中文白话阅读习惯。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#2" data-rel="sp6-ch02-001 sp6-ch02-001#2" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#2">sp6-ch02-001#2</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">正向案例</span><span class="exp">E++/专家6</span><span class="loc">L200 补充说明（图 2.4 后）/ 第 3 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-002</b> · L200 · </div><div class="diff"><div class="old"><span class="lab">原</span>解释因果过程中的特定因素时，另一个常用来指根的术语是<del>“</del>触处<del>”</del>（phassāyatana），字面意思是“触之源”或“触的起源”。</div><div class="new"><span class="lab">现</span>解释因果过程中的特定因素时，另一个常用来指根的术语是触处（phassāyatana），字面意思是“触之源”或“触的起源”。</div></div><div class="why">T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#3" data-rel="sp6-ch02-001 sp6-ch02-001#3" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#3">sp6-ch02-001#3</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">正向案例</span><span class="exp">E++/专家6</span><span class="loc">L202 补充说明（图 2.4 后）/ 第 4 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-003</b> · L202 · <span class="note">（此处后来又有改动，显示的是底稿与现稿整行）</span></div><div class="diff"><div class="old"><span class="lab">原</span>指外处（āyatana）即所缘（ārammaṇa）的其他术语，还有<del>“</del>行境<del>”</del>（gocara，即“游行处”“觅食处”）和<del>“</del>境界<del>”</del>（visaya，即“所系之物”“活动领域”）。</div><div class="new"><span class="lab">现</span>指外处（āyatana）即所缘（ārammaṇa）的其他术语，还有行境（gocara，即“游行处”“觅食处”）和境界（visaya，即“所系之物”“活动领域”）。</div></div><div class="why">T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#4" data-rel="sp6-ch02-001 sp6-ch02-001#4" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#4">sp6-ch02-001#4</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">正向案例</span><span class="exp">E++/专家6</span><span class="loc">L202 补充说明（图 2.4 后）/ 第 4 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-034</b> · L202 · <span class="note">（此处后来又有改动，显示的是底稿与现稿整行）</span></div><div class="diff"><div class="old"><span class="lab">原</span>指外处（āyatana）即所缘（ārammaṇa）的其他术语，还有<del>“</del>行境<del>”</del>（gocara，即“游行处”“觅食处”）和<del>“</del>境界<del>”</del>（visaya，即“所系之物”“活动领域”）。</div><div class="new"><span class="lab">现</span>指外处（āyatana）即所缘（ārammaṇa）的其他术语，还有行境（gocara，即“游行处”“觅食处”）和境界（visaya，即“所系之物”“活动领域”）。</div></div><div class="why">T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-006" data-rel="sp6-ch02-006" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P2"><header><a class="id idl" data-id="sp6-ch02-006">sp6-ch02-006</a><span class="px px-P2">P2</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L210 位置：佛法中的各种“知” / 导语第 2 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>避免与上句“下面”重复<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-010</b> · L210 · </div><div class="diff"><div class="old"><span class="lab">原</span><del>佛法对“知”</del>有多种分类方式，下<del>面分别说明</del>。</div><div class="new"><span class="lab">现</span><ins>其中</ins>有多种分类方式，<ins>以</ins>下<ins>逐一介绍</ins>。</div></div><div class="why">避免与上句“下面”重复</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-006）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-006">sp6-ch02-006</a></code> | <code>P2</code> | 位置：佛法中的各种“知” / 导语第 2 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>佛法对“知”有多种分类方式，下面分别说明。</code></li>
+  <li><strong>改为</strong>：<code>其中有多种分类方式，以下逐一介绍。</code></li>
+  <li><strong>理由</strong>：前一段刚写「讨论了认知过程之后，下面简要说明佛法所说的几类“知”」，紧接另起一段又重复「佛法对“知”有多种分类方式，下面分别说明」，相邻两小段句式和「佛法」「下面……说明」字眼重复，略微换写后更流畅（同时保持原有分段结构）。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-007#1" data-rel="sp6-ch02-007 sp6-ch02-007#1" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-007#1">sp6-ch02-007#1</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L237 知的种类 / 三、智慧 / 信（saddhā）</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>词表：反思不用于 paññā／cintā 释义<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-011</b> · L237 · </div><div class="diff"><div class="old"><span class="lab">原</span>*   信（saddhā）：相信、信赖、由衷认同。信本身不等于已经了知，却可以成为通向了知的起点：人接受他人的教导，相信他人的智慧，愿意以他人的认识或其他信息来源为指引。如果能在信的基础上<del>反</del>思，运用已有的初步智慧，便可能逐步理解真相。如果所依从的认识确实可靠，又有善友（kalyāṇamitta）指导如何正确运用智慧，就尤其如此。反之，如果一味轻信，不懂得如理作意，所依从的人及其他信息来源又不可靠，加上缺少善友或亲近恶友，就可能更加迷惑。[\[20\]](#fn-fn20){:id=&quot;fr-fn20&quot;}</div><div class="new"><span class="lab">现</span>*   信（saddhā）：相信、信赖、由衷认同。信本身不等于已经了知，却可以成为通向了知的起点：人接受他人的教导，相信他人的智慧，愿意以他人的认识或其他信息来源为指引。如果能在信的基础上<ins>省</ins>思，运用已有的初步智慧，便可能逐步理解真相。如果所依从的认识确实可靠，又有善友（kalyāṇamitta）指导如何正确运用智慧，就尤其如此。反之，如果一味轻信，不懂得如理作意，所依从的人及其他信息来源又不可靠，加上缺少善友或亲近恶友，就可能更加迷惑。[\[20\]](#fn-fn20){:id=&quot;fr-fn20&quot;}</div></div><div class="why">词表：反思不用于 paññā／cintā 释义</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-007）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-007">sp6-ch02-007</a></code> | <code>P0</code> | 批量主题：严禁将「反思」用于 <code>paññā</code>（思所成慧）与 <code>cintā</code> 的释义（违背 <code>glossary-final.csv</code> <code>thinking/thought</code> 条）</h4>
+<ol>
+  <li><code>[知的种类 / 三、智慧 / 信（saddhā）]</code> <code>如果能在信的基础上反思，运用已有的初步智慧，便可能逐步理解真相。</code> → <code>如果能在信的基础上省思，运用已有的初步智慧，便可能逐步理解真相。</code></li>
+  <li><code>[培育智慧 / 三种方法列表第 1 项]</code> <code>思所成慧（cintāmaya-paññā）：由自己的反思和推理而生起的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：由自己的思惟和推理而生起的智慧。</code></li>
+  <li><code>[培育智慧 / 第 10 段]</code> <code>他人传授的知识（suta）、思惟和反思（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code> → <code>他人传授的知识（suta）、思惟（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code></li>
+  <li><code>[附录一：三种智慧 / 第 2 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源于思惟和反思的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源于思惟和推理的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 1 项]</code> <code>还不能完全依靠自己的反思能力时，就必须寻找一位老师</code> → <code>还不能完全依靠自己的思惟能力时，就必须寻找一位老师</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源自思惟、反思能力的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源自思惟能力的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 22 段无序列表第 3 项]</code> <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步反思和探究，产生思所成慧（cintāmaya-paññā）。</code> → <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步思惟和探究，产生思所成慧（cintāmaya-paññā）。</code>
+* <strong>理由</strong>：依 <code>glossary-final.csv</code>（<code>thinking/thought</code> 条），<code>cintā</code> 应作「思惟」，且明确规定「『反思』不用于 <code>sati</code>、<code>paññā</code> 的释义（现代义偏自我检讨）」；第 3 项更出现「思惟和反思（cintā）」的同义叠床。另「实践应用」第 4 段「反思自己的行为、反思自己如何迎合感官欲求」确指自我省察反省，予以保留，不作机械替换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-007#2" data-rel="sp6-ch02-007 sp6-ch02-007#2" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-007#2">sp6-ch02-007#2</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L382 培育智慧 / 三种方法列表第 1 项</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>词表：反思不用于 paññā／cintā 释义<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-012</b> · L382 · </div><div class="diff"><div class="old"><span class="lab">原</span>1.  思所成慧（cintāmaya-paññā）：由自己的<del>反</del>思和推理而生起的智慧。</div><div class="new"><span class="lab">现</span>1.  思所成慧（cintāmaya-paññā）：由自己的思<ins>惟</ins>和推理而生起的智慧。</div></div><div class="why">词表：反思不用于 paññā／cintā 释义</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-007）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-007">sp6-ch02-007</a></code> | <code>P0</code> | 批量主题：严禁将「反思」用于 <code>paññā</code>（思所成慧）与 <code>cintā</code> 的释义（违背 <code>glossary-final.csv</code> <code>thinking/thought</code> 条）</h4>
+<ol>
+  <li><code>[知的种类 / 三、智慧 / 信（saddhā）]</code> <code>如果能在信的基础上反思，运用已有的初步智慧，便可能逐步理解真相。</code> → <code>如果能在信的基础上省思，运用已有的初步智慧，便可能逐步理解真相。</code></li>
+  <li><code>[培育智慧 / 三种方法列表第 1 项]</code> <code>思所成慧（cintāmaya-paññā）：由自己的反思和推理而生起的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：由自己的思惟和推理而生起的智慧。</code></li>
+  <li><code>[培育智慧 / 第 10 段]</code> <code>他人传授的知识（suta）、思惟和反思（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code> → <code>他人传授的知识（suta）、思惟（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code></li>
+  <li><code>[附录一：三种智慧 / 第 2 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源于思惟和反思的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源于思惟和推理的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 1 项]</code> <code>还不能完全依靠自己的反思能力时，就必须寻找一位老师</code> → <code>还不能完全依靠自己的思惟能力时，就必须寻找一位老师</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源自思惟、反思能力的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源自思惟能力的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 22 段无序列表第 3 项]</code> <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步反思和探究，产生思所成慧（cintāmaya-paññā）。</code> → <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步思惟和探究，产生思所成慧（cintāmaya-paññā）。</code>
+* <strong>理由</strong>：依 <code>glossary-final.csv</code>（<code>thinking/thought</code> 条），<code>cintā</code> 应作「思惟」，且明确规定「『反思』不用于 <code>sati</code>、<code>paññā</code> 的释义（现代义偏自我检讨）」；第 3 项更出现「思惟和反思（cintā）」的同义叠床。另「实践应用」第 4 段「反思自己的行为、反思自己如何迎合感官欲求」确指自我省察反省，予以保留，不作机械替换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-008" data-rel="sp6-ch02-008" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-008">sp6-ch02-008</a><span class="px px-P0">P0</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L392 位置：培育智慧 / 附注 2.2</span><span class="badge b-采纳">认同不改</span></header><div class="reason"><b>理由：</b>冻结缩写后冒号待 Q-E-012 统一处理，本轮不单改<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div><div class="q"><span class="lab">原</span>参见 VbhA. 413；VismṬ.：Khandhaniddesavaṇṇanā, Paññāpabhedakathāvaṇṇanā。</div><div class="q"><span class="lab">议</span>参见 VbhA. 413；VismṬ.: Khandhaniddesavaṇṇanā, Paññāpabhedakathāvaṇṇanā。</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-008）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-008">sp6-ch02-008</a></code> | <code>P0</code> | 位置：培育智慧 / 附注 2.2</h4>
+<ul>
+  <li><strong>原文</strong>：<code>参见 VbhA. 413；VismṬ.：Khandhaniddesavaṇṇanā, Paññāpabhedakathāvaṇṇanā。</code></li>
+  <li><strong>改为</strong>：<code>参见 VbhA. 413；VismṬ.: Khandhaniddesavaṇṇanā, Paññāpabhedakathāvaṇṇanā。</code></li>
+  <li><strong>理由</strong>：本章其余所有巴利义注/复注出处缩写（如附注 2.3 及脚注 <code>[29]</code>、<code>[30]</code>、<code>[32]</code>、<code>[33]</code>、<code>[45]</code>、<code>[61]</code>）均按全书学术引用体例写作半角冒号加空格（<code>VismṬ.: </code>），唯独此处误植为全角冒号 <code>：</code>（此项仅为修正标点误植，未改变任何卷页或拉丁词拼写）。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-007#3" data-rel="sp6-ch02-007 sp6-ch02-007#3" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-007#3">sp6-ch02-007#3</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L398 培育智慧 / 第 10 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>词表：反思不用于 paññā／cintā 释义<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-013</b> · L398 · </div><div class="diff"><div class="old"><span class="lab">原</span>他人传授的知识（suta）、思惟<del>和反思</del>（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程，它们具体表现出来，便是前面所说的三种形式：想（saññā）、见（diṭṭhi）和智（ñāṇa）。可以说，想、见和智是学习、思考和修行的最终结果。</div><div class="new"><span class="lab">现</span>他人传授的知识（suta）、思惟（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程，它们具体表现出来，便是前面所说的三种形式：想（saññā）、见（diṭṭhi）和智（ñāṇa）。可以说，想、见和智是学习、思考和修行的最终结果。</div></div><div class="why">词表：反思不用于 paññā／cintā 释义</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-007）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-007">sp6-ch02-007</a></code> | <code>P0</code> | 批量主题：严禁将「反思」用于 <code>paññā</code>（思所成慧）与 <code>cintā</code> 的释义（违背 <code>glossary-final.csv</code> <code>thinking/thought</code> 条）</h4>
+<ol>
+  <li><code>[知的种类 / 三、智慧 / 信（saddhā）]</code> <code>如果能在信的基础上反思，运用已有的初步智慧，便可能逐步理解真相。</code> → <code>如果能在信的基础上省思，运用已有的初步智慧，便可能逐步理解真相。</code></li>
+  <li><code>[培育智慧 / 三种方法列表第 1 项]</code> <code>思所成慧（cintāmaya-paññā）：由自己的反思和推理而生起的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：由自己的思惟和推理而生起的智慧。</code></li>
+  <li><code>[培育智慧 / 第 10 段]</code> <code>他人传授的知识（suta）、思惟和反思（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code> → <code>他人传授的知识（suta）、思惟（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code></li>
+  <li><code>[附录一：三种智慧 / 第 2 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源于思惟和反思的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源于思惟和推理的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 1 项]</code> <code>还不能完全依靠自己的反思能力时，就必须寻找一位老师</code> → <code>还不能完全依靠自己的思惟能力时，就必须寻找一位老师</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源自思惟、反思能力的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源自思惟能力的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 22 段无序列表第 3 项]</code> <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步反思和探究，产生思所成慧（cintāmaya-paññā）。</code> → <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步思惟和探究，产生思所成慧（cintāmaya-paññā）。</code>
+* <strong>理由</strong>：依 <code>glossary-final.csv</code>（<code>thinking/thought</code> 条），<code>cintā</code> 应作「思惟」，且明确规定「『反思』不用于 <code>sati</code>、<code>paññā</code> 的释义（现代义偏自我检讨）」；第 3 项更出现「思惟和反思（cintā）」的同义叠床。另「实践应用」第 4 段「反思自己的行为、反思自己如何迎合感官欲求」确指自我省察反省，予以保留，不作机械替换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#5" data-rel="sp6-ch02-001 sp6-ch02-001#5" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#5">sp6-ch02-001#5</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">正向案例</span><span class="exp">E++/专家6</span><span class="loc">L410 人类的活动与成就 / 列表 1.(1)</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-004</b> · L410 · </div><div class="diff"><div class="old"><span class="lab">原</span>    1.  人与人之间听闻、教导或传承的知识，巴利语称为 suta。佛法十分重视这种听闻与学习。就培育智慧而言，它称为<del>“</del>他人教导<del>”</del>（paratoghosa），字面意思是“他人的言说”。佛法尤其看重善的教导，把它作为正见（sammā-diṭṭhi）的基础和条件。[\[40\]](#fn-fn40){:id=&quot;fr-fn40&quot;}这种知识（suta）包括正规教育、媒体新闻、书本知识，以及记载下来的历史，甚至《巴利三藏》中的经文也属于这种知识，大多数经文都以“如是我闻”（evaṁ me sutaṁ）开头。</div><div class="new"><span class="lab">现</span>    1.  人与人之间听闻、教导或传承的知识，巴利语称为 suta。佛法十分重视这种听闻与学习。就培育智慧而言，它称为他人教导（paratoghosa），字面意思是“他人的言说”。佛法尤其看重善的教导，把它作为正见（sammā-diṭṭhi）的基础和条件。[\[40\]](#fn-fn40){:id=&quot;fr-fn40&quot;}这种知识（suta）包括正规教育、媒体新闻、书本知识，以及记载下来的历史，甚至《巴利三藏》中的经文也属于这种知识，大多数经文都以“如是我闻”（evaṁ me sutaṁ）开头。</div></div><div class="why">T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-009" data-rel="sp6-ch02-009" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-009">sp6-ch02-009</a><span class="px px-P0">P0</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L427 位置：人类的活动与成就 / 五种认识依据列表第 3 项</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>三种推理各标巴利，依理推度与 ākāraparivitakka 对应<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-018</b> · L427 · </div><div class="diff"><div class="old"><span class="lab">原</span>3.  凭推理形成的认识（takka、naya、ākāraparivitakka）：包括运用逻辑（takka）、演绎思维（anumāna）和依理推度。</div><div class="new"><span class="lab">现</span>3.  凭推理形成的认识（takka、naya、ākāraparivitakka）：包括运用逻辑（takka）、演绎思维（anumāna）和依理推度<ins>（ākāraparivitakka）</ins>。</div></div><div class="why">三种推理各标巴利，依理推度与 ākāraparivitakka 对应</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-009）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-009">sp6-ch02-009</a></code> | <code>P0</code> | 位置：人类的活动与成就 / 五种认识依据列表第 3 项</h4>
+<ul>
+  <li><strong>原文</strong>：<code>3.  凭推理形成的认识（takka、naya、ākāraparivitakka）：包括运用逻辑（takka）、演绎思维（anumāna）和依理推度。</code></li>
+  <li><strong>改为</strong>：<code>3.  凭推理形成的认识（takka、naya、ākāraparivitakka）：包括运用逻辑（takka）、演绎思维（anumāna）和依理推度（ākāraparivitakka）。</code></li>
+  <li><strong>理由</strong>：句中并列列举三种推理认知方式，前两项均带巴利括注，第三项「依理推度」却漏注巴利原词，违反 <code>revision-guide.md</code> 1.7 <code>T40-11</code>（同一句并列项巴利加注对称）及 <code>T40-17</code> 第 2 类规则。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-010" data-rel="sp6-ch02-010" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-010">sp6-ch02-010</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L453 位置：两种层次的真理 / 附注 2.3 第 1 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>语序顺<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-019</b> · L453 · </div><div class="diff"><div class="old"><span class="lab">原</span>&gt; <del>两层真理的概念在</del>《论事》（Kathāvatthu）中已开始清晰成形<del>，尽管该书尚未明确区分术语</del>。世俗谛（sammati-sacca）一词见于 Kvu. 311，真实胜义（sacchikattha-paramattha）和胜义（paramattha）见于 Kvu. 1-69。</div><div class="new"><span class="lab">现</span>&gt; <ins>虽然</ins>《论事》（Kathāvatthu）<ins>尚未明确区分术语，但两层真理的概念在该书</ins>中已开始清晰成形。世俗谛（sammati-sacca）一词见于 Kvu. 311，真实胜义（sacchikattha-paramattha）和胜义（paramattha）见于 Kvu. 1-69。</div></div><div class="why">语序顺</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-010）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-010">sp6-ch02-010</a></code> | <code>P1</code> | 位置：两种层次的真理 / 附注 2.3 第 1 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>两层真理的概念在《论事》（Kathāvatthu）中已开始清晰成形，尽管该书尚未明确区分术语。</code></li>
+  <li><strong>改为</strong>：<code>虽然《论事》（Kathāvatthu）尚未明确区分术语，但两层真理的概念在该书中已开始清晰成形。</code></li>
+  <li><strong>理由</strong>：英文让步从句（<code>although...</code>）后置的翻译腔，按 <code>reader-style-guide.md</code>「第三章重做」第 3 条将让步从句前置，使中文语序顺畅。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-011#1" data-rel="sp6-ch02-011 sp6-ch02-011#1" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P2"><header><a class="id idl" data-id="sp6-ch02-011#1">sp6-ch02-011#1</a><span class="px px-P2">P2</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L528 佛陀关于六处的开示 / 《世间经》（SN 35.107）第 3 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>同经首句作“依”，节略句一致<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-020</b> · L528 · </div><div class="diff"><div class="old"><span class="lab">原</span>&gt; 依<del>于</del>耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的生起。</div><div class="new"><span class="lab">现</span>&gt; 依耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的生起。</div></div><div class="why">同经首句作“依”，节略句一致</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-011）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-011">sp6-ch02-011</a></code> | <code>P2</code> | 批量主题：同经节略句与首句句式统一（去掉多余“于”字）</h4>
+<ol>
+  <li><code>[佛陀关于六处的开示 / 《世间经》（SN 35.107）第 3 段]</code> <code>依于耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的生起。</code> → <code>依耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的生起。</code></li>
+  <li><code>[佛陀关于六处的开示 / 《世间经》（SN 35.107）第 5 段]</code> <code>依于耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的灭去。</code> → <code>依耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的灭去。</code>
+* <strong>理由</strong>：同经上文第 2、4 段均作「依眼和色，眼识生起」，紧接的略写句却多出一个「于」字作「依于耳和声……」，按经文前后一致原则统一为「依耳和声……」。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-011#2" data-rel="sp6-ch02-011 sp6-ch02-011#2" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P2"><header><a class="id idl" data-id="sp6-ch02-011#2">sp6-ch02-011#2</a><span class="px px-P2">P2</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L532 佛陀关于六处的开示 / 《世间经》（SN 35.107）第 5 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>同经首句作“依”，节略句一致<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-021</b> · L532 · </div><div class="diff"><div class="old"><span class="lab">原</span>&gt; 依<del>于</del>耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的灭去。  </div><div class="new"><span class="lab">现</span>&gt; 依耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的灭去。  </div></div><div class="why">同经首句作“依”，节略句一致</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-011）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-011">sp6-ch02-011</a></code> | <code>P2</code> | 批量主题：同经节略句与首句句式统一（去掉多余“于”字）</h4>
+<ol>
+  <li><code>[佛陀关于六处的开示 / 《世间经》（SN 35.107）第 3 段]</code> <code>依于耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的生起。</code> → <code>依耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的生起。</code></li>
+  <li><code>[佛陀关于六处的开示 / 《世间经》（SN 35.107）第 5 段]</code> <code>依于耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的灭去。</code> → <code>依耳和声……鼻和香……舌和味……身和触……意和法，意识生起……这是世间的灭去。</code>
+* <strong>理由</strong>：同经上文第 2、4 段均作「依眼和色，眼识生起」，紧接的略写句却多出一个「于」字作「依于耳和声……」，按经文前后一致原则统一为「依耳和声……」。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-012" data-rel="sp6-ch02-012" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-012">sp6-ch02-012</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L548 位置：佛陀关于六处的开示 / 《琵琶经》（SN 35.246）</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>称呼前置，经文体例<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-022</b> · L548 · </div><div class="diff"><div class="old"><span class="lab">原</span>&gt; <del>假设，</del>比丘们，稻谷已经成熟，看守人却疏忽大意。如果一头喜欢吃稻谷的公牛进入稻田，它可能会随心所欲地放纵自己。同样，未受教导的凡夫对六触处不加防护，也会在五欲境中随心所欲地放纵自己。  </div><div class="new"><span class="lab">现</span>&gt; 比丘们，<ins>假设</ins>稻谷已经成熟，看守人却疏忽大意。如果一头喜欢吃稻谷的公牛进入稻田，它可能会随心所欲地放纵自己。同样，未受教导的凡夫对六触处不加防护，也会在五欲境中随心所欲地放纵自己。  </div></div><div class="why">称呼前置，经文体例</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-012）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-012">sp6-ch02-012</a></code> | <code>P1</code> | 位置：佛陀关于六处的开示 / 《琵琶经》（SN 35.246）</h4>
+<ul>
+  <li><strong>原文</strong>：<code>假设，比丘们，稻谷已经成熟，看守人却疏忽大意。</code></li>
+  <li><strong>改为</strong>：<code>比丘们，假设稻谷已经成熟，看守人却疏忽大意。</code></li>
+  <li><strong>理由</strong>：英语 <code>Suppose, bhikkhus, ...</code> 语序直译，将呼格「比丘们」夹在「假设」之后造成顿挫；同节其余经文皆以「比丘们，」领起，调整后符合汉译经文惯用语序。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-013" data-rel="sp6-ch02-013" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-013">sp6-ch02-013</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L573 位置：佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 6 段</span><span class="badge b-采纳">认同不改</span></header><div class="reason"><b>理由：</b>“这里，鬘童子”已称呼居中自然，“在这方面”反显生硬<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div><div class="q"><span class="lab">原</span>“这里，鬘童子，关于你所见、所闻、所感、所知的诸法：在所见中，仅有所见；</div><div class="q"><span class="lab">议</span>“鬘童子，在这方面，关于你所见、所闻、所感、所知的诸法：在所见中，仅有所见；</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-013）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-013">sp6-ch02-013</a></code> | <code>P1</code> | 位置：佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 6 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>“这里，鬘童子，关于你所见、所闻、所感、所知的诸法：在所见中，仅有所见；</code></li>
+  <li><strong>改为</strong>：<code>“鬘童子，在这方面，关于你所见、所闻、所感、所知的诸法：在所见中，仅有所见；</code></li>
+  <li><strong>理由</strong>：句首「这里，鬘童子，」系英文 <code>Here, Māluṅkyaputta,</code> 的直译腔，中文读来易误解为指代处所；调整呼格位置并化译转接，语气更自然。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-014#1" data-rel="sp6-ch02-014 sp6-ch02-014#1" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-014#1">sp6-ch02-014#1</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L579 佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 9 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>同一说话人连续多段，中间段不收引号（摩罗迦子偈至末段才收）<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-023</b> · L579 · </div><div class="diff"><div class="old"><span class="lab">原</span>&gt; “许多受由此可见之色而生，内心被贪婪和苦恼所扰。这样累积苦的人，涅槃（nibbāna）离他很遥远。<del>”</del></div><div class="new"><span class="lab">现</span>&gt; “许多受由此可见之色而生，内心被贪婪和苦恼所扰。这样累积苦的人，涅槃（nibbāna）离他很遥远。</div></div><div class="why">同一说话人连续多段，中间段不收引号（摩罗迦子偈至末段才收）</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-014）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-014">sp6-ch02-014</a></code> | <code>P0</code> | 批量主题：同一说话人连续多段引语的中间段末误加后引号（应删去中间段末后引号）</h4>
+<ol>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 9 段]</code> <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。”</code> → <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。</code></li>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 10 段]</code> <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。”</code> → <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。</code></li>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 12 段]</code> <code>不这样累积苦的人，涅槃（nibbāna）离他近在咫尺。”</code> → <code>不这样累积苦的人，涅槃（nibbāna）离他近在咫尺。</code>
+* <strong>理由</strong>：自第 8 段「“我明白了，尊者……」起至第 13 段末，均为尊者鬘童子一人的连续陈词与偈诵。按中文出版标点规范（GB/T 15834—2011），一人独白分多段引述时，各段开头用前引号，仅最末一段（第 13 段）末尾加后引号，中间段落末尾误加后引号会令读者误以为说话人频繁中断切换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-014#2" data-rel="sp6-ch02-014 sp6-ch02-014#2" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-014#2">sp6-ch02-014#2</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L581 佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 10 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>同一说话人连续多段，中间段不收引号（摩罗迦子偈至末段才收）<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-024</b> · L581 · </div><div class="diff"><div class="old"><span class="lab">原</span>&gt; “当人忘失正念而听声……嗅香……尝味……触境……知法时……这样累积苦的人，涅槃（nibbāna）离他很遥远。<del>”</del></div><div class="new"><span class="lab">现</span>&gt; “当人忘失正念而听声……嗅香……尝味……触境……知法时……这样累积苦的人，涅槃（nibbāna）离他很遥远。</div></div><div class="why">同一说话人连续多段，中间段不收引号（摩罗迦子偈至末段才收）</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-014）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-014">sp6-ch02-014</a></code> | <code>P0</code> | 批量主题：同一说话人连续多段引语的中间段末误加后引号（应删去中间段末后引号）</h4>
+<ol>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 9 段]</code> <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。”</code> → <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。</code></li>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 10 段]</code> <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。”</code> → <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。</code></li>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 12 段]</code> <code>不这样累积苦的人，涅槃（nibbāna）离他近在咫尺。”</code> → <code>不这样累积苦的人，涅槃（nibbāna）离他近在咫尺。</code>
+* <strong>理由</strong>：自第 8 段「“我明白了，尊者……」起至第 13 段末，均为尊者鬘童子一人的连续陈词与偈诵。按中文出版标点规范（GB/T 15834—2011），一人独白分多段引述时，各段开头用前引号，仅最末一段（第 13 段）末尾加后引号，中间段落末尾误加后引号会令读者误以为说话人频繁中断切换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-014#3" data-rel="sp6-ch02-014 sp6-ch02-014#3" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-014#3">sp6-ch02-014#3</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L585 佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 12 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>同一说话人连续多段，中间段不收引号（摩罗迦子偈至末段才收）<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-025</b> · L585 · </div><div class="diff"><div class="old"><span class="lab">原</span>&gt; “人如此具念而行，即使在见色和领纳诸受时，苦也已耗尽，不再累积。不这样累积苦的人，涅槃（nibbāna）离他近在咫尺。<del>”</del></div><div class="new"><span class="lab">现</span>&gt; “人如此具念而行，即使在见色和领纳诸受时，苦也已耗尽，不再累积。不这样累积苦的人，涅槃（nibbāna）离他近在咫尺。</div></div><div class="why">同一说话人连续多段，中间段不收引号（摩罗迦子偈至末段才收）</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-014）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-014">sp6-ch02-014</a></code> | <code>P0</code> | 批量主题：同一说话人连续多段引语的中间段末误加后引号（应删去中间段末后引号）</h4>
+<ol>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 9 段]</code> <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。”</code> → <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。</code></li>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 10 段]</code> <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。”</code> → <code>这样累积苦的人，涅槃（nibbāna）离他很遥远。</code></li>
+  <li><code>[佛陀关于六处的开示 / 《摩罗迦子经》（SN 35.95）第 12 段]</code> <code>不这样累积苦的人，涅槃（nibbāna）离他近在咫尺。”</code> → <code>不这样累积苦的人，涅槃（nibbāna）离他近在咫尺。</code>
+* <strong>理由</strong>：自第 8 段「“我明白了，尊者……」起至第 13 段末，均为尊者鬘童子一人的连续陈词与偈诵。按中文出版标点规范（GB/T 15834—2011），一人独白分多段引述时，各段开头用前引号，仅最末一段（第 13 段）末尾加后引号，中间段落末尾误加后引号会令读者误以为说话人频繁中断切换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-015" data-rel="sp6-ch02-015" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-015">sp6-ch02-015</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L626 位置：实践应用 / 第 6 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>分号改句号，句子分开<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-026</b> · L626 · </div><div class="diff"><div class="old"><span class="lab">原</span>六处是愉悦与痛苦、幸福与不幸的来源<del>；</del>对大多数普通、未觉醒的人来说，这直接关系到他们生活的主要目标，以及<del>他们在</del>几乎所有活动中所作的不懈努力：人们竭力追求愉悦和幸福，避开痛苦和不幸。</div><div class="new"><span class="lab">现</span>六处是愉悦与痛苦、幸福与不幸的来源<ins>。</ins>对大多数普通、未觉醒的人来说，这直接关系到他们生活的主要目标，以及几乎所有活动中所作的不懈努力：人们竭力追求愉悦和幸福，避开痛苦和不幸。</div></div><div class="why">分号改句号，句子分开</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-015）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-015">sp6-ch02-015</a></code> | <code>P1</code> | 位置：实践应用 / 第 6 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>六处是愉悦与痛苦、幸福与不幸的来源；对大多数普通、未觉醒的人来说，这直接关系到他们生活的主要目标，以及他们在几乎所有活动中所作的不懈努力：人们竭力追求愉悦和幸福，避开痛苦和不幸。</code></li>
+  <li><strong>改为</strong>：<code>六处是愉悦与痛苦、幸福与不幸的来源。对大多数普通、未觉醒的人来说，这直接关系到他们生活的主要目标，以及几乎所有活动中所作的不懈努力：人们竭力追求愉悦和幸福，避开痛苦和不幸。</code></li>
+  <li><strong>理由</strong>：原句以分号连接非并列的阐释关系，且同句又叠用冒号，不符合 <code>revision-guide.md</code> 1.7 <code>T40-3</code> 第 3 款；在「来源」后断为句号，语流更清晰，同时略去「在几乎所有活动中」的冗余「在」字。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-016" data-rel="sp6-ch02-016" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-016">sp6-ch02-016</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L628 位置：实践应用 / 第 7 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>长句以“原因有很多：或是……或是……”分列，避免句中再用“即”<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-027</b> · L628 · </div><div class="diff"><div class="old"><span class="lab">原</span>许多人费尽力气追求世俗享乐之后，常常筋疲力尽，却感到失望<del>，</del>原因有很多：欲望<del>可能</del>没有满足；或<del>者</del>尝到甜头的同时，也得面对生活带来的苦涩，<del>即</del>有时欲乐增加了，心理上的痛苦和烦恼也随之增加，甚至盖过<del>了</del>欲乐，最终付出的代价比得到的回报还高，追求欲乐也就不值得了；或<del>者</del>虽然得到了满足，却不及预期；又或<del>者</del>达到了目标，却发现安乐始终捉摸不到。有些人用尽一生追逐真正的安乐，却始终找不到。</div><div class="new"><span class="lab">现</span>许多人费尽力气追求世俗享乐之后，常常筋疲力尽，却感到失望<ins>。</ins>原因有很多：<ins>或是</ins>欲望没有满足；或<ins>是</ins>尝到甜头的同时，也得面对生活带来的苦涩，有时欲乐增加了，心理上的痛苦和烦恼也随之增加，甚至盖过欲乐，最终付出的代价比得到的回报还高，追求欲乐也就不值得了；或<ins>是</ins>虽然得到了满足，却不及预期；又或<ins>是</ins>达到了目标，却发现安乐始终捉摸不到。有些人用尽一生追逐真正的安乐，却始终找不到。</div></div><div class="why">长句以“原因有很多：或是……或是……”分列，避免句中再用“即”</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-016）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-016">sp6-ch02-016</a></code> | <code>P1</code> | 位置：实践应用 / 第 7 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>许多人费尽力气追求世俗享乐之后，常常筋疲力尽，却感到失望，原因有很多：欲望可能没有满足；或者尝到甜头的同时，也得面对生活带来的苦涩，即有时欲乐增加了，心理上的痛苦和烦恼也随之增加，甚至盖过了欲乐，最终付出的代价比得到的回报还高，追求欲乐也就不值得了；或者虽然得到了满足，却不及预期；又或者达到了目标，却发现安乐始终捉摸不到。</code></li>
+  <li><strong>改为</strong>：<code>许多人费尽力气追求世俗享乐之后，常常筋疲力尽，却感到失望。原因有很多：或是欲望没有满足；或是尝到甜头的同时，也得面对生活带来的苦涩——有时欲乐增加了，心理上的痛苦和烦恼也随之增加，甚至盖过欲乐，最终付出的代价比得到的回报还高，反而不值得追求了；或是虽然得到了满足，却不及预期；又或是达到了目标，却发现安乐始终捉摸不到。</code></li>
+  <li><strong>理由</strong>：原句长达近 160 字，冒号后套多层分号与「，即……，」长插入，读来一口气接不上；在「感到失望」后断句，并将「，即有时……」改用单破折号（本段仅此 1 处，符合 <code>T40-2</code>）及整齐的「或是……或是……」句式，阅读节奏明显改善。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-017" data-rel="sp6-ch02-017" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P2"><header><a class="id idl" data-id="sp6-ch02-017">sp6-ch02-017</a><span class="px px-P2">P2</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L650 位置：实践应用 / 第 18 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>补“并”，两个“思惟”分句关系清楚<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-028</b> · L650 · </div><div class="diff"><div class="old"><span class="lab">原</span>这里强调的另一个修行要素是如理作意（yoniso-manasikāra），属于慧（paññā）。这个因素是在接触所缘之后运用的：这时思惟所缘，以便充分理解它，思惟各种对象的乐味与过患，以及不依赖它们时的自由和安乐。这样，有为法的利弊得失就不会左右人的苦乐和命运。</div><div class="new"><span class="lab">现</span>这里强调的另一个修行要素是如理作意（yoniso-manasikāra），属于慧（paññā）。这个因素是在接触所缘之后运用的：这时思惟所缘，以便充分理解它，<ins>并</ins>思惟各种对象的乐味与过患，以及不依赖它们时的自由和安乐。这样，有为法的利弊得失就不会左右人的苦乐和命运。</div></div><div class="why">补“并”，两个“思惟”分句关系清楚</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-017）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-017">sp6-ch02-017</a></code> | <code>P2</code> | 位置：实践应用 / 第 18 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>这个因素是在接触所缘之后运用的：这时思惟所缘，以便充分理解它，思惟各种对象的乐味与过患，以及不依赖它们时的自由和安乐。</code></li>
+  <li><strong>改为</strong>：<code>这个因素是在接触所缘之后运用的：这时思惟所缘，以便充分理解它，并思惟各种对象的乐味与过患，以及不依赖它们时的自由和安乐。</code></li>
+  <li><strong>理由</strong>：原句「以便充分理解它，思惟各种对象的……」两项动作之间缺少连接词，句气略显突兀，补「并」字使句意连贯。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-007#4" data-rel="sp6-ch02-007 sp6-ch02-007#4" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-007#4">sp6-ch02-007#4</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L660 附录一：三种智慧 / 第 2 段列表第 2 项</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>词表：反思不用于 paññā／cintā 释义<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-014</b> · L660 · </div><div class="diff"><div class="old"><span class="lab">原</span>2.  思所成慧（cintāmaya-paññā）：源于思惟和<del>反思</del>的智慧。</div><div class="new"><span class="lab">现</span>2.  思所成慧（cintāmaya-paññā）：源于思惟和<ins>推理</ins>的智慧。</div></div><div class="why">词表：反思不用于 paññā／cintā 释义</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-007）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-007">sp6-ch02-007</a></code> | <code>P0</code> | 批量主题：严禁将「反思」用于 <code>paññā</code>（思所成慧）与 <code>cintā</code> 的释义（违背 <code>glossary-final.csv</code> <code>thinking/thought</code> 条）</h4>
+<ol>
+  <li><code>[知的种类 / 三、智慧 / 信（saddhā）]</code> <code>如果能在信的基础上反思，运用已有的初步智慧，便可能逐步理解真相。</code> → <code>如果能在信的基础上省思，运用已有的初步智慧，便可能逐步理解真相。</code></li>
+  <li><code>[培育智慧 / 三种方法列表第 1 项]</code> <code>思所成慧（cintāmaya-paññā）：由自己的反思和推理而生起的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：由自己的思惟和推理而生起的智慧。</code></li>
+  <li><code>[培育智慧 / 第 10 段]</code> <code>他人传授的知识（suta）、思惟和反思（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code> → <code>他人传授的知识（suta）、思惟（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code></li>
+  <li><code>[附录一：三种智慧 / 第 2 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源于思惟和反思的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源于思惟和推理的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 1 项]</code> <code>还不能完全依靠自己的反思能力时，就必须寻找一位老师</code> → <code>还不能完全依靠自己的思惟能力时，就必须寻找一位老师</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源自思惟、反思能力的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源自思惟能力的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 22 段无序列表第 3 项]</code> <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步反思和探究，产生思所成慧（cintāmaya-paññā）。</code> → <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步思惟和探究，产生思所成慧（cintāmaya-paññā）。</code>
+* <strong>理由</strong>：依 <code>glossary-final.csv</code>（<code>thinking/thought</code> 条），<code>cintā</code> 应作「思惟」，且明确规定「『反思』不用于 <code>sati</code>、<code>paññā</code> 的释义（现代义偏自我检讨）」；第 3 项更出现「思惟和反思（cintā）」的同义叠床。另「实践应用」第 4 段「反思自己的行为、反思自己如何迎合感官欲求」确指自我省察反省，予以保留，不作机械替换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-005#3" data-rel="sp6-ch02-005 sp6-ch02-005#3" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-005#3">sp6-ch02-005#3</a><span class="px px-P1">P1</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L667 附录一：三种智慧 / 第 4 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>脚注锚点紧随所注成分，置于逗号前<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-033</b> · L667 · <span class="note">（此处后来又有改动，显示的是底稿与现稿整行）</span></div><div class="diff"><div class="old"><span class="lab">原</span>在大多数关于这三种智慧的阐述中，闻所成慧（sutamaya-paññā）排在首位，但在原始典籍中，无论是经藏（Sutta Piṭaka）[\[56\]](#fn-fn56){:id=&quot;fr-fn56&quot;}还是阿毗达摩（Abhidhamma）<del>，</del>[\[57\]](#fn-fn57){:id=&quot;fr-fn57&quot;}思所成慧（cintāmaya-paññā）都排在第一位。例外是《导论》（Nettipakaraṇa），缅甸的南传佛教传统把它纳入《巴利三藏》，作为经藏小部的一部分。在《导论》中，闻所成慧（sutamaya-paññā）排在第一。[\[58\]](#fn-fn58){:id=&quot;fr-fn58&quot;}在义注和复注中，这三<del>个因素</del>越来越多地称为闻所成智（sutamaya-ñāṇa）、思所成智（cintāmaya-ñāṇa）和修所成智（bhāvanāmaya-ñāṇa），即分别经学习、思惟和修行所生起的“智”。</div><div class="new"><span class="lab">现</span>在大多数关于这三种智慧的阐述中，闻所成慧（sutamaya-paññā）排在首位，但在原始典籍中，无论是经藏（Sutta Piṭaka）[\[56\]](#fn-fn56){:id=&quot;fr-fn56&quot;}还是阿毗达摩（Abhidhamma）[\[57\]](#fn-fn57){:id=&quot;fr-fn57&quot;}<ins>，</ins>思所成慧（cintāmaya-paññā）都排在第一位。例外是《导论》（Nettipakaraṇa），缅甸的南传佛教传统把它纳入《巴利三藏》，作为经藏小部的一部分。在《导论》中，闻所成慧（sutamaya-paññā）排在第一。[\[58\]](#fn-fn58){:id=&quot;fr-fn58&quot;}在义注和复注中，这三<ins>种智慧</ins>越来越多地称为闻所成智（sutamaya-ñāṇa）、思所成智（cintāmaya-ñāṇa）和修所成智（bhāvanāmaya-ñāṇa），即分别经学习、思惟和修行所生起的“智”。</div></div><div class="why">脚注锚点紧随所注成分，置于逗号前</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-005）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-005">sp6-ch02-005</a></code> | <code>P1</code> | 批量主题：句中脚注锚点误置于逗号之后，应调至逗号之前（紧随所注成分）</h4>
+<ol>
+  <li><code>[六处的性质 / 第 8 段]</code> <code>识的生起虽然依赖根与相应所缘的接触，[5]但所缘出现在根门前，并不一定会生起识</code> → <code>识的生起虽然依赖根与相应所缘的接触[5]，但所缘出现在根门前，并不一定会生起识</code></li>
+  <li><code>[六处的性质 / 第 12 段列表第 3 项]</code> <code>不苦不乐（adukkhamasukha）：也称“舍”（upekkhā），[8]中性的、不乐也不苦的。</code> → <code>不苦不乐（adukkhamasukha）：也称“舍”（upekkhā）[8]，中性的、不乐也不苦的。</code></li>
+  <li><code>[附录一：三种智慧 / 第 4 段]</code> <code>无论是经藏（Sutta Piṭaka）[56]还是阿毗达摩（Abhidhamma），[57]思所成慧（cintāmaya-paññā）都排在第一位。</code> → <code>无论是经藏（Sutta Piṭaka）[56]还是阿毗达摩（Abhidhamma）[57]，思所成慧（cintāmaya-paññā）都排在第一位。</code>
+* <strong>理由</strong>：全章共此 3 处句中脚注锚点落在逗号后（同一句中的 <code>[56]</code> 及全章其余句内注码均紧随所注词语、置于逗号前），按中文出版物标点规范调整为「词[N]，」。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-018" data-rel="sp6-ch02-018" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-018">sp6-ch02-018</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L667 位置：附录一：三种智慧 / 第 4 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>“这三个因素”指三种智慧，明确所指<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-035</b> · L667 · <span class="note">（此处后来又有改动，显示的是底稿与现稿整行）</span></div><div class="diff"><div class="old"><span class="lab">原</span>在大多数关于这三种智慧的阐述中，闻所成慧（sutamaya-paññā）排在首位，但在原始典籍中，无论是经藏（Sutta Piṭaka）[\[56\]](#fn-fn56){:id=&quot;fr-fn56&quot;}还是阿毗达摩（Abhidhamma）<del>，</del>[\[57\]](#fn-fn57){:id=&quot;fr-fn57&quot;}思所成慧（cintāmaya-paññā）都排在第一位。例外是《导论》（Nettipakaraṇa），缅甸的南传佛教传统把它纳入《巴利三藏》，作为经藏小部的一部分。在《导论》中，闻所成慧（sutamaya-paññā）排在第一。[\[58\]](#fn-fn58){:id=&quot;fr-fn58&quot;}在义注和复注中，这三<del>个因素</del>越来越多地称为闻所成智（sutamaya-ñāṇa）、思所成智（cintāmaya-ñāṇa）和修所成智（bhāvanāmaya-ñāṇa），即分别经学习、思惟和修行所生起的“智”。</div><div class="new"><span class="lab">现</span>在大多数关于这三种智慧的阐述中，闻所成慧（sutamaya-paññā）排在首位，但在原始典籍中，无论是经藏（Sutta Piṭaka）[\[56\]](#fn-fn56){:id=&quot;fr-fn56&quot;}还是阿毗达摩（Abhidhamma）[\[57\]](#fn-fn57){:id=&quot;fr-fn57&quot;}<ins>，</ins>思所成慧（cintāmaya-paññā）都排在第一位。例外是《导论》（Nettipakaraṇa），缅甸的南传佛教传统把它纳入《巴利三藏》，作为经藏小部的一部分。在《导论》中，闻所成慧（sutamaya-paññā）排在第一。[\[58\]](#fn-fn58){:id=&quot;fr-fn58&quot;}在义注和复注中，这三<ins>种智慧</ins>越来越多地称为闻所成智（sutamaya-ñāṇa）、思所成智（cintāmaya-ñāṇa）和修所成智（bhāvanāmaya-ñāṇa），即分别经学习、思惟和修行所生起的“智”。</div></div><div class="why">“这三个因素”指三种智慧，明确所指</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-018）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-018">sp6-ch02-018</a></code> | <code>P1</code> | 位置：附录一：三种智慧 / 第 4 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>在义注和复注中，这三个因素越来越多地称为闻所成智（sutamaya-ñāṇa）、思所成智（cintamaya-ñāṇa）和修所成智（bhāvanāmaya-ñāṇa），即分别经学习、思惟和修行所生起的“智”。</code></li>
+  <li><strong>改为</strong>：<code>在义注和复注中，这三种智慧越来越多地称为闻所成智（sutamaya-ñāṇa）、思所成智（cintamaya-ñāṇa）和修所成智（bhāvanāmaya-ñāṇa），即分别经学习、思惟和修行所生起的“智”。</code></li>
+  <li><strong>理由</strong>：前文均称「这三种智慧」，此处却照英文直译作「这三个因素」，造成前后指称不统一且有术语扁平化倾向。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#6" data-rel="sp6-ch02-001 sp6-ch02-001#6" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#6">sp6-ch02-001#6</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">正向案例</span><span class="exp">E++/专家6</span><span class="loc">L680 附录一：三种智慧 / 第 7 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-005</b> · L680 · </div><div class="diff"><div class="old"><span class="lab">原</span>思所成慧（cintāmaya-paññā）排在首位时，考察的起点是<del>“</del>大丈夫<del>”</del>（mahāpurisa），即佛陀或独觉佛（paccekabuddha）。这样的人不依赖他人的教导，自己发现并揭示真理，他能自己运用如理作意，全面地探究、联系、追溯经验，直到洞察真理。他从思所成慧（cintāmaya-paññā）直接进入修所成慧（bhāvanāmaya-paññā），根本不需要依赖闻所成慧（sutamaya-paññā）。</div><div class="new"><span class="lab">现</span>思所成慧（cintāmaya-paññā）排在首位时，考察的起点是大丈夫（mahāpurisa），即佛陀或独觉佛（paccekabuddha）。这样的人不依赖他人的教导，自己发现并揭示真理，他能自己运用如理作意，全面地探究、联系、追溯经验，直到洞察真理。他从思所成慧（cintāmaya-paññā）直接进入修所成慧（bhāvanāmaya-paññā），根本不需要依赖闻所成慧（sutamaya-paññā）。</div></div><div class="why">T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-019" data-rel="sp6-ch02-019" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-019">sp6-ch02-019</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L684 位置：附录一：三种智慧 / 第 9 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>去括注重复，“真正生起”点明<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-029</b> · L684 · </div><div class="diff"><div class="old"><span class="lab">原</span>值得注意的是，许多人虽然博学多闻（suta），却不一定培育出智慧（paññā）。所以，就<del>其中</del>第一<del>种（闻所成慧）</del>而言，只有少数人把所学付诸实践，<del>产</del>生闻所成慧（sutamaya-paññā）。</div><div class="new"><span class="lab">现</span>值得注意的是，许多人虽然博学多闻（suta），却不一定培育出智慧（paññā）。所以，就<ins>这</ins>第一<ins>类</ins>而言，只有少数人把所学付诸实践，<ins>真正</ins>生<ins>起</ins>闻所成慧（sutamaya-paññā）。</div></div><div class="why">去括注重复，“真正生起”点明</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-019）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-019">sp6-ch02-019</a></code> | <code>P1</code> | 位置：附录一：三种智慧 / 第 9 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>所以，就其中第一种（闻所成慧）而言，只有少数人把所学付诸实践，产生闻所成慧（sutamaya-paññā）。</code></li>
+  <li><strong>改为</strong>：<code>所以，就这第一类而言，只有少数人把所学付诸实践，真正生起闻所成慧（sutamaya-paññā）。</code></li>
+  <li><strong>理由</strong>：同一短句内前后重复出现两次「闻所成慧」，显得啰嗦生硬；前处改作「就这第一类而言」，语意更顺畅。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-001#7" data-rel="sp6-ch02-001 sp6-ch02-001#7" data-cl="采纳" data-typ="全局核查+非机械替换" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-001#7">sp6-ch02-001#7</a><span class="px px-P1">P1</span><span class="typ">全局核查+非机械替换</span><span class="sub">正向案例</span><span class="exp">E++/专家6</span><span class="loc">L692 附录一：三种智慧 / 第 13 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号；并避免「止于文句的止于文句者」叠床<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-006</b> · L692 · </div><div class="diff"><div class="old"><span class="lab">原</span>在《导论》中，这三种智慧与四种人的分类联系在一起。这里考察的是前三类可教化者（veneyya）在进入修所成慧（bhāvanāmaya-paññā）阶段之前所具备的修行资粮。同时具备闻所成慧（sutamaya-paññā）和思所成慧（cintāmaya-paññā）的人称为速悟者（ugghaṭitaññū），能即时领悟，即使只听到教法的纲要，也能获得洞察。只具备闻所成慧（sutamaya-paññā）的人称为广演知者（vipacitaññū），需要经过详细解释才能理解。两种智慧都不具备的人是可引导者（neyya），需要经教导和引导才能获得理解。尚未达到“可引导者”阶段、今生<del>止于文</del>句的<del>“</del>止于文句者<del>”</del>（padaparama）则不包括在内。</div><div class="new"><span class="lab">现</span>在《导论》中，这三种智慧与四种人的分类联系在一起。这里考察的是前三类可教化者（veneyya）在进入修所成慧（bhāvanāmaya-paññā）阶段之前所具备的修行资粮。同时具备闻所成慧（sutamaya-paññā）和思所成慧（cintāmaya-paññā）的人称为速悟者（ugghaṭitaññū），能即时领悟，即使只听到教法的纲要，也能获得洞察。只具备闻所成慧（sutamaya-paññā）的人称为广演知者（vipacitaññū），需要经过详细解释才能理解。两种智慧都不具备的人是可引导者（neyya），需要经教导和引导才能获得理解。尚未达到“可引导者”阶段、今生<ins>仅停留在字</ins>句<ins>层面</ins>的止于文句者（padaparama）则不包括在内。</div></div><div class="why">T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号；并避免「止于文句的止于文句者」叠床</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-001）</summary><div class="md"><h4>[全局核查+非机械替换] <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> | <code>P1</code> | 范围：全章正文、附注、附录及全部脚注</h4>
+<ul>
+  <li><strong>问题现状</strong>：全章在「中文（pali）」结构中出现多处对双字及以上中文名词术语加引号的写法（如 <code>“所缘”（ārammaṇa）</code>、<code>“他人教导”（paratoghosa）</code>），与同章多数不加引号的名相（如 <code>五欲境（kāma-guṇa）</code>、<code>速悟者（ugghaṭitaññū）</code>）及 <code>revision-guide.md</code> 1.7 <code>T40-16</code> 第 3 款「一般中文名词后有巴利括注时默认去引号」不符；但全章同时混有大量按规则必须保留引号的单字术语、元语言讨论（<code>"X"一词</code>）以及多字短语标界实例，绝不能机械删除所有巴利括注前的引号。</li>
+  <li><strong>修改思路</strong>：逐处辨别引号在「中文（pali）」前的功能。若仅作普通双字及以上中文名词术语的命名或陈述，且巴利所注范围明确无歧义，则去掉中文词上的引号；若属单字词、元语言讨论词名本身或需标界的多字短语，则坚决保留。</li>
+  <li><strong>适配语境（应改条件）</strong>：双字及以上的中文名词术语后紧接该词的巴利括注，且位于「称为 X（pali）」「术语是 X（pali）」「包括……和 X（pali）」等一般命名或陈述句中，不涉及讨论词形/词义本身或两词并列界限不清者，一律去掉引号，作 <code>X（pali）</code>。</li>
+  <li><strong>非适配语境（禁改红线）</strong>：①单字名相（如 <code>“门”（dvāra）</code>、<code>“处”（āyatana）</code>、<code>“识”（viññāṇa）</code>、<code>“触”（phassa）</code>、<code>“舍”（upekkhā）</code>、<code>“见”（diṭṭhi）</code>、<code>“明”（vijjā）</code>）；②元语言讨论词语本身（如 <code>“根”（indriya）一词</code>、<code>“培育诸根”（indriya-bhāvanā）的含义</code>、<code>“颠倒”（vipallāsa）称为 vipariyesa</code>）；③需要标明多字括注范围或区分并列译名者（如 <code>“言说真理”“口语真理”（vohāra-sacca）</code>、<code>证得“圆满、彻底的觉醒”（sammāsambodhi-ñāṇa）</code>、<code>“于诸根守护根门”（indriyesu gutta-dvāra）</code>）。</li>
+  <li><strong>估算参考计数</strong>：约出现 22 处｜预计应改约 7 处｜预计应留约 15 处</li>
+  <li><strong>正向案例（全章应改 7 处已全面列举）</strong>：
+    <ol>
+      <li><code>[六处的性质 / 第 4 段]</code> <code>这六种外境称为“所缘”（ārammaṇa），</code> → <code>这六种外境称为所缘（ārammaṇa），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 3 段]</code> <code>另一个常用来指根的术语是“触处”（phassāyatana），</code> → <code>另一个常用来指根的术语是触处（phassāyatana），</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>还有“行境”（gocara，即“游行处”“觅食处”）</code> → <code>还有行境（gocara，即“游行处”“觅食处”）</code></li>
+      <li><code>[补充说明（图 2.4 后）/ 第 4 段]</code> <code>和“境界”（visaya，即“所系之物”“活动领域”）。</code> → <code>和境界（visaya，即“所系之物”“活动领域”）。</code></li>
+      <li><code>[人类的活动与成就 / 列表 1.(1)]</code> <code>它称为“他人教导”（paratoghosa），</code> → <code>它称为他人教导（paratoghosa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 7 段]</code> <code>考察的起点是“大丈夫”（mahāpurisa），</code> → <code>考察的起点是大丈夫（mahāpurisa），</code></li>
+      <li><code>[附录一：三种智慧 / 第 13 段]</code> <code>今生止于文句的“止于文句者”（padaparama）则不包括在内。</code> → <code>今生止于文句的止于文句者（padaparama）则不包括在内。</code>（注：该句前部“今生止于文句的”重复表述另见微观定点卡处理）</li>
+    </ol>
+  </li>
+  <li><strong>反向案例</strong>：
+    <ol>
+      <li><code>[导论 / 第 3 段]</code> <code>两者都依靠特定的“门”（dvāra，即通道）与世间建立联系：</code>（说明：单字名相易与普通用字混读，依 <code>T40-16</code> 第 3 款例外保留引号）</li>
+      <li><code>[补充说明（图 2.4 后）/ 第 2 段]</code> <code>“根”（indriya）一词通常用来指根的积极运作</code>（说明：属讨论词语本身之元语言用法，依 <code>P-070</code> 例外二必须保留引号）</li>
+      <li><code>[实践应用 / 第 15 段]</code> <code>这就是“培育诸根”（indriya-bhāvanā）的含义。</code>（说明：讨论该短语的含义且为多字短语标定巴利所注范围，依 <code>P-070</code> 例外二、三必须保留引号）</li>
+      <li><code>[脚注 [45]]</code> <code>在阿毗达摩中，“颠倒”（vipallāsa）称为 vipariyesa（Vbh. 376）。</code>（说明：属词名对照之元语言用法，不可删引号）</li>
+    </ol>
+  </li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-020" data-rel="sp6-ch02-020" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-020">sp6-ch02-020</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L692 位置：附录一：三种智慧 / 第 13 段</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号；并避免「止于文句的止于文句者」叠床<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-006</b> · L692 · </div><div class="diff"><div class="old"><span class="lab">原</span>在《导论》中，这三种智慧与四种人的分类联系在一起。这里考察的是前三类可教化者（veneyya）在进入修所成慧（bhāvanāmaya-paññā）阶段之前所具备的修行资粮。同时具备闻所成慧（sutamaya-paññā）和思所成慧（cintāmaya-paññā）的人称为速悟者（ugghaṭitaññū），能即时领悟，即使只听到教法的纲要，也能获得洞察。只具备闻所成慧（sutamaya-paññā）的人称为广演知者（vipacitaññū），需要经过详细解释才能理解。两种智慧都不具备的人是可引导者（neyya），需要经教导和引导才能获得理解。尚未达到“可引导者”阶段、今生<del>止于文</del>句的<del>“</del>止于文句者<del>”</del>（padaparama）则不包括在内。</div><div class="new"><span class="lab">现</span>在《导论》中，这三种智慧与四种人的分类联系在一起。这里考察的是前三类可教化者（veneyya）在进入修所成慧（bhāvanāmaya-paññā）阶段之前所具备的修行资粮。同时具备闻所成慧（sutamaya-paññā）和思所成慧（cintāmaya-paññā）的人称为速悟者（ugghaṭitaññū），能即时领悟，即使只听到教法的纲要，也能获得洞察。只具备闻所成慧（sutamaya-paññā）的人称为广演知者（vipacitaññū），需要经过详细解释才能理解。两种智慧都不具备的人是可引导者（neyya），需要经教导和引导才能获得理解。尚未达到“可引导者”阶段、今生<ins>仅停留在字</ins>句<ins>层面</ins>的止于文句者（padaparama）则不包括在内。</div></div><div class="why">T40-16 第 3 款：双字以上中文名词后有巴利括注，一般命名句去引号；并避免「止于文句的止于文句者」叠床</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-020）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-020">sp6-ch02-020</a></code> | <code>P1</code> | 位置：附录一：三种智慧 / 第 13 段</h4>
+<ul>
+  <li><strong>原文</strong>：<code>尚未达到“可引导者”阶段、今生止于文句的</code></li>
+  <li><strong>改为</strong>：<code>尚未达到“可引导者”阶段、今生仅停留在字句层面的</code></li>
+  <li><strong>理由</strong>：紧接其后即为术语「止于文句者（padaparama）」，原句构成「止于文句的止于文句者」叠床重复；改用「仅停留在字句层面」既避重复又助理解（该词后所带引号的去除已由 <code><a class="idl" data-id="sp6-ch02-001">sp6-ch02-001</a></code> 统筹处理）。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-007#5" data-rel="sp6-ch02-007 sp6-ch02-007#5" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-007#5">sp6-ch02-007#5</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L704 附录一：三种智慧 / 第 17 段列表第 1 项</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>词表：反思不用于 paññā／cintā 释义<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-015</b> · L704 · </div><div class="diff"><div class="old"><span class="lab">原</span>1.  闻所成慧（sutamaya-paññā）：源自听闻学习的智慧。还不能完全依靠自己的<del>反</del>思能力时，就必须寻找一位老师，即经典中所说的善友（kalyāṇamitta），例如佛陀、觉悟者和其他有智慧的人，以获得指导和教诲，然后才能在某个层面上理解真相。</div><div class="new"><span class="lab">现</span>1.  闻所成慧（sutamaya-paññā）：源自听闻学习的智慧。还不能完全依靠自己的思<ins>惟</ins>能力时，就必须寻找一位老师，即经典中所说的善友（kalyāṇamitta），例如佛陀、觉悟者和其他有智慧的人，以获得指导和教诲，然后才能在某个层面上理解真相。</div></div><div class="why">词表：反思不用于 paññā／cintā 释义</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-007）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-007">sp6-ch02-007</a></code> | <code>P0</code> | 批量主题：严禁将「反思」用于 <code>paññā</code>（思所成慧）与 <code>cintā</code> 的释义（违背 <code>glossary-final.csv</code> <code>thinking/thought</code> 条）</h4>
+<ol>
+  <li><code>[知的种类 / 三、智慧 / 信（saddhā）]</code> <code>如果能在信的基础上反思，运用已有的初步智慧，便可能逐步理解真相。</code> → <code>如果能在信的基础上省思，运用已有的初步智慧，便可能逐步理解真相。</code></li>
+  <li><code>[培育智慧 / 三种方法列表第 1 项]</code> <code>思所成慧（cintāmaya-paññā）：由自己的反思和推理而生起的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：由自己的思惟和推理而生起的智慧。</code></li>
+  <li><code>[培育智慧 / 第 10 段]</code> <code>他人传授的知识（suta）、思惟和反思（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code> → <code>他人传授的知识（suta）、思惟（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code></li>
+  <li><code>[附录一：三种智慧 / 第 2 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源于思惟和反思的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源于思惟和推理的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 1 项]</code> <code>还不能完全依靠自己的反思能力时，就必须寻找一位老师</code> → <code>还不能完全依靠自己的思惟能力时，就必须寻找一位老师</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源自思惟、反思能力的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源自思惟能力的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 22 段无序列表第 3 项]</code> <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步反思和探究，产生思所成慧（cintāmaya-paññā）。</code> → <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步思惟和探究，产生思所成慧（cintāmaya-paññā）。</code>
+* <strong>理由</strong>：依 <code>glossary-final.csv</code>（<code>thinking/thought</code> 条），<code>cintā</code> 应作「思惟」，且明确规定「『反思』不用于 <code>sati</code>、<code>paññā</code> 的释义（现代义偏自我检讨）」；第 3 项更出现「思惟和反思（cintā）」的同义叠床。另「实践应用」第 4 段「反思自己的行为、反思自己如何迎合感官欲求」确指自我省察反省，予以保留，不作机械替换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-007#6" data-rel="sp6-ch02-007 sp6-ch02-007#6" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-007#6">sp6-ch02-007#6</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L706 附录一：三种智慧 / 第 17 段列表第 2 项</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>词表：反思不用于 paññā／cintā 释义<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-016</b> · L706 · </div><div class="diff"><div class="old"><span class="lab">原</span>2.  思所成慧（cintāmaya-paññā）：源自思惟<del>、反思</del>能力的智慧。先经听闻、学习获得知识，进而理解其中的道理，形成闻所成慧（sutamaya-paññā）之后，便会修习如理作意（yoniso-manasikāra），从而获得广阔、深刻、彻底的理解，可以应用于对真相的探究。</div><div class="new"><span class="lab">现</span>2.  思所成慧（cintāmaya-paññā）：源自思惟能力的智慧。先经听闻、学习获得知识，进而理解其中的道理，形成闻所成慧（sutamaya-paññā）之后，便会修习如理作意（yoniso-manasikāra），从而获得广阔、深刻、彻底的理解，可以应用于对真相的探究。</div></div><div class="why">词表：反思不用于 paññā／cintā 释义</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-007）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-007">sp6-ch02-007</a></code> | <code>P0</code> | 批量主题：严禁将「反思」用于 <code>paññā</code>（思所成慧）与 <code>cintā</code> 的释义（违背 <code>glossary-final.csv</code> <code>thinking/thought</code> 条）</h4>
+<ol>
+  <li><code>[知的种类 / 三、智慧 / 信（saddhā）]</code> <code>如果能在信的基础上反思，运用已有的初步智慧，便可能逐步理解真相。</code> → <code>如果能在信的基础上省思，运用已有的初步智慧，便可能逐步理解真相。</code></li>
+  <li><code>[培育智慧 / 三种方法列表第 1 项]</code> <code>思所成慧（cintāmaya-paññā）：由自己的反思和推理而生起的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：由自己的思惟和推理而生起的智慧。</code></li>
+  <li><code>[培育智慧 / 第 10 段]</code> <code>他人传授的知识（suta）、思惟和反思（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code> → <code>他人传授的知识（suta）、思惟（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code></li>
+  <li><code>[附录一：三种智慧 / 第 2 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源于思惟和反思的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源于思惟和推理的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 1 项]</code> <code>还不能完全依靠自己的反思能力时，就必须寻找一位老师</code> → <code>还不能完全依靠自己的思惟能力时，就必须寻找一位老师</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源自思惟、反思能力的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源自思惟能力的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 22 段无序列表第 3 项]</code> <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步反思和探究，产生思所成慧（cintāmaya-paññā）。</code> → <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步思惟和探究，产生思所成慧（cintāmaya-paññā）。</code>
+* <strong>理由</strong>：依 <code>glossary-final.csv</code>（<code>thinking/thought</code> 条），<code>cintā</code> 应作「思惟」，且明确规定「『反思』不用于 <code>sati</code>、<code>paññā</code> 的释义（现代义偏自我检讨）」；第 3 项更出现「思惟和反思（cintā）」的同义叠床。另「实践应用」第 4 段「反思自己的行为、反思自己如何迎合感官欲求」确指自我省察反省，予以保留，不作机械替换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-007#7" data-rel="sp6-ch02-007 sp6-ch02-007#7" data-cl="采纳" data-typ="批量清单" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-007#7">sp6-ch02-007#7</a><span class="px px-P0">P0</span><span class="typ">批量清单</span><span class="sub">清单项</span><span class="exp">E++/专家6</span><span class="loc">L725 附录一：三种智慧 / 第 22 段无序列表第 3 项</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>词表：反思不用于 paññā／cintā 释义<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-017</b> · L725 · </div><div class="diff"><div class="old"><span class="lab">原</span>*   有些人建立了闻所成慧（sutamaya-paññā），然后进一步<del>反</del>思和探究，产生思所成慧（cintāmaya-paññā）。</div><div class="new"><span class="lab">现</span>*   有些人建立了闻所成慧（sutamaya-paññā），然后进一步思<ins>惟</ins>和探究，产生思所成慧（cintāmaya-paññā）。</div></div><div class="why">词表：反思不用于 paññā／cintā 释义</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-007）</summary><div class="md"><h4>[批量清单] <code><a class="idl" data-id="sp6-ch02-007">sp6-ch02-007</a></code> | <code>P0</code> | 批量主题：严禁将「反思」用于 <code>paññā</code>（思所成慧）与 <code>cintā</code> 的释义（违背 <code>glossary-final.csv</code> <code>thinking/thought</code> 条）</h4>
+<ol>
+  <li><code>[知的种类 / 三、智慧 / 信（saddhā）]</code> <code>如果能在信的基础上反思，运用已有的初步智慧，便可能逐步理解真相。</code> → <code>如果能在信的基础上省思，运用已有的初步智慧，便可能逐步理解真相。</code></li>
+  <li><code>[培育智慧 / 三种方法列表第 1 项]</code> <code>思所成慧（cintāmaya-paññā）：由自己的反思和推理而生起的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：由自己的思惟和推理而生起的智慧。</code></li>
+  <li><code>[培育智慧 / 第 10 段]</code> <code>他人传授的知识（suta）、思惟和反思（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code> → <code>他人传授的知识（suta）、思惟（cintā），以及源于修行（bhāvanā）的智慧，都属于个人内在的认识过程</code></li>
+  <li><code>[附录一：三种智慧 / 第 2 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源于思惟和反思的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源于思惟和推理的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 1 项]</code> <code>还不能完全依靠自己的反思能力时，就必须寻找一位老师</code> → <code>还不能完全依靠自己的思惟能力时，就必须寻找一位老师</code></li>
+  <li><code>[附录一：三种智慧 / 第 17 段列表第 2 项]</code> <code>思所成慧（cintāmaya-paññā）：源自思惟、反思能力的智慧。</code> → <code>思所成慧（cintāmaya-paññā）：源自思惟能力的智慧。</code></li>
+  <li><code>[附录一：三种智慧 / 第 22 段无序列表第 3 项]</code> <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步反思和探究，产生思所成慧（cintāmaya-paññā）。</code> → <code>有些人建立了闻所成慧（sutamaya-paññā），然后进一步思惟和探究，产生思所成慧（cintāmaya-paññā）。</code>
+* <strong>理由</strong>：依 <code>glossary-final.csv</code>（<code>thinking/thought</code> 条），<code>cintā</code> 应作「思惟」，且明确规定「『反思』不用于 <code>sati</code>、<code>paññā</code> 的释义（现代义偏自我检讨）」；第 3 项更出现「思惟和反思（cintā）」的同义叠床。另「实践应用」第 4 段「反思自己的行为、反思自己如何迎合感官欲求」确指自我省察反省，予以保留，不作机械替换。</li>
+</ol>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-021" data-rel="sp6-ch02-021" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-021">sp6-ch02-021</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L757 位置：脚注 [4]</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>脚注与正文对齐：正文仍作“法（可知对象）”<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-030</b> · L757 · </div><div class="diff"><div class="old"><span class="lab">原</span>\[4\] 译者注：最后一项“法”，依作者《佛教词典》中的列表译<del>作“可知对象”</del>。[&amp;nbsp;↩&amp;nbsp;](#fr-fn4)</div><div class="new"><span class="lab">现</span>\[4\] 译者注：最后一项“法”<ins>括注的“可知对象”</ins>，依作者《佛教词典》中的列表<ins>而</ins>译。[&amp;nbsp;↩&amp;nbsp;](#fr-fn4)</div></div><div class="why">脚注与正文对齐：正文仍作“法（可知对象）”</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-021）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-021">sp6-ch02-021</a></code> | <code>P1</code> | 位置：脚注 [4]</h4>
+<ul>
+  <li><strong>原文</strong>：<code>译者注：最后一项“法”，依作者《佛教词典》中的列表译作“可知对象”。</code></li>
+  <li><strong>改为</strong>：<code>译者注：最后一项“法”括注的“可知对象”，依作者《佛教词典》中的列表而译。</code></li>
+  <li><strong>理由</strong>：正文引文已保留「法（可知对象）[4]」，并未直接将「法」改译为「可知对象」；原脚注沿袭英文版译法说明，导致脚注与正文脱节，按 <code>RT32-1</code> 与脚注正文对齐原则调整措辞。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-022" data-rel="sp6-ch02-022" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-022">sp6-ch02-022</a><span class="px px-P0">P0</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L808 位置：脚注 [21]</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>taṇhā 默认作渴爱<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-031</b> · L808 · </div><div class="diff"><div class="old"><span class="lab">原</span>\[21\] 与“见”（diṭṭhi）相关的词语包括：执着（abhinivesa）、执取（parāmāsa）和取（upādāna）。其中，取是在更深层面上受爱（taṇhā）制约的取着；参见 Vbh. 149。[&amp;nbsp;↩&amp;nbsp;](#fr-fn21)</div><div class="new"><span class="lab">现</span>\[21\] 与“见”（diṭṭhi）相关的词语包括：执着（abhinivesa）、执取（parāmāsa）和取（upādāna）。其中，取是在更深层面上受<ins>渴</ins>爱（taṇhā）制约的取着；参见 Vbh. 149。[&amp;nbsp;↩&amp;nbsp;](#fr-fn21)</div></div><div class="why">taṇhā 默认作渴爱</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-022）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-022">sp6-ch02-022</a></code> | <code>P0</code> | 位置：脚注 [21]</h4>
+<ul>
+  <li><strong>原文</strong>：<code>其中，取是在更深层面上受爱（taṇhā）制约的取着；参见 Vbh. 149。</code></li>
+  <li><strong>改为</strong>：<code>其中，取是在更深层面上受渴爱（taṇhā）制约的取着；参见 Vbh. 149。</code></li>
+  <li><strong>理由</strong>：此句既非十二缘起支，也非三爱或「爱、慢、见」紧凑列举，依 <code>glossary-final.csv</code>（<code>craving</code> 条）<code>taṇhā</code> 默认应作「渴爱」；且「受爱制约」在中文里极易被误读为“受到爱的制约”，造成阅读歧义。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-023" data-rel="sp6-ch02-023" data-cl="采纳" data-typ="定点改" data-exp="E++/专家6" data-px="P1"><header><a class="id idl" data-id="sp6-ch02-023">sp6-ch02-023</a><span class="px px-P1">P1</span><span class="typ">定点改</span><span class="exp">E++/专家6</span><span class="loc">L853 位置：脚注 [36]</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>皆→都，散文经文白话<span class="chk">［无需对勘］</span></div><div class="rec"><div class="rhead"><b>EPP02-A-032</b> · L853 · </div><div class="diff"><div class="old"><span class="lab">原</span>\[36\] 对照《巴利三藏》中的这段话：“凡是依‘有见’（bhava-diṭṭhi）和‘无有见’（vibhava-diṭṭhi）而思辨者，<del>皆</del>缺乏灭尽之智，〔而〕这是人怀有颠倒想（saññā-viparīta）的原因”；参见 Ps. I. 159。[&amp;nbsp;↩&amp;nbsp;](#fr-fn36)</div><div class="new"><span class="lab">现</span>\[36\] 对照《巴利三藏》中的这段话：“凡是依‘有见’（bhava-diṭṭhi）和‘无有见’（vibhava-diṭṭhi）而思辨者，<ins>都</ins>缺乏灭尽之智，〔而〕这是人怀有颠倒想（saññā-viparīta）的原因”；参见 Ps. I. 159。[&amp;nbsp;↩&amp;nbsp;](#fr-fn36)</div></div><div class="why">皆→都，散文经文白话</div><div class="cmp"><span class="lab2">对勘</span>无需对勘</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-023）</summary><div class="md"><h4>[定点改] <code><a class="idl" data-id="sp6-ch02-023">sp6-ch02-023</a></code> | <code>P1</code> | 位置：脚注 [36]</h4>
+<ul>
+  <li><strong>原文</strong>：<code>凡是依‘有见’（bhava-diṭṭhi）和‘无有见’（vibhava-diṭṭhi）而思辨者，皆缺乏灭尽之智，〔而〕这是人怀有颠倒想（saññā-viparīta）的原因</code></li>
+  <li><strong>改为</strong>：<code>凡是依‘有见’（bhava-diṭṭhi）和‘无有见’（vibhava-diṭṭhi）而思辨者，都缺乏灭尽之智，〔而〕这是人怀有颠倒想（saññā-viparīta）的原因</code></li>
+  <li><strong>理由</strong>：「皆」属不必要的文言残留，依 <code>reader-style-guide.md</code> <code>R12-1</code> 及 <code>Reader-D</code> 4.2 散文经文尺度改为现代白话「都」。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-002" data-rel="sp6-ch02-002" data-cl="采纳" data-typ="词表/指南修订" data-exp="E++/专家6" data-px="P0"><header><a class="id idl" data-id="sp6-ch02-002">sp6-ch02-002</a><span class="px px-P0">P0</span><span class="typ">词表/指南修订</span><span class="exp">E++/专家6</span><span class="loc"> 目标：`revision-guide.md` 文首《Reader-D 阶段一生效裁决总表》`blockquote` 行</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>revision-guide 文首总表 blockquote 行同步为 2026-12-15 新规（与 reader-style-guide 一致）<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-002）</summary><div class="md"><h4>[词表/指南修订] <code><a class="idl" data-id="sp6-ch02-002">sp6-ch02-002</a></code> | <code>P0</code> | 目标：<code>revision-guide.md</code> 文首《Reader-D 阶段一生效裁决总表》<code>blockquote</code> 行</h4>
+<ul>
+  <li><strong>问题分析</strong>：<code>revision-guide.md</code> 文首《Reader-D 阶段一生效裁决总表》中 <code>blockquote</code> 行的生效口径仍写「经文括号体例按 revision-guide T40-10（2026-12-12 版）：〔〕只放经文里没有、补进去的内容……（）只解释经文里已有的……」，而同文件 <code>1.7 T40-10</code> 正文及 <code>reader-style-guide.md</code> 文首总表均已更新为「User 2026-12-15 改定（括号新规，取代 2026-12-12 Q-D-080 版）」，明确规定「不再以‘巴利有没有’区分〔〕和（），改按能否完全融入句子区分」。两处指南口径自相矛盾，极易误导经文校对。</li>
+  <li><strong>建议修订</strong>：将 <code>revision-guide.md</code> 文首《Reader-D 阶段一生效裁决总表》的 <code>blockquote</code> 行同步更新为与 <code>reader-style-guide.md</code> 一致的新规：「<strong>经文括号体例按 revision-guide T40-10（User 2026-12-15 改定）</strong>：〔〕放能完全融入句子的补入内容（说话人标签、补入词语、能接上下文的补述），去掉括号符号后句子仍通顺，为读顺补的关联标点一并进〔〕；（）放解释说明（释义、同位、并列替换、缩略说明、互见），与巴利括注相邻时合并成一组；经文里不嵌套括号。说话人标签可改称呼，不得删去。」更新范围：<code>全书更新</code>。</li>
+</ul>
+</div></details></article><article class="item c-采纳" id="u-sp6-ch02-003" data-rel="sp6-ch02-003" data-cl="采纳" data-typ="词表/指南修订" data-exp="E++/专家6" data-px="P2"><header><a class="id idl" data-id="sp6-ch02-003">sp6-ch02-003</a><span class="px px-P2">P2</span><span class="typ">词表/指南修订</span><span class="exp">E++/专家6</span><span class="loc"> 目标：`glossary-final.csv` `reader-e-e12` `gocara (sappāya)` 行</span><span class="badge b-采纳">认同并改</span></header><div class="reason"><b>理由：</b>词表新增一般外处语境 gocara 行（行境），与第十二章托钵行处区分<span class="chk">［无需对勘］</span></div><div class="rec none"><div class="rhead">未改书稿</div></div><details class="raw"><summary>专家原始意见（sp6-ch02-003）</summary><div class="md"><h4>[词表/指南修订] <code><a class="idl" data-id="sp6-ch02-003">sp6-ch02-003</a></code> | <code>P2</code> | 目标：<code>glossary-final.csv</code> <code>reader-e-e12</code> <code>gocara (sappāya)</code> 行</h4>
+<ul>
+  <li><strong>问题分析</strong>：<code>glossary-final.csv</code> 目前仅收录了第十二章七适宜语境的 <code>gocara (sappāya)</code>（明确规定「作行处、托钵之处；不作『觅食之处』」）及二十八色中的 <code>gocara-rūpa</code>（作「境」），未收录第二章认识论/六外处语境的 <code>gocara</code>（「行境（gocara，即“游行处”“觅食处”）」）。对中文南传实修读者而言，第二章解释 <code>gocara</code> 词源时裸写「“觅食处”」略带动物觅食的生硬感（原意实为牛羊放牧游走之处），同时词表缺少语境区分，易使校对者误把第十二章禁令套回第二章。</li>
+  <li><strong>建议修订</strong>：在 <code>glossary-final.csv</code> 中为一般外处语境的 <code>gocara</code> 增补边界说明：「第二章作外处同义词时用『行境』（词源释义可作『游行处』『放牧觅食之处』或『活动领域』）；第十二章七适宜之托钵行处仍用『行处、托钵之处』，不作『觅食之处』。」更新范围：<code>仅特定情况更新（区分第二章外处词源与第十二章托钵行处）</code>。</li>
+</ul>
+
+<hr />
+</div></details></article></details><details class="block" open><summary><h2>部分改（0）</h2></summary></details><details class="block" open><summary><h2>否决（0）</h2></summary></details>
+</main><script>
+const q=s=>[...document.querySelectorAll(s)];
+function apply(){const on={};q('input[data-f]').forEach(i=>{(on[i.dataset.f]=on[i.dataset.f]||new Set);if(i.checked)on[i.dataset.f].add(i.value)});
+let n=0;q('article.item').forEach(a=>{const ok=['cl','typ','exp','px'].every(k=>on[k].has(a.dataset[k]));a.classList.toggle('hide',!ok);if(ok)n++});
+document.getElementById('cnt').textContent='显示 '+n+' / '+q('article.item').length;}
+q('input[data-f]').forEach(i=>i.addEventListener('change',apply));
+document.getElementById('cmp').addEventListener('change',e=>document.body.classList.toggle('nocmp',!e.target.checked));
+let rawOpen=false;document.getElementById('rawall').onclick=e=>{rawOpen=!rawOpen;q('details.raw').forEach(d=>d.open=rawOpen);e.target.textContent=rawOpen?'收起全部专家原文':'展开全部专家原文'};
+/* 编号跳转（D07 起）：目标避开固定页头；每次跳转写入浏览器历史，后退键／「返回」回到原处 */
+const bar=document.querySelector('.bar'),nav=document.getElementById('nav');
+function setBarH(){document.documentElement.style.setProperty('--barh',bar.offsetHeight+'px')}
+setBarH();window.addEventListener('resize',setBarH);
+let hits=[],pos=0,cur='';
+function collect(id){const own=q('article.item').filter(a=>a.id==='u-'+id||a.id.startsWith('u-'+id+'#'));
+const rel=q('article.item').filter(a=>!own.includes(a)&&(a.dataset.rel||'').split(' ').some(r=>r===id||r.startsWith(id+'#')));
+return own.concat(rel);}
+function mark(id){q('.item.rel').forEach(a=>a.classList.remove('rel'));cur=id;hits=collect(id);hits.forEach(a=>a.classList.add('rel'));
+document.getElementById('navid').textContent=id;nav.style.display=hits.length?'block':'none';}
+function reveal(a){a.classList.remove('hide');let p=a.parentElement;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}}
+function goto(a){setBarH();reveal(a);q('.item.focus').forEach(x=>x.classList.remove('focus'));a.classList.add('focus');
+const y=a.getBoundingClientRect().top+window.scrollY-bar.offsetHeight-12;window.scrollTo(0,Math.max(0,y));
+document.getElementById('navpos').textContent=(pos+1)+' / '+hits.length;}
+function show(k,push=true){if(!hits.length)return;
+if(push)history.replaceState(Object.assign({},history.state||{},{y:window.scrollY}),'');
+pos=(k+hits.length)%hits.length;goto(hits[pos]);
+if(push)history.pushState({y:window.scrollY,id:cur,pos:pos},'','#'+encodeURIComponent(hits[pos].id));}
+function jump(id,from,exact){mark(id);if(!hits.length)return;
+let k=0;const e=exact?hits.findIndex(a=>a.id==='u-'+id):-1;if(e>=0)k=e;else if(from){const i=hits.indexOf(from);if(i>=0&&hits.length>1)k=(i+1)%hits.length}show(k);}
+window.addEventListener('popstate',e=>{const s=e.state||{};
+if(s.id){mark(s.id);pos=s.pos||0;q('.item.focus').forEach(x=>x.classList.remove('focus'));if(hits[pos]){reveal(hits[pos]);hits[pos].classList.add('focus');document.getElementById('navpos').textContent=(pos+1)+' / '+hits.length;}}
+else{nav.style.display='none';q('.item.rel,.item.focus').forEach(a=>a.classList.remove('rel','focus'));}
+if(typeof s.y==='number')window.scrollTo(0,s.y);});
+document.addEventListener('click',e=>{const l=e.target.closest('a.idl');if(!l)return;e.preventDefault();jump(l.dataset.id,l.closest('.item'),!!l.closest('.note'));});
+document.getElementById('prev').onclick=()=>show(pos-1);document.getElementById('next').onclick=()=>show(pos+1);
+document.getElementById('back').onclick=()=>history.back();
+function closeNav(){nav.style.display='none';q('.item.rel,.item.focus').forEach(a=>a.classList.remove('rel','focus'));apply();}
+document.getElementById('close').onclick=closeNav;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.style.display==='block')closeNav();});
+/* 浏览器自带的滚动恢复会在 popstate 之后把位置覆盖掉（D07 实测），改由本页自己恢复 */
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+history.replaceState({y:window.scrollY},'');
+apply();</script></body></html>

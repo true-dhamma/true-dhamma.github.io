@@ -300,5 +300,158 @@
   "round": "reader-e-p096-098",
   "approved_by": "User 2026-12-20",
   "why": "P-098 A（第 2 项 Claude 选「欲的转化」）：标题与本节内容（转化带私心的欲）相符"
+ },
+ {
+  "kind": "headings",
+  "file": "the-supernatural-and-the-divine.md",
+  "before": "### 解脱的阶段",
+  "after": "### 迈向自由的阶段",
+  "round": "reader-e-p099-100",
+  "approved_by": "User 2026-12-21",
+  "why": "P-099 A：贴泰文原题 ก้าวสู่ขั้นมีชีวิตอิสระ，与上一节三阶段的「自由」衔接"
+ },
+ {
+  "kind": "headings",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "before": "## 基本戒行",
+  "after": "## 关于戒的基本认识",
+  "round": "reader-e-p099-100",
+  "approved_by": "User 2026-12-21",
+  "why": "P-100 A：本节讲持戒前应认清的普遍原则（TH ความเขาใจพื้นฐาน）"
+ },
+ {
+  "kind": "headings",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "before": "## 戒行的基本原则",
+  "after": "## 基本戒行",
+  "round": "reader-e-p099-100",
+  "approved_by": "User 2026-12-21",
+  "why": "P-100 A：本节列三道支、五戒、五法（TH ก. ศีลพื้นฐาน）"
+ },
+ {
+  "kind": "headings",
+  "file": "path-factors-of-virtuous-conduct.md",
+  "before": "### 禁止比丘宣称超人境界的戒规",
+  "after": "### 禁止比丘宣称上人法的戒规",
+  "round": "reader-e-p099-100",
+  "approved_by": "User 2026-12-21",
+  "why": "P-100 A：与正文、律文「上人法」一致"
+ },
+ {
+  "kind": "image_alt",
+  "file": "six-sense-spheres.md",
+  "before": "![思与业示意图：身行、语行、意行即身思、语思、意之思，分别经由身门、语门、意门表达，成为身业、语业、意业](./images/diagrams/intention-and-action.svg){: width=\"800\" height=\"324\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![思与业示意图：身行、语行、意行即身思、语思、意思，分别经由身门、语门、意门表达，成为身业、语业、意业](./images/diagrams/intention-and-action.svg){: width=\"800\" height=\"324\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-img01",
+  "approved_by": "User 2026-12-22",
+  "why": "图片修正轮：Kevin 要求图题、alt 与前后文统一（认知过程、意思、果报、渴爱我慢见解、后世利益、尊者巴育陀）"
+ },
+ {
+  "kind": "image_alt",
+  "file": "six-sense-spheres.md",
+  "before": "![觉知过程简式流程图：根、所缘、识三者和合为触，由触生受](./images/diagrams/cognitive-process-simple.svg){: width=\"800\" height=\"81\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![认知过程简式流程图：根、所缘、识三者和合为触，由触生受](./images/diagrams/cognitive-process-simple.svg){: width=\"800\" height=\"81\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-img01",
+  "approved_by": "User 2026-12-22",
+  "why": "图片修正轮：Kevin 要求图题、alt 与前后文统一（认知过程、意思、果报、渴爱我慢见解、后世利益、尊者巴育陀）"
+ },
+ {
+  "kind": "image_alt",
+  "file": "six-sense-spheres.md",
+  "before": "![觉知过程流程图：根、所缘、识和合为触，依次生起受、想、寻（vitakka）、戏论与戏论想，行（saṅkhāra）贯穿其中；前段为纯粹的觉知过程，后段为“受用”世间、产生“受用者”与“思考者”的过程](./images/diagrams/cognitive-process.svg){: width=\"800\" height=\"433\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![认知过程流程图：根、所缘、识和合为触，依次生起受、想、寻（vitakka）、戏论与戏论想，行（saṅkhāra）贯穿其中；前段为纯粹的认知过程，后段为“受用”世间、产生“受用者”与“思考者”的过程](./images/diagrams/cognitive-process.svg){: width=\"800\" height=\"433\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-img01",
+  "approved_by": "User 2026-12-22",
+  "why": "图片修正轮：Kevin 要求图题、alt 与前后文统一（认知过程、意思、果报、渴爱我慢见解、后世利益、尊者巴育陀）"
+ },
+ {
+  "kind": "image_alt",
+  "file": "dependent-origination.md",
+  "before": "![爱、慢与见对照表：爱是“这是我的”，即我所作、我所执，执着我所；慢是“我就是这个”，即慢随眠、我慢，执着“我是”；见是“这是我的自我”，即我作，执着自我，并列出各自的巴利语原文](./images/diagrams/craving-conceit-views.svg){: width=\"800\" height=\"343\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![渴爱、我慢与见解对照表：渴爱是“这是我的”，即我所作、我所执，执着我所；我慢是“我是这个”，即慢随眠、“我是”之慢，执着“我是”；见解是“这是我的自我”，即我作，执着自我，并列出各自的巴利语原文](./images/diagrams/craving-conceit-views.svg){: width=\"800\" height=\"343\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-img01",
+  "approved_by": "User 2026-12-22",
+  "why": "图片修正轮：Kevin 要求图题、alt 与前后文统一（认知过程、意思、果报、渴爱我慢见解、后世利益、尊者巴育陀）；User 2026-12-22 经典三句改「我是这个」（reader-e-fb01）"
+ },
+ {
+  "kind": "image_alt",
+  "file": "four-noble-truths.md",
+  "before": "![修行与发展示意图：以他人教导这一外缘与如理作意为起点生起正见，在社会、心、智慧三个层面修习增上戒、增上心、增上慧，培育八道支，导向现法利益、来世利益与究竟利益，最终达到正智与正解脱](./images/diagrams/training-and-development.svg){: width=\"800\" height=\"723\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![修行与发展示意图：以他人教导这一外缘与如理作意为起点生起正见，在社会、心、智慧三个层面修习增上戒、增上心、增上慧，培育八道支，导向现法利益、后世利益与究竟利益，最终达到正智与正解脱](./images/diagrams/training-and-development.svg){: width=\"800\" height=\"723\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-img01",
+  "approved_by": "User 2026-12-22",
+  "why": "图片修正轮：Kevin 要求图题、alt 与前后文统一（认知过程、意思、果报、渴爱我慢见解、后世利益、尊者巴育陀）"
+ },
+ {
+  "kind": "image_alt",
+  "file": "index.md",
+  "before": "![“佛法：自然法则及其对生命的利益 \\| Buddhadhamma The Laws of Nature and Their Benefits to Life 中文版 \\| 巴育陀尊者 \\| P. A. Payutto”](./images/cover/buddhadhamma-cover-front.jpg)",
+  "after": "![“佛法：自然法则及其对生命的利益 \\| Buddhadhamma The Laws of Nature and Their Benefits to Life 中文版 \\| 尊者巴育陀 \\| P. A. Payutto”](./images/cover/buddhadhamma-cover-front.jpg)",
+  "round": "reader-e-img01",
+  "approved_by": "User 2026-12-22",
+  "why": "图片修正轮：Kevin 要求图题、alt 与前后文统一（认知过程、意思、果报、渴爱我慢见解、后世利益、尊者巴育陀）"
+ },
+ {
+  "kind": "image_alt",
+  "file": "path-factors-of-wisdom.md",
+  "before": "![修习正思惟示意图：正思惟（出离、无嗔恚、无害思惟）经由如实观照与激发善法两种如理作意，分别导向正见与正语、正业、正命](./images/diagrams/practice-right-thought.svg){: width=\"800\" height=\"444\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![修习正思惟示意图：正思惟（出离、无嗔恚、无害思惟）经由如实观察与激发善法两种如理作意，分别导向正见与正语、正业、正命](./images/diagrams/practice-right-thought.svg){: width=\"800\" height=\"444\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-img01",
+  "approved_by": "User 2026-12-22",
+  "why": "图片修正轮：如实观照→如实观察，与正文一致"
+ },
+ {
+  "kind": "image_alt",
+  "file": "path-factors-of-wisdom.md",
+  "before": "![正思惟的三种展现：出离思惟表现为舍与平等的行为，无嗔恚思惟表现为慈心、随喜与布施、爱语、利行，无害思惟表现为悲心、随喜与布施、爱语、利行，三者皆落实为正语与正业](./images/diagrams/right-thought-expressions.svg){: width=\"800\" height=\"535\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "after": "![正思惟的三种展现：出离思惟表现为舍与同事，落实为正业；无嗔恚思惟表现为慈心、随喜与布施、爱语、利行，无害思惟表现为悲心、随喜与布施、爱语、利行，二者落实为正语与正业](./images/diagrams/right-thought-expressions.svg){: width=\"800\" height=\"535\" loading=\"lazy\" style=\"max-width:100%;height:auto\"}",
+  "round": "reader-e-img01",
+  "approved_by": "User 2026-12-22",
+  "why": "P-111 A：图 16.2 alt「平等的行为」→「同事」；User 2026-12-22 嘱复核：出离思惟只落实为正业，其余二者落实为正语与正业（reader-e-fb01）"
+ },
+ {
+  "kind": "headings",
+  "file": "happiness.md",
+  "before": "## 附录三：三种乐：欲乐、天人之乐与爱尽之乐",
+  "after": "## 附录三：三种乐——欲乐、天人之乐与爱尽之乐",
+  "round": "reader-e-fb01",
+  "approved_by": "User 2026-12-22",
+  "why": "P-108 A：合 T40-7，与第九章附录三体例一致"
+ },
+ {
+  "kind": "headings",
+  "file": "law-of-kamma.md",
+  "before": "### 业的法则与无我教义是否冲突？",
+  "after": "### 业的法则与无我教法是否冲突？",
+  "round": "reader-e-fb01",
+  "approved_by": "User 2026-12-22",
+  "why": "P-106 A：与正文、词表「教法」一致"
+ },
+ {
+  "kind": "headings",
+  "file": "path-factors-of-concentration.md",
+  "before": "## 禅定的最高果报与超越禅定的修行成就",
+  "after": "## 禅定的最高成果与超越禅定的修行成就",
+  "round": "reader-e-fb01",
+  "approved_by": "User 2026-12-22",
+  "why": "P-112 A：避免与业的果报混淆"
+ },
+ {
+  "kind": "headings",
+  "file": "path-factors-of-wisdom.md",
+  "before": "### 修行背景下的正见",
+  "after": "### 修学背景下的正见",
+  "round": "reader-e-fb01",
+  "approved_by": "User 2026-12-22",
+  "why": "P-110 A：与正文「修学」一致"
+ },
+ {
+  "kind": "headings",
+  "file": "the-buddhist-teachings-on-desire.md",
+  "before": "### 欲是苦的根源，与欲是善法的来源",
+  "after": "### 欲是苦的根源，也是善法的来源",
+  "round": "reader-e-fb01",
+  "approved_by": "User 2026-12-22",
+  "why": "P-107 A：通顺，意思不变"
  }
 ]

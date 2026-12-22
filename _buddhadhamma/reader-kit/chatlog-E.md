@@ -520,3 +520,29 @@ EP15 wise-reflection: 174 edits, 86.5%; E+ round complete
 E+ rejected-items review (Kevin 12-20): 22 items adopted, 24 edits in ch.2/3/4/5/6/8/13/15
 EP-R2 (Kevin 12-20 20:15): continuity + 7-point rules into guide; 11 more rejections adopted, 14 edits ch.2/4/9/10/13/15; P-096..098 applied (ch.11 「欲的转化」); P-099 raised
 E17 path-factors-of-virtuous-conduct: 209 edits, 88.0%; glossary +3; P-100 (three headings)
+P-099/P-100 (Kevin 12-21): per rec A after checking titles fit content; ch.9 「迈向自由的阶段」, ch.17 「关于戒的基本认识」「基本戒行」「禁止比丘宣称上人法的戒规」. Then E batches to the end.
+E18 path-factors-of-concentration: 276 edits, 75.2%; glossary +6; P-101 (frozen ref period)
+E19 four-noble-truths: 170 edits, 77.3%; many paragraphs rewritten from TH; glossary +2; P-102 (fn4 English-translation note)
+E20 misc/front/back matter (experts 2,3): 46 edits across 8 files, 66.2%; sabhāva glossary proposals to E-final
+E-final: queue-e sweep, 41 edits (ellipsis periods in 3 remaining chapters, 前四种禅那, 离轭安稳, 法与律, 至上我), glossary 4, Q-E-043..046 added; STOP for Kevin re E++
+ENM (Kevin 12-22): P-101/P-102 per rec A; nimitta 心相→禅相/相/要领 and purisathāma 丈夫→人的力量 across the book (16 edits, all in ch.18 plus ch.19 fn4); glossary and revision-guide updated
+ENM addendum (Kevin 12-22 03:13): 致醉品 → 麻醉品 book-wide (8 lines); then start E++ in one go
+EPP01 five-aggregates: 16 edits; 26 100.0 {"认同并改": 16, "认同不改": 10}
+EPP02 six-sense-spheres: 35 edits; 45 100.0 {"认同并改": 38, "认同不改": 7}
+EPP03 three-characteristics: 54 edits; 68 100.0 {"认同并改": 61, "认同不改": 7}
+EPP04 dependent-origination: 57 edits; 61 100.0 {"认同并改": 49, "认同不改": 12}
+EPP05 law-of-kamma: 66 edits; 83 100.0 {"认同并改": 69, "认同不改": 14}
+EPP06 nibbana-supreme-peace: 66 edits; 91 100.0 {"认同并改": 76, "认同不改": 15}
+EPP07 awakened-beings: 110 edits; 143 100.0 {"认同并改": 124, "认同不改": 19}
+EPP08 calm-and-insight: 20 edits; 41 100.0 {"认同并改": 29, "认同不改": 12}
+EPP09 the-supernatural-and-the-divine: 31 edits; 48 100.0 {"认同并改": 45, "认同不改": 3}
+EPP10 the-buddhist-teachings-on-desire: 105 edits; 172 100.0 {"认同并改": 143, "认同不改": 29}
+EPP11 happiness: 167 edits; 246 100.0 {"认同并改": 209, "认同不改": 37}
+EPP12 introduction-to-the-middle-way: 38 edits; 50 100.0 {"认同并改": 44, "认同不改": 6}
+EPP13 virtuous-friendship: 72 edits; 107 100.0 {"认同并改": 99, "认同不改": 8}
+EPP14 faith-and-confidence: 78 edits; 99 100.0 {"认同并改": 95, "认同不改": 4}
+EPP15 wise-reflection: 145 edits; 219 100.0 {"认同并改": 202, "认同不改": 17}
+EPP16 path-factors-of-wisdom: 83 edits; 126 100.0 {"认同并改": 97, "认同不改": 29}
+EPP17 path-factors-of-virtuous-conduct: 83 edits; 124 100.0 {"认同并改": 105, "认同不改": 19}
+EPP18 path-factors-of-concentration: 341 edits; 708 100.0 {"认同并改": 434, "认同不改": 274}
+EPP19 four-noble-truths: 165 edits; 359 100.0 {"认同并改": 233, "认同不改": 124, "部分认同并改": 2}

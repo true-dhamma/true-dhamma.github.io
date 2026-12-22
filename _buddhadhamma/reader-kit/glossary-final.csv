@@ -13,10 +13,10 @@ core,happiness,sukha,分类总称、层次比较及第十一章总题用乐；�
 core,suffering,dukkha,技术总名用苦，辨明四谛苦、三法印之苦与苦受；不得缩成身心疼痛。具体痛感、悲伤及日常困境可自然用疼痛/痛苦。四谛总称苦，三苦为苦苦、坏苦、行苦；解释英译suffering时可提痛苦而注明语义限制。〔m-review-concepts-05〕,苦×2597; 痛苦×544; 苦难×33
 core,virtuous friend/good friend,kalyāṇamitta,善友（章名与正文统一，不用“善知识”）,善知识×0; 善友×194; 良师益友×1
 core,faith/confidence,saddhā,信（saddhā）/信心；不用“信仰”除非指他宗教,信心×569; 信仰×139; 信×1558
-core,wise reflection/wise attention,yoniso-manasikāra,如理作意；与他教外缘对举时为内缘。动作性说明可自然说自行如理思惟，不把一切内在因素等同此术语。〔T1及m-review-concepts-05〕,如理作意×470; 如理思惟×6
+core,wise reflection/wise attention,yoniso-manasikāra,如理作意；与他教外缘对举时为内缘。动作性说明可自然说自行如理思惟，不把一切内在因素等同此术语。〔T1及m-review-concepts-05〕；反义 ayoniso-manasikāra 作「不如理作意」，不作「缺乏如理作意」（EN lack of wise reflection）〔reader-e-epp18，sp1-ch18-005〕,如理作意×470; 如理思惟×6
 core,heedfulness,appamāda,不放逸,不放逸×139; 精勤×30; 警觉×34
 core,wholesome desire,kusala-chanda,善法欲,善法欲×333; 善欲×3; 正当欲求×0
-core,desire to act,kattukamyatā-chanda,欲求行动（定义、解释处）；行欲（紧凑处）。同一章内不混用：第十章「欲」全章统一作「欲求行动」〔EP10，sp0-ch10-001〕。可随善/不善心生起，不内在恒等善法欲；修道语境可由上下文限定善义〔B8-r2及m-review-concepts-01〕,
+core,desire to act,kattukamyatā-chanda,欲求行动（定义、解释处）；行欲（紧凑处）。同一章内不混用：第十章「佛陀关于欲望的教导」全章统一作「欲求行动」〔EP10，sp0-ch10-001〕。可随善/不善心生起，不内在恒等善法欲；修道语境可由上下文限定善义〔B8-r2及m-review-concepts-01〕,
 core,moderation in eating,bhojane-mattaññutā,食知节量（人：食知节量者）；不用饮食知量、食知量、饮食适量〔B8-r2 用户确认〕,
 core,craving,taṇhā,渴爱（taṇhā）为默认；缘起支、三爱名、戏论三法等紧凑列举中作“爱”；世间语境用“贪爱”或“贪欲”（见指南 G3-1）,渴爱×885; 贪爱×17; 爱×1593
 core,clinging/attachment,upādāna,取（缘起支）/执取；四取为欲取、见取、戒禁取、我语取。普通attachment可用执着；不混同rāga、parāmāsa或uggaha取相。upādāniya是可成为执取对象的。〔m-review-reader-02八项定向复核已落实〕,执取×368; 执着×463（全书字面频数，非错误/审阅计数）
@@ -50,7 +50,7 @@ core,once-returner,sakadāgāmī,斯陀含；修行人用斯陀含向，道本�
 core,non-returner,anāgāmī,阿那含；修行人用阿那含向，道本身用阿那含道，果用阿那含果。首次或有解释需要可括注不还者；词源讨论及入流支保留意译。不把所有magga一律改向〔m-review-concepts-02〕,原频数为历史采样；本轮逐项判断见m-review-concepts-02候选台账，不以频数定译名
 core,noble disciple,ariya-sāvaka,圣弟子,圣弟子×163; 圣者弟子×2
 core,noble being/noble one,ariya-puggala,圣者,圣者×203; 圣人×1; 圣贤×1
-core,trainee,sekha,有学〔m-review-language-01：技术义指尚须修学的圣者，与无学相对；普通学生、学僧依语境，不机械套用〕。英译 a monk who is still in training 对应经文 sekha bhikkhu（如 Iti 1.16／1.17）时，作「有学比丘」，不作「仍在修行的比丘」〔reader-d-d14，sp2-ch13-006〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
+core,trainee,sekha,有学〔m-review-language-01：技术义指尚须修学的圣者，与无学相对；普通学生、学僧依语境，不机械套用〕。英译 a monk who is still in training 对应经文 sekha bhikkhu（如 Iti 1.16／1.17）时，作「有学比丘」，不作「仍在修行的比丘」〔reader-d-d14，sp2-ch13-006〕〔reader-e-e18：技术义含四道与前三果共七种有学，定义时不漏诸道，sp2-ch18-003#3〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
 core,monk/bhikkhu,bhikkhu,比丘；monastic=出家人,比丘×1436; 僧侣×21; 僧人×4; 和尚×3
 core,layperson/householder,gahapati,居士/在家人,居士×304; 在家人×10; 在家众×19
 core,Sangha/monastic community,saṅgha,僧团（Saṅgha 作专名可用“僧伽”）,僧伽×137; 僧团×266; 僧众×4
@@ -65,13 +65,13 @@ core,Brahma,brahmā,梵天,梵天×100; 大梵天×11
 core,Mara,māra,魔罗,魔罗×41; 摩罗×12
 core,lovingkindness/loving-kindness,mettā,慈（mettā）/慈心,慈心×101; 慈爱×53; 慈×285
 core,compassion,karuṇā,悲（karuṇā）/悲心,悲心×71; 悲悯×43; 慈悲×59; 悲×354
-core,sympathetic joy/appreciative joy,muditā,喜（muditā）/随喜,随喜×16; 喜心×4
+core,sympathetic joy/appreciative joy,muditā,喜（muditā）/随喜；行文解释或与快乐并举时作「随喜」，不用「欢喜」（「欢喜」留给 pīti）（第十六章）〔reader-e-epp16，sp1-ch16-003〕,随喜×16; 喜心×4
 core,equanimity,upekkhā,舍（upekkhā）,舍×808; 平等心×3; 平静×147; 舍心×30
 core,Divine Abidings/sublime states,brahmavihāra,四梵住〔B10-r2 用户确认；四无量心仅用于 appamaññā〕；单项作“慈梵住”“舍梵住”等，泛指作“梵住”；appamaññā 与 brahmavihāra 对举处作“四无量心（appamaññā）——亦即四梵住（brahmavihāra）”,四梵住×32; 四无量心×6; 梵住×52
 core,rapture/joy/delight,pīti,喜（pīti）；释义作欢喜／振奋／喜悦，不用「狂喜」「妙乐」释 pīti〔D12 补，sp2-ch11-009〕；也不用「兴奋」（近于掉举 uddhacca）〔reader-d-d19，sp2-ch18-008〕,喜×701; 喜悦×242; 欢喜×60
 core,tranquillity,passaddhi,轻安（passaddhi）,轻安×50; 宁静×28; 平静×147
 core,one-pointedness,ekaggatā,心一境性（禅支及心所等技术名相；作谓语可说专注于一境；普通一心一意不机械改写）,一境性×41; 心一境性×13; 一心×48
-core,initial application/applied thought,vitakka,寻〔T1：wise-reflection 195/207 改“寻（vitakka）”〕；释义避免单用“思惟”（防撞 sammā-saṅkappa），可作“初起的寻思”“把心投向所缘”〔reader-d-d19，sp2-ch18-007〕；经文动词 vitakketi 作「寻思」（MN 18「所认知者即寻思」，第一、二章一致）〔reader-e-e01，sp2-ch01-003〕,寻×519; 觉×1149
+core,initial application/applied thought,vitakka,寻〔T1：wise-reflection 195/207 改“寻（vitakka）”〕；释义避免单用“思惟”（防撞 sammā-saṅkappa），可作“初起的寻思”“把心投向所缘”〔reader-d-d19，sp2-ch18-007〕；经文动词 vitakketi 作「寻思」（MN 18「所认知者即寻思」，第一、二章一致）〔reader-e-e01，sp2-ch01-003〕 ＋ reader-e-epp09：DN 11 教诫神变套语（应如此寻思，不应如此寻思）及 DN 28 等经文动词 vitakketi 亦作「寻思」〔sp6-ch09-002〕,寻×519; 觉×1149
 core,sustained application/sustained thought,vicāra,伺；释义避免用“省察”（防撞 paccavekkhaṇa），可作“持续的伺察”“系心于所缘”〔reader-d-d19，sp2-ch18-007〕,伺×46; 观×1031
 core,hindrances,nīvaraṇa,盖/五盖；独立分支贪欲盖、嗔恚盖、昏沉睡眠盖、掉举恶作盖、疑盖。一般欲贪/恶意/睡眠/疑及复合盖的子心所不因此一律加盖；十盖细分按本身层级命名〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
 core,Factors of Enlightenment/enlightenment factors,bojjhaṅga,觉支/七觉支；具体分支念觉支、择法觉支、精进觉支、喜觉支、轻安觉支、定觉支、舍觉支。滋养/义注生起因及十四觉支列表用全称；普通因素、禅支/五根/四梵住及生起条件不机械加觉支〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
@@ -89,8 +89,8 @@ core,precepts,sikkhāpada,sikkhāpada=学处；precepts（五戒）=戒,戒条×
 core,discipline/Vinaya,vinaya,律（Vinaya）；Vinaya Piṭaka=律藏。与 sīla 对比辨义时：律／律制（禁「戒律」）。冻结标题「附注 17.5 在家戒律」不动。〔reader-d-s1〕,律×728; 戒律×256; 律藏×75
 core,Ten Wholesome Courses of Action,kusala-kammapatha,十善业道,十善业道×30
 core,Right Livelihood,sammā-ājīva,正命,正命×70
-core,Right Thought/Right Intention,sammā-saṅkappa,"正思惟；单用 saṅkappa 在经论定义与巴利词义分析中亦作思惟，不单作「思」（撞 cetanā）〔reader-d-d17〕",正思惟×89; 正思维×0
-core,thinking/thought,,按语义：佛法修习的 reflection/contemplation、saṅkappa、cintā＝思惟；一般 thinking/thought process/way of thinking＝思维/思考；manasikāra＝作意〔T1 用户确认〕；paccavekkhaṇa＝省察，yoniso paṭisaṅkhā＝如理省察〔T1〕；不用「思想」指心中的念头或意图（易读成思潮学说），可作意念、思维；「反思」不用于 sati、paññā 的释义（现代义偏自我检讨）〔reader-e-e01，sp1-ch01-001〕,思惟×682; 思维×152
+core,Right Thought/Right Intention,sammā-saṅkappa,正思惟；单用 saṅkappa 在经论定义与巴利词义分析中亦作思惟，不单作「思」（撞 cetanā）〔reader-d-d17〕,正思惟×89; 正思维×0
+core,thinking/thought,,按语义：佛法修习的 reflection/contemplation、saṅkappa、cintā＝思惟；一般 thinking/thought process/way of thinking＝思维/思考；manasikāra＝作意〔T1 用户确认〕；paccavekkhaṇa＝省察，yoniso paṭisaṅkhā＝如理省察〔T1〕；不用「思想」指心中的念头或意图（易读成思潮学说），可作意念、思维；「反思」不用于 sati、paññā 的释义（现代义偏自我检讨）〔reader-e-e01，sp1-ch01-001〕；认识论语境的 reflect upon、nijjhāna／sunijjhāyita（反复考虑、推敲）作「思量」，如「经思量而认可」，不作「反思」（第十四章 MN 95、无误本生）〔reader-e-epp14，sp6-ch14-001〕；也不用「沉思」泛译 manasikāra、yoniso-manasikāra 或修习中的思惟活动，依语境作思惟、省思、作意、省察（第十五章）〔reader-e-epp15，sp1-ch15-001〕,思惟×682; 思维×152
 core,wholesome,kusala,善（kusala）/善法,善法×829; 善的×292; 健全×19
 core,unwholesome,akusala,不善,不善法×184; 不善×461
 core,evil/bad,pāpa,恶（pāpa）；避免“罪”（有基督教色彩）。与 puñña 对举作「福德与恶」，紧凑短语作「福与恶」（如舍弃福与恶）；不作「恶行」「恶业」「恶法」，这三个分别是 duccarita、pāpa-kamma、pāpa-dhamma 的译名〔reader-e-pre-e08，P-082〕,罪×42; 恶×781; 恶业×47
@@ -103,7 +103,7 @@ core,delusion,moha,痴,痴×227; 愚痴×32
 core,greed,lobha,贪,贪×536; 贪婪×75; 贪欲×142
 core,sensual desire/sense desire,kāmacchanda,欲贪（kāmacchanda）,欲贪×49; 贪欲×142; 感官欲望×33
 core,sense pleasure/sensual pleasure,kāma-sukha,欲乐,欲乐×475; 感官之乐×14; 感官享乐×35
-core,conceit,māna,慢（māna）；“我是”慢=我慢,我慢×40; 慢×156
+core,conceit,māna,慢（māna）；“我是”慢=我慢；〔EPP19〕普通行文与双字心理烦恼词并列时作“我慢”或“傲慢”，不单用“慢”（免读成“缓慢”）,我慢×40; 慢×156
 core,identity view/personality view,sakkāya-diṭṭhi,有身见（亦作身见；不用“自我身份、我见”等英语释义，t32u P-007）,身见×20; 有身见×11; 我见×33
 core,wrong view,micchā-diṭṭhi,邪见,邪见×102; 错误见解×3
 core,Right View,sammā-diṭṭhi,正见,正见×392
@@ -118,15 +118,15 @@ core,wisdom,paññā,慧（paññā）/智慧；术语组合用“慧”,智慧�
 core,knowledge,ñāṇa,智；依语境释了知、认识。信息、学问仍称知识；不把所有knowledge译成智或观智，不把ñāṇa与paññā固定混同。〔m-review-reader-02八项定向复核已落实〕,知识×190; 智见×48; 智慧×1512（全书字面频数，非错误/审阅计数）
 core,true knowledge,vijjā,明（vijjā）,明×1289; 真知×10; 三明×29
 core,Supreme Peace,,至上寂静,至上寂静×7
-core,designation/concept,paññatti,概念／概念法；首现可加“（又译“施设”）”（G3-6，取消 B1-r2 的“施设”规则）；书名《人施设论》照旧,施设×15; 概念×164; 假名×0
+core,designation/concept,paññatti,概念／概念法；首现可加“（又译“施设”）”（G3-6，取消 B1-r2 的“施设”规则）；书名《人施设论》照旧；第十七章附录一 dhamma-paññatti 与 vinaya-paññatti 对举时，作「法的施设」「制定律」，保留「施设」（表述、安立教法）〔reader-e-epp17，sp1-ch17-001、sp6-ch17-001〕,施设×15; 概念×164; 假名×0
 core,ultimate truth/ultimate reality,paramattha,三利益体系中为究竟利益；一般语境可指最高目标或究竟义。paramattha-sacca=胜义谛，paramattha-dhamma=胜义法/究竟法，不能把一切paramattha改成利益或谛。〔m-review-concepts-05〕,胜义×35; 究竟实相×3; 究竟义×4
-core,conventional truth,sammuti-sacca,世俗谛,世俗谛×15
+core,conventional truth,sammuti-sacca,世俗谛（泰传巴利及本书多处拼作 sammati-sacca，属同一术语的合法异拼，依原文保留，不改作 sammuti，也不误作 sammati「世俗规约」）〔+reader-e-epp04，sp6-ch04-003〕,世俗谛×15
 core,Laws of Nature/natural laws,niyāma,自然法则；五分法依第五章：时节法则、种子法则、心的法则、业的法则、法的法则。不可把五分法当成整套现代科学学科。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕,自然法则×171; 尼夜摩×8; 定律×10
 core,suchness,tathatā,如是性（tathatā，作名称时，如 DO“如是性、不虚妄性、不变异性”）／如是（形容“just so”时）；亦可翻译为“如性”〔R3-r2：按语境定夺〕,如是性×4
 core,life-continuum,bhavaṅga,有分（bhavaṅga）,有分×19; 有分心×7; 有分识×1; 潜意识×5
 core,mind-moment,cittakkhaṇa,心识刹那（阿毗达摩用语）。不用「心刹那」。附录四标题已于 t135u 解锁，与正文统一为「附录四：证得道果时的心识刹那」。,t135u：标题与正文均作心识刹那
 core,mind and matter/mentality-materiality,nāma-rūpa,名色,名色×95; 心物×3
-core,object/sense object,ārammaṇa,所缘。全书集合说法「六尘」可用：指六种所缘／六种外处（色、声、香、味、触、法），常与「六根」相对。它不是真常唯心或实有化用语。主译仍是「所缘」；已用「六所缘」「外六境」的定义句不因此改成「六尘」。勿把 kāmupādāna（欲取）译成六尘。单独指第六所缘（dhamma／dhammārammaṇa）时作「法」或「法所缘」，不单作「法尘」〔EP05 sp1-ch05-002〕。〔t62u〕,所缘×462; 对象×292; 目标×527; 六尘×4
+core,object/sense object,ārammaṇa,所缘。全书集合说法「六尘」可用：指六种所缘／六种外处（色、声、香、味、触、法），常与「六根」相对。它不是真常唯心或实有化用语。主译仍是「所缘」；已用「六所缘」「外六境」的定义句不因此改成「六尘」。勿把 kāmupādāna（欲取）译成六尘。单独指第六所缘（dhamma／dhammārammaṇa）时作「法」或「法所缘」，不单作「法尘」〔EP05 sp1-ch05-002〕。〔t62u〕。六境并列时第五作「触」、第六作「法」（或法所缘），不作「触觉所缘」「意所缘」〔reader-e-epp11，sp1-ch11-004#2〕,所缘×462; 对象×292; 目标×527; 六尘×4
 core,Discourse/Sutta,sutta,经；具体经名用《……经》,经×1454; 经文×310
 core,verse,gāthā,偈,偈×115; 偈颂×57; 诗偈×7
 core,Bodhisatta,bodhisatta,菩萨,菩萨×28
@@ -155,7 +155,7 @@ core,gratification/advantage (of),assāda,乐味（assāda）；乐味、过患�
 core,danger/drawback/disadvantage,ādīnava,过患（ādīnava）；与乐味、出离成组；经文三支及其模板中不作“危险／缺陷”（anāgatabhaya「未来的危险」等非三支语境不在此限）〔reader-d-d16，sp2-ch15-006〕,缺点×55; 过患×63; 危险×195
 core,escape/release,nissaraṇa,出离（nissaraṇa）；与乐味、过患成组,出离×137; 解脱×1102; 摆脱×171
 core,cessation,nirodha,灭／止息。寂灭专留 nibbuta、vūpasama。固定偈「其止息是究竟之乐」保留。〔reader-d-s1〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
-core,supernatural,,"泛称（supernatural phenomena／powers），以及涵盖天人、鬼神、祈求、圣物等非 iddhi 之事时，作「超自然现象」「超自然力量」；确指修定所得能力（iddhi、abhiññā）作「神通」，pāṭihāriya 作「神变」。第九章 h1「神通与天人」、附录三 h2 为既定标题，保留。不以「超越世间的」解说（易混出世间 lokuttara）。〔Q-D-011；D10 sp2-ch09-004／sp4-ch09-006；原 G3-8〕",
+core,supernatural,,泛称（supernatural phenomena／powers），以及涵盖天人、鬼神、祈求、圣物等非 iddhi 之事时，作「超自然现象」「超自然力量」；确指修定所得能力（iddhi、abhiññā）作「神通」，pāṭihāriya 作「神变」。第九章 h1「神通与天人」、附录三 h2 为既定标题，保留。不以「超越世间的」解说（易混出世间 lokuttara）。〔Q-D-011；D10 sp2-ch09-004／sp4-ch09-006；原 G3-8〕,
 core,Gotama,gotama,乔达摩（人名，保留）,
 core,Somdet Phra Buddhaghosacariya,,颂德·帕·菩陀构萨迦利雅（Somdet Phra Buddhaghosacariya）,
 core,recollection of past lives,pubbenivāsānussati-ñāṇa,宿命智（六神通中作“宿命通”）；三明经文同作“宿命智”，不作“宿命随念智”〔reader-d-d20，sp2-ch19-005〕,宿命智×9; 宿命通×10
@@ -188,7 +188,7 @@ reader-e-e08,,pariyāya,与 nippariyāya（究竟说）对举时作「方便说�
 reader-d-s1,,parāmāsa,取／执取。不用「帕拉玛萨」〔reader-d-s1〕,帕拉玛萨×3; 执取×1
 reader-d-s1,,suddhavipassanā-yānika,纯观乘者（并举时）。区别 sukkha-vipassaka＝纯观行者。〔reader-d-s1〕,纯观行者×4
 reader-d-s1,,chanda-rāga,贪爱／欢喜和执着〔reader-d-s1〕；取（upādāna）定义中作「欲望和贪爱」的既有译法保留〔reader-e-e01，sp3-ch01-003〕,贪爱×2; 贪×1; 执着×1
-reader-d-s1,,anabhijjhā,不贪／不嗔，或无贪欲／无嗔恚（anabhijjhā／abyāpāda）。「无贪／无嗔」专留给三善根 alobha／adosa。〔reader-d-s1〕,不贪×2; 无贪×1; 不贪欲×1
+reader-d-s1,,anabhijjhā,不贪／不嗔，或无贪欲／无嗔恚（anabhijjhā／abyāpāda）。「无贪／无嗔」专留给三善根 alobha／adosa。〔reader-d-s1〕与五盖贪欲盖（abhijjhā）、嗔恚盖（byāpāda）对应时可作「不贪欲／不嗔恚」（第十七章附录四）〔reader-e-epp17，sp1-ch17-002、sp6-ch17-003〕,不贪×2; 无贪×1; 不贪欲×1
 reader-d-s1,,takka,思度／寻思。勿撞 cetanā 之「思」〔reader-d-s1〕,逻辑推理×1; 逻辑引导×1; 思×1; 包括应用逻辑×1
 manual-reader02,,upādāniya,可成为执取对象的；不是执取本身，不等同给执取提供助缘。〔m-review-reader-02已落实〕,the-buddhist-teachings-on-desire.md:284/286；三法印章取蕴定义
 reader-d-s1,,gihi-vinaya,在家戒律。冻结标题「附注 17.5 在家戒律」不动。〔reader-d-s1〕,居士戒律×1; 家戒律×1; 戒律×1; 学处×1
@@ -196,14 +196,14 @@ reader-d-s1,,bhavaṅga-citta,有分心。禁「有分识」〔reader-d-s1〕,�
 reader-d-s1,,jīva,命／灵魂。区别 jīvitindriya＝命根〔reader-d-s1〕,命根×2; 命×1
 reader-d-s1,,saddhamma,正法／妙法。不用 pali-auto「本质功德」〔reader-d-s1〕,本质功德×1; 七圣法×1
 manual-concepts04,,samuccheda-nirodha,正断灭：以相应出世间道智永久断除该阶段应断的烦恼；非断灭见，不是第一道即断尽一切烦恼。〔concepts04 A，用户选定〕,历史采样：断灭×2; 断灭止息×1
-reader-d-s1,,somanassa,喜受／忧受（somanassa／domanassa）〔reader-d-s1〕,喜受×1; 快乐×1; 喜×1
+reader-d-s1,,somanassa,喜受／忧受（somanassa／domanassa）〔reader-d-s1〕；作受名时不作「愉悦」「不悦」等〔reader-e-final，Q-E-020〕,喜受×1; 快乐×1; 喜×1
 reader-d-s1,,tadaṅga-nirodha,对治灭。首现附「亦称彼分灭」。不用「治灭」单独。定义列表词头写作「对治灭（tadaṅga-nirodha）：亦称彼分灭，……」，中文别名不放进冒号前括号〔reader-d-s1；P-046 B User 2026-12-11 改正名为「对治」〕,治灭×3
 reader-d-s1,,nirāmisatara-sukha,超非物质之乐〔reader-d-s1〕,乐×2; 安乐×1
 reader-d-s1,,anupādā-parinibbāna,无取般涅槃。首现与附录五可加短夹注：汉语「取」兼燃料与执取。保留训诂「燃料、依缘」句。〔reader-d-s1〕,无取般涅槃×1; 无余依涅槃×1; 无余涅槃×1
 reader-d-s1,,vipassanā-samādhi,毗婆舍那定。不用「观定」〔reader-d-s1〕,定×3
 reader-d-s1,,appanā,安止。禁「专注思惟」〔reader-d-s1〕,安止定×1; 专注思惟×1; 安止×1
 reader-d-s1,,saṅghakamma,僧团羯磨〔reader-d-s1〕,正式行事×1; 僧团羯磨×1
-core,"vayadhammā saṅkhārā, appamādena sampādetha",,一切有为法皆是坏灭法，当不放逸以成道业（G4-2，全角逗号）,
+core,"vayadhammā saṅkhārā, appamādena sampādetha",,一切有为法皆是坏灭法，当不放逸以成道业（G4-2，全角逗号）。只引第二句时也作「当不放逸以成道业」，不另译「以不放逸成就应做之事」〔User 2026-12-22，reader-e-fb01，第十五章〕,
 core,Sāriputta (name),,尊者舍利弗；普通正文用中文，既有必要首注及独立人物词目/注释按notation04保留所需原名；G3旧“不留拉丁原名”不再作一概删除令。,
 core,Anuruddha,,尊者阿那律（Anuruddha）,
 core,Aṅgulimāla,,尊者鸯掘摩罗（Aṅgulimāla）,
@@ -218,7 +218,7 @@ core,Vajirā (nun),,金刚比丘尼（Vajirā）〔R3 按正文同步〕,
 core,Baka Brahmā,,婆迦梵天（Baka）,
 core,Citta (householder),,质多居士（Citta）,
 core,Mahānāga Thera,,摩诃那伽长老（Mahānāga Thera）〔Reader-D 3.3 敬称唯一；D08 sp2-ch07-005〕,
-core,Pabbhāravāsī-Tissa,,山窟住帝须长老（Pabbhāravāsī-Tissa）〔Reader-D 3.3 敬称唯一；D08 sp2-ch07-005〕,
+core,Pabbhāravāsī-Tissa,,住山窟的帝须长老（Pabbhāravāsī-Tissa）〔Reader-D 3.3 敬称唯一；D08 sp2-ch07-005〕 ＋ reader-e-epp09：改作「住山窟的帝须长老」〔sp1-ch09-001，sp6-ch09-001〕,
 core,Bhikkhu Bodhi,,菩提比丘（Bhikkhu Bodhi）；所列原名是必要首注/独立词目的可用形式，不要求每次或所有常见首现都补注〔notation04〕,
 core,Bhikkhu Ñāṇamoli,,髻智比丘（Bhikkhu Ñāṇamoli）,
 core,Nyanaponika Thera,,向智长老（Nyanaponika Thera）〔Reader-D 3.3 敬称唯一；D08 sp2-ch07-005〕,
@@ -484,7 +484,7 @@ G10/G11,Mogharāja,,莫伽罗阇〔2 原译〕,
 B9,happiness adulterated by suffering / unadulterated,upadhi-sukha / nirupadhi-sukha,有依之乐 / 无依之乐〔B9 用户确认〕,有漏之乐 / 无漏之乐×1
 b10,"sorrow, lamentation, pain, grief, despair",soka-parideva-dukkha-domanass-upāyāsa,愁、悲、苦、忧、恼〔全书标准，B10 统一〕,
 b10,boundless mind,vimariyādikata-citta / vimariyādikatena cetasā,无限心（不用“无量心”，以免与 appamaññā 四无量心混淆）〔B10 用户确认〕,
-b10,factors of stream-entry,sotāpattiyaṅga,（四）入流支〔B10 用户确认〕；不用“入流之因”“入流的四个因素”,
+b10,factors of stream-entry,sotāpattiyaṅga,（四）入流支〔B10 用户确认〕；不用“入流之因”“入流的四个因素”；两组四法须分清：SN 55.5 证入入流果的四支（亲近善士、听闻正法、如理作意、法随法行，同 AN 4.248 四种慧增长法）与 SN 55.1 等入流者具足的四项素质（对佛、法、僧不坏净与圣者所爱戒），首次并现时可简短辨析〔reader-e-epp15，sp1-ch15-002〕,
 b10,pattidāna / pattānumodanā,pattidāna / pattānumodanā,回向功德（pattidāna；回向、分享按语境）／随喜功德〔T1 用户确认 Q2〕；行文紧接福德（puñña）时说“把福德分享给其他众生，即回向（patti-dāna）”或“回向福德”，同段不混用福德／功德〔E09 sp1-ch09-003#1, sp2-ch09-002〕,
 b11,reflecting wisely (on requisites),yoniso paṭisaṅkhā,如理省察（区别于 yoniso-manasikāra＝如理作意）〔T1 用户确认〕,
 b11,reflection on the repulsive,paṭikkūla-manasikāra,厌逆作意〔B11 / T1 用户确认〕,
@@ -504,7 +504,7 @@ R4,sense pleasure / sensual pleasure,"kāma, kāma-sukha",欲乐（经文、教�
 R4,five cords of sensual pleasure,kāma-guṇa,定义及独立作境：五欲境。经文既定短语或带修饰语：五欲。不用五欲功德／五妙欲／五欲之绳。〔reader-d-s1〕,
 R4,gratification,assāda,乐味,
 R4,"delight (nandi, abhinandita)","nandi, abhinandita",喜（nandi）；复合词 nandi-rāga 才作「喜贪」，单词 nandi 不作「喜贪」〔D07 sp2-ch06-008#3〕；abhinandita＝贪恋，anabhinandita＝不被贪恋〔R4-18〕；delightful feelings＝可喜的感受,
-R4,rapture and happiness,pīti-sukha,喜乐（“喜乐”只用于此）,
+R4,rapture and happiness,pīti-sukha,喜乐（“喜乐”只用于此）；不用于 abhirati（作欢喜／欣乐）或一般的 joy、delight（作喜悦、欢喜）〔reader-e-epp15，sp6-ch15-003〕,
 R4,joy / gladness (as factor),pāmojja,悦（次第链与术语作悦；行文中作品质名词时作“愉悦”）〔B9/R4-03/R4-09/R4-r3〕,
 R4,bliss (non-pīti),,妙乐；end in bliss＝至乐；不用“极乐”,
 R4,happiness of jhāna,jhāna-sukha,禅那之乐（依既定R4；不作禅悦、禅乐）,
@@ -528,14 +528,14 @@ m-review-language-01,Thera (proper name),Thera,SN21.10人名保留特拉；词�
 m-review-language-01,skandha-final extinguishment,khandha-parinibbāna,命终语境用般涅槃；不要把究竟涅槃当首次觉悟；无余依复合词依源词与上下文,P601 TH+EN核对
 m-review-language-01,skilled and capable,byatta paṭibala,善巧能干；附注17.9标题、内容和正文回指一致,P1086
 m-review-language-02,four-base citta,citta,四神足通名作心；此处释为专心投入；心定=citta-samādhi；其他心义仍依语境,M014/M015/M017 P1178/P1180
-m-review-language-02,investigation,vīmaṁsā,四神足语境审察；具体分支审察神足（传统称观神足）；审察定=vīmaṁsā-samādhi。普通分析/考察依语境，不将全部审察扩为神足〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
+m-review-language-02,investigation,vīmaṁsā,四神足语境审察；具体分支审察神足（传统称观神足）；审察定=vīmaṁsā-samādhi。普通分析/考察依语境，不将全部审察扩为神足〔concepts03〕；说明 sati、paññā 或认识论语境的 reflect 时不用「反思」，作思量、省察（同 thinking/thought 行）〔reader-e-epp18，sp6-ch18-004#2〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
 m-review-language-02,desire in four bases,chanda,先判语境：广义意欲/欲求，不预设善恶；与渴爱对举且由理解向善的狭义为善法欲；四神足等法数保留欲并依需要释义；语词分析保留原词。不按词形一律善化〔m-review-concepts-01〕；chanda 复合词按所缘作「对X的欲」，如对色的欲（rūpa-chanda）、对法的欲（dhamma-chanda）〔E10 sp0-ch10-004〕,M014 P1178
 m-review-language-02,confidence in second-jhana factors,sampasāda,附注18.5作净信；原书明释信〔saddhā〕；内等净可依整句传统使用不设硬性排斥,M011 P1157
 m-review-language-02,cultivated physical quality,bhāvita-kāya,身的修习圆满；描述人可作身的修习圆满者；经文中身已修习等完成态短式可保留；不与bhāvanā过程混同,M022 P1236
 m-review-language-02,cessation,nirodha,灭／止息。寂灭专留 nibbuta、vūpasama。固定偈「其止息是究竟之乐」保留。〔reader-d-s1〕,M021 P1229
 m-review-language-02,varieties of psychic powers,iddhividhā,神足通；释义为示现种种神变的能力；有别于六神通的上位统称,M007 P1154
 m-review-concepts-01,insight wisdom,vipassanā-paññā,观慧（依原词及句义区别于vipassanā-ñāṇa观智；不藉汉字差异另立法数或证量）,four-noble-truths409；six-sense-spheres688
-m-review-concepts-01,ever-present happiness,,恒常具有的乐（本章简明分类）；不是添加永恒实体之义,C009；TH22/23与EN逐类对应
+m-review-concepts-01,ever-present happiness,,恒常具有的乐（本章简明分类）；不是添加永恒实体之义；不用「本具」（易生真常联想），作恒常具有、固有〔reader-e-epp11，sp1-ch11-005〕,C009；TH22/23与EN逐类对应
 m-review-concepts-01,happiness of peace,santi-sukha,寂静之乐；普通安稳状态可自然用安乐，不把santi概念省去,C009；TH22/23与EN逐类对应
 m-review-format-language-02,intentional impulse,javana-cetanā,速行思：速行心中的思（如一个速行心路过程中的第一个／第七个速行思），与速行心本身区分〔t19u 补注〕,F002；EN法则业论第1062块及相关段
 m-review-concepts-02,systems of preconditions / provisional system,,附加条件机制；人为约定先完成行为才给报酬/奖励。首次解释。自然因果、一般必要条件、修行前提不套此名,人工语境规范；非批量映射
@@ -548,7 +548,7 @@ m-review-concepts-03,technical revision restraint,,技术/技能实义自然时�
 manual-concepts04,cutting-off liberation,samuccheda-vimutti,正断解脱；通过相应道智断除烦恼，不作断灭解脱。,本轮语境核定；非自动频次推荐
 manual-concepts04,cutting-off abandonment,samuccheda-pahāna,正断；必要首释以道智彻底断除相应烦恼。不得叠写正断灭断；也不是四正勤的另一名称。,本轮语境核定；非自动频次推荐
 manual-concepts04,cutting-off parinibbāna,samuccheda-parinibbāna,正断般涅槃；本书义注三分类注释中的特定复合名，不泛改一般般涅槃。,本轮语境核定；非自动频次推荐
-manual-concepts04,specific characteristic,sabhāva-lakkhaṇa,特相；原文所说简称自相（salakkhaṇa）可保留，与共相区别。,本轮语境核定；非自动频次推荐
+manual-concepts04,specific characteristic,sabhāva-lakkhaṇa,特相；原文所说简称自相（salakkhaṇa）可保留，与共相区别。 ＋ reader-e-epp08：三遍知中知遍知（ñāta-pariññā）与审察遍知对举时也作「了知特相」，不作「了知自性」〔sp6-ch08-001〕,本轮语境核定；非自动频次推荐
 manual-concepts04,knowledge of ownership of deeds,kammassakatā-ñāṇa,知业为己有之智；并非sabhāva，不作业自性智。不作“知自己是业的主人之智”（免生实我主宰之想）〔reader-d-d16，sp2-ch15-006〕；此限只管智名，不管经文定型句：MN 135、AN 5.57 等 kammassakā 句仍作「众生是自己业的主人，是自己业的继承者」〔reader-e-e05，sp6-ch05-006，P-083 暂按推荐 A〕,本轮语境核定；非自动频次推荐
 manual-concepts04,inherent suffering,sabhāva-dukkha,自性苦；必要的既有分类名可保留，并释为有为法固有的苦，即生、老、死，不等同苦苦。,本轮语境核定；非自动频次推荐
 manual-concepts05,,kāyānupassanā,身随观；satipaṭṭhāna相应的修习类别为身念住；全句用于身随观身，不把anupassanā与satipaṭṭhāna逐词等同。〔m-review-concepts-05〕,本轮语境定名；精确候选与保留理由见m-review-concepts-05审计清单
@@ -578,7 +578,7 @@ manual-reader02,inferential/conformity knowledge,anvaya-ñāṇa,类智；不是
 manual-reader02,nominal name/term/label,,名称/称谓/标签按语境；不是一律名相。〔reader02已落实〕,six-sense-spheres.md:470；DN9同句与848对照
 manual-reader02,conditioned/mental flow,,因缘过程按语境为相续、迁流、运作；物理河流及明确譬喻可保留流动，不设恒常流动物。〔reader02已落实〕,dependent-origination.md:807；wise-reflection.md:242/462
 manual-reader02,humans and devas as joint beneficiaries,deva-manussa,合举受益/受害范围可用人天众生；人和天人比较、三界分类不合并。〔reader02已落实〕；佛陀称号 seṭṭho devamanussānaṃ 作「人天之中至上者」〔E09 sp3-ch09-003〕,law-of-kamma.md:1395/1397；introduction.md:67
-manual-reader02,learning/acquired image,uggaha-nimitta,取相；解释为摄取的心相/学习相，不是upādāna的烦恼执取。〔m-review-reader-02已落实〕,path-factors-of-concentration.md:1794
+manual-reader02,learning/acquired image,uggaha-nimitta,取相；解释为（心）所摄取的禅相／所摄取的影像、学习相（TH นิมิตที่ใจเรียน），不是upādāna的烦恼执取；不作「摄取的心相」〔m-review-reader-02已落实；reader-e-enm〕,path-factors-of-concentration.md:1794
 style:m-review-notation-01,ordinary Pali lexical forms,,中文括注、句首、定义词头、脚注开头的普通巴利词形用小写；只改首字母，不改附标、词尾、拼写或顺序。,第一批确认体例；不替换既有释义。
 style:m-review-notation-01,"proper names, canonical titles and full quotations",,专名、典籍及正式篇名、整句巴利引文按实际来源保留；同形词逐语境判定。冻结标题及其文字引用本轮不改。,既有专名规范拼写全部保留。
 style:m-review-notation-01,language and semantic capitalization,,区分巴利、梵语、泰语转写、英语与引用缩写；Dhamma/Buddha/Nibbāna/Sangha等英巴交界称谓暂保留并列待议，不以宗教义作大小写绝对规则。,不以全部Latin转小写代替语言判断。
@@ -624,13 +624,13 @@ reader-12,spiritual practice / cultivation / practice (vs theory),paṭipatti; b
 reader-12,"permanent, eternal",nicca; sassata,恒常（不作“常恒”，全书已改）〔m-review-reader-12 用户决定〕,
 reader-12,spiritual (adj.) / mind,—,不用“心灵”：mind 作心／内心；spiritual 作修行上的／修证；儿童发展作心智〔m-review-reader-12 用户决定〕；泛指人的潜能、内心品质而非修证时，不必译出“修行”，依 TH 原义〔reader-e-e05，sp1-ch05-003〕,
 reader-12,community,gaṇa; saṅgha; parisā,“社区”只用于现代居住意义的地方社会；saṅgha 作僧团；Buddhist community 作佛教界；gaṇa、parisā 作团体／群体；家庭生活圈作邻里〔m-review-reader-12 用户决定〕；泰文 ชุมชน 指信众群体时作「社群」：佛教社群（ชุมชนชาวพุทธ）、圣者社群（ชุมชนอารยะ）〔E09 sp0-ch09-002〕,
-reader-12,to see/penetrate the three characteristics,—,彻见三法印（证悟层面的“见”）；理智层面用理解、认识、辨识〔m-review-reader-12 用户决定〕,
+reader-12,to see/penetrate the three characteristics,—,彻见三法印（证悟层面的“见”）；理智层面用理解、认识、辨识〔m-review-reader-12 用户决定〕 ＋ reader-e-epp08：未证道前的修观阶段（如审察遍知）作「观照三法印」，不用「洞察三法印」〔sp6-ch08-002〕,
 reader-12,creation by a supreme god (doctrine),issaranimmita-vāda / issaranimmāna-vāda,神意因论（与业章一致；不作“有神论的决定论”）〔m-review-reader-12 用户决定〕。神意因论（不用第十九章「自在天造作论」作主名）〔reader-d-s1〕；第十九章作 issaranimmāna-vāda，首现可附“亦称自在天造作论”，不作主名〔reader-d-d20，sp4-ch19-006〕,
 reader-12,heedfulness,appamāda; pamāda,不放逸（appamāda）、放逸（pamāda）：中文在前，巴利括注，不加引号〔m-review-reader-12 用户决定〕,
 reader-12,virtuous worldling,kalyāṇa-puthujjana,贤善凡夫〔m-review-reader-12 用户确认〕,
 reader-12,three kinds of self-centred defilement (heads),"taṇhā, māna, diṭṭhi",列表词头及三者并列统作渴爱、我慢、见解；可补“旧译或习称‘爱、慢、见’”；有身见、邪见、常见、断见等复合术语仍用“见”；不单用“爱”“慢”作词头〔t15u 修订；t40u S1 重申：这一组全书统一为“见解”，与 diṭṭhi 行“名相用见”不冲突——单独作名相讲时随语境，与渴爱、我慢并列时用见解；全书回看在 S4〕,
 reader-13,Buddhadhamma / Buddhist teaching,buddha-dhamma; (TH) พุทธธรรม / พระพุทธศาสนา,佛法（优先）；佛教只用于宗教、历史、群体义（佛教徒、佛教界）；逐处对照泰文〔m-review-reader-13 用户决定，R027 解除〕,
-reader-13,"extinguished, cooled",nibbuta,寂灭（不作“涅槃”；nibbāna 才是涅槃）〔m-review-reader-13 用户决定 K06〕,
+reader-13,"extinguished, cooled",nibbuta,寂灭（不作“涅槃”；nibbāna 才是涅槃）〔m-review-reader-13 用户决定 K06〕；名词 nibbuti（受戒祝愿偈 sīlena nibbutiṃ yanti）依语境可作「涅槃」，不与分词 nibbuta 混同〔reader-e-epp17，sp1-ch17-003〕,
 reader-13,suffering of the round of rebirth,saṁsāra-dukkha,轮回之苦（正文用词无误；泰文字母版《小义释》误作此形处应为 saṅkhāra-dukkha 行苦）〔m-review-reader-13 D03 复核〕,
 reader-14,philosophy / philosopher,,哲学／哲学家：只在泰文有 ปรัชญา、确指哲学学科或哲学家、学位、系名、书名时用；泰文 นักปราชญ์、เจ้าลัทธิ 作思想家、宗教领袖〔R14-1〕,
 reader-14,Lokāyata brahmin,lokāyatika,顺世派婆罗门（不作“婆罗门哲学家”）〔R14-1〕,
@@ -644,7 +644,7 @@ reader-t15u,wisdom of one who has attained samādhi,samāpannassa-paññā,得�
 reader-t15u,Sanskrit (language label),,梵语（语言名，与「巴利语」对应）；语言标签作「梵语：…」，结构不拆（如「梵语：dṛṣṭi」「巴利语：kamma；梵语：karma」）；中文、英文、泰文等现代语言仍用「X文」「X文版」。「梵天」「梵行」不是语言名。〔t40u S1 修订：撤销 t15u「与泰文、英文、中文并列时用梵文」及「巴利，梵文：…」；见 revision-guide 1.7 T40-13；书稿改动在 S4〕,
 reader-t15u,mental defilement (āsava/kilesa),āsava; kilesa,心法语境用「染污」不用「污染」（以免像环境污染）；环境、河流等物理义仍用「污染」〔t15u〕,
 reader-t15u,stream-entry fruit verse,sotāpattiphala,标准偈作「都比不上须陀洹（入流果）。」（不改得更白话）〔t15u〕,
-reader-t15u,author honorific in prefaces,,尊者作者（不用「尊贵的作者」「尊敬的作者」）〔t15u〕,
+reader-t15u,author honorific in prefaces,,尊者作者（不用「尊贵的作者」「尊敬的作者」）〔t15u〕 ＋ reader-e-epp09：正文附注、脚注的译者注中称作者亦作「尊者作者」或「作者」，不作「作者尊者」〔sp6-ch09-003〕,
 reader-t15u,Itivuttaka,Iti; It.,《如是语》（一般不加「经」）〔t15u〕,
 reader-t19u,impulsive mind / javana consciousness,javana-citta,速行心。上下文允许时用此阿毗达摩译名〔t19u〕,速行心×12（含「速行心路过程」中的同形子串；专称速行心路过程见下行）
 reader-t19u,cognitive series / javana process,javana-vīthi,速行心路过程。不用「认知系列」〔t19u〕,速行心路过程×4；认知系列×0
@@ -662,13 +662,13 @@ t34u,powers of transformation,vikubbanā-iddhi,变化神通（t34u P-013）,
 t34u,governing powers,adhiṭṭhāna-iddhi,决意神通（不作“主宰神通”；t34u P-013）,
 reader-t43u-S4,successive abidings,anupubbavihāra,九次第住（无 samāpatti 时）；与九次第定（anupubbavihāra-samāpatti）区分〔t43u S4〕,
 reader-t43u-S4,cognitive series,citta-vīthi,心路过程。统一后删去啰嗦的重复释义。智心路／观心路／道心路等复合专名保留。非 vīthi 的「心识过程」不改。〔t43u S4〕,
-reader-t43u-S4,good conduct (triad),sucarita,三善行（指 sucarita 三项时，不用「三种善行」）；其他「善行」不改。〔t43u S4〕,
+reader-t43u-S4,good conduct (triad),sucarita,三善行（指 sucarita 三项时，不用「三种善行」）；其他「善行」不改。〔t43u S4〕；kāya-／vacī-／mano-sucarita 与 -duccarita 作「身善行／身恶行」（语、意同例），不缩成「善的身行／不善的身行」，免与 kāya-saṅkhāra（身行）等混淆（第十八章 AN 2.19）〔reader-e-epp18，sp1-ch18-004〕,
 reader-t43u-S4,knowledge of arising and passing away (as vijjā),cutūpapāta-ñāṇa / pubbenivāsānussati-ñāṇa,见 cutūpapāta-ñāṇa、pubbenivāsānussati-ñāṇa 行。三明：宿命智、死生智、漏尽智。〔t43u S4 P-018〕,
 reader-t43u-S4,teacher / pupil (Dhamma instruction),"ācariya, antevāsika (when denoting the teaching relationship)",第八、九、十三章指佛法施教关系时作施教者／受教者；「教学」作教导。例外：第十三章六方经「师长」「弟子」；真学校「父母和老师」；Visuddhimagga「老师、导师」；dhammadesaka-dhamma 作「说法者的品质」；第八章佛陀早年两位外道师长；泰文 ศิษย์、สาวก 保留「弟子」。〔t43u S4 P-019 建议 C〕,
 reader-t43u-S4,way / state of peace,santi-pada,寂静境（pada 为境地、所在，不是道路）。〔t43u S4 P-020（一）建议 B〕,
 reader-t43u-S4,knowledge of contemplation,sammasana-ñāṇa,思惟智（十六观智第 3；不作「思维智」「思择智」）。〔t43u S4 P-020（二）建议 B〕,
 reader-t43u-S4,sixteen kinds of knowledge,soḷasa-ñāṇa,十六观智。项目名：名色分别智、缘摄受智、思惟智、生灭随观智、坏灭随观智、怖畏现起智、过患随观智、厌离随观智、欲解脱智、审察随观智、行舍智、随顺智、种姓智、道智、果智、省察智。〔t43u S4〕,
-reader-t43u-S4,dhamma process / natural process,,缘起过程（泰文 กระบวนธรรม）；原句有 กฎธรรมดา 时作「自然缘起过程」；泰文属 ธรรมชาติ 一类保留「自然过程」；「依自然常态」义作「依自然法则」。〔t43u S4 P-021 建议 A〕,
+reader-t43u-S4,dhamma process / natural process,,缘起过程（泰文 กระบวนธรรม）；原句有 กฎธรรมดา 时作「自然缘起过程」；泰文属 ธรรมชาติ 一类保留「自然过程」；「依自然常态」义作「依自然法则」。〔t43u S4 P-021 建议 A〕；〔EPP19〕同句已以“缘起”作主语或被解释对象时不作“缘起过程”（免叠床），按语境作“法理运作过程”“因缘运作过程”,
 m-review-reader-C00,household discipline,āgāriya-vinaya,居士戒律（区别于 gihi-vinaya 在家戒律）〔m-review-reader-C00〕,
 m-review-reader-C00,bias / wrong course,agati,偏袒（四种偏袒：因欲、嗔、痴、怖而偏袒；本章 L457–466 列表）〔m-review-reader-C00〕,
 m-review-reader-C00,causes of heedlessness,pamādaṭṭhāna,放逸之因〔m-review-reader-C00〕,
@@ -708,10 +708,10 @@ reader-d-s1,,jaratā,老／衰老〔reader-d-s1〕,
 reader-d-s1,,satimuṭṭhassa,忘失正念〔reader-d-s1〕,
 reader-d-s1,,padaparama,止于文句者〔reader-d-s1〕,
 reader-d-s1,,sākacchā,法义讨论〔reader-d-s1〕,
-reader-d-s1,,āpatti,"犯戒。禁「犯罪」「犯了罪」；例外：律藏罪名作专名保留「罪」字，如波罗夷罪、僧残罪、波逸提罪、恶作罪，句中作「犯波罗夷（pārājika）罪」〔reader-d-s1；P-053 User 2026-12-12〕",
+reader-d-s1,,āpatti,犯戒。禁「犯罪」「犯了罪」；例外：律藏罪名作专名保留「罪」字，如波罗夷罪、僧残罪、波逸提罪、恶作罪，句中作「犯波罗夷（pārājika）罪」〔reader-d-s1；P-053 User 2026-12-12〕,
 reader-d-s1,,upajjhāya,戒师／依止师（upajjhāya／ācariya）〔reader-d-s1〕,
 reader-d-s1,,Dhamma practitioner,佛法修行者。禁「法行者」〔reader-d-s1〕,
-reader-d-s1,,buddho,圣号／遍作词。禁「咒语」〔reader-d-s1〕,
+reader-d-s1,,buddho,圣号／遍作词。禁「咒语」〔reader-d-s1〕 ＋ reader-e-epp09：「咒语」只在佛陀圣号、护卫经诵念等语境禁用；经文指世间或婆罗门法术（犍陀罗咒、摩尼珠咒等）时保留〔sp6-ch09-004〕,
 reader-d-s1,,Pāḷi,巴利三藏圣典本文（区别于「巴利语」）〔reader-d-s1〕,
 reader-d-s1,,pariyatti,教理／证悟（pariyatti／paṭivedha）〔reader-d-s1〕,
 reader-d-s1,,mahāpadesa,四大教法〔reader-d-s1〕,
@@ -741,15 +741,15 @@ pali-auto,,ānanda,阿难（不用阿难陀/阿难达）,阿难×19; 尊者阿�
 pali-auto,,paratoghosa,主名他人教导；普通句法可说他人的教导，听闻他人教导为动作说法。词义本不限善恶：来自他人言说及社会的教导、影响或引导；正见语境依原文保留善法/有益限定。与如理作意对举时对应外缘/内缘；不可一律弱化为环境，也不把普通外部因素都改作术语。〔m-review-terms-diagrams-01〕；需随文释义时依 TH ปรโตโฆสะ(เสียงบอกข้างนอก) 作「他人教导（外来的声音）」〔E11 sp5-ch11-045〕,教导×11; 他音×3; 言语×3; 他人言教×2; 影响×1; 他人教诲×1
 pali-auto,,samāpatti,等至（通称；samādhi 仍作定）。固定名称保留「X定」：八定、果定、想受灭尽定／灭尽定、有行残余定、九次第定、无色界定。确指 samāpatti 的「禅定成就／定成就／定境」改等至或相应固定名。〔t43u S4 P-017 建议 A〕,等至；八定等固定名
 pali-auto,,saṅgaha-vatthu,四摄事〔B10-r2 用户确认；全书统一，不用“四摄法”〕：布施、爱语、利行、同事,四摄法×13; 四摄事×4; 摄事×2
-pali-auto,,nimitta,依语境用相、心相、禅相；具体心理影像可称心像，非错字；不一律视为视觉影像。遍作相、取相、似相保留既定名〔m-review-language-01〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
+pali-auto,,nimitta,依语境用相、禅相：止禅、安般念、遍处等禅修中所生、所缘的影像统一作禅相，不另造「心相」（英译 mental image 所致，信息扁平）；巴利只作 nimitta 或 samādhi-nimitta 时作相、定相；巴利确有 citta（如 SN 47.8 sakassa cittassa nimittaṁ）时可作「心的相状」「自心之相」。AN 6.55 琴弦喻 tattha ca nimittaṁ gaṇhāhi 作「把握这平衡的要领」。临终业相等具体心理影像可称心像，非错字；不一律视为视觉影像。遍作相、取相、似相保留既定名〔m-review-language-01；reader-e-enm，User 2026-12-22 专家意见〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
 pali-auto,,kamma-niyāma,业的法则；有意的造作及其果报之规律。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕,法则×12; 业法×2; 业报尼夜摩×1; 业律×1
-pali-auto,,indriya,根；强调主导功能或生命诸根时保留根；dvāra才是门/根门，不一概改根门。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕,根×9; 五根×5; 感官×1
+pali-auto,,indriya,根；强调主导功能或生命诸根时保留根；dvāra才是门/根门，不一概改根门。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕；泛指眼耳鼻舌身五种感官（TH ประสาททั้ง ๕、EN five senses）而非阐释 indriya 主导义时，作「五官」或「五种感官」，免与信、精进、念、定、慧五根混淆（第十六章）〔reader-e-epp16，sp1-ch16-004〕,根×9; 五根×5; 感官×1
 pali-auto,,nirāmisa-sukha,非物质之乐；不作“独立于物质对象之乐”“无染乐”〔m-review-reader-11 第三章确认〕〔m-review-reader-12 用户再次确认〕,非物质之乐×4; 安乐×3; 乐×2; 不依赖物质的×1; 非物质×1; 最高形式×1
 pali-auto,,kāma-chanda,作为五盖独立列项用贪欲盖；词义解释、普通情绪/心所/子因素仍依语境，不将所有同词都限定为盖〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
 pali-auto,,samparāyikattha,后世利益；依作者解释也可涵盖当前人生较深层、非眼前可见的利益，不把整段意义一律限制死后。AN 8.54 后世利益四法为信心、戒行、布施、智慧，不含多闻；含多闻的五法（信、戒、闻、施、慧）是 ariyā vaḍḍhi（圣者五增长），另含惭、愧的七项是七圣财（ariya-dhana），三者不混〔E12 sp2-ch12-003〕。〔m-review-concepts-05；m-review-reader-03〕,来世利益×4; 后世利益×
 pali-auto,,diṭṭhadhammikattha,现法利益；三利益类别名统一，不限于物质报酬，依作者本段说明具体范围。〔m-review-concepts-05〕,现世利益×5; 日常利益×2; 现世善×1; 物质利益×1; 现法利益×1; 世俗利益×1
 pali-auto,,sīlabbata-parāmāsa,戒禁取；作为saṃyojana时称结缚，不称心结；与戒行本身区分〔m-review-language-01〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
-pali-auto,,dhamma-chanda,善法语境可作爱乐真理、爱乐善法或法欲，依所指决定；六所缘列举中的dhamma是法所缘，不自动善化为爱真理〔m-review-concepts-01〕；不作「对真理的爱」「真理之爱」，用「爱乐真理」〔reader-e-e05，sp6-ch05-004〕,热爱×3; 爱×2; 渴望×1; 佛法欲×1; 爱乐真理×1; 爱真理×1
+pali-auto,,dhamma-chanda,善法语境可作爱乐真理、爱乐善法或法欲，依所指决定；六所缘列举中的dhamma是法所缘，不自动善化为爱真理〔m-review-concepts-01〕；不作「对真理的爱」「真理之爱」，用「爱乐真理」〔reader-e-e05，sp6-ch05-004〕 ＋ reader-e-epp10：作术语释义时作「爱乐真理」「爱乐善法」；散文可用「对善法的热爱」，不作「对善的爱」〔sp2-ch10-002〕,热爱×3; 爱×2; 渴望×1; 佛法欲×1; 爱乐真理×1; 爱真理×1
 pali-auto,,dhammavinaya,法与律（Dhamma-vinaya 全称；法、律对举时分作法、律）〔m-review-reader-C00〕,律×11; 佛法×1
 pali-auto,,vipassanā-ñāṇa,观智，与毗婆舍那智同一名相，非将所有vipassanā或所有ñāṇa等同此复合词；P853基线已经正确，保持。〔m-review-concepts-01/05〕,观智×7; 智×3; 内观知×1; 层次×1
 pali-auto,,vicikicchā,作为五盖独立列项用疑盖；词义解释、普通情绪/心所/子因素仍依语境，不将所有同词都限定为盖〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
@@ -771,7 +771,7 @@ pali-auto,,sāmisa-sukha,物质之乐；不作“依赖物质事物的安乐”�
 pali-auto,,paccayākāra,因缘过程；必要时释诸法互为条件、相续生起的方式。与此缘性idappaccayatā相关而不当成词形相同。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕,缘起模式×2; 条件模式×1; 缘起支×1; 缘起方式×1; 条件×1; 缘法模式×1
 pali-auto,,paññā-bhāvanā,培育智慧；动作可称修慧、慧的修习。自然增长、发展过程等叙述不要求逐字改培育。〔m-review-reader-02八项定向复核已落实〕,培育智慧×69; 开发智慧×0; 发展智慧×0（全书字面频数，非错误/审阅计数）
 pali-auto,,cutūpapāta-ñāṇa,死生智（三明语境，与宿命智、漏尽智并列）；六神通列举中作「天眼通（cutūpapāta-ñāṇa）」〔t43u S4 P-018 建议 A〕,死生智；六神通中作天眼通
-pali-auto,,virāga,离贪（与厌离 nibbidā 成对；nekkhamma 作出离，不作离欲）〔t25u B09 定〕。厌离→离贪→解脱等系列中的 virāga 也作「离贪」；「离欲」只留给 kāma 义（如初禅「离欲、离不善法」vivicc’eva kāmehi、离欲而生、离欲邪行），逐处按巴利判断〔P-036 A，User 2026-12-11〕。不作「离染」，「离染」也不得用作 nibbidā（厌离）的别译〔E06 sp2-ch06-003〕,离欲×4; 离染×2; 离贪×1
+pali-auto,,virāga,离贪（与厌离 nibbidā 成对；nekkhamma 作出离，不作离欲）〔t25u B09 定〕。厌离→离贪→解脱等系列中的 virāga 也作「离贪」；「离欲」只留给 kāma 义（如初禅「离欲、离不善法」vivicc’eva kāmehi、离欲而生、离欲邪行），逐处按巴利判断〔P-036 A，User 2026-12-11〕。不作「离染」，「离染」也不得用作 nibbidā（厌离）的别译〔E06 sp2-ch06-003〕。第四章脚注 [93] 讲别译处作「离贪染」〔P-105，User 2026-12-22〕,离欲×4; 离染×2; 离贪×1
 pali-auto,,vipassanā-yānika,以观为乘者（与 samatha-yānika 以止为乘者成对；乘名作观乘）〔t25u B09 定〕,观行者×4; 乘者×1; 乘×1
 pali-auto,,manasikāra,作意〔T1：本章 reflection 指 manasikāra 方法时亦作作意〕,作意×5; 心所运作×1; 注意×1
 pali-auto,,iriyāpatha,威仪相（遮蔽苦法印者，与相续相、密集相并列）；四威仪列举仍用行、住、坐、卧〔m-review-reader-12 用户决定〕,威仪×4; 威仪念住×1; 姿势×1; 威仪相×1
@@ -783,7 +783,7 @@ pali-auto,,appamaññā,四无量心（unbounded states of mind）〔B10-r2 用�
 pali-auto,,sassata-diṭṭhi,常见（个人所持的见）；学说义的 sassata-vāda 作常见论〔m-review-reader-12 用户决定〕,常见×5; 常见论×1
 pali-auto,,nigaṇṭhā,尼乾陀派教徒（复数）；教团为尼乾陀派/耆那教；非专指教主。Nigaṇṭha Nātaputta=尼乾陀·若提子〔m-review-language-01〕,m-review-language-01复核；原current频数为历史采样，不作本轮统计
 pali-auto,,apāya-mukha,衰败之门（六种衰败之门；本章 L468 首现处释为导致毁灭、挥霍财富的放逸）〔m-review-reader-C00〕,衰败之门×1; 放逸×1; 衰损之门×1; 毁灭之途×1; 败坏之道×1; 堕落之路×1
-pali-auto,,samānattatā,同事；四摄事第四项，意为平等相待。偈颂与列表统一用“同事”，不以“平等”单独作该项名称。〔m-review-notation-06；m-review-reader-03〕,同事×
+pali-auto,,samānattatā,同事；四摄事第四项，意为平等相待。偈颂与列表统一用“同事”，不以“平等”单独作该项名称。〔m-review-notation-06；m-review-reader-03〕经文或正文先以「恒久的友谊」等意译出现、后文用「同事」时，在正文衔接处注明对应，如「恒久的友谊（即同事）」（第十三章）〔reader-e-epp13，sp1-ch13-002、sp6-ch13-002〕,同事×
 pali-auto,,iddhi-pāda,四神足；具体分支欲神足、精进神足、心神足、审察神足（传统称观神足）。核心因素欲/精进/心/审察与欲定/心定等不自动等同整个神足；词义分析保留基础词〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
 pali-auto,,asekha-dhamma,十无学法〔B10 用户确认〕,十无学法×2; 品质×1; 无学法×1
 pali-auto,,puthujjana,凡夫，仅用于凡圣、修道阶段或源文明示的术语。คนทั่วไป/general people指一般学习者时用一般人；超越常人uttarimanussa亦不能一律改为超越凡夫。P76不改作凡夫。〔m-review-concepts-05 TH核实〕,凡夫×4; 未觉悟者×1
@@ -795,7 +795,7 @@ pali-auto,,citta-niyāma,心的法则；释义说明心的运作规律，避免�
 pali-auto,,kicca,职责；四圣谛各谛应作之事（遍知、断、证、修）称职责，不作“责任”〔m-review-reader-11 第三章确认〕〔m-review-reader-12 用户再次确认〕,责任×2; 作用×1; 功能×1; 职责×1
 pali-auto,,pañca-sīla,五戒（不作“五道德戒”）〔m-review-reader-C00〕,五戒×4; 五道德戒×1
 pali-auto,,sappurisa-dhamma,善士之法／善士法（sappurisa-dhamma）。亦用于「善士的七种品质／品德」。〔t135u〕,t135u 随主译统一
-pali-auto,,kusaladhamma-chanda,善法欲；欲求善法。与广义中性的chanda区分，按上下文也可自然释为向善的意愿〔m-review-concepts-01〕,欲求贤善品质×1; 品质×1; 欲求×1; 提到善欲×1; 欲望×1
+pali-auto,,kusaladhamma-chanda,善法欲；欲求善法。与广义中性的chanda区分，按上下文也可自然释为向善的意愿〔m-review-concepts-01〕 ＋ reader-e-epp10：与渴爱、欲求行动三项并举作类目名时作「欲求善法」，一般论述或简指作「善法欲」〔sp1-ch10-003，sp2-ch10-002〕,欲求贤善品质×1; 品质×1; 欲求×1; 提到善欲×1; 欲望×1
 pali-auto,,sammati,世俗约定；sammati-niyāma为人为约定的世俗法，不与lokiya/loka-dhamma世间法混同。业的法则一章 sammati-niyāma 与标题一致作「世俗规约」，正文 social／human conventions 统一作「世俗规约」「人的规约」，不作「社会规范」〔EP05 sp2-ch05-001〕。〔m-review-concepts-05〕,世俗约定×1; 世俗×1; 世俗谛×1
 pali-auto,,sappurisa-saṁseva,亲近善士／与善士交往（sappurisa-saṁseva）。〔t135u〕,t135u 随主译统一
 pali-auto,,thīna-middha,作为五盖独立列项用昏沉睡眠盖；词义解释、普通情绪/心所/子因素仍依语境，不将所有同词都限定为盖〔concepts03〕,逐项判断见m-review-concepts-03；不以历史词频决定译名
@@ -803,7 +803,7 @@ pali-auto,,samudaya-vāra,缘起的生起过程；与nirodha-vāra止息过程�
 pali-auto,,nirodha-vāra,缘起的止息过程；不称灭循环/灭之轮。苦灭、灭谛、无明灭→行灭等固定名相及公式仍用灭；vaṭṭa/vivaṭṭa另按流转/还灭。〔m-review-concepts-05〕,灭之轮×1; 止息之轮×1; 灭尽循环×1; 止息循环×1
 pali-auto,,bīja-niyāma,种子法则；涉及生命、遗传等的自然规律。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕,子法则×2; 子尼夜摩×1
 pali-auto,,vibhava-diṭṭhi,无有见（与 bhava-diṭṭhi 有见相对；不作断灭见）〔m-review-reader-12 用户决定〕,无有见×3; 尽管断灭见×1
-pali-auto,,nāthakaraṇa-dhamma,带来保护的美德（十法）〔B10 用户确认〕；不用“自力”“守护法”,美德×2; 守护法×1; 自力×1
+pali-auto,,nāthakaraṇa-dhamma,带来保护的美德（十法）〔B10 用户确认〕；不用“自力”“守护法”；第六项 dhammakāmatā 作「爱乐真理」，与 dhamma-chanda 一致，不作「爱真理」〔reader-e-epp14，sp1-ch14-003〕,美德×2; 守护法×1; 自力×1
 pali-auto,,nekkhammānisaṁsa,（出离的）功德（ānisaṁsa，保留）〔T1〕,功德×2; 益处×2
 pali-auto,,nissaraṇa-paññā,出离智慧（与 core 条 nissaraṇa＝出离、全书他章一致）〔m-review-reader-C00 t133u〕,解脱智慧×4
 pali-auto,,santati,相续相；遮蔽无常法印者，与威仪相、密集相并列（加“相”字避免与一般义“相续”混淆，回改 R11-198）〔m-review-reader-12 用户决定〕,相续×2; 持续×1; 相续性×1
@@ -813,13 +813,13 @@ pali-auto,,anabhinandita,不被贪恋〔R4-18〕,喜乐×4
 pali-auto,,rāga-carita,人物贪行者；抽象贪行/贪性行，依语法。不混同本书taṇhā-carita爱行者。〔m-review-terms-diagrams-01〕,贪行×4
 pali-auto,,moha-carita,人物痴行者；抽象痴行/痴性行。〔m-review-terms-diagrams-01〕,痴行×4
 pali-auto,,kamma-kilesa,行为垢染（四种行为垢染；不作恶行，以免与 duccarita 相混）〔m-review-reader-C00〕,恶行×1; 垢染×1; 根据四行恶业×1
-pali-auto,,saccānulomika-ñāṇa,随顺真理之智；不可与anvaya-ñāṇa（类智）混为一名；具体世间/出世间层次仍依正文及义注的分法。〔m-review-reader-02八项定向复核已落实〕,随顺真理之智×7（全书字面频数，非错误/审阅计数）
+pali-auto,,saccānulomika-ñāṇa,随顺真理之智，属观智（vipassanā-ñāṇa）一类〔reader-e-final，Q-E-021〕；不可与anvaya-ñāṇa（类智）混为一名；具体世间/出世间层次仍依正文及义注的分法。〔m-review-reader-02八项定向复核已落实〕 ＋ reader-e-epp08：十六观智列举中作「随顺智」，见 soḷasa-ñāṇa 行〔sp1-ch08-001〕,随顺真理之智×7（全书字面频数，非错误/审阅计数）
 pali-auto,,sotāpatti-magga,须陀洹道；指道本身。指住道/正行以证果的人才称须陀洹向〔m-review-concepts-02，取代自动最高频建议〕,原频数为历史采样；本轮逐项判断见m-review-concepts-02候选台账，不以频数定译名
 pali-auto,,vedagū,明达者；释通达所应知者。阿罗汉章两处引文与主条同名；历史上完成三吠陀学业的含义仍保留。〔m-review-reader-02八项定向复核已落实〕,明达者×3; 知识大师×0（全书字面频数，非错误/审阅计数）
 pali-auto,,anupubbavihāra-samāpatti,九次第定。无 samāpatti 的 anupubbavihāra 作九次第住。〔t43u S4〕,九次第定；九次第住
 pali-auto,,sammatta,十正性〔B10 用户确认〕,正境×1; 正道×1; 正性×1
 pali-auto,,lokiya,世间/世间的；作为dhamma类别可用世间法。与lokuttara出世间对举，不误作世俗约定；日常非宗教世俗生活与sammuti/vohāra须另判。〔m-review-concepts-05〕,世间法×1
-pali-auto,,yogakkhema,离轭安稳/离系安稳；不是离开现代瑜伽练习。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕；MN 34 的 khema 单作「安稳」，不套用离轭安稳〔E10 sp2-ch10-002#3〕,安稳×3
+pali-auto,,yogakkhema,离轭安稳（全书统一，不作「离系安稳」〔reader-e-final，Q-E-040〕）；不是离开现代瑜伽练习。〔m-review-reader-01阶段验收；仅已落稿范围，全书延伸审读状态见清单〕；MN 34 的 khema 单作「安稳」，不套用离轭安稳〔E10 sp2-ch10-002#3〕,安稳×3
 pali-auto,,sassata-vāda,常见论（学说、主张；与无作用论、虚无论、无因论同用“论”）〔m-review-reader-12 用户决定〕,常见论×2; 常见×1
 pali-auto,,natthika-vāda,虚无论；与常见论、断灭论、无作用论、无因论对齐，不作“虚无主义”，也不作「断灭论」（断灭论专指 uccheda-vāda）〔reader-e-e14，sp2-ch14-002〕〔m-review-reader-11 第三章确认〕,虚无论×2; 断灭论×1
 pali-auto,,upaṭṭhāna,在P1160解释念根作用时作照护心，依上下文可释使对象现前/不忘失；不建立每一词形只许一个中文的规则，也不一律改安住。〔C-A批准，m-review-concepts-05〕,现起×2; 看护×1
@@ -835,7 +835,7 @@ pali-auto,,saddhā-carita,人物信行者；抽象信行/信性行；不改随�
 pali-auto,,vitakka-carita,人物寻行者；抽象寻行/寻性行；性行分类指思考倾向，不机械改其他思行〔cetana〕或普通思考语。〔m-review-terms-diagrams-01〕,思行×2; 思考支配×1
 pali-auto,,pañca-sikkhāpada,五学处（巴利原称；通称 pañca-sīla 作五戒，两者分开）〔m-review-reader-C00〕,五戒×2; 五学处×1
 pali-auto,,maṅgala,吉祥（经名《吉祥经》；“吉祥物”只用于指物件）〔m-review-reader-C00〕,吉祥物×1; 吉祥力量×1; 例如吉祥×1
-pali-auto,,piṭaka-sampadā,标准圣典知识；piṭaka 指三藏/圣典，不缩成“经文知识”。〔m-review-reader-03〕,
+pali-auto,,piṭaka-sampadā,标准圣典知识；piṭaka 指三藏/圣典，不缩成“经文知识”。〔m-review-reader-03〕；与《卡拉玛经》十项的 piṭaka-sampadāna（因符合圣典／经文权威）不同，后者按经文上下文译，不改作「标准圣典知识」〔reader-e-epp14，sp1-ch14-004〕,
 pali-auto,,saṁvega-vatthu,引生悚惧的所缘。〔m-review-reader-03〕,
 pali-auto,,gabbhokkantimūlaka-dukkha,入胎之苦（gabbhokkanti 本义是入胎，不以“子宫囚禁”作词头）。〔m-review-reader-03〕,
 reader-d-d05,,asesa-virāga-nirodha,无余离贪灭／无余离贪而灭尽。不作「无余褪尽和灭尽」〔reader-d-d05〕,
@@ -851,7 +851,7 @@ pali-auto,,vacchagotta,婆蹉衢多（G5）,婆蹉衢多×10
 pali-auto,,paraṁ vambheti,轻视他人（不作“威吓”；t32u P-010）,
 pali-auto,,jhāna-dhamma,禅那法；jhānasampayutta-dhamma 禅那相应法；samāpatti-dhamma 等至法；samāpattisampayutta-dhamma 等至相应法（t32u P-008）,
 reader-d-d05-t57u,the Unconditioned / Unconditioned,visaṅkhāra,离行（即涅槃）。与 saṅkhāra 同句并举且译作「离行」时，该处 saṅkhāra 同步作「诸行」或「行」（必要时「有为诸行」），勿作「有为法」以免词形不对举。〔D05-t57u〕,
-reader-d-d05-t57u,constructed things / conditioned dhammas,saṅkhata-dhamma,有为法。与 asaṅkhata-dhamma＝无为法为正对。英译 constructed／Unconstructed 多为避重变体；中译无「与 saṅkhāra 同句避重」必要时直接还原为有为法／无为法。〔D05-t57u〕,
+reader-d-d05-t57u,constructed things / conditioned dhammas,saṅkhata-dhamma,有为法。与 asaṅkhata-dhamma＝无为法为正对。英译 constructed／Unconstructed 多为避重变体；中译无「与 saṅkhāra 同句避重」必要时直接还原为有为法／无为法。〔D05-t57u〕；正文与脚注以 saṅkhata-dhammā 训释 saṅkhāra-dhammā（二者均作有为法）时，可作「实际上指一切因缘和合之法（saṅkhata-dhammā）」以显训释关系（第十一章 fn67）〔reader-e-epp11，sp6-ch11-004〕,
 reader-d-d05-t57u,the Unconstructed / unconditioned dhamma,asaṅkhata-dhamma,无为法。与 saṅkhata-dhamma＝有为法为正对。〔D05-t57u〕,
 reader-d-d06,conceptualization / conceptual activity (cetanā/saṅkhāra context),cetanā / saṅkhāra,思惟构想／心理造作。禁译「概念化／概念活动」，以免与 paññatti「概念／施设」混淆〔D06〕,
 reader-d-d06,,ānantariya-kamma,五无间业。不用「极重罪业」；正字长音 ā（短音 anantariya 意反）〔D06〕,
@@ -863,7 +863,7 @@ reader-d-d07,,atta-diṭṭhi,我见。解释性行文可作「自我见」，�
 reader-d-d08,,arūpa-jhāna,四无色禅（亦作四无色定）；不写「无色界四禅」。arūpa-samāpatti＝无色界等至／无色定〔D08 sp2-ch07-005〕,
 reader-d-d08,,dussīla,破戒、无戒行；非泛论伦理时不作「不道德」，也不泛译「不善」〔D08 sp2-ch07-005〕,
 reader-d-d08,,paribhoga,受用（资具）；四种受用作如盗贼般受用、如负债般受用、如继承人般受用、如主人般受用，不作「享用」〔D08 sp2-ch07-007〕,
-reader-d-d08,,nibbedhika-paññā,穿透性智慧；套语「ariyo nibbedhikapañño」作「具穿透性智慧的圣者」，nibbedhikā 单用作「能穿透烦恼」；不作「刺穿」〔D08 sp2-ch07-007〕,
+reader-d-d08,,nibbedhika-paññā,穿透性智慧；套语「ariyo nibbedhikapañño」作「具穿透性智慧的圣者」，nibbedhikā 单用作「能穿透烦恼」；不作「刺穿」〔D08 sp2-ch07-007〕 ＋ reader-e-epp04：第四章 SN 12.49 同一套语已由「具足洞达之慧的圣者」改为「具穿透性智慧的圣者」，全书统一〔sp6-ch04-004〕,
 reader-d-d08,,ātappa,精进（与 path-factors-of-concentration「精进（ātāpī）」一致）；错拼 ātapa（日晒）已据 VRI 订正〔D08 sp2-ch07-006〕,
 reader-d-d09,,paṭipassaddhi-vimutti,寂静解脱（作为圣果的烦恼止息，与第六章「寂静灭」一致；世间定的 santa-vimokkha 亦作「寂静解脱」，行文需点明层次）；不另立「平息解脱」〔D09 sp2-ch08-006〕,
 reader-d-d09,,naya-vipassanā,理趣观（naya 旧译「理趣」；依《巴利三藏》所示的方式观照，与 kalāpa-sammasana「集思惟」同义）。禁「理法观」「理路观」「随顺观」（随顺＝anuloma，与随顺智撞名）〔D09 sp2-ch08-006；P-047 User 2026-12-11〕,
@@ -895,10 +895,10 @@ reader-d-d16,ninefold teaching of the Teacher,navaṅga-satthusāsana,"九分教
 reader-d-d16,middle truth,majjhena-dhamma,居中之法（与 majjhena-dhammadesanā「中道法义」相配；不作“中道实相”）〔reader-d-d16〕,
 reader-d-d16,grounds for laziness / grounds for effort,kusīta-vatthu / ārabbha-vatthu,懈怠事／精进事（DN 33、DN 34、AN 8.80 八种）〔reader-d-d16〕,
 reader-d-d16,wise right effort,yoniso-sammappadhāna,如理正勤〔reader-d-d16〕,
-reader-d-d17,,byappanā,"坚固安止（MN 117 正思惟异名，与安止 appanā 并列；禁「坚固思惟」）〔reader-d-d17〕",
+reader-d-d17,,byappanā,坚固安止（MN 117 正思惟异名，与安止 appanā 并列；禁「坚固思惟」）〔reader-d-d17〕,
 reader-d-d17,,cetaso abhiniropanā,心的专向（MN 117 正思惟异名）〔reader-d-d17〕,
-reader-d-d17,leader (pubbaṅgama),pubbaṅgama,"先导／居于首位（正见为道支之首、明为善法之先导；不作「领导者」）〔reader-d-d17〕",
-reader-d-p051,"seeing, hearing, smelling, tasting, touching, thinking",,"六门动作串作「看、听、嗅、尝、触、想」：「嗅」不作「闻」（免与听混），「触」作动词，「想」不作「思」（思＝cetanā）、不作「感受身体的触和思考」（P-051，User 2026-12-12）",
+reader-d-d17,leader (pubbaṅgama),pubbaṅgama,先导／居于首位（正见为道支之首、明为善法之先导；不作「领导者」）〔reader-d-d17〕。日出喻套语 pubbaṅgamaṃ pubbanimittaṃ 作「先导和征兆」（不作「先导和先兆」，避「先」叠床），黎明是日出的「征兆」〔User 2026-12-22，reader-e-fb01〕,
+reader-d-p051,"seeing, hearing, smelling, tasting, touching, thinking",,六门动作串作「看、听、嗅、尝、触、想」：「嗅」不作「闻」（免与听混），「触」作动词，「想」不作「思」（思＝cetanā）、不作「感受身体的触和思考」（P-051，User 2026-12-12）,
 reader-d-d18,noble mind,ariyacitta,圣心／具圣心（MN 117 出世间道支定义 ariyacittassa＝具圣心；不作「心高尚」）〔reader-d-d18〕,
 reader-d-d18,one who accepts invitations to meals,nemantanika,受请赴斋（与常行乞食 piṇḍapātika 相对；不作「接受应供」，应供专留 dakkhiṇeyya／arahant）〔reader-d-d18〕,
 reader-d-d18,ascetic practice,dhutaṅga,头陀支／头陀行（十三头陀行；不单作「苦行」，免混 attakilamatha）〔reader-d-d18〕,
@@ -922,9 +922,9 @@ reader-d-d04,spirit / Supreme Spirit (non-Buddhist),—,他教、哲学所说的
 reader-d-d04,overt suffering,appaṭicchanna-dukkha,显而易见的苦（与 paṭicchanna-dukkha「隐而不显的苦」对举）；取代 manual:m-review-notation-02-followup-01 行的「明显的痛苦」，法数列表统一用「苦」〔reader-d-d04，sp2-ch03-004〕,
 reader-d-d04,,dhamma-dhātu / dhātu,语境分流：阿毗达摩十八界中作「法界」（所缘界，非大乘本体）；第三章等讲自然规律（dhammaṭṭhiti）或无为法自性时，依句译作「依其自性成立之法」「自然之理」等，不机械写成裸「法界」或「界」〔reader-d-d04，sp2-ch03-005；补 reader-d-s1 行〕,
 reader-d-d04,doctrine / teaching (of the Dhamma),—,指佛法法门（无我、缘起、四圣谛等）作「教法」「法义」，不作「无我教义」「缘起教义」；冻结的目录标题不动。「教义」只与佛教／宗教搭配（RT19-3）〔reader-d-d04，sp2-ch03-007〕,
-reader-d-d04,"""sorrow, lamentation, pain, grief, despair"" (itemized)",soka / parideva / dukkha / domanassa / upāyāsa,补 b10 行边界：经文套语与紧缩连称作「愁、悲、苦、忧、恼」；十二苦等逐项定义的词头可作「悲伤、哀叹、身体疼痛、忧愁、绝望」〔reader-d-d04，sp4-ch03-006〕,
+reader-d-d04,"""sorrow, lamentation, pain, grief, despair"" (itemized)",soka / parideva / dukkha / domanassa / upāyāsa,补 b10 行边界：经文套语与紧缩连称作「愁、悲、苦、忧、恼」；十二苦等逐项定义的词头可作「悲伤、哀叹、身体疼痛、忧愁、绝望」〔reader-d-d04，sp4-ch03-006〕 ＋ reader-e-epp03：十二苦等逐项定义推荐以「愁／悲／苦／忧／恼」为词头，冒号后接白话释义（悲伤、哀叹、身苦、心苦、郁结或绝望）〔sp6-ch03-004〕,
 reader-d-d22,formless jhāna (class name),arūpa-jhāna,与色界禅那对举或首次解释时作「无色界禅那」（对举另一边作「色界禅那」）；其余按语境作「无色禅」或「无色界禅那」；「无色禅那」「无色界禅」不再用。无色界定、四无色定（samāpatti）不动。补第 862 行〔User 2026-12-12，Q-D-070〕,
-reader-d-s3d,six qualities of the Dhamma (dhammānussati formula),svākkhāto / sandiṭṭhiko / akāliko / ehipassiko / opanayiko / paccattaṁ veditabbo viññūhi,经文套语用短式：「世尊善说的、现见的、无时的、来见的、引导向内的、智者应各自证知的」；作者逐词解说段随 EN 展开，德名仍用短式（现见、无时……）。复合名 sandiṭṭhika-nibbāna 现作「亲证涅槃」，未随改〔User 2026-12-12，Q-D-062 C〕,
+reader-d-s3d,six qualities of the Dhamma (dhammānussati formula),svākkhāto / sandiṭṭhiko / akāliko / ehipassiko / opanayiko / paccattaṁ veditabbo viññūhi,经文套语用短式：「世尊善说的、现见的、无时的、来见的、引导向内的、智者应各自证知的」；作者逐词解说段随 EN 展开，德名仍用短式（现见、无时……）。复合名 sandiṭṭhika-nibbāna 作「现见涅槃」，与短式「现见的」一致，区别于 sacchikiriyā「亲证涅槃」〔reader-e-epp06，sp6-ch06-005〕〔User 2026-12-12，Q-D-062 C〕,
 reader-e-s1,,dhammaṭṭhitatā,法住性（与 dhammaniyāmatā 法定性成对；-tā 抽象名词作术语带「性」，与 dhammaṭṭhiti 法住分开）〔reader-e-s1 P-065〕,
 reader-e-s1,,dhammaniyāmatā,法定性（亦写 dhamma-niyāmatā；描述义可释为「自然的确定性」「自然法则」；与 dhamma-niyāma 法的法则分开）〔reader-e-s1 P-065〕,
 reader-e-s1,,anattatā,无我性（-tā 三词作为术语并举时，与无常性 aniccatā、苦性 dukkhatā 配套；一般行文仍作无我）〔reader-e-s1 P-065〕,
@@ -945,7 +945,7 @@ reader-e-e05,abhidhamma exposition,abhidhamma-pariyāya,阿毗达摩理路；与
 reader-e-e05,social convention,saṅgama-paññatti,社会规约；与 saṅgama-niyāma 同属人为约定层面，与业的法则相区分（第五章“善与不善”）〔reader-e-e05，sp6-ch05-005〕,
 reader-e-e07,final knowledge,aññā / sammadaññā-vimutta,究竟智（aññā，与 abhiññā 证智区分）；sammadaññā-vimutta 作「究竟智解脱」或「以究竟智而解脱」，不作「正智解脱」（以免与 sammā-ñāṇa 正智混同）〔reader-e-e07，sp0-ch07-002〕,
 reader-e-e07,unadhered to,aparāmaṭṭha,未被执取（不被渴爱、邪见执取染污；戒行语境）；附注 7.8 另说「无可指责」义，两义并存，不作「无歧义」〔reader-e-e07，sp1-ch07-005〕,
-reader-e-e07,becoming／existence,bhava,有（三有、有结、有灭等名相一律作「有」）；英文 existence 不回译为「存在」：bhavanirodho nibbānaṃ 作「有灭即是涅槃」；释义行文中可作「生存」「有（生死流转）」说明〔reader-e-e07，sp1-ch07-006〕,
+reader-e-e07,becoming／existence,bhava,有（三有、有结、有灭等名相一律作「有」）；英文 existence 不回译为「存在」：bhavanirodho nibbānaṃ 作「有灭即是涅槃」；释义行文中可作「生存」「有（生死流转）」说明〔reader-e-e07，sp1-ch07-006〕 ＋ reader-e-epp06：经文、偈颂及独立名相中的 bhava 作「有」（偈「对有的渴爱」）；已锚定「有爱（bhava-taṇhā）」后的白话推论段可用「对存在的渴爱」作通俗解说〔sp6-ch06-006〕 ＋ reader-e-epp10：有爱、无有爱的心理阐释中，术语名保留「有爱」「无有爱」，说明性表达可作「对存在／不存在的渴爱」或「对存续／断灭的渴爱」；Thig 1.14 bhava-chanda 作「对存在的欲」照 EN 保留〔sp1-ch10-002，sp2-ch10-003，sp6-ch10-002〕；经文「……，有止息」「随着有的止息」等单字「有」作主语、易被读成动词「有」时，依 RT15-6 加引号作「“有”止息」（第十三章 MN 75）〔reader-e-epp13，sp6-ch13-003〕,
 reader-e-e07,great man,mahāpurisa,大丈夫（尊号、大丈夫相、八大人觉等专题）；不作「大人」〔reader-e-e07，sp2-ch07-009，sp3-ch07-006〕,
 reader-e-e07,virtue dear to the noble ones,ariyakanta-sīla,圣者所爱的戒行（须陀洹四入流支之一）；章内不混用「珍爱／爱乐／喜爱」〔reader-e-e07，sp3-ch07-046〕,
 reader-e-e09,noble / ignoble psychic power,ariya-iddhi / anariya-iddhi,圣神通／非圣神通（DN 28 对举）；AN 2.159 的 āmisa-iddhi／dhamma-iddhi 作「物质的力量／法的力量」，不与修定所得神通混同〔E09 sp2-ch09-003#2〕,
@@ -973,11 +973,33 @@ reader-e-e15,delight,nandi,喜（与 abhinandati「欢喜」动词区分；有�
 reader-e-e15,method of analysis,vibhajja-vidhi,分别法（不作「详细分析法」）；vibhāsā-vidhi 作辩证法〔reader-e-e15，sp0-ch15-054〕,
 reader-e-e15,low arts,tiracchāna-vijjā,旁生术（与超自然章一致；不作「低级技艺」）〔reader-e-e15，sp0-ch15-065〕,
 reader-e-e16,conduct,cariya,行持（一般的行为之道，如第十六章开篇「行持可以分为三个阶段」；勿与 sucarita「善行」混用；六性行语境仍作「性行」）〔reader-e-e16，sp2-ch16-002、sp2-ch16-006〕,
-reader-e-e16,affection,sineha,爱着（对个人的偏爱执着，如 putta-sineha 对子女的爱着；慈的缺陷 sinehasambhavo vipatti「生起爱着」；不作「爱恋」）〔reader-e-e16，sp0-ch16-005〕,
+reader-e-e16,affection,sineha,爱着（对个人的偏爱执着，如 putta-sineha 对子女的爱着；慈的缺陷 sinehasambhavo vipatti「生起爱着」；不作「爱恋」）〔reader-e-e16，sp0-ch16-005〕 ＋ reader-e-epp10：第十章「善法欲与慈心」一节也统一作「爱着」〔sp6-ch10-001〕；近义的 pema（对人或师长的个人偏爱）在论述中同作「爱着」，经文固定对举套语（爱生爱、爱生嗔）保留「爱」，不作「爱恋」（第十四章 AN 4.200）〔reader-e-epp14，sp6-ch14-002〕,
 reader-e-e16,ripening in the aggregates,upadhivepakka,感得五取蕴果报（MN 117 定式：「有漏、属于福德分、感得五取蕴果报的正见／正思惟」，对举「圣、无漏、出世间、属于道支的正见／正思惟」）〔reader-e-e16，sp3-ch16-004、sp0-ch16-012〕,
 reader-e-ep02,contact formula,tiṇṇaṃ saṅgati phasso,三者和合是触（经文套语；正文解说作「三者的和合」，不作会合／聚合）〔reader-e-ep02，sp0-ch02-004〕,
-reader-e-ep03,"this is mine, this I am, this is my self",etaṁ mama eso’ham asmi eso me attā,这是我的，我就是这个，这是我的自我（esohamasmi 作「我就是这个」，第四章附录三据此与慢「我是」对应；否定式作「这不是我的，这不是我，这不是我的自我」）〔reader-e-ep03／ep04 撤回改动，sp0-ch03-004〕,
+reader-e-ep03,"this is mine, this I am, this is my self",etaṁ mama eso’ham asmi eso me attā,这是我的，我是这个，这是我的自我（esohamasmi 作「我是这个」，贴巴利 eso aham asmi，第四章附录三据此与慢「我是」直接对应；否定式作「这不是我的，我不是这个，这不是我的自我」；差摩迦经 ayamahamasmi 同作「我是这个」）〔User 2026-12-22，reader-e-fb01；原「我就是这个」「这不是我」已全书改〕,
 reader-e-ep04,"doctrine, view (-vāda)",vāda,作学说或宗派主张时译「论」或「学说」（常见论、断灭论、极端实在论）；不作「教义」（教义只用于宗教／佛教的教导）〔reader-e-ep04，sp1-ch04-002〕,
 reader-e-e17,eightfold precepts with livelihood as eighth,ājīvaṭṭhamaka-sīla,以正命为第八的戒（正语、正业、正命三道支细分的八项；不作「以活命为第八的戒」）〔reader-e-e17，sp2-ch17-003#2〕,
 reader-e-e17,five principles,pañca-dhamma,两义区分：早期三藏指五戒本身时作「五法」（必要时注明指五戒）；后世与五戒相配的五种善德（เบญจธรรม／pañcakalyāṇa-dhamma）作「五法」或「五善法」，行文中点明所指，免与前义混淆〔reader-e-e17，sp2-ch17-003#3〕,
-reader-e-e17,monastic duties,vatta,行仪（比丘日常起居、侍奉等规矩，区别于 vata 禁行／誓愿）〔reader-e-e17，sp6-ch17-002#2〕,
+reader-e-e17,monastic duties,vatta,行仪（比丘日常起居、侍奉等规矩，区别于 vata 禁行／誓愿）〔reader-e-e17，sp6-ch17-002#2〕；亦用于在家人的日常规矩 gihi-vatta／gahaṭṭha-vatta（在家人的行仪），区别于 cariya 行持（第十七章附录三）〔reader-e-epp17，sp6-ch17-002〕,
+reader-e-e18,relinquishment,vossagga,舍弃（与涅槃章 L658 一致；不作「舍遣」）〔reader-e-e18，sp0-ch18-016、sp2-ch18-003#1〕,
+reader-e-e18,conascent states,sahajāta-dhamma,俱生法（不作「随生法」）〔reader-e-e18，sp2-ch18-003#2〕,
+reader-e-e18,wieldy; workable,kammanīya,堪用（心柔软、堪用；经文中黄金喻同作「堪用」，不作「易于操控」「适合工作」）〔reader-e-e18，sp2-ch18-017〕,
+reader-e-e18,sign of concentration,samādhi-nimitta,定相（一般 nimitta 依语境作相、禅相，见 nimitta 行）〔reader-e-e18，sp5-ch18-009〕,
+reader-e-e18,unshakeable/shakeable liberation,kuppa-vimokkha,可退失解脱（与「可退失的心解脱」同义；不作「动摇解脱」「可撤销的」）〔reader-e-e18，sp0-ch18-056〕,
+reader-e-e18,with mindfulness as governing principle,satādhipateyya,以念为尊（与第十章 AN 10.58 同；不作「统领原则」）〔reader-e-e18，sp0-ch18-073〕,
+reader-e-e19,conquest by Dhamma,dhammavijaya,以法征服（阿育王语境；不作「巩固法与律」）〔reader-e-e19，四圣谛章 L609〕,
+reader-e-e19,noble disciple who has heard,sutavanta-ariyasāvaka,第十九章依 TH 自释 ผูสดับศาสนแหงอารยชน 作「已听闻圣者教导者」，指贤善凡夫；经文指证果圣者时作「多闻圣弟子」（第七章附录三）〔reader-e-e19，sp2-ch19-010〕,
+reader-e-final,Supreme Self (Brahmanical),paramātman,至上我（婆罗门教、有神论所说与梵同一的至高自我）；与佛法所破的 attā（我、自我）同属我见对象，不作「至高我」〔reader-e-final，Q-E-033〕,
+reader-e-enm,"manly strength, energy and effort",purisathāma / purisavīriya / purisaparakkama,人的力量（purisathāma）、人的精进、人的奋发（TH เรี่ยวแรง／ความเพียร／ความบากบั่นของบุรุษ）；不作「丈夫的力量」（今义多指配偶）；「大丈夫」专用于 mahāpurisa，二者不混；「调御丈夫」（purisadammasārathi）为如来十号固定译名保留〔reader-e-enm，User 2026-12-22 专家意见，AN 2.5〕,
+reader-e-enm,intoxicants / fermented drinks,surā-meraya-majja / majja,酒和麻醉品（surāmerayamajja）；majja 作麻醉品，第五戒、麻醉品交易（majja-vaṇijjā）等同；不作「致醉品」「致醉物」：麻醉兼有麻木与迷醉二义（User 2026-12-22）〔reader-e-enm〕,
+reader-e-epp02,sense field / range (as external base),gocara,行境（外处、所缘的同义词）；第二章词源释义可作“游行处”“觅食处”（原指牛羊游走觅食之处），不套用第十二章托钵行处的禁令；七适宜之行处见 gocara (sappāya) 行〔reader-e-epp02，sp6-ch02-003〕,
+reader-e-epp03,view of non-action / doctrine of non-action,akiriya-diṭṭhi / akiriya-vāda,无作用见（个人所持之见）／无作用论（学说），与常见／常见论、断见／断灭论、虚无见／虚无论对举〔reader-e-epp03，sp6-ch03-002〕,
+reader-e-epp03,view of non-causality / doctrine of non-causality,ahetuka-diṭṭhi / ahetuka-vāda,无因见／无因论（亦称偶然论）〔reader-e-epp03，sp6-ch03-002〕,
+title,Dhammavicāraṇa,,《法审视》（Dhammavicāraṇa；僧王瓦吉拉那那瓦洛罗沙著，第三、六章一致）〔reader-e-epp06，sp6-ch06-004〕,
+title,Vajirabuddhiṭīkā,,《金刚智复注》（Vajirabuddhiṭīkā；ṭīkā 作复注）〔reader-e-epp10，sp2-ch10-053〕,
+reader-e-epp11,contact (glossed as cognition),phassa,触。作者以现代心理学语汇把 phassa 解说为 cognition 时，作「根境相接时的认知活动」等，不单作「即认知」，以免与识（viññāṇa）混同（第十一章）〔reader-e-epp11，sp1-ch11-004#1、sp6-ch11-055〕,
+reader-e-epp14,bold and lordly speech,āsabhi-vācā,豪迈之言（字面义「如雄牛般洪亮、无畏的话语」）；不用「言之凿凿」（与佛陀随后反问舍利弗的语境矛盾）（第十四章 DN 16／DN 28）〔reader-e-epp14，sp1-ch14-001、sp6-ch14-012〕,
+reader-e-epp14,mental phenomena / subtle aspects of the mind,nāma-dhamma,名法（与色法对举的阿毗达摩语境）；泛指心的层面时按 EN 作「心的……层面（nāma-dhamma）」等；不作「心法」（易混汉传心法）〔reader-e-epp14，sp1-ch14-002、sp1-ch14-028〕,
+reader-e-epp18,factors of awakening (37),bodhipakkhiya-dhamma,三十七道品（确指三十七项时）；泛指助觉悟之法时可作「菩提分法」或「有助于觉悟的法」，同一经文与对应脚注前后一致；不作「觉悟品」（易混 vagga 品）〔reader-e-epp18，sp1-ch18-006、sp3-ch18-004、sp6-ch18-004#1〕,
+reader-e-epp19,kammic process / kammic conditionality,kamma (ปัจจยาการแห่งกรรม),业的因缘（过程／模式）；不作“业报因缘”（无 vipāka 义）。第十九章附录一模式二至四,
+reader-e-fb01,"Perfectly Self-Awakened One / perfect self-awakening",sammāsambuddha；sammāsambodhi,正自觉者（sammāsambuddha）；无上正自觉（anuttarā sammāsambodhi）。不作「正等正觉者」「正等觉者」「等正觉者」「圆满正等正觉者」；经名、链接锚点里的旧译不动〔User 2026-12-22，reader-e-fb01〕,

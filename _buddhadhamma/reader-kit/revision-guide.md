@@ -41,7 +41,7 @@
 |---|---|---|---|
 | 规范维护 | 阶段一增量修补，保留旧编号与骨架。作废处显式标注。文首置本表。顺手修跳号、悬空指针、4.1 五表合并、第六节清单。阶段四重构现在不做。 | 不另立新编号。过时流程句标废。 | 1.1 |
 | 括注 | 纯巴利禁区仅限冒号前词头括号。正文等处中文≤15 字且非独立句可留短括注。五项禁区：不提倡倒装「短释，pali」；禁括号内 ——；禁超 15 字或独立句入括号；禁句号外尾巴；废除「巴利用六角括号」。 | ~~R12-6：括号里只放巴利~~（收窄为词头冒号前）；~~T40-1：仅≤10 字、仅句中~~；~~T40-2：句外括号虽合规~~ | 2.1 |
-| blockquote | **经文括号体例按 revision-guide T40-10（2026-12-12 版）**：〔〕只放经文里没有、补进去的内容（说话人标签、补入词语、整句说明），（）只解释经文里已有的；补充语自己的标点进〔〕，原句标点留外；经文里不嵌套括号。说话人标签可改称呼，不得删去。已淘汰称呼、已决错译、颠倒经义的增补仍改。 | 旧「暂缓」（RC-3）作废，User 2026-12-12 批准（Q-D-080），阶段三全书落实 | 2.2 |
+| blockquote | **经文括号体例按 revision-guide T40-10（User 2026-12-15 改定）**：〔〕放能完全融入句子的补入内容（说话人标签、补入词语、能接上下文的补述），去掉括号符号后句子仍通顺，为读顺补的关联标点一并进〔〕；（）放解释说明（释义、同位、并列替换、缩略说明、互见），与巴利括注相邻时合并成一组；经文里不嵌套括号。说话人标签可改称呼，不得删去。已淘汰称呼、已决错译、颠倒经义的增补仍改。 | 旧「暂缓」（RC-3）作废，User 2026-12-12 批准（Q-D-080），阶段三全书落实 | 2.2 |
 | 等号 | 半角且左右空格。禁全角、粘连、；=。辞书互训短注豁免 15 字。去留以语境为准。 | 新条 | 2.3 |
 | 「：即」 | 「即」可选。 | ~~T40-5 强制「：即」~~ | 2.4 |
 | 破折号 | 同一句最多 1 处。成对夹注每段最多 1 且不与单破折号同句。标题不用双破折号。夹注后不挂「的」。 | ~~T40-2 按自然段合计最多 1 处~~ | 2.4 |
@@ -49,7 +49,7 @@
 | 列表 | 短并列顿号。竖排纯名词无行尾标点。带释义项句式统一，允许无释义项并存。禁 To… 残句。 | 纠正 T40-3 写反 | 2.4 |
 | 斜杠 | 正文中文对举不用斜杠。经号斜杠冻结。括号外成对词形可用半角 /。括号内按 T40-14。指南词表用全角 ／。 | ~~1.5／concepts-03／#17 互搏~~ | 2.4 |
 | 引号 | 三刀切。R12-2 更正为不写「不放逸」（appamāda）。动词范围标示例外保留。 | ~~R12-2 正反例写反~~ | 2.4 |
-| 数字与引用 | 保留数字两侧空格。部篇章号汉字。附注引用在句末标点前，作“……（参见附注 17.4“布萨日”）。”，不作“……。（参见附注……）”。参见类不加冒号。T40-12 双向互核。 | 补 R4-16、T40-8 | 2.5 |
+| 数字与引用 | 保留数字两侧空格。部篇章号汉字。附注引用在句末标点前，作“……（参见附注 17.4“布萨日”）。”，不作“……。（参见附注……）”。参见类不加冒号。经文引文以「。”」收束后紧随附注互见时，互见可作独立括注「（参见附注 X.Y“……”。）」或移至出处行（EPP18 sp3-ch18-007）。T40-12 双向互核。 | 补 R4-16、T40-8 | 2.5 |
 | 拉丁冻结 | 不废除。绝对冻结区不变。四类免请示但逐处登记 latin-allow.json。取消同章不复注硬限。T40-11 仅同一套法数。第一级白名单不含 sambuddhaṁ（D-A）。 | ~~彻底废除拉丁冻结~~不采；~~同章不复注硬限~~ | 3.1 |
 | 标题 | h1／nav／yml 冻结。第九章章名不改。nav 短名「佛法」为例外（D-C）。h2–h4 仅 ≥2 专家＋把握＋不影响目录时可解冻。 | 收窄 B8-r2 执行 | 3.2 |
 | 配图 | 文件与 alt 暂冻，错词入勘误队列。正文错引图表立即改。 | 澄清 RC-4 | 3.2 |
@@ -206,7 +206,7 @@
 
 #### T40-8 出处引导词（合并 m-review-quotation-01 与 m-review-format-language-01）
 - **【Reader-D 阶段一现行口径（t139u 批准）】** 「例如」「参见」「另参见」「参阅」「对照」直接引出出处时，后面都不加冒号，作「例如 MA. I. 188；SA. III. 199」「参见 [MN 2 / M i 8]」（〔Reader-E P-094，User 2026-12-19〕，取代原「仅『例如：』加冒号」）。「例如」后面另起分项列举、引出引语或完整举例句时，照常用冒号。「另请参阅」归并「另参见」。附注交叉引用置于句末标点前。T40-12 升格为双向互核。
-- **【复合引导词（D11 补，sp2-ch10-004）】** 以「参见／见／对照」收尾的复合引导词，后面一律不加冒号：「例如参见」「并参见」「另参见」「更多解释参见」「复注见」。See, e.g. 作「例如参见」（P-094 后不再写「参见，例如：」）；「参见例如：」「例如见：」也统一作「例如参见」，「（对：」作「（对 」。冻结缩写后的冒号（VismṬ.: 等）不动。
+- **【复合引导词（D11 补，sp2-ch10-004）】** 以「参见／见／对照」收尾的复合引导词，后面一律不加冒号：「例如参见」「并参见」「另参见」「更多解释参见」「复注见」。See, e.g. 作「例如参见」（P-094 后不再写「参见，例如：」）；「参见例如：」「例如见：」也统一作「例如参见」，「（对：」作「（对 」。冻结缩写后的冒号（VismṬ.: 等）不动。〔EPP13 补，sp1-ch13-004：也不写「例如，参见」，「例如参见」中间不加逗号、末尾不加冒号〕
 出处里的引导词按下表统一；正文里的普通用法（如「以过去为参照」「对照两种说法」「参考框架」）不受本表约束，不据字形替换。
 
 | 英文（出处） | 中文 | 说明 |
@@ -241,13 +241,14 @@
 
 #### T40-10 经文引文的括号体例：〔〕与（）
 - **【现行条文，唯一依据】User 2026-12-15 改定（括号新规，取代 2026-12-12 Q-D-080 版的第 1–3 条和第 4 条示例；标点、带动词标签、嵌套拉丁三项决定不变），Reader-E 进入 E05 前全书落实（pre-e05 PE05-A-005～102）。全书凡涉及经文引文括号的旧说法（本节旧版、RC-3、notation-03／notation-06、S5 操作细则、各处「内层用〔〕」的通则），与本节冲突的一律以本节为准。**
-- **范围**：blockquote 经文引文，以及正文、脚注里用引号直接引用的经文片段（下称「经文」）。作者自己的行文、附注框、图、词汇表不适用，仍按全书括注体例（T40-1、1.5「外（）内〔〕」）。
+- **范围**：blockquote 经文引文，以及正文、脚注里用引号直接引用的经文片段（下称「经文」）。
+- 〔P-103 B，User 2026-12-22〕**五蕴单举加「蕴」**：经文把 rūpa、vedanā、saññā、saṅkhāra、viññāṇa 当五蕴单举或并举时，一律作色蕴、受蕴、想蕴、行蕴、识蕴（含「色蕴……识蕴」省略、括注「（受蕴、想蕴、行蕴、识蕴亦复如是。）」、见解内容「“我是色蕴”」）。例外：①给五蕴下定义的经文（SN 22.48「无论是何种色……这些称为五蕴」），加了会循环；②偈颂（SN 22.95「色如泡沫团」）；③色指身体、受指十二缘起支等非五蕴义的地方。作者行文不受此条约束。作者自己的行文、附注框、图、词汇表不适用，仍按全书括注体例（T40-1、1.5「外（）内〔〕」）。
 - **总原则（User 2026-12-15）**：〔〕和（）里的内容都是经文没有、为方便读者而加的。区别在能不能融入句子：
   - **〔〕＝能完全融入句子的补入内容。** 把〔〕去掉、内容留在句中，读起来仍然通顺，就用〔〕。为读顺而补的关联标点也是后加的，一并放进〔〕。
   - **（）＝解释说明。** 去掉圆括号、把内容放进句子读不顺的，用（）。
   - 检验：把括号符号删掉通读一遍。顺 → 〔〕；不顺 → （）。拿不准的看 EN：EN 用 [ ] 的作〔〕，用 ( ) 的作（）。User 2026-12-15 抽查 EN 与此原则一致（[first jhāna]、[The Buddha replied:]、[mental] 是能融入的补语；(visible objects)、(an arahant)、(The same for …)、(see Note …)、(Trans.: …) 是说明）。
 - **1. 用〔〕的：**
-  - 说话人标签：经文没有「X：」对话标记、译文为方便阅读加上的，整体加〔〕，冒号在括号内，如「〔佛陀：〕」「〔尊者阿难：〕」。带叙述动词的保留，如「〔佛陀回答说：〕」。巴利原有 etadavoca、avoca、paccabhāsi 等「X 说」叙述句的，照常译出，不加〔〕。标签文字可改称呼，不得删去（frozen-allow speaker_unfreeze）。
+  - 说话人标签：经文没有「X：」对话标记、译文为方便阅读加上的，整体加〔〕，冒号在括号内，如「〔佛陀：〕」「〔尊者阿难：〕」。〔P-109 A，User 2026-12-22〕不带叙述动词的标签〔X：〕后**不加外层引号**，整轮话直接接在标签后，话中转述的引语用双引号（原单引号升一级，第三层用单引号）；带叙述动词的标签（「〔佛陀回答说：〕」「〔以下疑问在一位比丘心中生起：〕」）后照常用引号。带叙述动词的保留，如「〔佛陀回答说：〕」。巴利原有 etadavoca、avoca、paccabhāsi 等「X 说」叙述句的，照常译出，不加〔〕。标签文字可改称呼，不得删去（frozen-allow speaker_unfreeze）。
   - 补入的词语：省略的主语、宾语、指代、限定语、工具语、连接语，去掉括号后在句中读得通，如「因离贪而〔心〕解脱」「〔以正见〕了知邪见为邪见」「安住于此〔初禅〕」「居士〔给孤独〕」「〔相反，〕心纯洁者」。补语不扩大词语边界：写「〔心〕身」，不写「〔心身〕」。
   - 能接上下文的整句补述：去掉括号后是经文叙述的自然一部分，如「〔佛陀后来听说了这次对话，并说：〕」「〔这是我在夜间第一更所获得的第一种明……〕」「〔也就是说，他精进禅修，专注于呼吸。〕」。
 - **2. 用（）的：**
@@ -327,8 +328,13 @@
 
 **【Reader-D 阶段一现行口径（t139u 批准）】**
 1. 剥去普通举例名词、日常同义词及英文斜体强调转来的无意义引号；并列改顿号。元语言词义、直接引语、特定术语留引号。2–3 个短词并列不加顿号。
-2. 连续出自同一经文公式的完整判断分句，合入单一引号内，用逗号隔开。
+2. 连续出自同一经文公式的完整判断分句，合入单一引号内，用逗号隔开。〔EPP19 补注〕若各分句内部已含逗号（如已作智“应遍知的苦，已遍知”），分句之间改用分号。
 3. 一般中文名词后有巴利括注时默认去引号。**更正 R12-2**：不写「不放逸」（appamāda）。例外：巴利括注紧接动词／形容词／单字且须标明范围时保留。并列书名号之间不加顿号。
+   - **〔Reader-E P-113，User 2026-12-22 定案 A；取代本款上一句「默认去引号」〕Q 规则：引号按中文判断，不看巴利。** 遮住括注巴利只读中文，中文这里该加就加，不该加就不加；巴利括注既不要求、也不排除引号。加引号时巴利放在引号外：“X”（pali）。
+     - 加：a 范围不清（多字短语，或嵌在句中的名词、形容词、动词短语）；b 单字或易读成普通词的术语，在行文中作术语用（“有”“触”“行”“慈”“舍”）；c 生僻概念、专业概念、长概念或本书特定译名，**在本章（附录、附注各算一篇）第一次出现**、当场给出或紧接着解释时（“以止为乘者”（samatha-yānika）、“法住性”）；d 元语言（讲名称本身、列出词义或译法）、直接引语和经文原话、作者首提的特定说法、特殊义或反讽义、观念内容。
+     - 不加：常见佛法词和日常词，即使带巴利、即使首次出现（布施、持戒、正念、涅槃、五蕴、所缘、神通、正见、灭尽定）；同章第二次起的出现；列表词头「中文（巴利）：说明」与各级标题；并列多项时只给需要的那项加（并列引号之间不加顿号，T40-4）。
+     - 「常见」以中文佛法读者是否一看就知道是术语、知道大意为准。
+     - 复查：E、E+、E++ 三轮去掉的引号已按本规则复查，恢复清单见 rounds/reader-e/stage-2/fb01/quotes-review.md（reader-e-fb01）。
    - **〔Reader-E P-070，User 2026-12-13 定案 A〕例外二（元语言）**：句子讲的是名称本身时保留引号，如「“禅那”一词」「这个术语“正念”」「之所以叫“有学”，是因为……」「英文版作“X”，巴利原典作……」。只是给事物命名的「称为 X（pali）」去引号。
    - **〔User 2026-12-13 补充〕例外三（括注范围）**：括注前的中文是一个多字短语、读者分不清巴利注的是整个短语还是其中一部分时，用引号标出所注范围。如「他喝了现磨咖啡（coffee）」分不清 coffee 注的是「咖啡」还是「现磨咖啡」，应写「现磨“咖啡”（coffee）」或「“现磨咖啡”（……）」。这是 R12-6「括注巴利只注紧挨在它前面的那个中文词」的延伸，不限于动词、形容词、单字。
    - **〔Reader-E P-073〕改后通读**：去引号后若与前后名词连读成一个词（如「最高的等至想受灭尽定」），补「，即」「这一」或调整语序（「最高的等至，即想受灭尽定」）。
@@ -376,7 +382,7 @@
    - 对称补注：同一列举、同一对举或同一组法数里，已有项带巴利时，未带的项补齐（即 T40-11）。
    - 撞车或辨义：按第 6 款需要分清两个巴利时。
    补注的巴利取自同一位置的英文原文或其巴利原典，不自行拼造；英文同一位置没有的，先查词表与本章既有写法，查不到的不补，记入待决。不在原稿通篇无巴利的普通叙述里成片补注（1.2 Reader-D 口径的「不主动泛滥加注」仍然有效）。
-12. **补中文的来源（Reader-E P-071，User 2026-12-13 定案 A）**：给裸巴利补中文、或按第 11 款补巴利时需要中文，依次取：①同段、同节已有的中文；②本章既有译名；③词表（义项按语境取，词表义与语境义不合时取语境义，如 vinaya 在调伏义处不作「律」）；④全书他章既有译名。交叉引用别章时，取被引处原文的写法（第十一章引第十七章，用那里的「“我的鸟”（mayhaka）」，不搬词表里的经名「我有鸟」）。都找不到时不造新名，改用 S2 说来历（「巴利语称为 X，意思是……」）。同一巴利书中已有几个译名时就近取用，统一译名留给章批次，不在巴利批次里顺手改。引述词形（如主格 ariyoti、bhāvitatto）按语法给义（「称为圣者」），不照词典原形义。E00 反例：省察诵、探寻原因的作意、具道者（全书作具足道者）、增上智（adhi- 才是增上）。
+12. **补中文的来源（Reader-E P-071，User 2026-12-13 定案 A）**：给裸巴利补中文、或按第 11 款补巴利时需要中文，依次取：①同段、同节已有的中文；②本章既有译名；③词表（义项按语境取，词表义与语境义不合时取语境义，如 vinaya 在调伏义处不作「律」）；④全书他章既有译名。交叉引用别章时，取被引处原文的写法（第十一章引第十七章，用那里的「“我的鸟”（mayhaka）」，不搬词表里的经名「我有鸟」）。都找不到时不造新名，改用 S2 说来历（「巴利语称为 X，意思是……」）。同一巴利书中已有几个译名时就近取用，统一译名留给章批次，不在巴利批次里顺手改。引述词形（如主格 ariyoti、bhāvitatto）按语法给义（「称为圣者」），不照词典原形义。E00 反例：省察诵、探寻原因的作意（注：第十五章义注四义定义中的 kāraṇa-manasikāra 仍作「探寻原因的作意」，EPP15 sp6-ch15-002）、具道者（全书作具足道者）、增上智（adhi- 才是增上）。
 
 **E00 实例（Reader-E P-076，User 2026-12-13 定案 A；规则不变，只补例）**
 1. 第 4 款组成部分、屈折形式：同段首句已有「有爱（bhava-taṇhā）、无有爱（vibhava-taṇhā）」，后文 bhavāya、vibhavāya 不必再锚（sp7-ch04-017）；同段已有 S1 复合词 saṁsāravaṭṭa，其中 saṁsāra、vaṭṭa 不必再锚（sp7-ch06-023）。
@@ -647,7 +653,7 @@
 | h3 | Kamma Leading to the End of Kamma | 导向业尽的业 | 导向业尽的业 | 保留 |
 | h3 | Social or Collective Kamma | 社会业或共业 | 社会业或共业 | 保留 |
 | h3 | Kamma in the Context of Conventional Laws | 世间法背景下的业 | 世俗规约中的业 | **本阶段修改**（m-review-reader-01） |
-| h3 | Does the Law of Kamma Conflict with the Teaching on Nonself? | 业的法则与无我教义是否冲突？ | 业的法则与无我教义是否冲突？ | 保留 |
+| h3 | Does the Law of Kamma Conflict with the Teaching on Nonself? | 业的法则与无我教义是否冲突？ | 业的法则与无我教法是否冲突？（~~业的法则与无我教义是否冲突？~~） | P-106 A：与正文、词表「教法」一致（User 2026-12-22）；脚注 [51] 回指同步 |
 | h2 | Practical Value | 实修利益 | 实践价值 | **本阶段修改**（m-review-reader-01） |
 | h3 | General Aspects of Kamma | 业的普适性 | 业的普适性 | 保留 |
 | h3 | Kamma Grounded in Rational Belief | 基于理性信仰的业 | 基于理性信念的业 | **本阶段修改**（Reader-D D06，P-040 B） |
@@ -683,7 +689,7 @@
 | h2 | Anattā and Nibbāna | 无我和涅槃 | 无我和涅槃 | 保留 |
 | h2 | Value and Unique Attributes of Nibbāna | 涅槃的利益与特质 | 涅槃的利益与特质 | 保留 |
 | h3 | Nibbāna is Attainable in this Lifetime | 涅槃此生可证 | 涅槃此生可证 | 保留 |
-| h3 | Nibbāna Is Attainable By All | 涅槃一切皆可证得 | 涅槃一切皆可证得 | 保留 |
+| h3 | Nibbāna Is Attainable By All | 涅槃一切皆可证得 | 人人皆可证得涅槃 | 已改（P-084 B） |
 | h3 | Nibbāna Is the Highest Spiritual Attainment | 涅槃是最高的精神成就 | 涅槃是最高的修证成就 | **修改**（P-042 B，D07） |
 | h2 | Common Misunderstandings about Nibbāna | 关于涅槃的常见误解 | 关于涅槃的常见误解 | 保留 |
 | h3 | Attaching To Non-attachment | 执着于不执着 | 执着于不执着 | 保留 |
@@ -803,7 +809,7 @@
 | h3 | Buddhist Relationship to the Divine | 佛教中的人天关系 | 佛教中的人天关系 | 保留 |
 | h2 | Conclusion | 得出结论 | 结论 | **修改** |
 | h3 | Three Stages of Development | 修行的三个阶段 | 修行的三个阶段 | 保留 |
-| h3 | Stage of Freedom | 解脱的阶段 | 解脱的阶段 | 保留 |
+| h3 | Stage of Freedom | 解脱的阶段 | 迈向自由的阶段（~~解脱的阶段~~） | P-099 A：贴泰文原题，与前文「自由」衔接（User 2026-12-21） |
 | h3 | Proper Relationship to the Supernatural | 与神通的正确关系 | 与神通的正确关系 | 保留 |
 | h3 | Unstinting Spiritual Development | 不懈的修行 | 不懈的修行 | 保留 |
 | h2 | Appendix 1: Supernatural Phenomena Recorded in the Scriptures | 附录一：经典中记载的神通事迹 | 附录一：经典中记载的神通事迹 | 保留 |
@@ -825,7 +831,7 @@
 | h3 | Means and Ends: Craving as a Motivating Force | 手段与目的：渴爱作为一种驱动力 | 手段与目的：渴爱作为一种驱动力 | 保留 |
 | h2 | Formal Basis for the Principles of Desire | 欲的原则的正式基础 | 欲求原则的教理依据 | **本轮语境审改〔m-review-concepts-01〕** |
 | h3 | Linguistic Analysis of the Term Chanda | “Chanda”一词的语言分析 | 欲（chanda）的语义分析 | **本轮语境审改〔m-review-concepts-01〕** |
-| h3 | Chanda as the Root of Suffering and Chanda as the Source of Wholesome Qualities | 欲是苦的根源，与欲是善法的来源 | 欲是苦的根源，与欲是善法的来源 | 保留 |
+| h3 | Chanda as the Root of Suffering and Chanda as the Source of Wholesome Qualities | 欲是苦的根源，与欲是善法的来源 | 欲是苦的根源，也是善法的来源（~~欲是苦的根源，与欲是善法的来源~~） | P-107 A（User 2026-12-22） |
 | h3 | Definitive Definition for Chanda | Chanda的明确定义 | “欲”的明确定义 | **修改** |
 | h2 | Craving and Wholesome Desire | 渴爱与善法欲 | 渴爱与善法欲 | 保留 |
 | h3 | Motivation of Craving | 渴爱的动机 | 渴爱的动机 | 保留 |
@@ -925,7 +931,7 @@
 | h3 | Acting for the Happiness of All | 为众生的安乐而行 | 为众生的安乐而行 | 保留 |
 | h2 | Appendix 1: Paired Sets of Happiness | 附录一：成对的乐分类 | 附录一：成对的乐分类 | 保留 |
 | h2 | Appendix 2: Threefold Happiness (alternative model) | 附录二：三种安乐（另一种模式） | 附录二：三种乐（另一种模式） | **本轮语境审改〔m-review-concepts-01〕** |
-| h2 | Appendix 3: Threefold Happiness: Sense Pleasure, Divine Happiness, and the Happiness of the Destruction of Craving | 附录三：三种安乐：欲乐、天人之乐与爱尽之乐 | 附录三：三种乐：欲乐、天人之乐与爱尽之乐 | **本轮语境审改〔m-review-concepts-01〕** |
+| h2 | Appendix 3: Threefold Happiness: Sense Pleasure, Divine Happiness, and the Happiness of the Destruction of Craving | 附录三：三种安乐：欲乐、天人之乐与爱尽之乐 | 附录三：三种乐——欲乐、天人之乐与爱尽之乐（~~附录三：三种乐：欲乐、天人之乐与爱尽之乐~~） | **本轮语境审改〔m-review-concepts-01〕**；P-108 A：双冒号改破折号（User 2026-12-22） |
 | h2 | Appendix 4: Temporary Ordination | 附录四：短期出家 | 附录四：短期出家 | 保留 |
 
 ### middle-way
@@ -1041,7 +1047,7 @@
 | h3 | Importance of Right View | 正见的重要性 | 正见的重要性 | 保留 |
 | h3 | Definitions of Right View | 正见的定义 | 正见的定义 | 保留 |
 | h3 | General Points | 一般要点 | 一般要点 | 保留 |
-| h3 | Right View in the Context of Spiritual Study | 修行背景下的正见 | 修行背景下的正见 | 保留 |
+| h3 | Right View in the Context of Spiritual Study | 修行背景下的正见 | 修学背景下的正见（~~修行背景下的正见~~） | P-110 A：与正文「修学」一致（User 2026-12-22）；第十二章脚注 [30] 回指同步 |
 | h2 | Right Thought (sammā-saṅkappa) | 正思惟（sammā-saṅkappa） | 正思惟 | **修改** |
 | h2 | Appendix: Relationship between Internal Qualities and External Actions | 附录：内在品质与外在行为的关系 | 附录：内在品质与外在行为的关系 | 保留 |
 
@@ -1054,8 +1060,8 @@
 | h2 | Path Factors of Virtuous Conduct | 戒行道支 | 戒行道支 | 保留 |
 | h2 | Universal Principles of Morality | 戒行的普遍原则 | 戒行的普遍原则 | 保留 |
 | h2 | Theistic Morality vs a Doctrine of Natural Truth | 有神论的戒行与自然实相的教法 | 有神论道德与自然真理之教 | **修改** |
-| h2 | Basic Moral Conduct | 基本戒行 | 基本戒行 | 保留 |
-| h2 | Fundamental Principles of Morality | 道德的基本原则 | 戒行的基本原则 | **修改** |
+| h2 | Basic Moral Conduct | 基本戒行 | 关于戒的基本认识（~~基本戒行~~） | P-100 A：本节讲持戒前应有的认识（TH ความเขาใจพื้นฐาน；User 2026-12-21） |
+| h2 | Fundamental Principles of Morality | 道德的基本原则 | 基本戒行（~~戒行的基本原则~~） | P-100 A：本节列三道支、五戒、五法（TH ก. ศีลพื้นฐาน；User 2026-12-21） |
 | h2 | Virtuous Conduct for Enhancing One’s Life and Society | 增进生命与社会的德行 | 增进生命与社会的德行 | 保留 |
 | h3 | First Section: freedom from the fourteen vices | 第一节：免于十四种恶行 | 第一节：免于十四种恶行 | 保留 |
 | h3 | Second Section: preparing two assets for one’s life | 第二节：为生命准备两项资产 | 第二节：为生命准备两项资产 | 保留 |
@@ -1075,7 +1081,7 @@
 | h2 | The Bhikkhu Code of Discipline and Its Relationship to Society | 比丘戒律及其与社会的关系 | 比丘戒律及其与社会的关系 | 保留 |
 | h2 | Means for Extolling the Dhamma and Enhancing Communal Welfare | 赞扬佛法与增进僧团福利的途径 | 弘扬佛法与增进社群福祉的方法 | **修改** |
 | h3 | Bowing and Paying Respects | 顶礼与恭敬 | 顶礼与恭敬 | 保留 |
-| h3 | The Prescription Forbidding Monks from Claiming Superhuman States | 禁止比丘宣称超人境界的戒规 | 禁止比丘宣称超人境界的戒规 | 保留 |
+| h3 | The Prescription Forbidding Monks from Claiming Superhuman States | 禁止比丘宣称超人境界的戒规 | 禁止比丘宣称上人法的戒规（~~禁止比丘宣称超人境界的戒规~~） | P-100 A：与正文、律文「上人法」一致（User 2026-12-21） |
 | h3 | Offerings to the Monastic Community | 供养僧团 | 供养僧团 | 保留 |
 | h2 | Concluding Remarks on the Monastic Discipline | 关于僧团戒律的总结 | 关于僧团戒律的总结 | 保留 |
 | h2 | Definition of Vinaya Beyond the Scope of Moral Precepts | 律的定义超出了戒条的范畴 | 超越戒条范畴的律之定义 | **修改** |
@@ -1117,7 +1123,7 @@
 | h3 | General Objectives and Benefits of Concentration | 禅定的总体目标和益处 | 禅定的总体目标和益处 | 保留 |
 | h3 | Aims and Benefits of Different Kinds of Concentrative Meditation | 不同种类禅定的目标和益处 | 不同种类禅定的目标和益处 | 保留 |
 | h3 | Preventing Misunderstandings about the Aims and Benefits of Concentration | 防止对禅定目标和益处的误解 | 防止对禅定目标和益处的误解 | 保留 |
-| h2 | The Highest Fruit of Concentration and the Spiritual Accomplishment Transcending Concentration | 禅定的最高果报与超越禅定的修行成就 | 禅定的最高果报与超越禅定的修行成就 | 保留 |
+| h2 | The Highest Fruit of Concentration and the Spiritual Accomplishment Transcending Concentration | 禅定的最高果报与超越禅定的修行成就 | 禅定的最高成果与超越禅定的修行成就（~~禅定的最高果报与超越禅定的修行成就~~） | P-112 A：避免与业的果报混淆（User 2026-12-22） |
 | h3 | Important Results and Limitations of Concentration | 禅定的重要成果与局限 | 禅定的重要成果与局限 | 保留 |
 | h3 | Supporting Factors for Concentration | 禅定的辅助因素 | 禅定的辅助因素 | 保留 |
 | h3 | The Basis, Proximate Cause, and Goal of Concentration | 禅定的基础、近因和目标 | 禅定的基础、近因和目标 | 保留 |
@@ -1430,7 +1436,7 @@
 **快速检查清单（每章提交前）**
 - [ ] 标题格式为“第X部/篇/章：”，与 nav.md 一致，没有巴利文（“心、识、意”附录除外）、没有“↩”和“#”
 - [ ] 正文没有未译的尊者名（巴利三藏人名一律译出；现代僧人每章首现“中文（原名）”）
-- [ ] 没有：巴利圣典、巴利经典、阿毗达磨、瞋、施设（书名除外）、诸行皆是坏灭法、辟支佛、阿姜·、“X尊者”（敬称后置）、幸福（作 sukha）、~~观禅、~~善知识、胜智、尼罗陀、迦摩罗经、实际应用（作标题）、巴利文经论学会、多众、修炼、吾主、作护法、「1. 1. 1.」伪列表（**【Reader-D 阶段一现行口径（t139u 批准）】** 移除过时「观禅」硬性项；补入新禁项。语境抽检：三相仅禁代指三法印；心识仅禁译 citta/mind；四禅那仅禁指第四禅。）
+- [ ] 没有：巴利圣典、巴利经典、阿毗达磨、瞋、施设（书名、经文原译「世间施设」及第十七章附录一 dhamma-paññatti「法的施设」除外）、诸行皆是坏灭法、辟支佛、阿姜·、“X尊者”（敬称后置）、幸福（作 sukha）、~~观禅、~~善知识、胜智、尼罗陀、迦摩罗经、实际应用（作标题）、巴利文经论学会、多众、修炼、吾主、作护法、「1. 1. 1.」伪列表（**【Reader-D 阶段一现行口径（t139u 批准）】** 移除过时「观禅」硬性项；补入新禁项。语境抽检：三相仅禁代指三法印；心识仅禁译 citta/mind；四禅那仅禁指第四禅。）
 - [ ] sukha、saṅkhāra 的每一处都符合 4.1、4.2
 - [ ] 须陀洹、斯陀含、阿那含采用主称；首次或确有说明需要时括注入流者/一来者/不还者。词源/入流概念专论、原典标题等保留意译，不把“首次”误解成此后绝不许解释〔concepts02〕
 - [ ] 括号全角，脚注编号连续
@@ -1461,7 +1467,7 @@
   - 巴利语括注保留，例如（sati）（kamma）（Dhammavinaya）。巴利专名后附的英文中心词（ceremony、grove、heaven、meditation、King、Ven. 等）删去，只留巴利语，例如“迦絺那衣仪式（Kaṭhina）”。
   - 以下情况保留英文：（1）现代人名、泰国人名与称号（Tahn Chao Khun、Ajahn 等）；（2）地名、寺院、机构、出版社；（3）英文书名、章名等书目信息；（4）正文讨论的对象就是英文词语本身时，例如 “evil” 的词源、英文 “me/mine” 的局限、美国《独立宣言》的 “pursuit of happiness”。
   - 图片的 alt 文本不属于正文括注，不在本规则范围内。
-- **附录4（布施动机）**：三组经文按英文结构分为三个编号列表，每组之后附出处行。“为庄严心、提升心（的品质）而施”是 cittālaṅkāra/cittaparikkhāra 的统一译法。
+- **附录4（布施动机）**：三组经文按英文结构分为三个编号列表，每组之后附出处行。“为庄严心、提升心的品质而施”是 cittālaṅkāra/cittaparikkhāra 的统一译法。
 
 ## B1-r2 确认事项
 
@@ -1685,7 +1691,7 @@
 - wise reflection＝如理作意（包括附注标题“三种如理作意”；不用“智慧反思”）。
 - transcendent right view＝出世间正见；mundane＝世间（不用“世俗”“超越的”）。
 - Paṭisambhidāmagga＝《无碍解道》（不用《分别道论》）。
-- 《卡拉玛经》十项：“Do not believe on the basis of …”＝“不要因……而相信”（原译“不要被……所引导”与紧接的附注讨论“不相信”一词矛盾）；附录一的“Be not led by”仍作“不要被……引导”。
+- 《卡拉玛经》十项：“Do not believe on the basis of …”＝“不要因……而相信”（原译“不要被……所引导”与紧接的附注讨论“不相信”一词矛盾）〔EPP14 澄清，sp1-ch14-005：第十四章现行十项统一作“不要因……而执着”，与附注 14.4“不要执着”（อย่ายึดถือ，义注 mā gaṇhittha）呼应，以书稿为准〕；附录一的“Be not led by”仍作“不要被……引导”。
 - 附注引用格式统一为（参见附注“…”）；Pali 括注一律小写；脚注中文句内出处分隔用全角“；”。
 - saṅgaha-vatthu＝**四摄事**（B10-r2 全书统一，见下）。
 
@@ -1937,7 +1943,7 @@
 
 1. **文字全部转曲**：不出现 `<text>`。字形一律转成 `<path>`，同一颜色连续的字形合并为一条 path。
 2. **白色背景**：第一个图形元素是覆盖整个 viewBox 的 `<rect width="W" height="H" fill="#FFFFFF"/>`，不留透明区域，保证深色或夜间模式下线条依然可见。
-3. **尺寸与留白**〔IMG6 修订〕：画布统一宽 800（JPG 为 1600px），内容水平居中；上下留白统一为 20px，各图高度随内容而定。根元素写 `width="800" height="H" viewBox="0 0 800 H"`，三者一致。preserveAspectRatio 不写。
+3. **尺寸与留白**〔IMG6 修订；2026-12-22 起另出 600dpi 印刷套，见 rounds/reader-e/stage-2/img01/image-fix-prompt.md〕：画布统一宽 800（JPG 为 1600px），内容水平居中；上下留白统一为 20px，各图高度随内容而定。根元素写 `width="800" height="H" viewBox="0 0 800 H"`，三者一致。preserveAspectRatio 不写。
 4. **元素白名单**：只允许 `<svg>`、`<title>`、`<rect>`（仅背景）和 `<path>`。禁止滤镜、阴影、模糊、渐变、混合模式、opacity、`<mask>`、`<clipPath>`、`<use>`/`<symbol>`、`<marker>`（箭头头部改为实心 path）、`<image>`/内嵌位图、`<foreignObject>`、`<style>`、class、CSS、@font-face、`<script>`、vector-effect、注释、编辑器元数据和命名空间。
 5. **样式写法**：只用行内表现属性（fill、stroke、stroke-width、stroke-dasharray、stroke-linecap、stroke-linejoin、fill-rule）。允许描边，线宽随缩放等比变化。
 6. **颜色**：保留设计原色（墨色 #2c3e50、线条 #4a5866、灰字 #6b7785、底色 #f6f1e7/#eef3f8），不强制改为纯黑。底色已经是白色，灰字对白底的对比度约 4.6:1。
@@ -1951,7 +1957,7 @@
     - 记录文件大小。
 11. **JPG 生成方式**：JPG 由转曲 SVG 经 Chrome 按 2 倍栅格化得到（quality 92），两者的版式和留白因此完全一致。转曲时以页面背景矩形校准坐标，抵消 Chrome 打印约 0.03% 的缩放。〔IMG5〕全部 30 张都由转曲 SVG 生成 JPG，包括内容不变的 past-present-future-cycles 和 destruction-of-defilements，三种格式完全一致。
 
-**name_text.svg（编辑用，不用于发布）**：保留 `<text>`，可以有 `<style>` 中的 @font-face（Source Sans 3 负责拉丁和巴利字母，Noto Sans CJK SC 负责中文）和 `<marker>`。需要本机装有上述字体；在 Chrome 中的渲染与发布版一致。rsvg 不支持 unicode-range，巴利字母会回退到 CJK 字体，字宽会略有不同。列表圆点（::marker）不是文字节点，转换时按 Chrome 的画法补成圆形；viewBox 与发布版相同的裁切范围（可带偏移）。表格类的图由 HTML 版面（按 2 倍设备像素排版，与截图一致）换算成 rect、line 和 text，每行文字单独定位，换行位置与原图相同；转曲版也由这份 _text.svg 生成，避免打印排版改变换行。
+**name_text.svg（编辑用，不用于发布）**：保留 `<text>`，可以有 `<style>` 中的 @font-face（〔2026-12-22 User 改定〕中文内容 Noto Serif SC、标题与表头 Noto Sans SC、巴利与拉丁 Noto Serif Light；加粗分别用 Noto Serif SC Bold、Noto Sans SC Bold、Noto Serif Bold；旧为 Source Sans 3 + Noto Sans CJK SC）和 `<marker>`。需要本机装有上述字体；在 Chrome 中的渲染与发布版一致。rsvg 不支持 unicode-range，巴利字母会回退到 CJK 字体，字宽会略有不同。列表圆点（::marker）不是文字节点，转换时按 Chrome 的画法补成圆形；viewBox 与发布版相同的裁切范围（可带偏移）。表格类的图由 HTML 版面（按 2 倍设备像素排版，与截图一致）换算成 rect、line 和 text，每行文字单独定位，换行位置与原图相同；转曲版也由这份 _text.svg 生成，避免打印排版改变换行。
 
 **EPUB 和网站嵌入**〔IMG6 修订〕：正文引用转曲 SVG，写法为 `![描述性 alt](./images/diagrams/name.svg){: width="800" height="H" loading="lazy"}`，图上方加图题段落 `图 X.Y：标题` 并加 `{: style="text-align:center"}`；站点 CSS 已有 `img{max-width:100%;height:auto}`。原写法〔IMG5〕：`<img src="images/diagrams/name.svg" alt="图注" style="max-width:100%;height:auto">`，按原尺寸显示，屏幕较窄时等比缩小；各图宽度不同，不要统一拉伸到 100%。EPUB3 清单里写 `media-type="image/svg+xml"`，JPG 保留作后备。不要给插图加深色模式的反色滤镜，白底就是为此准备的。
 
@@ -1970,7 +1976,9 @@
 - nirāsa技术义用无所期待/无所希求，说明字面反常双关时可保留无望；凡夫的失望、绝望与阿罗汉的圆满无求必须区别，正面慈悲善愿等希望不强行改词。
 - sekha技术义统一有学，普通学僧/学生不套用。sīlabbata-parāmāsa作为saṃyojana称结缚；cetaso vinibandha为心缚；普通心理纠结可用心结。
 - Nigaṇṭha泛指离系者，Nigaṇṭhā为复数教徒：教团用尼乾陀派/耆那教，成员用尼乾陀派教徒；Nigaṇṭha Nātaputta人名用尼乾陀·若提子。不按陀/子词尾简单分配教主与成员。
-- nimitta宽义为相；技术禅修可用心相/禅相；具体心理影像可用心像，不是字形错误，不要把所有相限制为视觉表象。三相沿用遍作相、取相、似相。
+- nimitta宽义为相；止禅、安般念、遍处等禅修影像统一作禅相，不另造「心相」（2026-12-22 User 采纳专家意见）；巴利只作 nimitta／samādhi-nimitta 时作相／定相；巴利确有 citta（如 SN 47.8）时可作心的相状、自心之相；AN 6.55 琴弦喻作「要领」。临终业相等具体心理影像可用心像，不是字形错误，不要把所有相限制为视觉表象。三相沿用遍作相、取相、似相（取相释为所摄取的禅相／学习相）。
+- purisathāma／purisavīriya／purisaparakkama 作人的力量、人的精进、人的奋发，不用「丈夫」；「大丈夫」专指 mahāpurisa；「调御丈夫」为如来十号固定译名保留（2026-12-22 User 采纳专家意见）。
+- surāmerayamajja 作「酒和麻醉品」，majja 作「麻醉品」，全书统一，不作「致醉品」（2026-12-22 User：麻醉兼有麻木与迷醉二义）。
 - vaṭṭa/vivaṭṭa在缘起两过程对举时可用流转/还灭，不把还灭说成另一循环；解脱结果的脱离轮回/出离轮回可依语境保留。
 - nirodha在缘起灭支与灭谛等用灭；本轮附录六止息是讨论英语cessation的译词，不建立nirodha只能译止息的规则。缘不具足而不生，不等同毁灭一个已生实体。
 - 干观说明避免用证悟枯燥；可解释为修观前未证禅那，纯观行者与干观行者是本处别称。心解脱/慧解脱的释义应说明含义，避免重复中文词的翻译腔。
@@ -2347,7 +2355,7 @@ concepts05 的措辞反馈，独立于引用专项
 4. **不再受生／不受后有**：两个巴利套语，按巴利分用，不互换（nāparaṃ itthattāya＝不受后有；natthi dāni punabbhavo、anabhinibbatti＝不再受生）。全书现有用法已符合，未改。
 5. **心灵**全书不用（本轮改 13 处，含第三章 3 处）：mind 作心／内心；spiritual 作修行上的／修证；儿童发展作心智。
 6. **社区**按语境个案改（本轮改 21 处）：僧伽作僧团，Buddhist community 作佛教界，gaṇa／parisā 等作团体／群体，家庭生活圈作邻里；现代居住意义的地方社会可保留（其余约 30 处属此类，各章 Agent 复核）。
-7. **三法印的动词**：证悟层面作“彻见三法印”（与第三章冻结小标题一致）；理智层面作理解、认识、辨识。全书只有第三章两处“洞察三法印”，已改。
+7. **三法印的动词**：证悟层面作“彻见三法印”（与第三章冻结小标题一致）；理智层面作理解、认识、辨识。第三章两处、第八章一处“洞察三法印”已改；修观阶段（未证道前）作“观照三法印”（reader-e-epp08）。
 8. **苦／苦相／苦法印**：沿用 4.6，不采用“苦的法印”。
 9. **相续相／威仪相／密集相**（D06）：第三章与 happiness 注 50 已统一。
 10. **执取／执着**：执取专指 upādāna 及教义上的取着；一般 attachment 作执着；第三章已逐条核对（只改 1 处），其余各章由各章 Agent 按此处理。
