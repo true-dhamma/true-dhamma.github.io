@@ -1,8 +1,0 @@
-D01 校验摘要（Asia/Shanghai）
-
-kramdown：0 warnings；脚注 2120/2120
-frozen_check：相对开批前基线 b91d525 时，attributes-of-life.md 因插入 <!-- quotation-boundary -->（专家3 P0）触发 lines/quote_lines/blank_lines/hard_breaks 位移；属获准结构修改。交付提交 773f716 起以该结构为新冻结基线，对 773f716 自检 violations=[]。latin-allow 已登记本批实改行。
-标点：corner quotes=0；分号相对本批 baseline delta=0（半角分号仅偈颂）。
-列表：HEAD/MIX 均为既有，非本批新引入。
-内部链接／脚注编号：未改总数。
-nav/h1/yml/alt：未改。

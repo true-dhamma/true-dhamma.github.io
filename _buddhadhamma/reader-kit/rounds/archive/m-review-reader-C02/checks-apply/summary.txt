@@ -1,9 +1,0 @@
-frozen rc=0
-kramdown warnings 0 fn 2120 2120
-frozen violations [] totals {'fn_ref': 2120, 'fn_def': 2120, 'aipali': 3300, 'internal_links': 4325, 'hard_breaks': 1540, 'list_items': 2485} latin_allowed 0
-dom_skeleton identical
-wenyan candidates 29
-list_patterns concentration: 1 (115 )
-corner_quotes=0
-baseline total=7239 current total=7258 delta=19
-ch footnotes refs/defs/backlinks 181 181 181 order_ok True

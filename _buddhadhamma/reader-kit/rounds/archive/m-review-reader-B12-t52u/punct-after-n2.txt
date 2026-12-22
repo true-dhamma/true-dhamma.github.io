@@ -1,3 +1,0 @@
-files=43 fullwidth_；=7281 halfwidth_;=13 total=7294
-corner_quotes=0
-baseline (N1 after / 9e19403) total=7294 current total=7294 delta=0

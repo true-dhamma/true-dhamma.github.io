@@ -1,4 +1,0 @@
-t130u：C17 已交付且无开放待决，按约定自动续做 C18。
-范围（同 PROJECT-PLAN B08 / PROJECT-PLAN-C.md，约 34.6k 汉字）：awakened-beings.md 第 1146 行起至文末（当前共 3184 行），以及脚注〔158〕以降。开批时再核一次：L1146 应为 ## 阿罗汉的种类。C17 已润的 L1–1145 及脚注〔1〕–〔157〕不要改。标题冻结。人名、地名用已统一的传统汉译，不要留下单独的巴利专名。已决：最后心（carimaka-citta）／临终心（maraṇāsanna）；无余依涅槃。
-不要重做 C00–C17。只本地提交（git -c user.name=bd -c user.email=bd@local），绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip。
-按 reader 流程：应用遍 → N 校（N<5；即使某遍为 0 处，也要单独提交标明 N 校结束）→ 每遍全套检测。过程放在 rounds/m-review-reader-C18/。不要自己开 C19。

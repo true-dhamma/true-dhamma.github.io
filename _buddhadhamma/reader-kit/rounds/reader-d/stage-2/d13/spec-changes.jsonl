@@ -1,7 +1,0 @@
-{"ids": ["sp2-ch12-006#1"], "file": "reader-kit/glossary-final.csv", "line": 884, "old": "", "new": "reader-d-d13,,adhicitta / adhipaññā,增上心／增上慧（与 adhisīla＝增上戒同组；带 -sikkhā 时作增上心学／增上慧学）〔reader-d-d13，sp2-ch12-006〕,", "reason": "新增词条"}
-{"ids": ["sp4-ch12-006#1"], "file": "reader-kit/glossary-final.csv", "line": 885, "old": "", "new": "reader-d-d13,,vikkhambhana-pahāna / pariyuṭṭhāna-pahāna / anusaya-pahāna,镇伏断／缠断／随眠断（与违犯断、对治断、正断同族）〔reader-d-d13，sp4-ch12-006〕,", "reason": "新增词条"}
-{"ids": ["sp4-ch12-060"], "file": "reader-kit/glossary-final.csv", "line": 886, "old": "", "new": "reader-d-d13,,sappāya / asappāya,适宜条件（sappāya）／不适宜（asappāya）；七适宜括号内异名用「或」，不用斜杠〔reader-d-d13，sp4-ch12-060〕,", "reason": "新增词条"}
-{"ids": ["sp2-ch12-006#3"], "file": "reader-kit/glossary-final.csv", "line": 732, "old": "reader-d-s1,,sin wen sin kam,สิ้นเวรสิ้นกรรม（补泰文）〔reader-d-s1〕,", "new": "reader-d-s1,,sin wen sin kam,สิ้นเวรสิ้นกรรม（补泰文；英文版拼作 sin wayn sin gam；直译「怨的终结，业的终结」，意为死亡）〔reader-d-s1；reader-d-d13 sp2-ch12-006〕,", "reason": "补英文版拼写与直译"}
-{"ids": ["sp4-ch12-042"], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "introduction-to-the-middle-way.md L503 vinaya／sīla 重复括注改为中文「律制／戒行」", "reason": "拉丁改动登记"}
-{"ids": ["sp2-ch12-007", "sp4-ch12-075"], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "introduction-to-the-middle-way.md L783 saddhā-ñāṇa-vipayutta→vippayutta", "reason": "拉丁改动登记"}
-{"ids": [], "file": "reader-kit/tools/reader_d_stats.py", "line": null, "old": "", "new": "EST_PAT 新增 D13 键：「戒律」「精神」", "reason": "统计"}

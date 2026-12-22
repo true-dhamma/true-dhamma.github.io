@@ -1,8 +1,0 @@
-{"ids": ["sp2-ch14-003", "sp2-ch14-004"], "file": "reader-kit/glossary-final.csv", "line": 888, "old": "", "new": "新增 ākāra-parivitakka＝依理推度", "reason": "新增"}
-{"ids": ["sp2-ch14-003", "sp2-ch14-004"], "file": "reader-kit/glossary-final.csv", "line": 889, "old": "", "new": "新增 diṭṭhi-nijjhānakkhanti＝符合个人见解", "reason": "新增"}
-{"ids": ["sp2-ch14-004"], "file": "reader-kit/glossary-final.csv", "line": 890, "old": "", "new": "新增 ruci＝个人偏好", "reason": "新增"}
-{"ids": ["sp4-ch14-004#2", "sp4-ch14-022"], "file": "reader-kit/glossary-final.csv", "line": 891, "old": "", "new": "新增 saccānurakkha／saccānubodha／saccānupatti＝守护／证悟／抵达真理", "reason": "新增"}
-{"ids": ["sp4-ch14-004#1"], "file": "reader-kit/reader-style-guide.md", "line": 64, "old": "", "new": "samparāyikattha 四法更正（原误记为五法）", "reason": "更正"}
-{"ids": ["sp2-ch14-043", "sp4-ch14-005"], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "faith-and-confidence.md L29 附注 14.1 译者注 ariyā vaḍḍhi", "reason": "拉丁改动登记"}
-{"ids": ["sp2-ch14-055"], "file": "reader-kit/tools/latin-allow.json", "line": null, "old": "", "new": "faith-and-confidence.md L633 ṡrad→śrad", "reason": "拉丁改动登记"}
-{"ids": [], "file": "reader-kit/tools/reader_d_stats.py", "line": null, "old": "", "new": "EST_PAT 新增「信仰」键", "reason": "统计"}

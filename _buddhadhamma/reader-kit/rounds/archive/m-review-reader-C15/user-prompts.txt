@@ -1,5 +1,0 @@
-C14 已交付且无开放待决，按 t130u 约定自动续做 C15。不要重做 C00–C14。只本地提交（git -c user.name=bd -c user.email=bd@local），绝不 push，不覆盖 PROJECT-PLAN.md，不改图，不要把 __pycache__ 写进仓库或 zip（工作区可能有既有 pyc 脏文件，不要暂存或提交）。
-
-从 C14 交付最终提交（应为 `438b53e`，以实际 HEAD 为准）拉出新分支 `m-review-reader-C15`。
-
-范围（同 PROJECT-PLAN B05 / PROJECT-PLAN-C.md）：`law-of-kamma.md` 第 1017 行起至文末（当前共 2370 行），以及脚注〔81〕以降（L2264–2370）。开批时已核：L1017 仍是 `## 与业相关的其他事项`。C14 已润的 L1–1016 及脚注〔1〕–〔80〕（L2024–2262）不要改。标题冻结。不要自己开 C16。
