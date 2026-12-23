@@ -20,7 +20,7 @@ title: 版权 | 佛法 | Buddhadhamma
 
 中文译者：智宁居士
 
-由科维洛比丘（Bhikkhu Kovilo）编辑，甘比罗比丘（Bhikkhu Gambhīro）排版
+英文版由科维洛比丘（Bhikkhu Kovilo）编辑，甘比罗比丘（Bhikkhu Gambhīro）排版
 
 本书的 PDF、EPUB 和 MOBI 格式可在以下网址下载：
 

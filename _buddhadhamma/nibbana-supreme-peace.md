@@ -71,7 +71,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 > 无明灭 → 行灭 → 识灭 → 名色灭 → 六处灭 → 触灭 → 受灭 → 爱灭 → 取灭 → 有灭 → 生灭 → 老死、愁……恼灭 = 苦的止息（dukkha-nirodha；参见附注 6.2“缘起的生起与止息过程”）。
 
-灭（nirodha）这个词不仅指某事物的终结，更指它在未来不再出现或起作用，也就是使它受到遏止、平息，或冷却下来而不再为害。缘起的止息过程（paṭiccasamuppāda-nirodhavāra）一词，是指现有之苦的终结以及防止未来之苦再生起，也就是苦不再生起的过程。“无明灭”这一说法，是指现有无明的终结，以及未来不再有无明生起，这便是明（vijjā），亦即从无明中解脱。
+灭（nirodha）这个词不仅指某事物的终结，更指它在未来不再出现或起作用，也就是使它受到遏止、平息，或冷却下来而不再为害。“缘起的止息过程”（paṭiccasamuppāda-nirodhavāra）一词，是指现有之苦的终结以及防止未来之苦再生起，也就是苦不再生起的过程。“无明灭”这一说法，是指现有无明的终结，以及未来不再有无明生起，这便是明（vijjā），亦即从无明中解脱。
 
 > **附注 6.2　缘起的生起与止息过程**
 > {: id="note-6-2"}
@@ -142,7 +142,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 无论完整式还是简略式，止息苦的关键都在于截断循环。循环通常可在两个关节处截断：主要的关节是无明，次要的关节是爱。但无论在哪一处截断，都必须断到无明。因此截断循环有两种方式：一是直接在无明处截断，二是间接在爱处截断。
 
-循环一旦截断，轮回流转（saṁsāra-vaṭṭa）便告结束，实现轮回止息（vivaṭṭa），人也就从苦中解脱出来，由此战胜生命中的种种问题，生活中不再有愁、悲、苦、忧、恼，拥有真正的安乐。这就称为证得明（vijjā）、解脱（vimutti）、清净（visuddhi）、寂静（santi）或涅槃（nibbāna），是人所应获得的最高利益，不枉此生。
+循环一旦截断，轮回流转便告结束，实现轮回止息，人也就从苦中解脱出来，由此战胜生命中的种种问题，生活中不再有愁、悲、苦、忧、恼，拥有真正的安乐。这就称为证得明（vijjā）、解脱（vimutti）、清净（visuddhi）、寂静（santi）或涅槃（nibbāna），是人所应获得的最高利益，不枉此生。
 
 ## 涅槃的境界
 
@@ -151,7 +151,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 > **附注 6.3　涅槃的定义**
 > {: id="note-6-3"}
 >
-> 对涅槃（nibbāna）一词的分析见于许多典籍，特别是：Nd2. 33；VinA.：Pārājikakaṇḍaṁ, Paṭhamapārājikaṁ, Sudinnabhāṇavāravaṇṇanā；DA. II. 464；AA. II. 283；KhA. 151；ItA. I. 165；SnA. I. 253, 299；NdA. I. 82, 104；DhsA. 409；Vism. 293-294；VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā, Vinayapaññattiyācanakathā；VismṬ.: Paṭhamo Bhāgo, Samādhiniddesavaṇṇanā, Samādhi-ānisaṁsakathāvaṇṇanā；CompṬ.: Abhidhammatthavibhāvinīṭīkā, Paramatthadhammavaṇṇanā。
+> 对“涅槃”（nibbāna）一词的分析见于许多典籍，特别是：Nd2. 33；VinA.: Pārājikakaṇḍaṁ, Paṭhamapārājikaṁ, Sudinnabhāṇavāravaṇṇanā；DA. II. 464；AA. II. 283；KhA. 151；ItA. I. 165；SnA. I. 253, 299；NdA. I. 82, 104；DhsA. 409；Vism. 293-294；VinṬ.: Paṭhamo Bhāgo, Verañjakaṇḍavaṇṇanā, Vinayapaññattiyācanakathā；VismṬ.: Paṭhamo Bhāgo, Samādhiniddesavaṇṇanā, Samādhi-ānisaṁsakathāvaṇṇanā；CompṬ.: Abhidhammatthavibhāvinīṭīkā, Paramatthadhammavaṇṇanā。
 >
 > 这些解释大多相同或相似。
 >
@@ -180,7 +180,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 涅槃超越了凡夫所知的一切，超出了他们的认知范围和界限，也超越了受无明、渴爱和执取影响的认知。它是直接舍弃烦恼而达到的境界，就像拉开屏风看到天空一样。涅槃与凡夫所知的任何事物都没有相似之处。但若因此断言涅槃不存在，那就错了。
 
-有人用下面的寓言来说明：自己无法想象、无法理解的事物，未必就不存在：
+有人用下面的寓言来说明，自己无法想象、无法理解的事物未必就不存在：
 
 > 一条鱼和一只乌龟是好朋友。鱼一生都生活在湖里，而两栖的乌龟则熟悉陆地和湖泊。有一天，乌龟在陆地散步后回到湖里。它告诉鱼，在陆地上散步、置身于开阔的田野和宜人的微风之中，是多么清新。鱼听了一会儿，感到困惑，心想：“什么是走路？”“什么是旱地？”“没有水，怎么会有快乐？那肯定只会带来死亡。”
 >
@@ -188,7 +188,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 再以各种感官的认知为例。感官印象彼此截然不同，无法相互比较：视觉不能与听觉比较，听觉也不能与嗅觉比较。一个天生失明的人无法使用从其他感官获得的经验来理解绿色、红色、橙色、粉色或其他视觉特性。诸如“响亮”“微弱”“恶臭”“芳香”“酸”或“甜”之类的词语都派不上用场。没有人能准确地向一个天生没有嗅觉的人解释腐臭、芳香，以及玫瑰、柑橘或茉莉花的气味。诸如“红”“蓝”“重”“轻”“胖”“瘦”“苦”和“咸”之类的词语都用不上。人有五种感官来认知世界的种种特性，即所缘（ārammaṇa）。对超出这些世俗所缘的境界，人们通常还缺乏相应的了知。即使是公认的五种所缘，也各有不同的特性，各凭其特性而被认知。因此，仅仅因为不熟悉或无法想象某事物，并不能断定它不存在。
 
-佛陀证悟后不久，尚未宣说佛法之时，曾有这样的思维：
+佛陀证悟后不久，尚未宣说佛法之时，曾有这样的思惟：
 
 > 我所证得的法[\[9\]](#fn-fn9){:id="fr-fn9"}，深奥、难见、难证、寂静、殊胜、非推理所能及[\[10\]](#fn-fn10){:id="fr-fn10"}，微妙，唯智者能知。
 >
@@ -199,13 +199,13 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 值得注意的是佛陀在谈论涅槃时所用的表达方式。涅槃的定义可以概括为以下四种方式：
 
-1.  以否定：用表示舍弃、去除轮回（vaṭṭa）中种种低劣、不悦或不利状况的词语，例如涅槃是贪、嗔、痴的终结；[\[11\]](#fn-fn11){:id="fr-fn11"}涅槃是有的止息；[\[12\]](#fn-fn12){:id="fr-fn12"}涅槃是渴爱的终结；[\[13\]](#fn-fn13){:id="fr-fn13"}涅槃是苦的终结。[\[14\]](#fn-fn14){:id="fr-fn14"}这类描述也使用与轮回的属性正相反的术语。例如，涅槃是无为（asaṅkhata）、无老（ajara）和不死（amata）。
+1.  以否定：用表示舍弃、去除轮回（vaṭṭa）中种种低劣、不悦或不利状况的词语。例如：涅槃是贪、嗔、痴的终结；[\[11\]](#fn-fn11){:id="fr-fn11"}涅槃是有的止息；[\[12\]](#fn-fn12){:id="fr-fn12"}涅槃是渴爱的终结；[\[13\]](#fn-fn13){:id="fr-fn13"}涅槃是苦的终结。[\[14\]](#fn-fn14){:id="fr-fn14"}这类描述也使用与轮回的属性正相反的术语。例如，涅槃是无为（asaṅkhata）、无老（ajara）和不死（amata）。
     
 2.  以同义词：使用表示圆满或完美的术语，例如寂静（santa）、殊胜（paṇīta）、清净（suddhi）和安稳（khema）。[\[15\]](#fn-fn15){:id="fr-fn15"}
     
 3.  以明喻和隐喻：明喻更多地用于解释已亲证涅槃者的境界和特质，而非涅槃本身。例如，将阿罗汉比作一头公牛，带领牛群渡过河流到达彼岸，[\[16\]](#fn-fn16){:id="fr-fn16"}或比作一个人渡过充满危险的大海并到达彼岸。[\[17\]](#fn-fn17){:id="fr-fn17"}佛陀指出，说阿罗汉在某处再生（“再次出现”）或不生都不恰当；他将阿罗汉比作一堆因为没有燃料而熄灭的火。[\[18\]](#fn-fn18){:id="fr-fn18"}
     
-    也有一些直接譬喻涅槃本身的说法，例如涅槃就像一个宁静、宜人的区域；[\[19\]](#fn-fn19){:id="fr-fn19"}就像彼岸，安稳无危；[\[20\]](#fn-fn20){:id="fr-fn20"}又像真实的讯息。[\[21\]](#fn-fn21){:id="fr-fn21"}隐喻则很多，例如无病（ārogya，即完美的健康）、洲渚（dīpa，即免于危险的处所）、山洞（leṇa，即避险所）。在弟子们后来撰写的典籍中，有将涅槃比作城市的隐喻，例如宏伟的城市（puramuttamaṁ）[\[22\]](#fn-fn22){:id="fr-fn22"}和涅槃城（nibbāna-nagara）[\[23\]](#fn-fn23){:id="fr-fn23"}，这些是修辞和文学上的用语。在泰语的讲经和文学用语中，又有“不死大城”（amatamahānagara-nirvāṇa）和“水晶城”等说法，但这些后起的说法不属于公认能够表明涅槃状态的用语。
+    也有一些直接譬喻涅槃本身的说法。例如：涅槃就像一个宁静、宜人的区域；[\[19\]](#fn-fn19){:id="fr-fn19"}就像彼岸，安稳无危；[\[20\]](#fn-fn20){:id="fr-fn20"}又像真实的讯息。[\[21\]](#fn-fn21){:id="fr-fn21"}隐喻则很多，例如无病（ārogya，即完美的健康）、洲渚（dīpa，即免于危险的处所）、山洞（leṇa，即避险所）。在弟子们后来撰写的典籍中，有将涅槃比作城市的隐喻，例如宏伟的城市（puramuttamaṁ）[\[22\]](#fn-fn22){:id="fr-fn22"}和涅槃城（nibbāna-nagara）[\[23\]](#fn-fn23){:id="fr-fn23"}，这些是修辞和文学上的用语。在泰语的讲经和文学用语中，又有“不死大城”（amatamahānagara-nirvāṇa）和“水晶城”等说法，但这些后起的说法不属于公认能够表明涅槃状态的用语。
     
 4.  以直接解释：这类解释仅在少数地方出现，却引起学者极大的兴趣，尤其是那些将佛法看作哲学的人。各种不同的解读引发了无数的争论。下文将举出其中几则经文。
     
@@ -268,7 +268,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 > asaṅkhata：无为。
 >
-> asaṅhīra：不动摇。
+> asaṁhīra：不动摇。
 >
 > asoka：无忧。
 >
@@ -388,7 +388,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 描述涅槃的一个重要词是无为（asaṅkhata）。涅槃并非由因缘条件产生。可能有人会认为涅槃必然由因缘产生，因为涅槃是道或依道修习的果。这个疑问可用一个类比来简要回答：若将导向涅槃的修习比作前往清迈的旅行，就会看到，清迈作为旅程的目的地，并非道路或行路所造成的结果。无论道路怎样、走与不走，清迈都在那里。道路和行路能使人到达清迈，却不是使清迈存在的原因。道和依道修习也是如此：它们能使人证得涅槃，却不是使涅槃生起的原因。[\[26\]](#fn-fn26){:id="fr-fn26"}
 
-除了解脱（vimutti）之外，还有许多其他同义词揭示了涅槃的各个方面，如前所述。在所有这些同义词中，有两个常用词代表着重要的特性：清净（visuddhi）和寂静（santi）。所谓清净（visuddhi），是指没有烦恼的玷污与遮蔽，因而能够清晰地看待事物。寂静（santi）是没有动荡和苦恼，是骚乱的终结。这种心境平稳、深沉、宁静、清凉，一切各安其位，处于自身本然的状态，最能圆满地受用种种成果，也最能正确而圆满地从事一切作为。[\[27\]](#fn-fn27){:id="fr-fn27"}
+除了解脱之外，还有许多其他同义词揭示了涅槃的各个方面，如前所述。在所有这些同义词中，有两个常用词代表着重要的特性：清净和寂静。所谓清净（visuddhi），是指没有烦恼的玷污与遮蔽，因而能够清晰地看待事物。寂静（santi）是没有动荡和苦恼，是骚乱的终结。这种心境平稳、深沉、宁静、清凉，一切各安其位，处于自身本然的状态，最能圆满地受用种种成果，也最能正确而圆满地从事一切作为。[\[27\]](#fn-fn27){:id="fr-fn27"}
 
 下面列出几段明确解释涅槃状态的经文，有的还附有背景故事，以便交代佛陀说这些话的缘起：
 
@@ -413,32 +413,32 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 > 此梵天界是恒常、持久和永恒的。它是绝对且不灭的。此梵天界不生、不老、不死、不灭、不再生起。找不到更殊胜的解脱。
 >
-> 佛陀了知婆迦梵天的想法，便来到他面前说：梵天啊，你已陷入无明。因此，你将无常的称为恒常，将不稳定的称为持久，将非永恒的称为永恒……明明存在更殊胜的解脱，你却说没有。
+> 佛陀了知婆迦梵天的想法，便来到他面前说：“梵天啊，你已陷入无明。因此，你将无常的称为恒常，将不稳定的称为持久，将非永恒的称为永恒……明明存在更殊胜的解脱，你却说没有。”
 >
-> 接着，魔罗（Māra）附身于梵天的一个随从，对佛陀说：比丘，比丘，不要冒犯梵天，不要冒犯梵天。这位是梵天，大梵天，主宰者（abhibhū），无敌者，遍见者，全能者，君主，造作者，化现者，至上者，安排者，主人，已生和将生者之父……
+> 接着，魔罗（Māra）附身于梵天的一个随从，对佛陀说：“比丘，比丘，不要冒犯梵天，不要冒犯梵天。这位是梵天，大梵天王，主宰者（abhibhū），无敌者，遍见者，全能者，君主，造作者，化现者，至上者，安排者，主人，已生和将生者之父……”
 >
-> 佛陀训诫魔罗，最后说：梵天及其所有的眷属和随从都在你手中，都在你力量之下……但我没有落入你手中，也不在你力量之下。
+> 佛陀训诫魔罗，最后说：“梵天及其所有的眷属和随从都在你手中，都在你力量之下……但我没有落入你手中，也不在你力量之下。”
 >
 > 当婆迦梵天坚持说：“我宣称恒常是恒常，持久是持久，永恒是永恒……”佛陀宣告梵天有许多事情不知道，包括：
 >
 > 能被了知的境界（viññāṇa），非眼所见（anidassana）[\[31\]](#fn-fn31){:id="fr-fn31"}，无边（ananta），以及遍光（sabbato-pabhā）[\[32\]](#fn-fn32){:id="fr-fn32"}，它是大地之坚实所不能及的，水的湿性……火的热性……风的动性所不能及的，众生的存在……天神的威严……波阇波提（Pajāpati）的统治……梵天的宏伟……光音天（Ābhassara）梵天的光辉……遍净天（Subhakiṇha）梵天的美丽……广果天（Vehapphala）梵天的丰盛所不能及的，主宰者的主宰所不能及的，万物的全体性也不能及。
 >
-> 婆迦梵天对此回应说他要隐身不见，却没能做到。佛陀于是表示自己要隐身，随即隐没不见。梵天和他的随从只能听到佛陀的声音说：我见有之怖畏，也见寻求无有（vibhava）者仍在有中，我不称许任何有，也不执取于喜（即有爱，bhava-taṇhā）。  
+> 婆迦梵天对此回应说他要隐身不见，却没能做到。佛陀于是表示自己要隐身，随即隐没不见。梵天和他的随从只能听到佛陀的声音说：“我见有之怖畏，也见寻求无有（vibhava）者仍在有中，我不称许任何有，也不执取于喜（bhava-taṇhā，即有爱）。”  
 > [MN 49 / M i 327-328](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-049-brahmanimantanika/){: target="_blank" rel="noopener"}, Brahmanimantanika Sutta
 
 另一个故事讲述了一位比丘穿越所有领域，直到到达梵天界，寻求一个问题的答案：
 
-> 这位比丘有以下疑问：四大种——地、水、火、风——在哪里无余止息？然后他进入禅定状态，拜访了从四大天王天界开始的各种天神，向他们提出这个问题。诸天神无法回答他，建议他前往更高层次的天界，直到他到达梵天界。众梵天也无法回答，只说大梵天王（即主宰）肯定知道。大梵天王以殊胜的光辉显现在那位比丘面前。
+> 这位比丘有以下疑问：四大种——地、水、火、风——在哪里无余止息？然后他进入禅定状态，拜访了从四大天王天界开始的各种天神，向他们提出这个问题。诸天神无法回答他，建议他前往更高层次的天界，直到他到达梵天界。众梵天也无法回答，只说大梵天王（即主宰者）肯定知道。大梵天王以殊胜的光辉显现在那位比丘面前。
 >
-> 比丘向大梵天王提出了他的问题，大梵天王却含糊其辞地回答说：我是梵天，大梵天王，主宰，无敌者，遍见者，全能者，君主，造作者，化现者，至上者，安排者，主人，已生和将生者之父。
+> 比丘向大梵天王提出了他的问题，大梵天王却含糊其辞地回答说：“我是梵天，大梵天王，主宰者，无敌者，遍见者，全能者，君主，造作者，化现者，至上者，安排者，主人，已生和将生者之父。”
 >
-> 比丘继续说：我没有问你是不是梵天，大梵天王，主宰……我问你四大种在哪里无余止息。
+> 比丘继续说：“我没有问你是不是梵天，大梵天王，主宰者……我问你四大种在哪里无余止息。”
 >
-> 梵天再次如此回答，仍自称是大梵天王、主宰等等。
+> 梵天再次如此回答，仍自称是大梵天王、主宰者等等。
 >
-> 比丘第三次提问，这时梵天拉着他的手臂，把他带到一边，说道：比丘，这些梵众天的天神都认为我无所不知，无所不见，无所不验，无所不证。因此，我没有在他们面前回答。比丘，我也不知道四大种在哪里无余止息。你抛弃了世尊，却来别处寻找这个问题的答案，这是你的过失和错误。回去向世尊提出这个问题，并接受他给出的任何答案吧。
+> 比丘第三次提问，这时梵天拉着他的手臂，把他带到一边，说道：“比丘，这些梵众天的天神都认为我无所不知，无所不见，无所不验，无所不证。因此，我没有在他们面前回答。比丘，我也不知道四大种在哪里无余止息。你抛弃了世尊，却来别处寻找这个问题的答案，这是你的过失和错误。回去向世尊提出这个问题，并接受他给出的任何答案吧。”
 >
-> 比丘于是去请问佛陀，佛陀回答道：你不应该问：“四大种——地、水、火、风——在哪里无余止息？”你应该问：“地、水、火、风在哪里找不到立足之地？长与短、细与粗、美与丑在哪里找不到坚实的基础？名色在哪里无余终止？”佛陀随后这样解释：
+> 比丘于是去请问佛陀，佛陀回答道：“你不应该问：‘四大种——地、水、火、风——在哪里无余止息？’你应该问：‘地、水、火、风在哪里找不到立足之地？长与短、细与粗、美与丑在哪里找不到坚实的基础？名色在哪里无余终止？’”佛陀随后这样解释：
 >
 > 能被了知的境界（viññāṇa），非眼所见（anidassana）[\[33\]](#fn-fn33){:id="fr-fn33"}，无边（ananta），可从各个方向抵达（sabbatopabhā）[\[34\]](#fn-fn34){:id="fr-fn34"}——在此，地、水、火、风找不到立足之地；长与短、细与粗、美与丑找不到坚实的基础；名色无余终止。因为识（viññāṇa）止息，名色在此终止。  
 > [DN 11 / D i 215-223](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-11-kevatta/){: target="_blank" rel="noopener"}, Kevaṭṭa Sutta
@@ -516,7 +516,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 >
 > [Iti 2.17 / It 38-39](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-02-duka/#27-iti-217-涅槃界经){: target="_blank" rel="noopener"}, Nibbānadhātu Sutta
 
-这段介绍两种涅槃界的经文描述了与涅槃相关的品质，也就是说，它结合觉悟者来描述涅槃。它以觉悟者为理解涅槃的途径，而并未试图从绝对意义上解释涅槃。这是因为涅槃是现见的（sandiṭṭhika），并且是智者应各自证知的（paccattaṁ veditabbaṁ viññūhi），如前所述。因此，这种涅槃的划分并没有在先前对涅槃本质的考察中引入任何不同或神秘之处。正如义注师所说，涅槃本质上是不可分的，这种划分只是教学上的方便施设。[\[41\]](#fn-fn41){:id="fr-fn41"}在更详细地探讨这两种涅槃之前，应先了解以下三个重要术语：
+这段介绍两种涅槃界的经文描述了与涅槃相关的品质，也就是说，它结合觉悟者来描述涅槃。它以觉悟者为理解涅槃的途径，而并未试图从绝对意义上解释涅槃。这是因为涅槃是现见的（sandiṭṭhika），并且是智者应各自证知的（paccattaṁ veditabbaṁ viññūhi），如前所述。因此，这种涅槃的划分并没有在先前对涅槃本质的考察中引入任何不同或神秘之处。正如义注师所说，涅槃本质上是不可分的，这种划分只是为了方便教学。[\[41\]](#fn-fn41){:id="fr-fn41"}在更详细地探讨这两种涅槃之前，应先了解以下三个重要术语：
 
 1.  所受（vedayita）：这个词源于与受（vedanā）相同的词根，在某些情况下用作受的替代词。它指“感官经验”或“感官印象”。这里是复数形式 vedayitāni，指一切被感受、被经验的事物。它相当于现代人所说的整个“经验”范围。
     
@@ -551,14 +551,14 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 至于“有余依涅槃”这个词，在三藏中它不用于描述事件，而且只出现在《如是语》的这一段中。不过，有余依涅槃有许多常用的同义词。[\[50\]](#fn-fn50){:id="fr-fn50"}
 
-在三藏中，有许多经文单独使用“无余依涅槃界”（anupādisesa-nibbānadhātu）这个词。例如，佛陀将法与律比作海洋的奇迹：
+在三藏中，有许多经文单独使用“无余依涅槃界”这个词。例如，佛陀将法与律比作海洋的奇迹：
 
 > 正如大海，即使天降大雨，也看不出它有所减少或增加；同样地，即使许多比丘在无余依涅槃界中般涅槃，无余依涅槃界也没有减少或增加。  
 > [CV 9 / Vin ii 239-240](https://aipali.true-dhamma.com/vinaya/cv/cv-09-patimokkhatthapana/){: target="_blank" rel="noopener"}；[AN 8.19 / A iv 202-203](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#9-an-819-波呵罗阿修罗王经-pahārādasutta){: target="_blank" rel="noopener"}；[Ud 5.5 / Ud 55](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#5-ud-55-布萨-uposathasutta){: target="_blank" rel="noopener"}
 
 《大义释》（Mahāniddesa）将无余依涅槃（anupādisesa-nibbāna）称为“不再生的和合”（anabhinibbatti-sāmaggī）。[\[51\]](#fn-fn51){:id="fr-fn51"}
 
-《巴利三藏》中关于佛陀生平的记载经常使用“无余依涅槃界”（anupādisesa-nibbānadhātu）一词，每次都指佛陀命终时的般涅槃。例如，佛陀曾说，他的肤色有两次特别光辉灿烂：一次是在他证悟的夜晚，另一次是在他于无余依涅槃界中般涅槃的那一天。[\[52\]](#fn-fn52){:id="fr-fn52"}供养佛陀的布施在两次场合下福报特别大：一次是他证悟前的斋食，另一次是他于无余依涅槃界中般涅槃前的斋食。[\[53\]](#fn-fn53){:id="fr-fn53"}
+《巴利三藏》中关于佛陀生平的记载经常使用“无余依涅槃界”一词，每次都指佛陀命终时的般涅槃。例如，佛陀曾说，他的肤色有两次特别光辉灿烂：一次是在他证悟的夜晚，另一次是在他于无余依涅槃界中般涅槃的那一天。[\[52\]](#fn-fn52){:id="fr-fn52"}供养佛陀的布施在两次场合下福报特别大：一次是他证悟前的斋食，另一次是他于无余依涅槃界中般涅槃前的斋食。[\[53\]](#fn-fn53){:id="fr-fn53"}
 
 还有其他例子：佛陀在无余依涅槃界中般涅槃的地点是佛教四大圣地之一。[\[54\]](#fn-fn54){:id="fr-fn54"}佛陀在无余依涅槃界中般涅槃是大地震动的原因之一。[\[55\]](#fn-fn55){:id="fr-fn55"}另一段经文解释说，佛陀被称为“如来”（Tathāgata），因为：
 
@@ -569,7 +569,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 > 一、当一位比丘舍弃无明并生起明时，随着无明的舍弃和明的生起，他不会生起福行、非福行或不动行。既然他不生起或造作诸行，他就不执取世间任何事物。不执取，他就不躁动。[\[56\]](#fn-fn56){:id="fr-fn56"}不躁动，他亲自证得涅槃。他了知：“生已尽，梵行已立，所作已办，不受后有。”
 >
-> 二、如果他感受到乐受，他了知：“它是无常的”；他了知：“它不被执着”；他了知：“它不被贪恋（anabhinandita）”。如果他感受到苦受，他了知：“它是无常的”；他了知：“它不被执着”；他了知：“它不被贪恋”。如果他感受到不苦不乐受，他了知：“它是无常的”；他了知：“它不被执着”；他了知：“它不被贪恋”。如果他感受到乐受，他以离系心感受；如果他感受到苦受，他以离系心感受；如果他感受到不苦不乐受，他以离系心感受。如果他感受到以身体为边际的受（由五种生理感官之门），他了知：“我感受到以身体为边际的受。”如果他感受到以生命为边际的受（由意门），他了知：“我感受到以生命为边际的受。”他了知：“随着身体的崩坏，生命力的耗尽，一切所受（vedayitāni）不被贪恋（anabhinandita），将在此处（十二处）彻底清凉，只剩下遗骸。”
+> 二、如果他感受到乐受，他了知：“它是无常的”；他了知：“它不被执着”；他了知：“它不被贪恋（anabhinandita）”。如果他感受到苦受，他了知：“它是无常的”；他了知：“它不被执着”；他了知：“它不被贪恋”。如果他感受到不苦不乐受，他了知：“它是无常的”；他了知：“它不被执着”；他了知：“它不被贪恋”。如果他感受到乐受，他以离系心感受；如果他感受到苦受，他以离系心感受；如果他感受到不苦不乐受，他以离系心感受。如果他感受到以身体为边际的受（由五种生理感官之门），他了知：“我感受到以身体为边际的受。”如果他感受到以生命为边际的受（由意门），他了知：“我感受到以生命为边际的受。”他了知：“随着身体的崩坏，生命力的耗尽，一切所受（vedayitāni）不被贪恋，将在此处（十二处）彻底清凉，只剩下遗骸。”
 >
 > 三、比丘们，譬如有人从陶工的窑中取出炽热的陶罐，放在平滑的地面上：它的热量将在那里散尽，只剩下烧好的陶罐。同样地，当他感受到以身体为边际的受……以生命为边际的受……他了知：“随着身体的崩坏，生命力的耗尽，一切所受不被贪恋，将在此处彻底清凉，只剩下遗骸。”  
 > 第一至第三段的出处：[SN 12.51 / S ii 82-83](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-51-60-dukkha/#1-sn-1251-思量经-parivīmaṃsanasutta){: target="_blank" rel="noopener"}, Parivīmaṁsana Sutta
@@ -581,7 +581,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 然而，有一段经文的描述和比喻有所不同：
 
-> 其心彻底解脱的比丘具足六种恒常住处。以眼见色，他不欣喜也不沮丧，而是保持舍心、正念、正知。以耳闻声……以鼻嗅香……以舌尝味……以身触物……以意知法，他既不欣喜也不沮丧，而是保持舍心、正念、正知。[\[58\]](#fn-fn58){:id="fr-fn58"}当他感受到以身体为边际的受时，他了知：“我感受到以身体为边际的受。”当他感受到以生命为边际的受时，他了知：“我感受到以生命为边际的受。”他了知：“随着身体的崩坏，生命力的耗尽，一切所受不被贪恋，将在此处彻底清凉。”
+> 其心彻底解脱的比丘具足六种恒常住处。以眼见色，他不欣喜也不沮丧，而是保持舍心、正念、正知。以耳闻声……以鼻嗅香……以舌尝味……以身触境……以意知法，他既不欣喜也不沮丧，而是保持舍心、正念、正知。[\[58\]](#fn-fn58){:id="fr-fn58"}当他感受到以身体为边际的受时，他了知：“我感受到以身体为边际的受。”当他感受到以生命为边际的受时，他了知：“我感受到以生命为边际的受。”他了知：“随着身体的崩坏，生命力的耗尽，一切所受不被贪恋，将在此处彻底清凉。”
 >
 > 假设有一棵树投下阴影。一个人带着斧头和篮子走来，在树干处砍倒这棵树。然后他挖掘并拔出树根，甚至包括细小的根毛和根纤维。他把那棵树截成木段，再把木段劈成碎片，把碎片放在风中和阳光下晒干，然后用火焚烧成灰烬。他将灰烬在强风中扬散，或倒进湍急的河流冲走。那棵树投下的阴影已被连根斩断，如同截断的棕榈树桩，不再存在，具有不再生起的性质。同样地，其心彻底解脱的比丘具足六种恒常住处……一切所受不被贪恋，将在此处彻底清凉。[\[59\]](#fn-fn59){:id="fr-fn59"}  
 > [AN 4.195 / A ii 198-199](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#5-an-4195-释迦种瓦帕经-vappasutta){: target="_blank" rel="noopener"}, Vappa Sutta
@@ -630,11 +630,11 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 下面考察另一种区分涅槃的方式。
 
-除了指出证得禅那[\[66\]](#fn-fn66){:id="fr-fn66"}是证得涅槃的良好基础之外，佛陀有时也使用“禅那”一词来暗示涅槃或显示相关特质。例如，佛陀将四色界禅那、四无色界禅那和“想受灭”（saññāvedayita-nirodha）[\[67\]](#fn-fn67){:id="fr-fn67"}中的每一种，或称为对治涅槃（tadaṅga-nibbāna，又称彼分涅槃），即以对治之法暂得止息的涅槃；或称为“现法涅槃”（diṭṭhadhamma-nibbāna）；或称为现见涅槃（sandiṭṭhika-nibbāna）。[\[68\]](#fn-fn68){:id="fr-fn68"}涅槃与禅修成就相关联的其他例子包括：
+除了指出证得禅那[\[66\]](#fn-fn66){:id="fr-fn66"}是证得涅槃的良好基础之外，佛陀有时也使用“禅那”一词来暗示涅槃或显示相关特质。例如，佛陀将四色界禅那、四无色界禅那和“想受灭”（saññāvedayita-nirodha）[\[67\]](#fn-fn67){:id="fr-fn67"}中的每一种，或称为对治涅槃（tadaṅga-nibbāna，又称彼分涅槃），即以对治之法暂得止息的涅槃，或称为现法涅槃（diṭṭhadhamma-nibbāna），或称为现见涅槃（sandiṭṭhika-nibbāna）。[\[68\]](#fn-fn68){:id="fr-fn68"}涅槃与禅修成就相关联的其他例子包括：
 
 > 比丘远离欲，远离不善法，证得初禅。世尊也称此为方便说（pariyāya）的现法涅槃……[\[69\]](#fn-fn69){:id="fr-fn69"}超越非想非非想处，证得想受灭，以慧观见而诸漏灭尽。世尊称此为究竟说（nippariyāya）的现法涅槃。[\[70\]](#fn-fn70){:id="fr-fn70"}
 >
-> 〔一位观行者〕了解色蕴、受蕴、想蕴、行蕴、识蕴是无常的、苦的、变易的。他舍弃忧愁、悲伤〔等等〕，摆脱烦躁和担忧，安乐而住。他被称为已得对治涅槃（tadaṅga-nibbāna）。[\[71\]](#fn-fn71){:id="fr-fn71"}  
+> 〔一位观行者〕了解色蕴、受蕴、想蕴、行蕴、识蕴是无常的、苦的、变易的。他舍弃愁、悲等，摆脱烦躁和担忧，安乐而住。他被称为已得对治涅槃（tadaṅga-nibbāna）。[\[71\]](#fn-fn71){:id="fr-fn71"}  
 > [SN 22.43 / S iii 43](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#1-sn-2243-自洲经-attadīpasutta){: target="_blank" rel="noopener"}, Attadīpa Sutta
 >
 > 当一个人被贪……嗔……痴所压倒时，便会图谋伤害自己、伤害他人，或伤害双方；他的心会体验到苦与忧。但当贪、嗔、痴被断除时，他既不图谋伤害自己，也不伤害他人，也不伤害双方；他的心也不会体验到苦与忧。这样，涅槃是现见的、无时的、来见的、引导向内的、智者应各自证知的。  
@@ -653,7 +653,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 5.  出离灭（nissaraṇa-nirodha）：从烦恼中解脱，安住于烦恼不能触及之处。这种止息等同于涅槃，也称为不死界（amata-dhātu），即解脱的状态。
     
 
-前两种，即镇伏灭（vikkhambhana-nirodha）和对治灭（tadaṅga-nirodha），是世间的；其余三种是出世间的。前四种称为方便说（pariyāya）的涅槃，第五种指的是究竟说（nippariyāya）的涅槃，即其完整而真实的含义。
+前两种，即镇伏灭和对治灭，是世间的；其余三种是出世间的。前四种称为方便说（pariyāya）的涅槃，第五种指的是究竟说（nippariyāya）的涅槃，即其完整而真实的含义。
 
 《无碍解道》将断除（pahāna）、离（viveka）、离贪（virāga）和舍弃（vossagga）各分为与上述“灭”（nirodha）相同的五类，定义和含义也相同。[\[74\]](#fn-fn74){:id="fr-fn74"}义注也以同样的方式区分解脱（vimutti）。[\[75\]](#fn-fn75){:id="fr-fn75"}
 
@@ -661,7 +661,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 ## 无我和涅槃
 
-关于涅槃及其与无我（anattā）原则的关系，存在一些误解。无我一词常与来自其他宗教传统的信仰联系在一起。其中特别有两种：一是与至上本体合一的理论，例如与梵（Brahman）、至上我（paramātman）或神合一。这种理论主张自我与至上本体不可分割地融合或合一，并把这种合一状态称为无我。
+关于涅槃及其与无我（anattā）原则的关系，存在一些误解。无我一词常与来自其他宗教传统的信仰联系在一起。其中特别有两种：一是与至上本体合一的理论，例如与梵（Brahman）、至上我（paramātman）或上帝合一。这种理论主张自我与至上本体不可分割地融合或合一，并把这种合一状态称为无我。
 
 二是坚定不移地为神服务，不顾自身利益，不为自己，也全然不想到自己。这样做的人可算是“没有自我”，而这种状态被认为与佛法的无我相符。
 
@@ -679,7 +679,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 将涅槃等同于自我融入至上实体，也就是让心停止有意识的运作、进入恍惚状态，这也是错误的。因为即使在正确的禅那修行中，心深度专注、一境安住时，正念依然清晰确立，心更加清明敏锐，并非恍惚。特别是第四禅，其特质是“舍念清净”（upekkhā-satipārisuddhiṁ）。讲到引向洞见之智时，经中对第四禅的描述以这段话结尾：
 
-> 当心已得定、清净、明晰、无染、离于烦恼、柔顺、适于作业、稳定、不动摇时，他将心导向智见（ñāṇadassana）。[\[77\]](#fn-fn77){:id="fr-fn77"}  
+> 当心已得定、清净、明晰、无染、离于烦恼、柔顺、堪用、稳定、不动摇时，他将心导向智见（ñāṇadassana）。[\[77\]](#fn-fn77){:id="fr-fn77"}  
 > [DN 2 / D i 76](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-02-samannaphala/){: target="_blank" rel="noopener"}, Sāmaññaphala Sutta
 
 基于以上讨论，可以确立一条通用的判准：无论心在崇高境界中投入多深，或者与至高真理融合到何种程度，只要尚未以智慧洞察缘起和世间的真实本性、根除烦恼并达到慧解脱，就不能说已证得涅槃。没有这种解脱，这些深刻而专注的状态仍然局限于神通或等至（samāpatti，禅定所证的境地），而从烦恼束缚中解脱只是暂时的镇伏或中止，只能维持到定的力量所及的限度。
@@ -892,11 +892,11 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 而律藏（Vinaya Piṭaka）的《附随》（Parivāra）中以下段落清楚地重申，涅槃也包含在“一切法无我”这句话中：一切有为法无常、苦、无我；涅槃和概念（paññatti，又译“施设”）也都是无我的。[\[90\]](#fn-fn90){:id="fr-fn90"}
 
-尽管有证据表明《附随》是三藏中较晚的文本，但仍须承认，这代表了义注时代以前早期佛教的共识。无论如何，尽管存在这类文本材料，但在定义无我（anattā）时仍应谨慎。
+尽管有证据表明《附随》是三藏中较晚的文本，但仍须承认，这代表了义注时代以前早期佛教的共识。无论如何，尽管存在这类文本材料，但在定义无我时仍应谨慎。
 
 即使是佛陀在讨论自我与无我（attā、anattā）时也表现出谨慎。他的方法可以概括如下：首先，当听者具备足够的理解基础时，佛陀会解释被认为是自我的对象的本性以及需要舍弃的执取，这可以从他在三法印教导中提及五蕴和十二处看出。其次，如果有人问他关于自我是否存在或不存在的孤立的形而上学问题，佛陀会保持沉默，不作回答：
 
-> 有一次，游方者婆蹉衢多（Vacchagotta）走近佛陀问道：有自我吗？佛陀保持沉默。婆蹉衢多又问：那么，没有自我吗？佛陀仍然保持沉默。婆蹉衢多于是从座位上站起来离开了。后来，尊者阿难（Ānanda）对佛陀说：为什么世尊被游方者提问时没有回答呢？佛陀答道：如果我回答“有自我”，就会站在常见论者一边。如果我回答“没有自我”，就会站在断灭论者一边。[\[91\]](#fn-fn91){:id="fr-fn91"}  
+> 有一次，游方者婆蹉衢多（Vacchagotta）走近佛陀问道：“有自我吗？”佛陀保持沉默。婆蹉衢多又问：“那么，没有自我吗？”佛陀仍然保持沉默。婆蹉衢多于是从座位上站起来离开了。后来，尊者阿难（Ānanda）对佛陀说：“为什么世尊被游方者提问时没有回答呢？”佛陀答道：“如果我回答‘有自我’，就会站在常见论者一边。如果我回答‘没有自我’，就会站在断灭论者一边。”[\[91\]](#fn-fn91){:id="fr-fn91"}  
 > [SN 44.10 / S iv 400](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-44-abyakata/sn-44-abyakata/#110-sn-4410-阿难经-ānandasutta){: target="_blank" rel="noopener"}, Ānanda Sutta
 
 在上述关于无我的第一种教导方式中，佛陀指出，人所认同为自我的事物，实际上根本无法真正执持。认识到这种误解时，执取的危险和放下的益处就变得显而易见。人们理解了自由的意义，并知道如何在世间适当地行事，有目的地生活，而不是漫无目的地漂泊，任由渴爱形成更严重的心理问题。有了这种理解，修行者便消除了我见，减少了对存在的渴爱。与此同时，关于自我的问题也逐渐消解。
@@ -907,7 +907,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 此外，有些人可能会对断灭心生恐惧。有些人可能会得出结论，认为涅槃等同于灭绝，并因恐惧而放弃修行佛法。这种反应和观点是极其不幸的。
 
-当有人问事物是否存在时，如果不小心，无论是“它们存在”还是“它们不存在”这两种回答都可能引发问题，因为这样的回答可能会维持常见论和断灭论的观点。不应武断地回答，而应说明：人们所说的存在的事物，是因缘和合而生的。它们是有为法（saṅkhāra、saṅkhata-dhamma），只是暂时或瞬时存在，不断生灭。它们相依而生（paṭicca-samuppanna），以相续迁流或因缘过程的形式存在。
+当有人问事物是否存在时，如果不小心，无论是“它们存在”还是“它们不存在”这两种回答都可能引发问题，因为这样的回答可能会维持常见论和断灭论的观点。不应武断地回答，而应说明：人们所说的存在的事物，是因缘和合而生的。它们是有为法（saṅkhāra 或 saṅkhata-dhamma），只是暂时或瞬时存在，不断生灭。它们相依而生（paṭicca-samuppanna），以相续迁流或因缘过程的形式存在。
 
 因此，佛陀没有简单地肯定或否定作答，而是提到了缘起的过程。这种回应方式是为了消除我们对事物的误解。
 
@@ -925,10 +925,10 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 > 这与《破除痴迷》（Sammohavinodanī）中的教导相符：
 >
 > 当找不到任何众生时，既没有常也没有断。  
-> （Vism. 602-603；VbhA. 194）
+> Vism. 602-603；VbhA. 194
 >
 > “自我膨胀”和“摧毁自我”等说法，只是语言上的习惯表达，指的是对自我的执取变得强烈的情形。应该根除的是执取，而不是自我，因为根本没有自我可以根除。要“根除自我”的想法与断灭论的观点相关联。自我只不过是由有爱（bhava-taṇhā）捏造出来的心理概念，被强加在依因缘自然生灭的事物之上。自我并非独立存在，因此没有固有的实体。此外，我语取（attavādupādāna）这一术语清楚地表明执取仅仅存在于“自我”这个词（或概念）上，因为没有真实的自我可以被执取。  
-> Vism. 569；VismṬ.: Dutiyo Bhāgo, Paññābhuminiddesavaṇṇanā, Taṇhāpaccaya-upādānapadavitthārakathāvaṇṇanā
+> Vism. 569；VismṬ.: Dutiyo Bhāgo, Paññābhuminiddesavaṇṇanā, Taṇhāpaccaya-upādānapadavitthārakathāvaṇṇanā。
 
 总而言之，尽管佛陀宣说了真理，但真理必须始终落实于实践。他希望那些接受他教导的人能够应用并从中受益。
 
@@ -938,7 +938,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 下面转向一个具体的问题：涅槃是否构成一种自我（attā），或者涅槃是否具有某种可以描述为“自我”的实体本质。
 
-首先，所有存在的现象，可以用“事物”（dhamma）、“现有现象”（sabhāva）或“自然现象”（sabhāva-dhamma）等术语来称呼，它们都依各自固有的本性而存在。就有为法（saṅkhāra、saṅkhata-dhamma）而言，它们依其因缘而存在。而涅槃是无为法（visaṅkhāra、asaṅkhata-dhamma）。它也依其自身的本性而存在，并具有其固有的属性，例如纯净和独立，这一点佛陀曾多次确认。
+首先，所有存在的现象，可以用“事物”（dhamma）、“现有现象”（sabhāva）或“自然现象”（sabhāva-dhamma）等术语来称呼，它们都依各自固有的本性而存在。就有为法（saṅkhāra 或 saṅkhata-dhamma）而言，它们依其因缘而存在。而涅槃是无为法（visaṅkhāra 或 asaṅkhata-dhamma）。它也依其自身的本性而存在，并具有其固有的属性，例如纯净和独立，这一点佛陀曾多次确认。
 
 由于涅槃依照其自身的本性而存在，所以“自我”不可能干预、主宰、控制或支配它。如果存在一个“自我”——某种静止、主宰的本质——那么涅槃就不可能是它本来的样子。
 
@@ -958,7 +958,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 第五，佛法明确指出，相信或执取自我观念是一种烦恼（kilesa）——一种“执取”（upādāna），即执着、不正确地依附。这里用的是特定的术语“我语取”（attavādupādāna），即对自我见的执取。
 
-有爱（bhava-taṇhā）——渴求“自我”恒常地持续存在——是这种执取的原因。如果只是这种渴爱本身显现，问题尚未完全成形。但若从渴爱再往前走一步，就到了执取（upādāna），而这正是此处讨论问题的关键。
+有爱（bhava-taṇhā）——渴求“自我”恒常地持续存在——是这种执取的原因。如果只是这种渴爱本身显现，问题尚未完全成形。但若从渴爱再往前走一步，就到了执取，而这正是此处讨论问题的关键。
 
 请注意，这种执取的特定术语不仅含有“自我”（attā），还包含“语”（vāda）一词。这里执取的并非自我本身，而是自我见。
 
@@ -977,7 +977,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 ### 阿罗汉般涅槃后会去哪里？
 
-在讨论涅槃时，一个不可避免的问题是：“阿罗汉般涅槃后会去哪里？”或者：“证得涅槃的人死后是否存在？”其实，这类问题仍是绕着自我打转：提问者心底潜藏着对自我的执着，正是这份执着推动并形成了这样的问题。对自我的执着，完整地说就是我语取（attavādupādāna），简言之即执持自我的见解，它深植于凡夫心中，有有爱（bhava-taṇhā）在背后推动，又以无明（avijjā）为根基。在尚未从根源上断除无明、渴爱和执取之前，佛陀并不鼓励辩论这类问题，而是要人通过实践获得如实知见的智慧，不凭臆测去谈论。
+在讨论涅槃时，一个不可避免的问题是：“阿罗汉般涅槃后会去哪里？”或者“证得涅槃的人死后是否存在？”其实，这类问题仍是绕着自我打转：提问者心底潜藏着对自我的执着，正是这份执着推动并形成了这样的问题。对自我的执着，完整地说就是我语取（attavādupādāna），简言之即执持自我的见解，它深植于凡夫心中，有有爱（bhava-taṇhā）在背后推动，又以无明（avijjā）为根基。在尚未从根源上断除无明、渴爱和执取之前，佛陀并不鼓励辩论这类问题，而是要人通过实践获得如实知见的智慧，不凭臆测去谈论。
 
 辩论这类问题的一大弊病是：无论怎样回答，深藏心底、尚未拔除的我执，总会使人把答案看偏，倒向某一个极端，不是把涅槃看作自我的恒常不灭，就是看作自我的断灭，两者都不正确。断灭论者很容易把涅槃看作断灭，正合自己的见解，因为佛法着重对治的，正是世人普遍执着的那一面，即希求恒常稳固。[\[95\]](#fn-fn95){:id="fr-fn95"}至于常见论者，自我一旦被否定，便四处寻找某种状态来替代，以填补失去自我的空缺，或让自我重新安立。听到要人放下对自我的执着的教导，他们会觉得好像失去了自我，一谈到涅槃，便趁机把涅槃当作寄托自我的依靠，有人甚至把涅槃说成永生，乃至水晶城。
 
@@ -1166,7 +1166,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 这种译法源于把代表“状态”（bhāva）的有余依涅槃（sa-upādisesa-nibbāna）和无余依涅槃（anupādisesa-nibbāna），与代表“人”（puggala）的有余依者（sa-upādisesa-puggala）和无余依者（anupādisesa-puggala）混为一谈。两种涅槃描述了涅槃与觉悟者之间的关系。两种人则描述了与涅槃接触者的属性。为了避免混淆，这两对应该明确区分。在这里，起区分作用的词是“依”（upādi），它用于涅槃和用于觉悟者时，含义不同。不过要注意的是，有些义注文句强化了这种误解，认为有余依涅槃是有余依者的涅槃。[\[105\]](#fn-fn105){:id="fr-fn105"}
 
-有余依涅槃（sa-upādisesa-nibbāna）和无余依涅槃（anupādisesa-nibbāna）这两个术语，后来明显转为偏重指一种行为或事件，由此确立了烦恼般涅槃（kilesa-parinibbāna）和蕴般涅槃（khandha-parinibbāna）这两个术语，前者对应有余依涅槃，后者对应无余依涅槃。尽管这些术语经常这样使用，但义注师和复注师们都清楚，“有余依涅槃”一词指的是一种状态的性质，下面的例子可以证明：
+有余依涅槃和无余依涅槃这两个术语，后来明显转为偏重指一种行为或事件，由此确立了烦恼般涅槃（kilesa-parinibbāna）和蕴般涅槃（khandha-parinibbāna）这两个术语，前者对应有余依涅槃，后者对应无余依涅槃。尽管这些术语经常这样使用，但义注师和复注师们都清楚，“有余依涅槃”一词指的是一种状态的性质，下面的例子可以证明：
 
 > 佛陀安住于有余依涅槃界，为一切众生的利益而生活，安乐住于此世，直至证得无余依涅槃界。
 >
@@ -1177,7 +1177,7 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 ## 附录二：现法与后世
 
-现法的（diṭṭhadhammika）和后世的（samparāyika）这两个词，名词形式分别是 diṭṭhadhamma 和 samparāya。这四个词在《巴利三藏》和义注中被广泛使用，通常一方面指“现在”或“此生”，另一方面指“未来”“来世”或“他世”。[\[106\]](#fn-fn106){:id="fr-fn106"}与“利益”（attha）复合的词——“现法利益”（diṭṭhadhammikattha）和“后世利益”（samparāyikattha）——尤其为学者所熟知。后来，在较晚出的典籍中，偶尔会再加上究竟利益（paramattha），组成三项。[\[107\]](#fn-fn107){:id="fr-fn107"}不过，在早期经典中，只出现现法利益（diṭṭhadhammikattha）和后世利益（samparāyikattha）这一对。[\[108\]](#fn-fn108){:id="fr-fn108"}在这里，后世利益指超越现法利益的利益，并包含究竟利益的定义。“究竟利益”一词最初单独用作涅槃的同义词。[\[109\]](#fn-fn109){:id="fr-fn109"}到了后来，后世利益（samparāyikattha）的含义被缩窄为“未来的利益”“来世的利益”或“天界的利益”，成了低于究竟利益、尚未达到涅槃的利益。
+现法的（diṭṭhadhammika）和后世的（samparāyika）这两个词，名词形式分别是 diṭṭhadhamma 和 samparāya。这四个词在《巴利三藏》和义注中被广泛使用，通常一方面指“现在”或“此生”，另一方面指“未来”“来世”或“他世”。[\[106\]](#fn-fn106){:id="fr-fn106"}与“利益”（attha）复合的词——“现法利益”（diṭṭhadhammikattha）和“后世利益”（samparāyikattha）——尤其为学者所熟知。后来，在较晚出的典籍中，偶尔会再加上究竟利益（paramattha），组成三项。[\[107\]](#fn-fn107){:id="fr-fn107"}不过，在早期经典中，只出现现法利益和后世利益这一对。[\[108\]](#fn-fn108){:id="fr-fn108"}在这里，后世利益指超越现法利益的利益，并包含究竟利益的定义。“究竟利益”一词最初单独用作涅槃的同义词。[\[109\]](#fn-fn109){:id="fr-fn109"}到了后来，后世利益的含义被缩窄为“未来的利益”“来世的利益”或“天界的利益”，成了低于究竟利益、尚未达到涅槃的利益。
 
 后世利益（samparāyikattha）按其本义使用的例子是年老的婆罗门梵寿（Brahmāyu）拜访佛陀的故事：
 
@@ -1207,12 +1207,12 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 最后心（carima-citta 或 carimaka-citta）和最后识（carima-viññāṇa 或 carimaka-viññāṇa）所指相同，更明确地说，就是“此生中的最后心”。它指的是阿罗汉临终时心的死没（cuti），也称为般涅槃心（parinibbāna-citta），即阿罗汉死亡或最终逝去那一刻的心。[\[113\]](#fn-fn113){:id="fr-fn113"}
 
-最后识（carima-viññāṇa）一词最早见于三藏中较晚出的典籍《小义释》（Cūḷaniddesa），例如：
+“最后识”（carima-viññāṇa）一词最早见于三藏中较晚出的典籍《小义释》（Cūḷaniddesa），例如：
 
 > 阿罗汉般涅槃时，证得无余依涅槃界，由于最后识的止息，就在此刻，智慧与正念，色与名，也随之止息，变得寂静、安宁，不再建立。  
 > Nd2. 8（对 [Snp 56 / Sn 198-199](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-55-73-parayana/#56-snp-56-阿耆多问经-ajitamāṇavapucchā){: target="_blank" rel="noopener"}, Ajitamāṇavapucchā 的解释）；DhsA. 236 亦引用此说
 
-义注中经常使用最后识（carima-viññāṇa）和最后心（carima-citta）这两个词，有时将最后心与证得无余依涅槃界联系起来，同样也将证得或最初安住于有余依涅槃与阿罗汉果联系起来。[\[114\]](#fn-fn114){:id="fr-fn114"}需要注意的是，在许多泰文字母版三藏中，carima-citta 和 carima-viññāṇa 被印作前心（purima-citta）和前识（purima-viññāṇa）。[\[115\]](#fn-fn115){:id="fr-fn115"}这类不一致的情况包括：经文作 purima，而解释它的义注作 carima；或者同一段文字，在一卷中用一个词，在另一卷中用另一个词。不过，种种证据表明，正确的用词应是 carima。
+义注中经常使用最后识和最后心这两个词，有时将最后心与证得无余依涅槃界联系起来，同样也将证得或最初安住于有余依涅槃与阿罗汉果联系起来。[\[114\]](#fn-fn114){:id="fr-fn114"}需要注意的是，在许多泰文字母版三藏中，carima-citta 和 carima-viññāṇa 被印作前心（purima-citta）和前识（purima-viññāṇa）。[\[115\]](#fn-fn115){:id="fr-fn115"}这类不一致的情况包括：经文作 purima，而解释它的义注作 carima；或者同一段文字，在一卷中用一个词，在另一卷中用另一个词。不过，种种证据表明，正确的用词应是 carima。
 
 ## 附录四：“证得”涅槃
 
@@ -1224,11 +1224,11 @@ title: 第六章：涅槃 | 佛法 | Buddhadhamma
 
 MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘般涅槃（appaccaya-parinibbāna，即“究竟无缘涅槃”），而《中部复注》（Majjhima Nikāya Ṭīkā）[\[117\]](#fn-fn117){:id="fr-fn117"}指出无缘般涅槃等同于无余依般涅槃（anupādisesa-parinibbāna）。[\[118\]](#fn-fn118){:id="fr-fn118"}因此，无余依般涅槃、无取般涅槃和无缘般涅槃三者相同，也就是本章前面讨论的涅槃的本质。DhA. I. 286、ItA. I. 170 和 BvA. 227 以“无取般涅槃”一词取代了“无余依般涅槃”。
 
-无取般涅槃（anupādā-parinibbāna）是指代涅槃的重要术语，它总是独立出现，并常用来表达佛法的终极目标，例如：
+无取般涅槃是指代涅槃的重要术语，它总是独立出现，并常用来表达佛法的终极目标，例如：
 
 “比丘，我所教导的法是为了无取般涅槃”[\[119\]](#fn-fn119){:id="fr-fn119"}，以及“在世尊座下修梵行是为了无取般涅槃”[\[120\]](#fn-fn120){:id="fr-fn120"}。
 
-义注师通常将无取般涅槃（anupādā-parinibbāna）定义为无缘的究竟涅槃（appaccaya-parinibbāna），亦即不受任何“燃料”所限制，[\[121\]](#fn-fn121){:id="fr-fn121"}可以在此生中证得。一些老师主张把“无取般涅槃”一词解释为“无执取（upādāna）的究竟涅槃”，指的是阿罗汉果，但义注师驳斥了这一观点。[\[122\]](#fn-fn122){:id="fr-fn122"}
+义注师通常将无取般涅槃（anupādā-parinibbāna）定义为无缘般涅槃（appaccaya-parinibbāna），亦即不受任何“燃料”所限制，[\[121\]](#fn-fn121){:id="fr-fn121"}可以在此生中证得。一些老师主张把“无取般涅槃”一词解释为“无执取（upādāna）的般涅槃”，指的是阿罗汉果，但义注师驳斥了这一观点。[\[122\]](#fn-fn122){:id="fr-fn122"}
 
 此外，在尊者觉音（Buddhaghosa）撰写《清净道论》之前，优波提舍长老（Upatissa）所撰写的《解脱道论》（Vimuttimagga）解释说，出离解脱（nissaraṇa-vimutti）即是无余依般涅槃（anupādisesa-parinibbāna）。[\[123\]](#fn-fn123){:id="fr-fn123"}有趣的是，这一观点与上文所表达的含义相符。关于解脱的讨论，请参阅第八章“止与观”。
 
@@ -1249,10 +1249,10 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[5\] 在这层意义上，最常用的是表示“寂灭”的动词和形容词形式 nibbuta，例如 [AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 3.67 / A i 197](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#6-an-367-沙罗经-sāḷhasutta){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 206-211](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[Snp 41 / Sn 153](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-39-54-atthaka/#41-snp-41-嗔怒八颂经-duṭṭhaṭṭhakasutta){: target="_blank" rel="noopener"}；AA. II. 259, 307；AA. III. 184；NdA. I. 199；特别是：DhA. I. 85；JatA. I. 60；BudA. 280。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] 此处使用轮回流转（saṁsāravaṭṭa）和轮回止息（vivaṭṭa）这两个词以适应语言演变，它们并非原始的特定术语。在经典中，saṁsāravaṭṭa 的首选术语是 saṁsāra（例如 [SN 15.1 / S ii 178](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-15-anamatagga/sn-15-anamatagga/#11-sn-151-薪草经-tiṇakaṭṭhasutta){: target="_blank" rel="noopener"}；[AN 4.10 / A ii 12](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-001-010-bhandagama/#10-an-410-四轭经-yogasutta){: target="_blank" rel="noopener"}）和 vaṭṭa（例如 [SN 22.57 / S iii 64](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；[SN 35.83 / S iv 52](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#10-sn-3583-帕古那的提问-phaggunapañhāsutta){: target="_blank" rel="noopener"}；[Ud 7.2 / Ud 75](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-07-cula/#2-ud-72-尊者矮跋提二-dutiyalakuṇḍakabhaddiyasutta){: target="_blank" rel="noopener"}）。在后来的文本中，两者被用作复合词（例如 Nd1. 343；Nd2. 17）。至于 vivaṭṭa，它在经典中一般不以这个意义使用，除了在《无碍解道》（Paṭisambhidāmagga）中（例如 Ps. I. 2, 107-111.）。后来，在义注和复注中它被频繁使用（例如 Vism. 694；VinA.: Pācittiyakhaṇḍaṁ, Musāvādavaggo, Padasodhammasikkhāpadavaṇṇanā；AA. III. 337；VismṬ.: Paṭhamo Bhāgo, Sīlaniddesavaṇṇanā, Dutiyasīlapañcakavaṇṇanā.）。[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] 此处使用轮回流转（saṁsāravaṭṭa）和轮回止息（vivaṭṭa）这两个词以适应语言演变，它们并非原始的特定术语。在经典中，saṁsāravaṭṭa 的首选术语是 saṁsāra（例如 [SN 15.1 / S ii 178](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-15-anamatagga/sn-15-anamatagga/#11-sn-151-薪草经-tiṇakaṭṭhasutta){: target="_blank" rel="noopener"}；[AN 4.10 / A ii 12](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-001-010-bhandagama/#10-an-410-四轭经-yogasutta){: target="_blank" rel="noopener"}）和 vaṭṭa（例如 [SN 22.57 / S iii 64](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#5-sn-2257-七处经-sattaṭṭhānasutta){: target="_blank" rel="noopener"}；[SN 35.83 / S iv 52](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#10-sn-3583-帕古那的提问-phaggunapañhāsutta){: target="_blank" rel="noopener"}；[Ud 7.2 / Ud 75](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-07-cula/#2-ud-72-尊者矮跋提二-dutiyalakuṇḍakabhaddiyasutta){: target="_blank" rel="noopener"}）。在后来的文本中，两者被用作复合词（例如 Nd1. 343；Nd2. 17）。至于 vivaṭṭa，它在经典中一般不以这个意义使用，除了在《无碍解道》（Paṭisambhidāmagga）中（例如 Ps. I. 2, 107-111）。后来，在义注和复注中它被频繁使用（例如 Vism. 694；VinA.: Pācittiyakhaṇḍaṁ, Musāvādavaggo, Padasodhammasikkhāpadavaṇṇanā；AA. III. 337；VismṬ.: Paṭhamo Bhāgo, Sīlaniddesavaṇṇanā, Dutiyasīlapañcakavaṇṇanā）。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
-\[7\] 另一种译法是：“此生可证的”。[&nbsp;↩&nbsp;](#fr-fn7)
+\[7\] 另一种译法是“此生可证的”。[&nbsp;↩&nbsp;](#fr-fn7)
 {: id="fn-fn7"}
 
 \[8\] 须注意，这五种特质与法的后五种特质相同。这与把法的第一种特质“善说”（svākkhāto）解释为教导（后来称为应学习的法，即 pariyatti-dhamma）是一致的。从“现见的”（sandiṭṭhiko）到“智者应各自证知的”（paccattaṁ veditabbo viññūhi）这五项特质，是出世间法（lokuttara-dhamma）的特有属性（Vism. 215-218）。[&nbsp;↩&nbsp;](#fr-fn8)
@@ -1276,7 +1276,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[14\] 最后一项是间接而非明确的定义。例如参见 [SN 35.71 / S iv 43](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#9-sn-3571-如实知见六触处经之一-paṭhamachaphassāyatanasutta){: target="_blank" rel="noopener"}；[Ud 8.1 / Ud 80](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-08-pataligamiya/#1-ud-81-涅槃一-paṭhamanibbānapaṭisaṃyuttasutta){: target="_blank" rel="noopener"}；[Iti 3.4 / It 47](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-03-tika/#14-iti-34-受二经){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn14)
 {: id="fn-fn14"}
 
-\[15\] 译者注：另请注意《佛法》第十一章“乐”中的段落：“最后，佛法的最高目标——涅槃——就是一种乐，称为至上安乐（parama-sukha）。” [MN 75 / M i 508-509](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-075-magandiya/){: target="_blank" rel="noopener"}；[Dhp 204](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-197-289-sukha-piya-kodha-mala-dhammattha-magga/#156-dhp-204-无病是最上的利益-pasenadikosalavatthu){: target="_blank" rel="noopener"}（此段落原文位于《佛法》泰文版第 1023 页）。[&nbsp;↩&nbsp;](#fr-fn15)
+\[15\] 译者注：另请注意《佛法》第十一章“乐”中的段落：“最后，佛法的最高目标涅槃也是一种乐，称为至上安乐（parama-sukha）。”[MN 75 / M i 508-509](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-075-magandiya/){: target="_blank" rel="noopener"}；[Dhp 204](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-197-289-sukha-piya-kodha-mala-dhammattha-magga/#156-dhp-204-无病是最上的利益-pasenadikosalavatthu){: target="_blank" rel="noopener"}（此段落原文位于《佛法》泰文版第 1023 页）。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
 \[16\] [MN 34 / M i 226](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-034-culagopalaka/){: target="_blank" rel="noopener"}, Cūḷagopālaka Sutta。[&nbsp;↩&nbsp;](#fr-fn16)
@@ -1369,7 +1369,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[45\] 例如，在以下经文中：“如来，究竟涅槃，清凉如深湖”（[Snp 30 / Sn 83](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#30-snp-30-孙陀利经-sundarikabhāradvājasutta){: target="_blank" rel="noopener"}）；以及“〔心解脱者〕在此世间无饥渴，寂灭清凉，体验安乐而住，已成圣者”（[MN 51 / M i 349](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-051-kandaraka/){: target="_blank" rel="noopener"}；[MN 60 / M i 412](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-060-apannaka/){: target="_blank" rel="noopener"}；[MN 94 / M ii 162](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-094-ghotamukha/){: target="_blank" rel="noopener"}）。另参见 [MV 1 / Vin i 8](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 156](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；[DN 33 / D iii 232-233](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[MN 26 / M i 171](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；[SN 6.3 / S i 141](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-06-brahma/sn-06-brahma/#13-sn-63-梵天经-brahmadevasutta){: target="_blank" rel="noopener"}；[SN 7.15 / S i 178](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-07-brahmana/sn-07-brahmana/#25-sn-715-憍傲经-mānatthaddhasutta){: target="_blank" rel="noopener"}；[AN 3.35 / A i 138](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-031-040-devaduta/#5-an-335-诃哆王子经-hatthakasutta){: target="_blank" rel="noopener"}；[AN 3.67 / A i 197](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-062-071-maha/#6-an-367-沙罗经-sāḷhasutta){: target="_blank" rel="noopener"}；[AN 4.198 / A ii 206-211](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#8-an-4198-自苦经-attantapasutta){: target="_blank" rel="noopener"}；[AN 10.29 / A v 65](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}；[Snp 32 / Sn 101](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#32-snp-32-娑毗耶经-sabhiyasutta){: target="_blank" rel="noopener"}；[Snp 35 / Sn 122](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn45)
 {: id="fn-fn45"}
 
-\[46\] 法处（dhammāyatana = dhammārammaṇa）是六种外处（六尘）中的第六种，是心所觉知的对象，其中包括五蕴和涅槃。涅槃是超越五蕴的法（dhamma），义注说涅槃是“离蕴”（khandha-vimutti），意即“脱离五蕴”，无法归入五蕴之内，正证实了这一点（PañcA. 61；另参见 Comp.：Samuccayaparicchedo, Sabbasaṅgaho；CompṬ.: Samuccayaparicchedavaṇṇanā, Sabbasaṅgahavaṇṇanā）。然而，涅槃被包含在法处之中；参见 VbhA. 51 和《佛法》第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn46)
+\[46\] 法处（dhammāyatana = dhammārammaṇa）是六种外处（六尘）中的第六种，是心所觉知的对象，其中包括五蕴和涅槃。涅槃是超越五蕴的法（dhamma），义注说涅槃是“离蕴”（khandha-vimutti），意即“脱离五蕴”，无法归入五蕴之内，正证实了这一点（PañcA. 61；另参见 Comp.: Samuccayaparicchedo, Sabbasaṅgaho；CompṬ.: Samuccayaparicchedavaṇṇanā, Sabbasaṅgahavaṇṇanā）。然而，涅槃被包含在法处之中；参见 VbhA. 51 和《佛法》第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn46)
 {: id="fn-fn46"}
 
 \[47\] [Ud 8.1 / Ud 80](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-08-pataligamiya/#1-ud-81-涅槃一-paṭhamanibbānapaṭisaṃyuttasutta){: target="_blank" rel="noopener"}（见前文关于涅槃的讨论）；亦见于 UdA. 151；ItA. I. 135。[&nbsp;↩&nbsp;](#fr-fn47)
@@ -1477,7 +1477,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[81\] [CV 10 / Vin ii 254-255](https://aipali.true-dhamma.com/vinaya/cv/cv-10-bhikkhuni/){: target="_blank" rel="noopener"}, Bhikkhunikkhandhaka。[&nbsp;↩&nbsp;](#fr-fn81)
 {: id="fn-fn81"}
 
-\[82\] 泰文译本将“两者的解脱是相同的”译为“两者都凭解脱而解脱”，因为泰文字母的巴利文本读作：yadidaṁ vimuttiyā vimuttanti。缅甸和罗马字版本读作：yadidaṁ vimuttiyā vimuttinti。此短语也出现在 [AN 5.31 / A iii 34](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#1-an-531-须摩那王童女经-sumanasutta){: target="_blank" rel="noopener"} 中，泰文译本对此有不同的翻译。义注（SA. III. 292 和 AA. III. 244）将“解脱”（vimutti）一词解释为阿罗汉果解脱（arahattaphala-vimutti）。从公元前一世纪左右的典籍开始，例如《弥兰王问经》（Milindapañhā；Miln.：Book IV, Chaṭṭhavaggo, no. 3, Gihī-arahattapañho，第 62 难题），便有说法断言证得阿罗汉果的在家居士必须在同一天受具足戒（upasampadā），否则就会般涅槃。关于觉悟的在家者为何要受戒的问题，参见 Miln: Book IV, Chaṭṭhavaggo, no. 9, Gihipabbajitasammāpaṭipattipañho（第 54 难题）。[&nbsp;↩&nbsp;](#fr-fn82)
+\[82\] 泰文译本将“两者的解脱是相同的”译为“两者都凭解脱而解脱”，因为泰文字母的巴利文本读作：yadidaṁ vimuttiyā vimuttanti。缅甸和罗马字版本读作：yadidaṁ vimuttiyā vimuttinti。此短语也出现在 [AN 5.31 / A iii 34](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-031-040-sumana/#1-an-531-须摩那王童女经-sumanasutta){: target="_blank" rel="noopener"} 中，泰文译本对此有不同的翻译。义注（SA. III. 292 和 AA. III. 244）将“解脱”（vimutti）一词解释为阿罗汉果解脱（arahattaphala-vimutti）。从公元前一世纪左右的典籍开始，例如《弥兰王问经》（Milindapañhā；Miln.: Book IV, Chaṭṭhavaggo, no. 3, Gihī-arahattapañho，困境 62），便有说法断言证得阿罗汉果的在家居士必须在同一天受具足戒（upasampadā），否则就会般涅槃。关于觉悟的在家者为何要受戒的问题，参见 Miln.: Book IV, Chaṭṭhavaggo, no. 9, Gihipabbajitasammāpaṭipattipañho（困境 54）。[&nbsp;↩&nbsp;](#fr-fn82)
 {: id="fn-fn82"}
 
 \[83\] 参见附录二。[&nbsp;↩&nbsp;](#fr-fn83)
@@ -1579,7 +1579,7 @@ MA. II. 155 指出，无取般涅槃（anupādā-parinibbāna）等同于无缘�
 \[115\] 例如 Nd2. 8；SA. II. 81；KhA. 195。[&nbsp;↩&nbsp;](#fr-fn115)
 {: id="fn-fn115"}
 
-\[116\] sacchikiriyā 和 sacchikaroti，例如 [MN 10 / M i 56](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 63](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 103 / M ii 242](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-103-kinti/){: target="_blank" rel="noopener"}；[MN 125 / M iii 136](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-125-dantabhumi/){: target="_blank" rel="noopener"}；[SN 38.1 / S iv 252](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-38-jambukhadaka/sn-38-jambukhadaka/#11-sn-381-涅槃经-nibbānapañhāsutta){: target="_blank" rel="noopener"}；[SN 39.1 / S iv 262](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-39-samandaka/sn-39-samandaka/#11-sn-391-涅槃经-nibbānasutta){: target="_blank" rel="noopener"}；[SN 45.9 / S v 11](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#9-sn-459-芒经-sūkasutta){: target="_blank" rel="noopener"}；[SN 45.154 / S v 49](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#86-sn-45154-芒喻经-sūkasutta){: target="_blank" rel="noopener"}；[SN 47.1 / S v 141](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-01-10-ambapali/#1-sn-471-庵婆波利经-ambapālisutta){: target="_blank" rel="noopener"}；[SN 47.18 / S v 167](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-11-20-nalanda/#8-sn-4718-梵天经-brahmasutta){: target="_blank" rel="noopener"}；[SN 47.43 / S v 185](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-41-50-amata/#3-sn-4743-道经-maggasutta){: target="_blank" rel="noopener"}；[AN 1.41–42 / A i 8](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-001-050-pathamapannasaka/#51-an-141-心向谬方之喻){: target="_blank" rel="noopener"}；[AN 3.75 / A i 221](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#4-an-375-尼乾陀经-nigaṇṭhasutta){: target="_blank" rel="noopener"}；[AN 4.194 / A ii 196](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#4-an-4194-沙布迦邑经-sāmugiyasutta){: target="_blank" rel="noopener"}；[AN 6.26 / A iii 314](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#6-an-626-大迦旃延-mahākaccānasutta){: target="_blank" rel="noopener"}；[AN 6.30 / A iii 326](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#10-an-630-六无上-anuttariyasutta){: target="_blank" rel="noopener"}；[AN 6.68 / A iii 423](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-065-074-devata-2/#4-an-668-取悦于众-saṅgaṇikārāmasutta){: target="_blank" rel="noopener"}；[AN 9.37 / A iv 427](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#6-an-937-阿难经-ānandasutta){: target="_blank" rel="noopener"}；[DN 22 / D ii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[DN 22 / D ii 315](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[Khp 5 / Kh 3](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#5-吉祥经-maṅgalasutta){: target="_blank" rel="noopener"}；[Snp 16 / Sn 47](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#16-snp-16-吉祥经-maṅgalasutta){: target="_blank" rel="noopener"}；Ps2. 200；sacchikaraṇa，例如 AA. II. 333；AA. IV. 67；KhA. 151；SnA. I. 299；DA. III. 1044；MA. II. 234；MA. IV. 60；VbhA. 510。adhigacchati，例如散文中 [MN 26 / M i 173](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；偈颂中 [SN 1.33 / S i 22](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-31-40-satullapakayika/#3-sn-133-善哉经-sādhusutta){: target="_blank" rel="noopener"}；[SN 21.4 / S ii 278](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-21-bhikkhu/sn-21-bhikkhu/#14-sn-214-年少经-navasutta){: target="_blank" rel="noopener"}；[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 5.179 / A iii 214](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-171-180-upasaka/#9-an-5179-在家五戒-gihisutta){: target="_blank" rel="noopener"}；[Iti 4.3 / It 104](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-04-catukka/#13-iti-43-漏尽经){: target="_blank" rel="noopener"}；[Thag 20.1 / Thag 第 1165 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-201-大目犍连长老偈-mahāmoggallānattheragāthā){: target="_blank" rel="noopener"}；Vv. 偈颂 841；[Thig 5.10 / Thīg 第 113 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-510-波罗遮那长老尼偈-paṭācārātherīgāthā){: target="_blank" rel="noopener"}。patta 在偈颂中，例如 [DN 34 / D iii 272](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 34 / M i 227](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-034-culagopalaka/){: target="_blank" rel="noopener"}；[SN 8.5 / S i 189](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-08-vangisa/sn-08-vangisa/#15-sn-85-善说经-subhāsitasutta){: target="_blank" rel="noopener"}；[SN 10.12 / S i 214](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-10-yakkha/sn-10-yakkha/#112-sn-1012-旷野夜叉经-āḷavakasutta){: target="_blank" rel="noopener"}；[Dhp 134](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-129-196-danda-jara-atta-loka-buddha/#104-dhp-133-134-君达那比丘与女子幻像的故事-koṇḍadhānattheravatthu){: target="_blank" rel="noopener"}；[Snp 10 / Sn 33](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#10-snp-10-旷野夜叉经-āḷavakasutta){: target="_blank" rel="noopener"}；[Snp 29 / Sn 79](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#29-snp-29-妙语经-subhāsitasutta){: target="_blank" rel="noopener"}；[Thag 21.1 / Thag 第 1230 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-211-婆耆沙长老偈-vaṅgīsattheragāthā){: target="_blank" rel="noopener"}；[Thig 2.2 / Thīg 第 21 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-22-金达长老尼偈-jentātherīgāthā){: target="_blank" rel="noopener"}；[Thig 3.3 / Thīg 第 45 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-33-另一位乌塔玛长老尼偈-aparāuttamātherīgāthā){: target="_blank" rel="noopener"}；[Thig 16.1 / Thīg 第 477 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-13-16-visati-maha/#thig-161-善慧长老尼偈-sumedhātherīgāthā){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn116)
+\[116\] sacchikiriyā 和 sacchikaroti，例如 [MN 10 / M i 56](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 63](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 103 / M ii 242](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-103-kinti/){: target="_blank" rel="noopener"}；[MN 125 / M iii 136](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-03-sunnata/mn-125-dantabhumi/){: target="_blank" rel="noopener"}；[SN 38.1 / S iv 252](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-38-jambukhadaka/sn-38-jambukhadaka/#11-sn-381-涅槃经-nibbānapañhāsutta){: target="_blank" rel="noopener"}；[SN 39.1 / S iv 262](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-39-samandaka/sn-39-samandaka/#11-sn-391-涅槃经-nibbānasutta){: target="_blank" rel="noopener"}；[SN 45.9 / S v 11](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-01-10-avijja/#9-sn-459-芒经-sūkasutta){: target="_blank" rel="noopener"}；[SN 45.154 / S v 49](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#86-sn-45154-芒喻经-sūkasutta){: target="_blank" rel="noopener"}；[SN 47.1 / S v 141](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-01-10-ambapali/#1-sn-471-庵婆波利经-ambapālisutta){: target="_blank" rel="noopener"}；[SN 47.18 / S v 167](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-11-20-nalanda/#8-sn-4718-梵天经-brahmasutta){: target="_blank" rel="noopener"}；[SN 47.43 / S v 185](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-41-50-amata/#3-sn-4743-道经-maggasutta){: target="_blank" rel="noopener"}；[AN 1.41–42 / A i 8](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-001-050-pathamapannasaka/#51-an-141-心向谬方之喻){: target="_blank" rel="noopener"}；[AN 3.75 / A i 221](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-072-081-ananda/#4-an-375-尼乾陀经-nigaṇṭhasutta){: target="_blank" rel="noopener"}；[AN 4.194 / A ii 196](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-191-200-maha/#4-an-4194-沙布迦邑经-sāmugiyasutta){: target="_blank" rel="noopener"}；[AN 6.26 / A iii 314](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#6-an-626-大迦旃延-mahākaccānasutta){: target="_blank" rel="noopener"}；[AN 6.30 / A iii 326](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-021-030-anuttariya/#10-an-630-六无上-anuttariyasutta){: target="_blank" rel="noopener"}；[AN 6.68 / A iii 423](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-065-074-devata-2/#4-an-668-取悦于众-saṅgaṇikārāmasutta){: target="_blank" rel="noopener"}；[AN 9.37 / A iv 427](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#6-an-937-阿难经-ānandasutta){: target="_blank" rel="noopener"}；[DN 22 / D ii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[DN 22 / D ii 315](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[Khp 5 / Kh 3](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#5-吉祥经-maṅgalasutta){: target="_blank" rel="noopener"}；[Snp 16 / Sn 47](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#16-snp-16-吉祥经-maṅgalasutta){: target="_blank" rel="noopener"}；Ps2. 200；sacchikaraṇa，例如 AA. II. 333；AA. IV. 67；KhA. 151；SnA. I. 299；DA. III. 1044；MA. II. 234；MA. IV. 60；VbhA. 510。adhigacchati，例如散文中 [MN 26 / M i 173](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-026-pasarasi/){: target="_blank" rel="noopener"}；偈颂中 [SN 1.33 / S i 22](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-01-devata/sn-01-31-40-satullapakayika/#3-sn-133-善哉经-sādhusutta){: target="_blank" rel="noopener"}；[SN 21.4 / S ii 278](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-21-bhikkhu/sn-21-bhikkhu/#14-sn-214-年少经-navasutta){: target="_blank" rel="noopener"}；[AN 3.58 / A i 162](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-052-061-brahmana/#7-an-358-婆蹉种经-vacchagottasutta){: target="_blank" rel="noopener"}；[AN 5.179 / A iii 214](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-171-180-upasaka/#9-an-5179-在家五戒-gihisutta){: target="_blank" rel="noopener"}；[Iti 4.3 / It 104](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-04-catukka/#13-iti-43-漏尽经){: target="_blank" rel="noopener"}；[Thag 20.1 / Thag 第 1165 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-201-大目犍连长老偈-mahāmoggallānattheragāthā){: target="_blank" rel="noopener"}；Vv. 第 841 偈；[Thig 5.10 / Thīg 第 113 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-510-波罗遮那长老尼偈-paṭācārātherīgāthā){: target="_blank" rel="noopener"}。patta 在偈颂中，例如 [DN 34 / D iii 272](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 34 / M i 227](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-034-culagopalaka/){: target="_blank" rel="noopener"}；[SN 8.5 / S i 189](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-08-vangisa/sn-08-vangisa/#15-sn-85-善说经-subhāsitasutta){: target="_blank" rel="noopener"}；[SN 10.12 / S i 214](https://aipali.true-dhamma.com/sutta/sn/vagga-1-sagatha/samyutta-10-yakkha/sn-10-yakkha/#112-sn-1012-旷野夜叉经-āḷavakasutta){: target="_blank" rel="noopener"}；[Dhp 134](https://aipali.true-dhamma.com/sutta/kn/kn-02-dhp/dhp-129-196-danda-jara-atta-loka-buddha/#104-dhp-133-134-君达那比丘与女子幻像的故事-koṇḍadhānattheravatthu){: target="_blank" rel="noopener"}；[Snp 10 / Sn 33](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-01-12-uraga/#10-snp-10-旷野夜叉经-āḷavakasutta){: target="_blank" rel="noopener"}；[Snp 29 / Sn 79](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#29-snp-29-妙语经-subhāsitasutta){: target="_blank" rel="noopener"}；[Thag 21.1 / Thag 第 1230 偈](https://aipali.true-dhamma.com/sutta/kn/kn-08-thag/thag-17-21-timsa-maha/#thag-211-婆耆沙长老偈-vaṅgīsattheragāthā){: target="_blank" rel="noopener"}；[Thig 2.2 / Thīg 第 21 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-22-金达长老尼偈-jentātherīgāthā){: target="_blank" rel="noopener"}；[Thig 3.3 / Thīg 第 45 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-01-12-ekaka-solasaka/#thig-33-另一位乌塔玛长老尼偈-aparāuttamātherīgāthā){: target="_blank" rel="noopener"}；[Thig 16.1 / Thīg 第 477 偈](https://aipali.true-dhamma.com/sutta/kn/kn-09-thig/thig-13-16-visati-maha/#thig-161-善慧长老尼偈-sumedhātherīgāthā){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn116)
 {: id="fn-fn116"}
 
 \[117\] 见于 Maṅgal.2, Rathavinītasuttavaṇṇanā, Sattavisuddhipañhavaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn117)

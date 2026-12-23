@@ -32,7 +32,7 @@ title: 佛法基金会主席 | 佛法 | Buddhadhamma
 
 1977 年：创立建筑公司 Tap Kwan 有限公司，任业主兼董事总经理。
 
-1979 年：与 Pravej Vasri 教授博士共同创办并主持泰国健康杂志《Moh-Chao-Ban》，旨在推广自我疗愈和家庭疗法。1981 年，《Moh-Chao-Ban》杂志发展成为 Moh-Chao-Ban 基金会。
+1979 年：与 Pravej Vasri 教授（博士）共同创办并主持泰国健康杂志《Moh-Chao-Ban》，旨在推广自我疗愈和家庭疗法。1981 年，《Moh-Chao-Ban》杂志发展成为 Moh-Chao-Ban 基金会。
 
 1986 年：创立房地产公司 Synchai Development 有限公司，任合伙人兼执行委员会成员。
 
@@ -46,7 +46,7 @@ title: 佛法基金会主席 | 佛法 | Buddhadhamma
 
 1998 年：成为世界佛教徒联谊会成员。该会总部设在泰国曼谷空堤区（Klong Toey）素坤逸路（Sukhumvit Road）Soi Medhinivet 旁的素坤逸 24 号 Benjasiri 公园 616 号，邮编 10110。
 
-2002 年：与中校 Sompone Punyagupta 博士（Vichaiyuth 医院所有者）合作，成立泰国佛教组织大会。担任秘书长，于 2002 年至 2009 年在皇家田（Sanam Luang）组织万佛节庆典，共八年。
+2002 年：与 Sompone Punyagupta 中校（博士，Vichaiyuth 医院所有者）合作，成立泰国佛教组织大会。担任秘书长，于 2002 年至 2009 年在皇家田（Sanam Luang）组织万佛节庆典，共八年。
 
 2004 年：与曼谷府僧长、摩诃寺（Wat Mahathat）住持尊者帕·贴梅提（Phra Depmedhi，Peesucharto）合作，在皇家田组织三宝节（Asalha Puja）仪式，前后协助了三年。
 
@@ -54,7 +54,7 @@ title: 佛法基金会主席 | 佛法 | Buddhadhamma
 
 2005 年：成为皇家田卫塞节（Visakha Puja）复兴和发展执行组织委员会成员，在僧王寺（Wat Bowonniwet Vihara）下属的泰国佛教促进中心赞助下，由尊者帕·贴迪洛（Phra Depdilok，Rabaep）担任秘书长。
 
-成为国会众议院宗教事务、艺术和文化委员会的顾问，由中尉 Kudeb Saikrachang 博士担任主席。任期两年（2005-2006 年）。
+成为国会众议院宗教事务、艺术和文化委员会的顾问，该委员会由 Kudeb Saikrachang 中尉（博士）担任主席。任期两年（2005-2006 年）。
 
 2006 年：成为由 Srinagarindra Boromarajajonani 殿下皇家赞助的泰国佛法协会委员会成员，任期四年（2006-2009 年）。
 

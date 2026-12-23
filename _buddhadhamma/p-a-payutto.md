@@ -22,7 +22,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 1951 年（5 月 10 日）：在是巴詹县 Wat Ban Krang 受沙弥戒出家，由帕·古·美提达玛沙恩（Phra Kru Medhi-Dhammasarn）担任戒师。
 
-1952 年：居住在素攀武里府首府县的 Wat Prasat Thong。从事教理（pariyatti-dhamma）的学习并修习观禅（vipassanā）。他的禅修老师敦促他住在观禅中心，但他父亲未予同意。
+1952 年：居住在素攀武里府首府县的 Wat Prasat Thong。学习教理（pariyatti-dhamma），并修习观禅（vipassanā）。他的禅修老师敦促他住在观禅中心，但他父亲未予同意。
 
 1953 年：前往曼谷的帕披仁寺（Wat Phra Phiren）居住。
 
@@ -58,7 +58,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 1964-1974 年：担任摩诃朱拉隆功大学助理秘书长，后任副秘书长。
 
-1972-1976 年：被任命为帕披仁寺（Wat Phra Phiren）住持。
+1972-1976 年：被任命为帕披仁寺住持。
 
 1972 年：在宾夕法尼亚大学博物馆讲授“佛教与泰国文化”。
 

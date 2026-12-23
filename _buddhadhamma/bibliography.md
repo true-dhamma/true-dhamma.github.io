@@ -58,7 +58,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
 *   《经集》（Suttanipāta）
     
-    *   《经集》（The Suttanipāta），菩提比丘译（Wisdom Publications，2017）。
+    *   《经集》（The Suttanipāta），菩提比丘译（智慧出版社〔Wisdom Publications〕，2017）。
     
     *   《经集》（The Suttanipāta），H. Saddhatissa 译（伦敦：Curzon 出版社，1985）。
     
@@ -135,7 +135,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
 
 #### 重要典籍及相关文献
 
-*   《清净道论》（Visuddhimagga Pakaraṇavisesa），由觉音阿阇梨撰写，就主题而言通常被归入阿毗达摩一类。《清净道》（The Path of Purification），髻智比丘译（Buddhist Publication Society，1975, 1991）。
+*   《清净道论》（Visuddhimagga Pakaraṇavisesa），由觉音阿阇梨撰写，就主题而言通常被归入阿毗达摩一类。《清净道》（The Path of Purification），髻智比丘译（佛教出版社〔Buddhist Publication Society〕，1975, 1991）。
     
 *   《胜义宝函》（Paramatthamañjūsā Mahāṭīkā），即《清净道论大复注》，由南印度的尊者法护撰写。
     
