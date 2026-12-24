@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="415" viewBox="0.0 0.0 800 415" role="img" aria-label="四双八辈圣者详表">
 <title>四双八辈圣者详表</title>
 <rect x="0.0" y="0.0" width="800" height="415" fill="#FFFFFF"/>
-<defs><style>@font-face{font-family:'PaliLatin';src:local('Noto Serif Light'),local('NotoSerif-Light');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:local('Noto Serif'),local('Noto Serif Regular'),local('NotoSerif-Regular');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:local('Noto Serif Light Italic'),local('NotoSerif-LightItalic');font-weight:100 900;unicode-range:U+0000-024F,U+1E00-1EFF;}</style></defs>
+<defs><style>@font-face{font-family:'PaliLatin';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'Noto Serif SC Medium';src:url('file:///workspace/img-rev-20261223/fonts/NotoSerifSC-Medium.ttf');}@font-face{font-family:'PaliRegular';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliRegular';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');unicode-range:U+0000-024F,U+1E00-1EFF;}</style></defs>
 <rect x="24" y="20.5" width="180.48" height="55" fill="rgb(238, 243, 248)"/>
 <rect x="204.48" y="20.5" width="300.8" height="55" fill="rgb(238, 243, 248)"/>
 <rect x="505.27" y="20.5" width="270.73" height="55" fill="rgb(238, 243, 248)"/>
@@ -24,12 +24,12 @@
 <line x1="24" y1="394.5" x2="204.48" y2="394.5" stroke="rgb(138, 150, 163)" stroke-width="1"/>
 <line x1="204.48" y1="394.5" x2="505.27" y2="394.5" stroke="rgb(138, 150, 163)" stroke-width="1"/>
 <line x1="505.27" y1="394.5" x2="776" y2="394.5" stroke="rgb(138, 150, 163)" stroke-width="1"/>
-<text x="32" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">圣者</text>
-<text x="32" y="64" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="700" font-style="italic" fill="rgb(75, 83, 93)">dakkhiṇeyya-puggala</text>
-<text x="212.48" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">学</text>
-<text x="212.48" y="64" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="700" font-style="italic" fill="rgb(75, 83, 93)">sikkhā</text>
-<text x="513.27" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">所断之结</text>
-<text x="513.27" y="64" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="700" font-style="italic" fill="rgb(75, 83, 93)">saṁyojana</text>
+<text x="32" y="44" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">圣者</text>
+<text x="32" y="64" xml:space="preserve" font-family="'PaliRegular','Noto Serif',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">dakkhiṇeyya-puggala</text>
+<text x="212.48" y="44" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">学</text>
+<text x="212.48" y="64" xml:space="preserve" font-family="'PaliRegular','Noto Serif',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">sikkhā</text>
+<text x="513.27" y="44" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">所断之结</text>
+<text x="513.27" y="64" xml:space="preserve" font-family="'PaliRegular','Noto Serif',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">saṁyojana</text>
 <text x="32" y="99" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">1.</text>
 <text x="50.75" y="99" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">须陀洹</text>
 <text x="50.75" y="119" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">sotāpanna</text>

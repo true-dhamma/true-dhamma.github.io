@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1024" viewBox="0.0 0.0 800 1024" role="img" aria-label="渴爱与善法欲">
 <title>渴爱与善法欲</title>
 <rect x="0.0" y="0.0" width="800" height="1024" fill="#FFFFFF"/>
-<defs><style>@font-face{font-family:'PaliLatin';src:local('Noto Serif Light'),local('NotoSerif-Light');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:local('Noto Serif'),local('Noto Serif Regular'),local('NotoSerif-Regular');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:local('Noto Serif Light Italic'),local('NotoSerif-LightItalic');font-weight:100 900;unicode-range:U+0000-024F,U+1E00-1EFF;}</style></defs>
+<defs><style>@font-face{font-family:'PaliLatin';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'Noto Serif SC Medium';src:url('file:///workspace/img-rev-20261223/fonts/NotoSerifSC-Medium.ttf');}@font-face{font-family:'PaliRegular';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliRegular';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');unicode-range:U+0000-024F,U+1E00-1EFF;}</style></defs>
 <rect x="24" y="20.5" width="376" height="35.5" fill="rgb(238, 243, 248)"/>
 <rect x="400" y="20.5" width="376" height="35.5" fill="rgb(238, 243, 248)"/>
 <rect x="24" y="56" width="752" height="35.5" fill="rgb(238, 243, 248)"/>
@@ -65,18 +65,18 @@
 <line x1="400" y1="877.5" x2="776" y2="877.5" stroke="rgb(138, 150, 163)" stroke-width="1"/>
 <line x1="400" y1="1003" x2="776" y2="1003" stroke="rgb(138, 150, 163)" stroke-width="1"/>
 <line x1="400" y1="877.5" x2="400" y2="1003" stroke="rgb(221, 227, 234)" stroke-width="1"/>
-<text x="163.14" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">渴爱（</text>
-<text x="208.14" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" font-style="italic" fill="rgb(0, 0, 0)">taṇhā</text>
-<text x="245.85" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">）</text>
-<text x="526.54" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">善法欲（</text>
-<text x="586.54" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" font-style="italic" fill="rgb(0, 0, 0)">chanda</text>
-<text x="634.45" y="44" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">）</text>
-<text x="370" y="79.5" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">基本定义</text>
+<text x="163.14" y="44" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">渴爱（</text>
+<text x="208.14" y="44" xml:space="preserve" font-family="'PaliRegular','Noto Serif',serif" font-size="15px" font-weight="400" font-style="italic" fill="rgb(0, 0, 0)">taṇhā</text>
+<text x="245.85" y="44" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">）</text>
+<text x="526.54" y="44" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">善法欲（</text>
+<text x="586.54" y="44" xml:space="preserve" font-family="'PaliRegular','Noto Serif',serif" font-size="15px" font-weight="400" font-style="italic" fill="rgb(0, 0, 0)">chanda</text>
+<text x="634.45" y="44" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">）</text>
+<text x="370" y="79.5" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">基本定义</text>
 <text x="32" y="115" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">欲望；渴求；渴；求得的欲望；求存在或不存在的欲</text>
 <text x="32" y="137.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">望；求消费的欲望。</text>
 <text x="422.5" y="115" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">欢喜；满足；热忱；爱；欲：对真理的爱，对良善的</text>
 <text x="422.5" y="137.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">爱，求知的欲望，求行动的欲望。</text>
-<text x="370" y="173" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">教义定义</text>
+<text x="370" y="173" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">佛法定义</text>
 <text x="32" y="208.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">求可意感官对象的欲望；求自我稳固的欲望；求</text>
 <text x="32" y="231" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">“我”逃离或远离不可意存在状态的欲望。（简言</text>
 <text x="32" y="253.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">之：自私的欲望；求自我满足的欲望；求“我”以某</text>
@@ -85,7 +85,7 @@
 <text x="422.5" y="231" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">维持；为了事物的价值和美德达到其最佳状态而行动</text>
 <text x="422.5" y="253.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">的意愿。（简言之：对良善和正直的欲求；希望带来</text>
 <text x="422.5" y="276" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">这种良善和正直的意愿。）</text>
-<text x="385" y="311.5" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">过程</text>
+<text x="385" y="311.5" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">过程</text>
 <text x="32" y="347" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">（无明＋）受（</text>
 <text x="137" y="347" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" font-style="italic" fill="rgb(0, 0, 0)">vedanā</text>
 <text x="184.09" y="347" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">）→ 渴爱（</text>
@@ -102,7 +102,7 @@
 <text x="485.41" y="369.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">）→ 勤奋（</text>
 <text x="564.32" y="369.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" font-style="italic" fill="rgb(0, 0, 0)">ussāha</text>
 <text x="610.06" y="369.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">）</text>
-<text x="367.84" y="405" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">对象/目标</text>
+<text x="367.84" y="405" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">对象/目标</text>
 <text x="32" y="440.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">六种感官所缘（</text>
 <text x="137" y="440.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" font-style="italic" fill="rgb(0, 0, 0)">ārammaṇa</text>
 <text x="208.84" y="440.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">）——为“我”提供快乐</text>
@@ -110,7 +110,7 @@
 <text x="272" y="463" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" font-style="italic" fill="rgb(0, 0, 0)">āmisa</text>
 <text x="311.37" y="463" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">）。</text>
 <text x="422.5" y="440.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">真理（法，Dhamma）；健全；美德；生命品质。</text>
-<text x="385" y="498.5" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">特质</text>
+<text x="385" y="498.5" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">特质</text>
 <text x="50" y="534" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">以自我为中心的活动；具有占有性。</text>
 <text x="50" y="556.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">追求快乐或放纵“我”的事物。</text>
 <text x="50" y="579" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">是一种“盲目”的活动；不考虑诸如对</text>
@@ -123,7 +123,7 @@
 <text x="440.5" y="601.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">是理解的结果；与智慧相连。</text>
 <text x="440.5" y="624" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">是行动的源泉；是行动的开始。</text>
 <text x="440.5" y="646.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">行为的直接结果决定行动。</text>
-<text x="370" y="682" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">心理后果</text>
+<text x="370" y="682" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">心理后果</text>
 <text x="50" y="717.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">焦虑、躁动、缺乏专注。例如：喜欢某物并想得</text>
 <text x="50" y="740" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">到它，结果躁动不安。</text>
 <text x="50" y="762.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">压力、痛苦、心理疾病。</text>
@@ -141,7 +141,7 @@
 <text x="620.5" y="807.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" font-style="italic" fill="rgb(0, 0, 0)">nirāmisa-sukha</text>
 <text x="722.66" y="807.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">）、独</text>
 <text x="440.5" y="830" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">立的快乐。</text>
-<text x="352.84" y="865.5" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="15px" font-weight="700" fill="rgb(0, 0, 0)">运用/修行方法</text>
+<text x="352.84" y="865.5" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="15px" font-weight="500" fill="rgb(0, 0, 0)">运用/修行方法</text>
 <text x="50" y="901" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">直接方法：渴爱应被根除和消除；无论在何处生</text>
 <text x="50" y="923.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">起都使其止息；通过增长智慧和善法欲</text>
 <text x="50" y="946" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="15px" font-weight="400" fill="rgb(0, 0, 0)">来抑制它。</text>

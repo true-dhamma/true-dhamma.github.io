@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="564" viewBox="0.0 -0.5 800 564" role="img" aria-label="圣者道次第详解" font-family="'PaliLatin','Noto Serif SC',serif" fill="#000000">
 <title>圣者道次第详解</title>
 <rect x="0.0" y="-0.5" width="800" height="564" fill="#FFFFFF"/>
-<defs><style>@font-face{font-family:'PaliLatin';src:local('Noto Serif Light'),local('NotoSerif-Light');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:local('Noto Serif'),local('Noto Serif Regular'),local('NotoSerif-Regular');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:local('Noto Serif Light Italic'),local('NotoSerif-LightItalic');font-weight:100 900;unicode-range:U+0000-024F,U+1E00-1EFF;}</style><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5866"/></marker></defs>
+<defs><style>@font-face{font-family:'PaliLatin';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'Noto Serif SC Medium';src:url('file:///workspace/img-rev-20261223/fonts/NotoSerifSC-Medium.ttf');}@font-face{font-family:'PaliRegular';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliRegular';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');unicode-range:U+0000-024F,U+1E00-1EFF;}</style><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5866"/></marker></defs>
 <rect width="800" height="563" fill="#ffffff"/>
 <g transform="translate(9.0,3.0)">
-<text x="30.0" y="24.0" font-size="16" font-weight="700" text-anchor="start" dominant-baseline="central">止</text>
-<text x="30.0" y="46.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d" font-style="italic">samatha</text>
-<text x="190.0" y="24.0" font-size="16" font-weight="700" text-anchor="start" dominant-baseline="central">观</text>
-<text x="190.0" y="46.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d" font-style="italic">vipassanā</text>
+<text x="30.0" y="24.0" font-size="16" font-weight="500" text-anchor="start" dominant-baseline="central" font-family="'Noto Serif SC Medium','Noto Serif SC',serif">止</text>
+<text x="30.0" y="46.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d" font-style="italic" font-family="'PaliRegular','Noto Serif',serif">samatha</text>
+<text x="190.0" y="24.0" font-size="16" font-weight="500" text-anchor="start" dominant-baseline="central" font-family="'Noto Serif SC Medium','Noto Serif SC',serif">观</text>
+<text x="190.0" y="46.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d" font-style="italic" font-family="'PaliRegular','Noto Serif',serif">vipassanā</text>
 <text x="300.0" y="24.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">1. 须陀洹向</text>
 <text x="424.0" y="24.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">2. 须陀洹</text>
 <text x="424.0" y="44.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">3. 斯陀含向</text>
@@ -20,7 +20,7 @@
 <text x="600.0" y="44.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">五种慧解脱者与</text>
 <text x="600.0" y="64.0" font-size="13" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#4b535d">五种俱解脱者</text>
 <line x1="20.0" y1="150.0" x2="780.0" y2="150.0" stroke="#4a5866" stroke-width="1"/>
-<text x="12.0" y="330.0" font-size="1" font-weight="400" text-anchor="middle" dominant-baseline="central"></text>
+<text x="12.0" y="330.0" font-size="1" font-weight="400" text-anchor="middle" dominant-baseline="central"/>
 <text x="14" y="330" font-size="14" text-anchor="middle" transform="rotate(-90 14 330)" fill="#4b535d">法的修行者</text><text x="30.0" y="190.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">毗婆舍那定</text>
 <text x="30.0" y="216.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">初禅</text>
 <text x="30.0" y="242.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">二禅</text>
@@ -35,9 +35,9 @@
 <line x1="138.0" y1="242.0" x2="148.0" y2="242.0" stroke="#4a5866" stroke-width="1.4"/>
 <line x1="138.0" y1="379.0" x2="148.0" y2="379.0" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M148,242.0 C167.0,242.0 167.0,255 186,255" fill="none" stroke="#4a5866" stroke-width="1.4"/>
-<path d="M148,242.0 C167.0,242.0 167.0,330 186,330" fill="none" stroke="#8a96a3" stroke-width="1.4"/>
+<path d="M148,242.0 C167.0,242.0 167.0,330 186,330" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M148,379.0 C167.0,379.0 167.0,330 186,330" fill="none" stroke="#4a5866" stroke-width="1.4"/>
-<path d="M148,379.0 C167.0,379.0 167.0,255 186,255" fill="none" stroke="#8a96a3" stroke-width="1.4"/>
+<path d="M148,379.0 C167.0,379.0 167.0,255 186,255" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <text x="192.0" y="255.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">以信为导</text>
 <text x="192.0" y="330.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">以慧为导</text>
 <line x1="256.0" y1="255.0" x2="296.0" y2="255.0" stroke="#4a5866" stroke-width="1.4"/>
@@ -45,7 +45,7 @@
 <text x="300.0" y="255.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">1. 随信行者</text>
 <text x="300.0" y="330.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">2. 随法行者</text>
 <path d="M380,255 C400.0,255 400.0,215 420,215" fill="none" stroke="#4a5866" stroke-width="1.4"/>
-<path d="M380,255 C400.0,255 400.0,365 420,365" fill="none" stroke="#8a96a3" stroke-width="1.4"/>
+<path d="M380,255 C400.0,255 400.0,365 420,365" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M380,330 C400.0,330 400.0,290 420,290" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M380,330 C400.0,330 400.0,365 420,365" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M380,330 C400.0,330 400.0,395 420,395" fill="none" stroke="#4a5866" stroke-width="1.4"/>
@@ -63,8 +63,8 @@
 <text x="600.0" y="392.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">俱解脱者（具第二无色禅）</text>
 <text x="600.0" y="418.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">俱解脱者（具第三无色禅）</text>
 <text x="600.0" y="444.0" font-size="15" font-weight="400" text-anchor="start" dominant-baseline="central">俱解脱者（具第四无色禅）</text>
-<line x1="515.2" y1="215.0" x2="560.0" y2="215.0" stroke="#8a96a3" stroke-width="1.4"/>
-<path d="M560,215 C578.0,215 578.0,242 596,242" fill="none" stroke="#8a96a3" stroke-width="1.4"/>
+<line x1="515.2" y1="215.0" x2="560.0" y2="215.0" stroke="#4a5866" stroke-width="1.4"/>
+<path d="M560,215 C578.0,215 578.0,242 596,242" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M500.2,290 C548.1,290 548.1,190 596,190" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M500.2,290 C548.1,290 548.1,216 596,216" fill="none" stroke="#4a5866" stroke-width="1.4"/>
 <path d="M500.2,290 C548.1,290 548.1,242 596,242" fill="none" stroke="#4a5866" stroke-width="1.4"/>

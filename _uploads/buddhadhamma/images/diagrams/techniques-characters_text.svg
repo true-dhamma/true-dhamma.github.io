@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="878" viewBox="0.0 0.0 800 878" role="img" aria-label="禅修业处、行者类型与成就范围">
 <title>禅修业处、行者类型与成就范围</title>
 <rect x="0.0" y="0.0" width="800" height="878" fill="#FFFFFF"/>
-<defs><style>@font-face{font-family:'PaliLatin';src:local('Noto Serif Light'),local('NotoSerif-Light');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:local('Noto Serif'),local('Noto Serif Regular'),local('NotoSerif-Regular');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:local('Noto Serif Light Italic'),local('NotoSerif-LightItalic');font-weight:100 900;unicode-range:U+0000-024F,U+1E00-1EFF;}</style></defs>
+<defs><style>@font-face{font-family:'PaliLatin';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');font-weight:100 500;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliLatin';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');font-weight:600 900;unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'Noto Serif SC Medium';src:url('file:///workspace/img-rev-20261223/fonts/NotoSerifSC-Medium.ttf');}@font-face{font-family:'PaliRegular';src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-Light.ttf');unicode-range:U+0000-024F,U+1E00-1EFF;}@font-face{font-family:'PaliRegular';font-style:italic;src:url('file:///home/box/.local/share/fonts/bd-20261223/NotoSerif-LightItalic.ttf');unicode-range:U+0000-024F,U+1E00-1EFF;}</style></defs>
 <rect x="24" y="20.5" width="206" height="232.5" fill="rgb(238, 243, 248)"/>
 <rect x="230" y="20.5" width="252" height="28" fill="rgb(238, 243, 248)"/>
 <rect x="482" y="20.5" width="294" height="28" fill="rgb(238, 243, 248)"/>
@@ -108,52 +108,52 @@
 <line x1="692" y1="661" x2="734" y2="661" stroke="rgb(138, 150, 163)" stroke-width="1"/>
 <line x1="734" y1="661" x2="776" y2="661" stroke="rgb(138, 150, 163)" stroke-width="1"/>
 <line x1="24" y1="694" x2="776" y2="694" stroke="rgb(138, 150, 163)" stroke-width="1"/>
-<text x="28" y="225" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="700" fill="rgb(0, 0, 0)">禅修业处</text>
-<text x="28" y="244.5" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="700" font-style="italic" fill="rgb(75, 83, 93)">kammaṭṭhāna</text>
-<text x="306.99" y="40" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="700" fill="rgb(0, 0, 0)">适合的行者类型</text>
-<text x="579.99" y="40" xml:space="preserve" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="700" fill="rgb(0, 0, 0)">可达成就的上限</text>
-<text x="251" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">贪</text>
-<text x="251" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
-<text x="251" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
-<text x="293" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">嗔</text>
-<text x="293" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
-<text x="293" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
-<text x="335" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">痴</text>
-<text x="335" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
-<text x="335" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
-<text x="377" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">信</text>
-<text x="377" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
-<text x="377" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
-<text x="419" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">觉</text>
-<text x="419" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
-<text x="419" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
-<text x="461" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">寻</text>
-<text x="461" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
-<text x="461" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
-<text x="503" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">似</text>
-<text x="503" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">相</text>
-<text x="545" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">近</text>
-<text x="545" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
-<text x="545" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">定</text>
-<text x="587" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">初</text>
-<text x="587" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
-<text x="629" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">二</text>
-<text x="629" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
-<text x="671" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">三</text>
-<text x="671" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
-<text x="713" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">四</text>
-<text x="713" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
-<text x="755" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">无</text>
-<text x="755" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">色</text>
-<text x="755" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
-<text transform="translate(251.25,107) rotate(90)" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">rāga-carita</text>
-<text transform="translate(293.25,107) rotate(90)" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">dosa-carita</text>
-<text transform="translate(335.25,107) rotate(90)" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">moha-carita</text>
-<text transform="translate(377.25,107) rotate(90)" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">saddhā-carita</text>
-<text transform="translate(419.25,107) rotate(90)" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">buddhi-carita</text>
-<text transform="translate(461.25,107) rotate(90)" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">vitakka-carita</text>
-<text transform="translate(503.25,107) rotate(90)" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">paṭibhāga-nimitta</text>
-<text transform="translate(545.25,107) rotate(90)" dominant-baseline="central" font-family="PaliLatin, 'Noto Sans SC', sans-serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">upacāra-samādhi</text>
+<text x="28" y="225" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="14px" font-weight="500" fill="rgb(0, 0, 0)">禅修业处</text>
+<text x="28" y="244.5" xml:space="preserve" font-family="'PaliRegular','Noto Serif',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">kammaṭṭhāna</text>
+<text x="306.99" y="40" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="14px" font-weight="500" fill="rgb(0, 0, 0)">适合的行者类型</text>
+<text x="579.99" y="40" xml:space="preserve" font-family="'Noto Serif SC Medium','Noto Serif SC',serif" font-size="14px" font-weight="500" fill="rgb(0, 0, 0)">可达成就的上限</text>
+<text x="251" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">贪</text>
+<text x="251" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
+<text x="251" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
+<text x="293" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">嗔</text>
+<text x="293" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
+<text x="293" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
+<text x="335" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">痴</text>
+<text x="335" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
+<text x="335" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
+<text x="377" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">信</text>
+<text x="377" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
+<text x="377" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
+<text x="419" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">觉</text>
+<text x="419" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
+<text x="419" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
+<text x="461" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">寻</text>
+<text x="461" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
+<text x="461" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">者</text>
+<text x="503" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">似</text>
+<text x="503" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">相</text>
+<text x="545" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">近</text>
+<text x="545" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">行</text>
+<text x="545" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">定</text>
+<text x="587" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">初</text>
+<text x="587" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
+<text x="629" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">二</text>
+<text x="629" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
+<text x="671" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">三</text>
+<text x="671" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
+<text x="713" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">四</text>
+<text x="713" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
+<text x="755" y="62.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">无</text>
+<text x="755" y="77.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">色</text>
+<text x="755" y="92.5" text-anchor="middle" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">禅</text>
+<text transform="translate(251.25,107) rotate(90)" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">rāga-carita</text>
+<text transform="translate(293.25,107) rotate(90)" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">dosa-carita</text>
+<text transform="translate(335.25,107) rotate(90)" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">moha-carita</text>
+<text transform="translate(377.25,107) rotate(90)" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">saddhā-carita</text>
+<text transform="translate(419.25,107) rotate(90)" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">buddhi-carita</text>
+<text transform="translate(461.25,107) rotate(90)" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">vitakka-carita</text>
+<text transform="translate(503.25,107) rotate(90)" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">paṭibhāga-nimitta</text>
+<text transform="translate(545.25,107) rotate(90)" dominant-baseline="central" font-family="'PaliLatin','Noto Serif SC',serif" font-size="13px" font-weight="400" font-style="italic" fill="rgb(75, 83, 93)">upacāra-samādhi</text>
 <text x="28" y="277.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">十遍（</text>
 <text x="70.01" y="277.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="14px" font-weight="400" font-style="italic" fill="rgb(0, 0, 0)">kasiṇa</text>
 <text x="110.6" y="277.5" xml:space="preserve" font-family="PaliLatin, 'Noto Serif SC', serif" font-size="14px" font-weight="400" fill="rgb(0, 0, 0)">）</text>
