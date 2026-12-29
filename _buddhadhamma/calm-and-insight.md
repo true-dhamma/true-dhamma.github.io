@@ -38,7 +38,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.2　以止为观的基础**
 > {: id="note-8-2"}
 >
-> 最高的定是能帮助智慧遣除烦恼并促进觉悟的专注。在佛法的分类中，它是道的一支，即道之定（magga-samādhi）。这种定有一个特殊名称，叫“无间定”（ānantarika-samādhi），这个词也拼作 anantarika、anantariya 或 ānantariya。它无间、无碍地直接带来圣果（ariya-phala）。佛陀说这种专注是无与伦比的（[Khp 6 / Kh 4](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#6-三宝经-ratanasutta){: target="_blank" rel="noopener"}；[Snp 13 / Sn 40](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#13-snp-13-三宝经-ratanasutta){: target="_blank" rel="noopener"}）。即使这种定所属的禅那层次较低，它仍然优于其他形式的色界和无色界禅那（KhA. 182；SnA. I. 277）。经典和义注的其他地方也提到无间定，参见 [DN 34 / D iii 273](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 4.162 / A ii 150](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-161-170-patipada/#2-an-4162-广说经-vitthārasutta){: target="_blank" rel="noopener"}；Ps. I. 2, 94；DA. III. 1056；AA. III. 139；PsA. I. 37；VismṬ.: Ñāṇadassanavisuddhiniddesavaṇṇanā, Sotāpannapuggalakathāvaṇṇanā；ThīgA. 99。
+> 最高的定，是能帮助智慧遣除烦恼、促进觉悟的定。在佛法的分类中，它是道的一支，即道之定（magga-samādhi）。这种定有一个特殊名称，叫“无间定”（ānantarika-samādhi），这个词也拼作 anantarika、anantariya 或 ānantariya。它无间、无碍地直接带来圣果（ariya-phala）。佛陀称赞这种定无与伦比（[Khp 6 / Kh 4](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#6-三宝经-ratanasutta){: target="_blank" rel="noopener"}；[Snp 13 / Sn 40](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#13-snp-13-三宝经-ratanasutta){: target="_blank" rel="noopener"}）。即使这种定所属的禅那层次较低，它仍然优于其他形式的色界和无色界禅那（KhA. 182；SnA. I. 277）。经典和义注的其他地方也提到无间定，参见 [DN 34 / D iii 273](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[AN 4.162 / A ii 150](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-161-170-patipada/#2-an-4162-广说经-vitthārasutta){: target="_blank" rel="noopener"}；Ps. I. 2, 94；DA. III. 1056；AA. III. 139；PsA. I. 37；VismṬ.: Ñāṇadassanavisuddhiniddesavaṇṇanā, Sotāpannapuggalakathāvaṇṇanā；ThīgA. 99。
 
 ## 心解脱与慧解脱
 
@@ -62,7 +62,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > 作为道和果的解脱，例如 DA. I. 220；MA. II. 281；AA. II. 263；AA. III. 378。
 >
-> 作为果和涅槃的解脱，例如 Ps2. 143-144；MA. I. 43；UdA. 69；ItA. I. 166。
+> 作为果和涅槃的解脱，例如 Ps. II. 143-144；MA. I. 43；UdA. 69；ItA. I. 166。
 >
 > 作为阿罗汉果（arahatta-phala）的解脱，例如 VinA. VII. 1366；DA. III. 1062；SA. I. 62, 171；AA. III. 227；VinṬ.: Paṭhamo Bhāgo, Vinayānisaṁsakathāvaṇṇanā；VismṬ.: Sīlaniddesavaṇṇanā, Sīlappabhedakathāvaṇṇanā。
 >
@@ -101,7 +101,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.4　心解脱与慧解脱**
 > {: id="note-8-4"}
 >
-> 在《巴利三藏》中，心解脱（cetovimutti）和慧解脱（paññāvimutti）的成就用作阿罗汉果的定义（例如 [SN 55.52 / S v 406](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#2-sn-5552-雨安居经-vassaṃvutthasutta){: target="_blank" rel="noopener"}）。这证明所有阿罗汉都获得了这两种解脱。当这些术语成对用于指阿罗汉时，总是冠以“无漏”（anāsava）一词。[AN 4.87 / A ii 87](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-081-090-macala/#7-an-487-四种沙门经-puttasutta){: target="_blank" rel="noopener"} 中的段落提到，有些阿罗汉虽然获得了心解脱和慧解脱，但并未证得八解脱，即禅那等至和想受灭尽定。这段文字证实，阿罗汉的心解脱是指支持智慧根除诸漏所必需的专注程度。这不同于下文所说、专指八定（samāpatti）的那种心解脱。
+> 在《巴利三藏》中，心解脱（cetovimutti）和慧解脱（paññāvimutti）的成就用作阿罗汉果的定义（例如 [SN 55.52 / S v 406](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-55-sotapatti/sn-55-51-61-sappanna/#2-sn-5552-雨安居经-vassaṃvutthasutta){: target="_blank" rel="noopener"}）。这证明所有阿罗汉都获得了这两种解脱。当这些术语成对用于指阿罗汉时，总是冠以“无漏”（anāsava）一词。[AN 4.87 / A ii 87](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-081-090-macala/#7-an-487-四种沙门经-puttasutta){: target="_blank" rel="noopener"} 中的段落提到，有些阿罗汉虽然获得了心解脱和慧解脱，但并未证得八解脱，即禅那等至和想受灭尽定。这段文字证实，阿罗汉的心解脱，指的只是支持智慧根除诸漏所必需的定。这不同于下文所说、专指八定（samāpatti）的那种心解脱。
 >
 > 义注将止定义为心一境性（cittekaggatā），即定；将观定义为思惟有为法的智慧（AA. II. 119）。
 
@@ -222,7 +222,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 > 比丘们，我说“诸漏的灭尽，可依初禅而得”，这是依什么而说的呢？这里……一位比丘进入并安住于初禅……其中所有属于色蕴、受蕴、想蕴、行蕴、识蕴的法，他都观照为无常、苦……空、无我。[\[52\]](#fn-fn52){:id="fr-fn52"}如此观见后，他便使心从这些法中转离，专注于不死界：“这是寂静，这是殊胜，即……涅槃。”如果他安住于此〔初禅〕，[\[53\]](#fn-fn53){:id="fr-fn53"}便证得漏尽；但如果他因对法的贪恋而未能证得漏尽，那么……他将化生〔于净居天〕（Suddhāvāsā），在那里般涅槃，不再从那个世间返回。[\[54\]](#fn-fn54){:id="fr-fn54"}
 
-接下来，经文描述在从初禅直至无所有处定的每一层禅定中，如何以同样的过程修观、达到漏尽。[\[55\]](#fn-fn55){:id="fr-fn55"}
+接下来，经文描述在从初禅直至无所有处定的每一层禅那中，如何以同样的过程修观、达到漏尽。[\[55\]](#fn-fn55){:id="fr-fn55"}
 
 《大鬘童子经》（Mahāmāluṅkya Sutta）叙述较简略，但也描述了在从初禅直至无所有处定的每一层禅那中，思惟五蕴的三法印而证得漏尽。《八城经》（Aṭṭhakanāgara Sutta）和《第十居士经》（Dasama Sutta）则略有不同：
 
@@ -288,7 +288,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 或者，诸位贤友，一位比丘的心被修行境界引起的掉举带偏，但有时他的心向内安住、安定、专一、得定，于是道在他心中生起。他习行、修习、多修这条道……随眠得以根除。  
 > [AN 4.170 / A ii 156-157](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-161-170-patipada/#10-an-4170-止观双运经-yuganaddhasutta){: target="_blank" rel="noopener"}；Ps. II. 92；在 VismṬ. 中提及：Maggāmaggañāṇadassanavisuddhiniddesavaṇṇanā, Vipassanupakkilesakathāvaṇṇanā
 
-以止为先导修观：《无碍解道》（Paṭisambhidāmagga）对此解释道，首先，心专一而不散乱，这就是定。[\[60\]](#fn-fn60){:id="fr-fn60"}这种定可由以下任何一种因缘生起：出离（nekkhamma）之力、无嗔（abyāpāda）之力、能对抗昏沉的光明想（āloka-saññā）、无掉举（avikkhepa）、能遣除疑惑的抉择诸法（dhamma-vavatthāna）、智（ñāṇa）、悦（pāmojja）、[\[61\]](#fn-fn61){:id="fr-fn61"}初禅、二禅、三禅、四禅、空无边处定（ākāsānañcāyatana）、识无边处定（viññāṇañcāyatana）、无所有处定（ākiñcaññāyatana）、非想非非想处定（nevasaññānāsaññāyatana）、十遍处（kasiṇa）禅修、十随念（anussati）禅修、十不净（asubha）禅修，以及安般念（入出息念）的三十二种修法。[\[62\]](#fn-fn62){:id="fr-fn62"}定建立之后，智慧随之生起，了知各阶段定境中的一切法都是无常、苦、无我。
+以止为先导修观：《无碍解道》（Paṭisambhidāmagga）对此解释道，首先，心专一而不散乱，这就是定。[\[60\]](#fn-fn60){:id="fr-fn60"}这种定可由以下任何一种因缘生起：出离（nekkhamma）之力、无嗔恚（abyāpāda）之力、能对抗昏沉的光明想（āloka-saññā）、无掉举（avikkhepa）、能遣除疑惑的抉择诸法（dhamma-vavatthāna）、智（ñāṇa）、悦（pāmojja）、[\[61\]](#fn-fn61){:id="fr-fn61"}初禅、二禅、三禅、四禅、空无边处定（ākāsānañcāyatana）、识无边处定（viññāṇañcāyatana）、无所有处定（ākiñcaññāyatana）、非想非非想处定（nevasaññānāsaññāyatana）、十遍处（kasiṇa）禅修、十随念（anussati）禅修、十不净（asubha）禅修，以及安般念（入出息念）的三十二种修法。[\[62\]](#fn-fn62){:id="fr-fn62"}定建立之后，智慧随之生起，了知各阶段定境中的一切法都是无常、苦、无我。
 
 义注对第一种修行方式的解释较简单：先修定，无论是近行定还是安止定，然后思惟此定及相应的心所法为无常等，直到证得圣道（ariya-magga）。[\[63\]](#fn-fn63){:id="fr-fn63"}
 
@@ -328,12 +328,12 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 心被修行境界引起的掉举带偏时的修行：《无碍解道》解释道，[\[70\]](#fn-fn70){:id="fr-fn70"}思惟五蕴的三法印时，可能会生起以下十种心境，即光明（obhāsa）、智（ñāṇa）、喜（pīti）、轻安（passaddhi）、乐（sukha）、胜解（adhimokkha）、精进（paggāha）、现起（upaṭṭhāna）、舍（upekkhā）和悦意（nikanti）。修行者会把其中某种心境，例如光明，误认作更高深的境界，相信自己已证得道、果或涅槃。这种想法引起掉举，修行者也就未能把这十种心境如实看作无常、苦、无我。以智慧辨识这十种令心动摇的心境，能使心变得安定、清明和专注。有了这种智慧，就不会受这些心境迷惑，心便清净寂静，禅修既不走偏也不受损，道随之生起。
 
-义注将这些殊胜心境称为十种观的染污（vipassanūpakilesa），它们会在观智尚且稚嫩（taruṇa-vipassanā）的修行者心中生起（参见附注 8.9“十种观的染污”）。因为这些体验非同寻常、前所未有，修行者很可能会误以为自己已证得道果。这种误解使他们偏离观道，沉溺于这些境界而放弃禅修。正确的修行方法是，这些心境生起时，要认识到它们的真实本性：它们无常、有为、依缘而生（paṭicca-samuppanna），并且会衰退。如此观照，直至看清：“这不是我的，我不是这个，这不是我的自我。”不因这些境界而心生掉举，对它们的执着就会减弱。随后便能正确修行，直到证得道果。[\[71\]](#fn-fn71){:id="fr-fn71"}
+义注将这些殊胜心境称为观的十种染污（vipassanūpakilesa），它们会在观智尚且稚嫩（taruṇa-vipassanā）的修行者心中生起（参见附注 8.9“观的十种染污”）。因为这些体验非同寻常、前所未有，修行者很可能会误以为自己已证得道果。这种误解使他们偏离观道，沉溺于这些境界而放弃禅修。正确的修行方法是，这些心境生起时，要认识到它们的真实本性：它们无常、有为、依缘而生（paṭicca-samuppanna），并且会衰退。如此观照，直至看清：“这不是我的，我不是这个，这不是我的自我。”不因这些境界而心生掉举，对它们的执着就会减弱。随后便能正确修行，直到证得道果。[\[71\]](#fn-fn71){:id="fr-fn71"}
 
-> **附注 8.9　十种观的染污**
+> **附注 8.9　观的十种染污**
 > {: id="note-8-9"}
 >
-> 十种观的染污（vipassanūpakilesa）：
+> 观的十种染污（vipassanūpakilesa）：
 >
 > 1.  光明（obhāsa）：前所未见的美妙光芒。
 > 2.  智（ñāṇa）：洞察力，感觉可以无碍地思惟一切。
@@ -435,15 +435,15 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 这种常见的描述是先四种禅那，后三明（vijjā）：
 
-> 同样，火种（Aggivessana），〔当我吃过粗食并恢复体力后，〕完全远离欲，远离不善法，我进入并安住于初禅……二禅……三禅……四禅。
+> 同样，火种（Aggivessana），我〔进食粗食、恢复体力后，〕完全远离欲、远离不善法，进入并安住于初禅……二禅……三禅……四禅。
 >
-> 当我的定心如此清净、明亮、无瑕、远离随烦恼（upakkilesa）、柔软、堪用、稳固，并达到不动时，我将其导向宿命智……〔这是我在夜间第一更所获得的第一种明。无明被驱除，明生起；黑暗被驱除，光明生起。〕
+> 当我的定心如此清净、明亮、无瑕、离随烦恼（upakkilesa）、柔软、堪用、稳固，并达到不动时，我将心导向宿命智……〔这是我在夜间第一更所获得的第一种明。无明被驱除，明生起；黑暗被驱除，光明生起。〕
 >
-> 当我的定心如此清净……我将其导向死生智……〔这是我在夜间第二更所获得的第二种明。无明被驱除……光明生起。〕
+> 当我的定心如此清净……我将心导向死生智……〔这是我在夜间第二更所获得的第二种明。无明被驱除……光明生起。〕
 >
-> 当我的定心如此清净……我将其导向漏尽智。我如实证知：“这是苦，这是苦集，这是苦灭，这是导向苦灭之道。”……“这些是漏，这是漏集，这是漏灭，这是导向漏灭之道。”
+> 当我的定心如此清净……我将心导向漏尽智。我如实证知：“这是苦，这是苦集，这是苦灭，这是导向苦灭之道。”……“这些是漏，这是漏集，这是漏灭，这是导向漏灭之道。”
 >
-> 当我如此了知和见到时，我的心从欲漏、有漏和无明漏中解脱。心解脱时，生起“已解脱”之智。我证知：“生已尽，梵行已立，所作已办，不受后有。”
+> 我如此了知、照见之后，心便从欲漏、有漏、无明漏中解脱。心解脱时，生起“已解脱”之智。我证知：“生已尽，梵行已立，所作已办，不受后有。”
 >
 > 〔这是我在夜间第三更所获得的第三种明。无明被驱除……光明生起。〕[\[77\]](#fn-fn77){:id="fr-fn77"}  
 > [MN 36 / M i 247-249](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-04-mahayamaka/mn-036-mahasaccaka/){: target="_blank" rel="noopener"}, Mahāsaccaka Sutta
@@ -452,7 +452,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 ### 纲要二
 
-另一种较少见的描述，是八定（samāpatti）再加上想受灭尽定（nirodha-samāpatti），然后是漏尽智：
+另一种较少见的描述，是八定（samāpatti）再加上灭尽定（nirodha-samāpatti），然后是漏尽智：
 
 > 同样，阿难，我完全远离欲，远离不善法，进入并安住于初禅……但我安住于这种状态时，与欲相关的想作意（saññā-manasikāra）扰乱了我的心，这对我是一种障碍（ābādha）。于是我心里想：“随着寻和伺的止息，我何不进入并安住于二禅？”
 >
@@ -521,9 +521,9 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 义注的界定更为详细，可概括如下：先修止禅至四禅，再证得全部八定。但这些定必须由修习光明遍处和虚空遍处以外的八种遍处禅而来。[\[92\]](#fn-fn92){:id="fr-fn92"}精通八定之后，心变得柔软堪用。[\[93\]](#fn-fn93){:id="fr-fn93"}此时，只需进入四禅，再依自己的意愿，将心导向生起或运用某一种神通。[\[94\]](#fn-fn94){:id="fr-fn94"}作为准备，必须入八定，但实际运用神通时，入四禅就足够了。由于此前已修过八定，这时的定比从未超出四禅的人更为精细。
 
-从这种义注的解释角度来看，可以说四禅是证智的基础。这与以下说法相符：四禅的定发展到无色界定的程度时，具足八种品质的心便“堪任作业”，成为一切须亲自证知的境界的基础，也就是近因（padaṭṭhāna）。[\[95\]](#fn-fn95){:id="fr-fn95"}不过，具有深厚宿世修行（pubba-yoga，即过去曾精勤修行、积累福德）的人是例外，例如佛陀、独觉佛（pacceka-buddha）和上首弟子。他们不需要遵循此程序并精通无色禅，只需精通四禅即可获得神通。[\[96\]](#fn-fn96){:id="fr-fn96"}
+从这种义注的解释角度来看，可以说四禅是证智的基础。这与以下说法相符：心经由四禅之定的修习，直到无色界定的程度，具足八种品质时，便“适于趣向”，成为一切须亲自证知的境界的基础，也就是近因（padaṭṭhāna）。[\[95\]](#fn-fn95){:id="fr-fn95"}不过，具有深厚宿世修行（pubba-yoga，即过去曾精勤修行、积累福德）的人是例外，例如佛陀、独觉佛（pacceka-buddha）和上首弟子。他们不需要遵循此程序并精通无色禅，只需精通四禅即可获得证智。[\[96\]](#fn-fn96){:id="fr-fn96"}
 
-上文描述佛陀觉悟的两段经文虽然没有提到“宿世修行”，仍与这种解释相符。在第一段经文中，佛陀进入四禅，然后将心导向证得三明。早年随阿罗罗·迦罗摩和郁陀迦·罗摩子两位师长学习时，他已在止方面奠定了坚实的基础，并获得了八种禅那。[\[97\]](#fn-fn97){:id="fr-fn97"}第二段经文揭示了佛陀在觉悟之前，已经熟练掌握了所有层次的禅定。
+上文描述佛陀觉悟的两段经文虽然没有提到“宿世修行”，仍与这种解释相符。在第一段经文中，佛陀进入四禅，然后将心导向证得三明。早年随阿罗罗·迦罗摩和郁陀迦·罗摩子两位师长学习时，他已在止方面奠定了坚实的基础，并已证得全部八定。[\[97\]](#fn-fn97){:id="fr-fn97"}第二段经文揭示了佛陀在觉悟之前，已经熟练掌握了所有层次的禅定。
 
 三、描述想受灭尽定（saññāvedayita-nirodha）的段落，容易让缺乏经验的读者误以为，达到这种状态的人是在安住于此定时证得阿罗汉果的：
 
@@ -539,7 +539,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 在第二段经文中，“进入想受灭尽定”和“漏尽”是分开的。证得想受灭尽定只是辅助条件，使心具备适当的定，之后才“以智慧观照”，安住于无漏的心解脱与慧解脱。这些段落证实，前述两种先止后观的修行纲要实质意义相同。
 
-四、从前面澄清误解的三个要点可以看出，这两个主要纲要只是从不同角度描述同一条修行道路。第一种纲要着重于运用充分发展的定成就证智和观，由此达到最高证悟。第二种纲要则描述止禅的各个中间阶段，以及止的真正目的，也就是最后的修观阶段。就此而言，前面三点已经消除了“两种纲要描述两条不同修行道路”的误解。
+四、从前面澄清误解的三个要点可以看出，这两个主要纲要只是从不同角度描述同一条修行道路。第一种纲要着重于运用事先修习好的止来成就证智和观，由此达到最高证悟。第二种纲要则描述止禅的各个中间阶段，以及止的真正目的，也就是最后的修观阶段。就此而言，前面三点已经消除了“两种纲要描述两条不同修行道路”的误解。
 
 五、第二点和第三点已经触及了修行和证悟方面的时间问题。在第一种纲要中，佛陀在同一夜的三更里依次证得三明。但其他修行者获得各种明或神通，可能前后相继，也可能相隔数月或数年。[\[98\]](#fn-fn98){:id="fr-fn98"}
 
@@ -552,13 +552,13 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > **附注 8.14　住**
 > {: id="note-8-14"}
 >
-> CompṬ.: Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā 提到一位阿那含是纯观行者（sukkha-vipassaka），他临终时生起等至，由此得以投生净居天（suddhāvāsa）。
+> CompṬ.: Vīthimuttaparicchedavaṇṇanā, Kammacatukkavaṇṇanā 提到一位阿那含是纯观行者（sukkha-vipassaka），他临终时生起等至，由此得以投生净居天（Suddhāvāsa）。
 >
-> DA. III. 1007 将“现法乐住的禅定”（[DN 33 / D iii 222-223](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}）定义为“禅那果定”（phalasamāpatti-jhāna）以及阿罗汉随后发展的禅那。
+> DA. III. 1007 将“现法乐住的禅定”（[DN 33 / D iii 222-223](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}）定义为“禅那果定”（phalasamāpatti-jhāna）以及阿罗汉后来才证得的禅那。
 >
 > PañcA. 107 描述阿罗汉依次进入此前从未证得的各层等至。
 >
-> [AN 3.95 / A i 242-243](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#3-an-395-秋日破暗-saradasutta){: target="_blank" rel="noopener"} 描述了在“开启法眼”的那一刻，圣弟子如何断除前三结，证得须陀洹果。后来，“法眼”再次出现，贪嗔皆被断除，证得阿那含果。这位弟子随后进入初禅。如果他在此刻死去，没有任何结会使他回到这个世界。从一个角度看，这部经似乎表明弟子在证得阿那含果之后才达到初禅，但按前文的解释，这里应理解为进入此前已证得的禅那。
+> [AN 3.95 / A i 242-243](https://aipali.true-dhamma.com/sutta/an/nipata-03/an-03-093-103-lonakapalla/#3-an-395-秋日破暗-saradasutta){: target="_blank" rel="noopener"} 描述了在“开启法眼”的那一刻，圣弟子如何断除前三结，证得须陀洹果。后来，“法眼”再次出现，贪嗔皆被断除，证得阿那含果。这位弟子随后进入初禅。如果他在此刻死去，没有任何结会使他回到这个世间。从一个角度看，这部经似乎表明弟子在证得阿那含果之后才达到初禅，但按前文的解释，这里应理解为进入此前已证得的禅那。
 
 神通很可能也是如此。然而，阿罗汉不会花费大量精力去尝试获得新的神通，原因有二：首先，他们不为自己的利益寻求特殊神通；其次，如《清净道论》（Visuddhimagga）所述，给他人带来的利益不足以抵消修成神通所需的艰辛与时间（参见附注 8.15“神通的困难”）。阿罗汉更可能将时间和精力用于教导他人，这称为“教诫神变”（anusāsanī-pāṭihāriya），佛陀说它是所有神变中最伟大的。[\[102\]](#fn-fn102){:id="fr-fn102"}这胜过关注世间神通，因为世间神通有潜在的危害，会使凡夫沉迷于超出其理解、神秘难测的领域，而忽略了更重要的事。
 
@@ -575,7 +575,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 ## 修观的基本原则
 
-观照有为法，生起清晰的了知，如实看待事物，是证悟道果必不可少的。所有为佛法目标而修行的人，无论他们是以止还是以观作为修行的工具，也无论他们遵循以止为先导修观等四种修行方式中的哪一种，都必须经过修观这一阶段。以观为工具的人从一开始就这样修，以止为工具的人则在最后阶段修观。
+观照有为法，生起清晰的了知，如实看待事物，是证悟道果必不可少的。所有为佛法目标而修行的人，无论是以止为乘者还是以观为乘者，也无论遵循以止为先导修观等四种修行方式中的哪一种，都必须经过修观这一阶段。以观为乘者从一开始就这样修，以止为乘者则在最后阶段修观。
 
 对照前一节修止的说明，这种观照就是前面所引“以智慧观照，诸漏彻底断尽”的延伸。换句话说，它指的是慧解脱（paññā-vimutti）。《巴利三藏》中有许多标准的定义来描述这种观之道。在了解这些定义之前，先看几段描述佛陀证悟的经文。这些经文也是观的纲要，由此可见同一件事可以有多种诠释：
 
@@ -585,7 +585,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 当我如实证知这五取蕴的乐味（assāda）、过患（ādīnava）和出离（nissaraṇa）时，我宣称已于此世间证得无上正自觉……“从此不再受生。”  
 > [SN 22.26 / S iii 28](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-22-32-bhara/#5-sn-2226-味经一-assādasuttaṃ){: target="_blank" rel="noopener"}, Assāda Sutta
 >
-> 当我如实证知这六内处（即六内感官）的乐味、过患和出离时，我宣称已于此世间证得无上正自觉……“从此不再受生。”  
+> 当我如实证知这六内处的乐味、过患和出离时，我宣称已于此世间证得无上正自觉……“从此不再受生。”  
 > [SN 35.13 / S iv 7-8](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-13-22-yamaka/#1-sn-3513-正觉以前之一-paṭhamapubbesambodhasutta){: target="_blank" rel="noopener"}, Paṭhamapubbesambodha Sutta
 >
 > 当我如实证知这五根（即信、精进、念、定、慧）的生起和坏灭、乐味、过患和出离时，我宣称已于此世间证得无上正自觉……“从此不再受生。”  
@@ -597,34 +597,34 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 比丘们，安般念之定，若经修习、多修，会带来大果报、大利益……比丘们，我在正觉之前，还是未成正觉的菩萨时，经常以这种方式安住。当我经常这样安住时，我的身体和眼睛都没有疲倦，我的心因不执取而从诸漏中解脱。  
 > [SN 54.8 / S v 316-317](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#18-sn-548-灯喻经-padīpopamasutta){: target="_blank" rel="noopener"}, Padīpopama Sutta
 >
-> “这是受。”比丘们，于是，对前所未闻的事物，我生起了见、智、慧、明和光明……“这是受的生起”……“这是导致受生起之道”……“这是受的止息”……“这是导致受止息之道”……“这是受中的乐味”……“这是受中的过患”……“这是从受中出离。”比丘们，于是……我生起了见、智、慧、明和光明。  
+> “这是受。”比丘们，于是，对前所未闻的事物，我生起了眼、智、慧、明和光明……“这是受的生起”……“这是导致受生起之道”……“这是受的止息”……“这是导致受止息之道”……“这是受中的乐味”……“这是受中的过患”……“这是从受中出离。”比丘们，于是……我生起了眼、智、慧、明和光明。  
 > [SN 36.24 / S iv 233-234](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-36-vedana/sn-36-vedana/#34-sn-3624-觉悟前经-pubbasutta){: target="_blank" rel="noopener"}, Pubba Sutta
 >
-> “这是身念住。”比丘们，于是，对前所未闻的事物，我生起了见、智、慧、明和光明……“这种身念住应修习”……“这种身念住已修习”……“这是受念住”……“这是心念住”……“这是法念住”……“这种法念住已修习。”比丘们，于是，对前所未闻的事物，我生起了见、智、慧、明和光明。[\[104\]](#fn-fn104){:id="fr-fn104"}  
+> “这是身念住。”比丘们，于是，对前所未闻的事物，我生起了眼、智、慧、明和光明……“这种身念住应修习”……“这种身念住已修习”……“这是受念住”……“这是心念住”……“这是法念住”……“这种法念住已修习。”比丘们，于是，对前所未闻的事物，我生起了眼、智、慧、明和光明。[\[104\]](#fn-fn104){:id="fr-fn104"}  
 > [SN 47.31 / S v 178-179](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-47-satipatthana/sn-47-31-40-ananussuta/#1-sn-4731-未闻经-ananussutasutta){: target="_blank" rel="noopener"}, Ananussuta Sutta
 >
-> “这是欲神足（iddhi-pāda）。”比丘们，于是，对前所未闻的事物，我生起了见、智、慧、明和光明……“这种欲神足应修习”……“这种欲神足已修习”……“这是精进神足”……“这是心神足”……“这是审察神足”……我生起了见、智、慧、明和光明。[\[105\]](#fn-fn105){:id="fr-fn105"}  
+> “这是欲神足（iddhi-pāda）。”比丘们，于是，对前所未闻的事物，我生起了眼、智、慧、明和光明……“这种欲神足应修习”……“这种欲神足已修习”……“这是精进神足”……“这是心神足”……“这是审察神足”……我生起了眼、智、慧、明和光明。[\[105\]](#fn-fn105){:id="fr-fn105"}  
 > [SN 51.9 / S v 258](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-51-iddhipada/sn-51-01-10-capala/#9-sn-519-智生-ñāṇasutta){: target="_blank" rel="noopener"}
 
 <!-- quotation-boundary -->
 
 > 比丘们，我在正觉之前，还是未成正觉的菩萨时，心里想：“这个世间实在陷入了苦恼：有生、有老、有死，死去又再生，却不知道如何从这老死之苦中出离。什么时候才能知道从这老死之苦中出离的方法呢？”
 >
-> 于是，比丘们，我心里想：“当有什么存在时，老死便会生起？老死是以什么为缘的？”于是，比丘们，我以如理作意，以智慧彻见：“当有生时，老死就生起；老死以生为缘……”
+> 于是，比丘们，我心里想：“当有什么存在时，老死便会生起？以什么为缘，有老死？”于是，比丘们，我以如理作意，以智慧彻见：“当有生时，老死就生起；以生为缘，有老死……”
 >
-> “当有什么存在时，生才会生起？……有才生起？……取才生起？……爱才生起？……受才生起？……触才生起？……六处才生起？……名色才生起？……”于是，比丘们，我心里生起了这个问题：“当有什么存在时，识才会生起？识是以什么为缘的？”于是，比丘们，我以如理作意，以智慧彻见：“当有名色时，识就生起；识以名色为缘。”
+> “当有什么存在时，生才会生起？……‘有’才生起？……取才生起？……爱才生起？……受才生起？……触才生起？……六处才生起？……名色才生起？……”于是，比丘们，我心里生起了这个问题：“当有什么存在时，识才会生起？以什么为缘，有识？”于是，比丘们，我以如理作意，以智慧彻见：“当有名色时，识就生起；以名色为缘，有识。”
 >
-> 于是，比丘们，我心里想：“此识从名色折回，不再越过名色。只在这个范围内，才会有生、老、死，死去又再生，也就是：识以名色为缘，名色以识为缘。以名色为缘，六处生起；以六处为缘，触生起……这就是这一整个苦蕴的生起。”
+> 于是，比丘们，我心里想：“此识从名色折回，不再越过名色。只在这个范围内，才会有生、老、死，死去又再生，也就是：以名色为缘，有识；以识为缘，有名色；以名色为缘，有六处；以六处为缘，有触……这就是整个苦蕴的生起。”
 >
-> “集起啊，集起！”比丘们，于是，对前所未闻的事物，我生起了见、智、慧、明和光明。
+> “集起啊，集起！”比丘们，于是，对前所未闻的事物，我生起了眼、智、慧、明和光明。
 >
-> 于是，比丘们，我心里想：“当什么不存在时，老死就不会生起？随着什么的止息，老死才会止息？”于是，比丘们，我以如理作意，以智慧彻见：“当无生时，老死就不会生起；随着生的止息，老死就止息……”
+> 于是，比丘们，我心里想：“当什么不存在时，老死就不会生起？什么灭则老死灭？”于是，比丘们，我以如理作意，以智慧彻见：“当无生时，老死就不会生起；‘生’灭则老死灭……”
 >
-> “当什么不存在时，生就不会生起？……有就不会生起？……取就不会生起？……爱就不会生起？……受就不会生起？……触就不会生起？……六处就不会生起？……名色就不会生起？……”于是，比丘们，我心里想：“当什么不存在时，识就不会生起？随着什么的止息，识才会止息？”于是，比丘们，我以如理作意，以智慧彻见：“当无名色时，识就不会生起；随着名色的止息，识就止息。”
+> “当什么不存在时，生就不会生起？……‘有’就不会生起？……取就不会生起？……爱就不会生起？……受就不会生起？……触就不会生起？……六处就不会生起？……名色就不会生起？……”于是，比丘们，我心里想：“当什么不存在时，识就不会生起？什么灭则识灭？”于是，比丘们，我以如理作意，以智慧彻见：“当无名色时，识就不会生起；名色灭则识灭。”
 >
-> 于是，比丘们，我心里想：“我已证得这条觉悟之道：随着名色的止息，识就止息；随着识的止息，名色就止息；随着名色的止息，六处就止息；随着六处的止息，触就止息……这就是这一整个苦蕴的止息。”
+> 于是，比丘们，我心里想：“我已证得这条觉悟之道：名色灭则识灭；识灭则名色灭；名色灭则六处灭；六处灭则触灭……这就是整个苦蕴的止息。”
 >
-> “灭啊，灭！”比丘们，于是，对前所未闻的事物，我生起了见、智、慧、明和光明。
+> “灭啊，灭！”比丘们，于是，对前所未闻的事物，我生起了眼、智、慧、明和光明。
 >
 > 比丘们，同样地，我看到了古老的道路，过去正自觉者所行走的古老道路……那就是八正道：正见、正思惟……正定。我沿着这条道而行，由此证知了老死、老死的集、老死的灭和导向老死之灭的道；证知了生……有……取……爱……受……触……六处……名色……识……行，以及它们的集、它们的灭和导向它们之灭的道。证知之后，我向比丘、比丘尼、优婆塞、优婆夷宣说了这些。比丘们，这梵行已经成就、兴盛、广传、普及、深入人心，乃至在天与人之间善加宣说。[\[106\]](#fn-fn106){:id="fr-fn106"}  
 > [SN 12.65 / S ii 104-107](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-12-nidana/sn-12-61-70-maha/#5-sn-1265-诸佛古道经-nagarasutta){: target="_blank" rel="noopener"}, Nagara Sutta
@@ -651,23 +651,23 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > “比丘们，你们认为色蕴是常还是无常？”
 >
-> “无常，尊者。”
+> “无常，大德。”
 >
 > “无常的是苦还是乐？”
 >
-> “苦，尊者。”
+> “苦，大德。”
 >
 > “那无常、苦、变易之法，是否适合看作‘这是我的，我是这个，这是我的自我’？”
 >
-> “不，尊者。”
+> “不，大德。”
 >
 > “比丘们，你们认为受蕴是常还是无常？”……“想蕴是常还是无常？”……“行蕴是常还是无常？”……“识蕴是常还是无常？”
 >
-> “无常，尊者……”
+> “无常，大德……”
 >
 > “那无常、苦、变易之法，是否适合看作‘这是我的，我是这个，这是我的自我’？”
 >
-> “不，尊者。”
+> “不，大德。”
 >
 > “因此，比丘们，你们应该以正慧如实观见任何色蕴……受蕴……想蕴……行蕴……识蕴，无论是过去、未来、现在，内在或外在，粗显或微细，下等或上等，远或近，都应看作：‘这不是我的，我不是这个，这不是我的自我。’如是见时，多闻圣弟子生起厌离。”  
 > [SN 22.59 / S iii 66-68](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-53-62-upaya/#7-sn-2259-无我相经-anattalakkhaṇasutta){: target="_blank" rel="noopener"}, Anattalakkhaṇa Sutta
@@ -675,7 +675,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 任何色蕴……受蕴……想蕴……行蕴……识蕴，无论是过去、未来、现在，内在或外在，粗显或微细，下等或上等，远或近：比丘观察它、思惟它、如理审察它，就会看到它空虚、虚幻、无实质。色蕴……受蕴……想蕴……行蕴……识蕴中哪能有什么实质呢？  
 > [SN 22.95 / S iii 140-142](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-93-102-puppha/#3-sn-2295-聚沫喻经-pheṇapiṇḍūpamasutta){: target="_blank" rel="noopener"}, Pheṇapiṇḍūpama Sutta
 >
-> 比丘们，比丘把本是无常的色蕴、受蕴、想蕴、行蕴、识蕴看作无常，这就是他的正见。正确地见时，他生起厌离。喜灭尽，贪就灭尽；贪灭尽，喜就灭尽。喜与贪灭尽，心就解脱，称为善解脱。  
+> 比丘们，比丘把本是无常的色蕴、受蕴、想蕴、行蕴、识蕴看作无常，这就是他的正见。正确地见时，他生起厌离。喜灭尽，贪就灭尽；贪灭尽，喜就灭尽。喜贪灭尽，心就解脱，称为善解脱。  
 > [SN 22.51 / S iii 51](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-43-52-attadipa/#9-sn-2251-喜尽经-nandikkhayasutta){: target="_blank" rel="noopener"}, Nandikkhaya Sutta
 >
 > 比丘们，如理作意色蕴。如实地认识色蕴的无常。当比丘如理作意色蕴并如实地认识色蕴的无常时，他对色蕴生起厌离。喜灭尽，贪就灭尽；贪灭尽，喜就灭尽……心就解脱，称为善解脱。
@@ -697,23 +697,23 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > “比丘们，你们认为眼是常还是无常？”
 >
-> “无常，尊者。”
+> “无常，大德。”
 >
 > “无常的是苦还是乐？”
 >
-> “苦，尊者。”
+> “苦，大德。”
 >
 > “那无常、苦、变易之法，是否适合看作‘这是我的，我是这个，这是我的自我’？”
 >
-> “不，尊者。”
+> “不，大德。”
 >
 > “比丘们，你们认为耳……鼻……舌……身……意……眼识……耳识……意识……眼触……意触……因眼触为缘而生起的受……因意触为缘而生起的受，无论是乐受、苦受还是不苦不乐受[\[114\]](#fn-fn114){:id="fr-fn114"}，是常还是无常？”
 >
-> “无常，尊者……”
+> “无常，大德……”
 >
 > “那无常、苦、变易之法，是否适合看作‘这是我的，我是这个，这是我的自我’？”
 >
-> “不，尊者……”
+> “不，大德……”
 >
 > “如是见时，多闻圣弟子生起厌离。”[\[115\]](#fn-fn115){:id="fr-fn115"}  
 > [SN 35.75 / S iv 48](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#2-sn-3575-为病比丘说法之二-dutiyagilānasutta){: target="_blank" rel="noopener"}, Dutiyagilāna Sutta
@@ -737,7 +737,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 比丘们，如理作意耳……鼻……意……色……声……法。  
 > [SN 35.158–159 / S iv 142-143](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-156-167-nandikkhaya/#3-sn-35158-内六处无常爱尽经-ajjhattaaniccanandikkhayasutta){: target="_blank" rel="noopener"}
 >
-> 某位比丘走近世尊……并对他说：“尊者，是否有一法，比丘一经舍弃它，就能舍弃无明，生起明？”
+> 某位比丘走近世尊……并对他说：“大德，是否有一法，比丘一经舍弃它，就能舍弃无明，生起明？”
 >
 > 〔佛陀回答说：〕“当比丘了知并看见眼……色……耳……声……意……法……意识……意触……因意触为缘而生起的受，无论是乐受、苦受还是不苦不乐受，都是无常的，这时他的无明就得以舍弃，明就生起了。”[\[116\]](#fn-fn116){:id="fr-fn116"}  
 > [SN 35.79 / S iv 49-50](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-74-83-gilana/#6-sn-3579-舍离无明之一-paṭhamaavijjāpahānasutta){: target="_blank" rel="noopener"}, Paṭhamaavijjāpahāna Sutta
@@ -751,15 +751,15 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 >
 > “比丘们，你们认为色蕴（受蕴等）是常还是无常？”
 >
-> “无常，尊者。”……
+> “无常，大德。”……
 >
 > “那无常的是苦还是乐？”
 >
-> “苦，尊者。”
+> “苦，大德。”
 >
 > “但是，如果不执取无常、苦、变易之法，乐和苦还能于内生起吗？”
 >
-> “不，尊者。”
+> “不，大德。”
 >
 > “如是见时，多闻圣弟子生起厌离。”  
 > [SN 22.150 / S iii 180-181](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-150-159-ditthi/#1-sn-22150-于内经-ajjhattasutta){: target="_blank" rel="noopener"}, Ajjhatta Sutta
@@ -773,7 +773,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 > 因此，比丘们，那造作是无常、有为、缘起而生的；那渴爱……那受……那触……那无明也是无常、有为、缘起而生的。比丘们，如是知、如是见，诸漏就立即断尽。[\[122\]](#fn-fn122){:id="fr-fn122"}  
 > [SN 22.81 / S iii 96-97](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}, Pālileyya Sutta
 >
-> 比丘们，当一位比丘保持正念和正知[\[123\]](#fn-fn123){:id="fr-fn123"}，勤奋、热忱、坚定地安住时，如果他生起乐受，他就会这样理解：“我生起了乐受。它是依缘而生的，并非独立存在。依缘于什么？依缘于这个身体。但这个身体是无常、有为、缘起而生的。所以，当此乐受依缘于无常、有为、缘起而生的身体而生起时，它怎么可能是常的呢？”他安住于观照身体和此乐受的无常，观照消逝、离贪、止息、舍弃。当他如此安住时，他对身体和此乐受的贪随眠便得以舍弃……
+> 比丘们，当一位比丘保持正念和正知[\[123\]](#fn-fn123){:id="fr-fn123"}，不放逸、热忱、坚定地安住时，如果他生起乐受，他就会这样理解：“我生起了乐受。它是依缘而生的，并非独立存在。依缘于什么？依缘于这个身体。但这个身体是无常、有为、缘起而生的。所以，当此乐受依缘于无常、有为、缘起而生的身体而生起时，它怎么可能是常的呢？”他安住于观照身体和此乐受的无常，观照消逝、离贪、止息、舍弃。当他如此安住时，他对身体和此乐受的贪随眠便得以舍弃……
 >
 > 当一位比丘保持正念……如果他生起苦受，他就会理解……他对身体和苦受的嗔随眠便得以舍弃。
 >
@@ -816,7 +816,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 *   遍知（pariññā）：彻底的了知，有三种：[\[131\]](#fn-fn131){:id="fr-fn131"}
     
 
-1.  知遍知（ñāta-pariññā）：指对特定属性的了知或识别。例如，了知“受”（vedanā），并知道它具有领纳所缘的特质；了知“想”（saññā），并知道想具有识别与界定的功能。行者了知“事物是什么”。
+1.  知遍知（ñāta-pariññā）：了知事物的特相，即认识每一种事物各自独有的性质。例如，了知“受”（vedanā），知道受以领纳所缘为特相；了知“想”（saññā），知道想以识别与界定为特相。行者了知“事物是什么”。
     
 2.  审察遍知（tīraṇa-pariññā）：审察，也就是运用更深层次的智慧，了知事物的共相，即它们遵循自然法则，并以无常、苦和无我为特征。例如，了知受和想都是不稳定、会变易、无我的。行者了知“事物是怎样的”。
     
@@ -868,7 +868,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 了知道圣谛：
 
 {:start="5"}
-5.  道非道智见清净（maggāmaggañāṇadassana-visuddhi）：根据三法印审察名法和色法。例如，审察色法的本性是无常（anicca）、苦（dukkha）和无我（anattā），然后同样地审察四种名蕴：受、想、行和识。这种审察遍及一切法群，例如十二处（āyatana）、十二缘起支（paṭiccasamuppāda）、三有（bhava）、四种禅那、四无量心（appamaññā）和八定（samāpatti），这些都不出五蕴范畴，一直审察到辨识出有为法的生灭。这种审察产生了初观（taruṇa-vipassanā）。此时，十种观的染污（vipassanūpakilesa）也可能生起，使人误以为自己已证悟，或执着于这些现象。这种误解会使修行走错方向。然而，具足正念与正知，就能辨别正道，不陷入这些染污。到了这一步，就成就了道非道智见清净。
+5.  道非道智见清净（maggāmaggañāṇadassana-visuddhi）：根据三法印审察名法和色法。例如，审察色法的本性是无常（anicca）、苦（dukkha）和无我（anattā），然后同样地审察四种名蕴：受、想、行和识。这种审察遍及一切法群，例如十二处（āyatana）、十二缘起支（paṭiccasamuppāda）、三有（bhava）、四种禅那、四无量心（appamaññā）和八定（samāpatti），这些都不出五蕴范畴，一直审察到辨识出有为法的生灭。这种审察产生了初观（taruṇa-vipassanā）。此时，观的十种染污（vipassanūpakilesa）也可能生起，使人误以为自己已证悟，或执着于这些现象。这种误解会使修行走错方向。然而，具足正念与正知，就能辨别正道，不陷入这些染污。到了这一步，就成就了道非道智见清净。
     
     《清净道论》中关于此清净层次有一些复杂的段落。产生此清净所需的观的层次称为“理趣观”（naya-vipassanā），也就是依循《巴利三藏》所示的方式来观照。例如，可以审察某个色法（rūpa），无论是过去、现在或未来，内或外等等，都无一例外是无常的。这也称为“集思惟”（kalāpa-sammasana）。[\[137\]](#fn-fn137){:id="fr-fn137"}在此清净阶段生起的智有时称为（3）思惟智（sammasana-ñāṇa），也就是依三法印审察名色法的智慧。
     
@@ -909,7 +909,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 禅那将在“正定”一节中更详细地讨论，[\[138\]](#fn-fn138){:id="fr-fn138"}不过既然此处已经提到，先介绍一些基本内容。
 
-经文中的标准一组是四种色界禅那。阿毗达摩把四种禅那扩展为五种禅那，其中的第五禅相当于原来的第四禅。四种禅那的分法称为四禅法（jhāna-catukkanaya），五种禅那的分法称为五禅法（jhāna-pañcakanaya）。
+经文中的标准一组是四种色界禅那。阿毗达摩把四种禅那扩展为五种禅那，其中的第五禅相当于原来的第四禅。四种禅那的分法称为四禅分法（jhāna-catukkanaya），五种禅那的分法称为五禅分法（jhāna-pañcakanaya）。
 
 “禅那”意为“专注”“禅修”，是一种高度集中的状态，心专注于一个所缘。依其精细、深浅和强弱，这种集中分为不同层次，可由当时具有的心所来判定。这些心所是：寻（vitakka）、伺（vicāra）、喜（pīti）、乐（sukha）、舍（upekkhā）和心一境性（ekaggatā）。四种色界禅那具有以下禅支：
 
@@ -1039,7 +1039,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 
 ## 附录六：想受灭尽定
 
-《清净道论》中有一段话讲到即将入想受灭尽定（nirodha-samāpatti）的比丘，读者不应被这段话误导：
+《清净道论》中有一段话讲到即将入灭尽定（nirodha-samāpatti）的比丘，读者不应被这段话误导：
 
 > 让我在现世以无心念活动的状态，证入与涅槃〔相似〕的灭尽定（nirodha-samāpatti），安住于乐。  
 > Vism. 705
@@ -1171,10 +1171,10 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[37\] 例如 [MN 52 / M i 350-352](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-052-atthakanagara/){: target="_blank" rel="noopener"}；[MN 64 / M i 436](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-064-mahamalukya/){: target="_blank" rel="noopener"}；[AN 11.16 / A v 343-346](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#6-an-1116-八城居士-aṭṭhakanāgarasutta){: target="_blank" rel="noopener"}。另参见 [MN 25 / M i 159-160](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-025-nivapa/){: target="_blank" rel="noopener"}；[MN 113 / M iii 45](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-113-sappurisa/){: target="_blank" rel="noopener"}；[AN 9.41 / A iv 438-448](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#10-an-941-多梨富沙居士经-tapussasutta){: target="_blank" rel="noopener"}。须注意，禅那等至（jhāna-samāpatti）有时以方便说（pariyāya）称为现法涅槃（diṭṭhadhamma-nibbāna），意指禅那期间烦恼暂时止息。关于灭尽定（nirodha-samāpatti），详见附录六。[&nbsp;↩&nbsp;](#fr-fn37)
 {: id="fn-fn37"}
 
-\[38\] 四色界禅作为现法乐住的境界，例如 [MN 107 / M iii 4](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}；[AN 8.30 / A iv 231-232](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#10-an-830-阿那律八大人觉经-anuruddhamahāvitakkasutta){: target="_blank" rel="noopener"}；[AN 10.30 / A v 68](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#10-an-1030-拘萨罗国之二-dutiyakosalasutta){: target="_blank" rel="noopener"}；[AN 11.14 / A v 339](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#4-an-1114-须菩提-subhūtisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn38)
+\[38\] 四种色界禅那作为现法乐住的境界，例如 [MN 107 / M iii 4](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-107-ganakamoggallana/){: target="_blank" rel="noopener"}；[AN 8.30 / A iv 231-232](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#10-an-830-阿那律八大人觉经-anuruddhamahāvitakkasutta){: target="_blank" rel="noopener"}；[AN 10.30 / A v 68](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#10-an-1030-拘萨罗国之二-dutiyakosalasutta){: target="_blank" rel="noopener"}；[AN 11.14 / A v 339](https://aipali.true-dhamma.com/sutta/an/nipata-11/an-11-011-021-anussati/#4-an-1114-须菩提-subhūtisutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn38)
 {: id="fn-fn38"}
 
-\[39\] 四色界禅那和四无色界禅那作为天住：[DN 33 / D iii 220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；DA. III. 1006。[&nbsp;↩&nbsp;](#fr-fn39)
+\[39\] 四种色界禅那和四种无色界禅那作为天住：[DN 33 / D iii 220](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；DA. III. 1006。[&nbsp;↩&nbsp;](#fr-fn39)
 {: id="fn-fn39"}
 
 \[40\] 八定加上想受灭尽定（saññāvedayita-nirodha），例如 [DN 33 / D iii 265](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 44 / M i 301-302](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-05-culayamaka/mn-044-culavedalla/){: target="_blank" rel="noopener"}；[SN 16.9 / S ii 212](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-16-kassapa/sn-16-kassapa/#19-sn-169-定与胜智经-jhānābhiññasutta){: target="_blank" rel="noopener"}；[AN 1.435–442 / A i 41](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#111-an-1435-442-八解脱等八经){: target="_blank" rel="noopener"}；[AN 9.33 / A iv 410-414](https://aipali.true-dhamma.com/sutta/an/nipata-09/an-09-032-041-maha/#2-an-933-次第住定经-anupubbavihārasamāpattisutta){: target="_blank" rel="noopener"}；Vbh. 335, 342-343。[&nbsp;↩&nbsp;](#fr-fn40)
@@ -1222,7 +1222,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[54\] 也就是说，他是一位阿那含（anāgāmī）。[&nbsp;↩&nbsp;](#fr-fn54)
 {: id="fn-fn54"}
 
-\[55\] 因此包括四色界禅那和前三种无色界禅那。[&nbsp;↩&nbsp;](#fr-fn55)
+\[55\] 因此包括四种色界禅那和前三种无色界禅那。[&nbsp;↩&nbsp;](#fr-fn55)
 {: id="fn-fn55"}
 
 \[56\] 参见 MA. IV. 91。详见附录二。[&nbsp;↩&nbsp;](#fr-fn56)
@@ -1399,7 +1399,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[113\] 这段文字略有变动，见于多处经文；参见 [SN 35.186–221 / S iv 151-155](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-168-227-satthipeyyala/#9-sn-35186-内六处过去无常经-ajjhattātītāniccasutta){: target="_blank" rel="noopener"}。在 [SN 35.235 / S iv 170](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-228-237-samudda/#8-sn-35235-燃烧经-ādittapariyāyasutta){: target="_blank" rel="noopener"} 中，这种观照扩展到涵盖六种识（viññāṇa）、六种触（phassa）和三种受（vedanā）——乐受、苦受和不苦不乐受。[&nbsp;↩&nbsp;](#fr-fn113)
 {: id="fn-fn113"}
 
-\[114\] 在对尊者罗睺罗的教导中，“任何以眼触为缘而生起的受……无论是乐受、苦受，还是不苦不乐受”这一部分换成了“凡以眼触为缘而生起、属于受蕴、想蕴、行蕴、识蕴的一切”（[SN 35.121 / S iv 106-107](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#8-sn-35121-教诫罗睺罗经-rāhulovādasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn114)
+\[114\] 在对尊者罗睺罗的教导中，“因眼触为缘而生起的受……无论是乐受、苦受还是不苦不乐受”这一部分换成了“凡以眼触为缘而生起、属于受蕴、想蕴、行蕴、识蕴的一切”（[SN 35.121 / S iv 106-107](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-114-123-lokakamaguna/#8-sn-35121-教诫罗睺罗经-rāhulovādasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn114)
 {: id="fn-fn114"}
 
 \[115\] 这段文字的细微变动可见于：[SN 35.32 / S iv 24-25](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-23-32-sabba/#10-sn-3532-有效熄灭六想之二-dutiyasamugghātasappāyasutta){: target="_blank" rel="noopener"}；[SN 35.62 / S iv 34](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-53-62-avijja/#10-sn-3562-灭尽一切取著之二-dutiyasabbupādānapariyādānasutta){: target="_blank" rel="noopener"}；[SN 35.71 / S iv 43](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#9-sn-3571-如实知见六触处经之一-paṭhamachaphassāyatanasutta){: target="_blank" rel="noopener"}；[SN 35.73 / S iv 44-45](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-63-73-migajala/#11-sn-3573-如实知见六触处经之三-tatiyachaphassāyatanasutta){: target="_blank" rel="noopener"}；[SN 35.86 / S iv 54-55](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-84-93-channa/#3-sn-3586-简约经-saṃkhittadhammasutta){: target="_blank" rel="noopener"}；[SN 35.89 / S iv 63-64](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-84-93-channa/#6-sn-3589-婆醯迦经-bāhiyasutta){: target="_blank" rel="noopener"}；[SN 35.150 / S iv 135](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-146-155-navapurana/#5-sn-35150-有益涅槃之道经-nibbānasappāyapaṭipadāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn115)
@@ -1423,7 +1423,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[121\] [SN 22.151–158 / S iii 181-187](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-150-159-ditthi/#2-sn-22151-我所经-etaṃmamasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn121)
 {: id="fn-fn121"}
 
-\[122\] “视色蕴（受蕴、想蕴等）为我”这一短语有多种变体（参见 [SN 22.81 / S iii 97-99](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn122)
+\[122\] “将色蕴（受蕴、想蕴等）看作自我”这一短语有多种变体（参见 [SN 22.81 / S iii 97-99](https://aipali.true-dhamma.com/sutta/sn/vagga-3-khandha/samyutta-22-khandha/sn-22-73-82-khajjaniya/#9-sn-2281-波陀聚落经-pālileyyasutta){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn122)
 {: id="fn-fn122"}
 
 \[123\] 行者修行四念住。[&nbsp;↩&nbsp;](#fr-fn123)
@@ -1474,7 +1474,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[138\] 第十八章“禅定道支”。[&nbsp;↩&nbsp;](#fr-fn138)
 {: id="fn-fn138"}
 
-\[139\] 参见第七章“觉悟者”。[&nbsp;↩&nbsp;](#fr-fn139)
+\[139\] \[本条脚注待删除\]参见第七章“觉悟者”。[&nbsp;↩&nbsp;](#fr-fn139)
 {: id="fn-fn139"}
 
 \[140\] [MN 108 / M iii 13-14](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-01-devadaha/mn-108-gopakamoggallana/){: target="_blank" rel="noopener"}, Gopakamoggallāna Sutta。[&nbsp;↩&nbsp;](#fr-fn140)
@@ -1633,7 +1633,7 @@ title: 第八章：止与观 | 佛法 | Buddhadhamma
 \[191\] VismṬ.: Paññābhāvanānisaṁsaniddesavaṇṇanā, Nirodhasamāpattikathāvaṇṇanā。[&nbsp;↩&nbsp;](#fr-fn191)
 {: id="fn-fn191"}
 
-\[192\] 译者注：灭尽定（nirodha-samāpatti）亦称想受灭（saññāvedayita-nirodha）。[&nbsp;↩&nbsp;](#fr-fn192)
+\[192\] 译者注：灭尽定（nirodha-samāpatti）全称想受灭尽定（saññāvedayita-nirodha）。[&nbsp;↩&nbsp;](#fr-fn192)
 {: id="fn-fn192"}
 
 \[193\] AA. IV. 207 说涅槃是烦恼的终结（kilesa-nibbāna）。[&nbsp;↩&nbsp;](#fr-fn193)

@@ -124,7 +124,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
 *   《弥兰王问经》（Milindapañha），约佛历 500 年（公元 43 年）由那先长老撰写。
     
-    *   《弥兰陀的问题》（Milinda’s Questions），I.B. Horner 译，2 卷（牛津：巴利圣典协会，第一卷：1963, 1990；第二卷：1964, 1991）。
+    *   《弥兰陀的问题》（Milinda’s Questions），I.B. Horner 译，2 卷（牛津：巴利圣典协会，第一卷 1963, 1990；第二卷 1964, 1991）。
     
     *   《弥兰陀王之辩》（The Debate of King Milinda），佩萨拉比丘（Bhikkhu Pesala）编辑，节略版，Antony Rowe Ltd.，1990。
     
