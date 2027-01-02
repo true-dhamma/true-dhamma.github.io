@@ -12,19 +12,19 @@ title: 附录：心、识、意 | 佛法 | Buddhadhamma
 
 心（citta）的定义与意（mano）的定义密切相关，如下段经文所示：
 
-> 所谓“意”（mano），就是心（citta）、意（mano）、意所（mānasa）、心（hadaya）、明净（paṇḍara）、意（mana）、意处（manāyatana）、意根（manindriya）、识（viññāṇa）、识蕴（viññāṇa-khandha）以及由触所生的意识界（manoviññāṇa-dhātu）。这就是所谓的“意”（mano）。
+> 所谓“意”（mano），就是心（citta）、意（mano）、意所（mānasa）、内心（hadaya）、明净（paṇḍara）、意（mano）、意处（manāyatana）、意根（manindriya）、识（viññāṇa）、识蕴（viññāṇa-khandha）以及由触所生的意识界（manoviññāṇa-dhātu）。这就是所谓的“意”（mano）。
 >
-> Manoti yaṁ cittaṁ mano mānasaṁ hadayaṁ paṇḍaraṁ mano manāyatanaṁ manindriyaṁ viññāṇaṁ viññāṇakhandho tajjā manoviññāṇadhātu ayaṁ vuccati mano.[\[2\]](#fn-fn2){:id="fr-fn2"}  
-> Nd1. 3
+> Manoti yaṁ cittaṁ mano mānasaṁ hadayaṁ paṇḍaraṁ mano manāyatanaṁ manindriyaṁ viññāṇaṁ viññāṇakkhandho tajjā manoviññāṇadhātu ayaṁ vuccati mano.[\[2\]](#fn-fn2){:id="fr-fn2"}  
+> Nd. I. 3
 
 然而，在义注中，心（citta）通常定义如下：
 
-> “心”（citta）一词的定义是：之所以称为 citta，是因为它思惟所缘，意思是它充分识知所缘。
+> “心”（citta）一词的定义是：之所以称为 citta，是因为它思惟所缘，意思是它识知所缘。
 >
 > Cittanti ārammaṇaṁ cintetīti cittaṁ vijānātīti attho.  
 > 例如 DhsA. 63
 
-请注意，“充分识知”（vijānāti）正是识（viññāṇa）的动词形式。
+请注意，“识知”（vijānāti）正是识（viññāṇa）的动词形式。
 
 这个义注的定义不必过分重视，这里只是作为补充信息添加。
 
@@ -32,13 +32,13 @@ title: 附录：心、识、意 | 佛法 | Buddhadhamma
 
 如上所述，这三个术语的含义基本相同。但在实际用法上，它们的意义范围略有差异。
 
-viññāṇa 一词通常在狭义上使用，专门指了知所缘（ārammaṇa）的因素，并不包括接触所缘时同时生起的受、想、行等，因此通常译为“识”。可以说，它纯属专门术语。viññāṇa 指五蕴中的识蕴（viññāṇa-khandha）；它不包括受（vedanā）、想（saññā）和行（saṅkhāra），这些在阿毗达摩中统称为心所（cetasika）。
+viññāṇa 一词通常在狭义上使用，专门指识知所缘（ārammaṇa）的那一部分，并不包括接触所缘时同时生起的受、想、行等，因此通常译为“识”。可以说，它纯属专门术语。viññāṇa 指五蕴中的识蕴（viññāṇa-khandha）；它不包括受（vedanā）、想（saññā）和行（saṅkhāra），这些在阿毗达摩中统称为心所（cetasika）。
 
-“心”（citta）一词在经典中经常使用。它是一个常见的日常用语，既可用于狭义的特定所指，也可用于广义的统称，此时它本身就涵盖了其他因素。
+“心”（citta）一词在经典中经常使用。它是一个常见的日常用语，既可用于狭义的特定所指，也可用于广义的统称，此时它本身就涵盖了其他心所。
 
 阿毗达摩在狭义上使用“心”（citta）一词，对应于五蕴中的“识”（viññāṇa）一词。如上所述，阿毗达摩把其余三个名蕴（nāma-khandha），也就是与心同时生起、属于心的受（vedanā）、想（saññā）和行（saṅkhāra），统称为心所（cetasika）。
 
-然而，在日常语言或口语中，不必把这个因素归为心（citta）、那个因素归为某种心所，只用“心”这一个词统称即可，它本身就包含了心所。例如，可以说“培育心”“将心安立于正念”等。
+然而，在日常语言或口语中，不必把这一部分归为心（citta）、那一部分归为某种心所，只用“心”这一个词统称即可，它本身就包含了心所。例如，可以说“培育心”“将心安立于正念”等。
 
 在日常语言中，“意”（mano，或作 mana）一词可以泛指，与心（citta）相近。但在专门或狭义的用法中，它指的是识知法所缘（dhammārammaṇa）的处（āyatana）或根（indriya），此时通常使用完整术语意处（manāyatana）和意根（manindriya）。此外，阿毗达摩中也解释说，意（mano）或意处（manāyatana）等同于“有分心”（bhavaṅga-citta）。
 
@@ -50,7 +50,7 @@ viññāṇa 一词通常在狭义上使用，专门指了知所缘（ārammaṇ
 
 然而，如果把并非真实存在的事物也包括进来，那么超越或脱离五蕴之物，除了超越五蕴的状态（khandha-vinimutta，即涅槃）之外，还有概念（paññatti，又译“施设”）。因为概念出于人为约定，究竟而言并不存在，所以也在五蕴之外。[\[3\]](#fn-fn3){:id="fr-fn3"}
 
-佛陀曾用“心达无为”（visaṅkhāragataṁ cittaṁ，即心达涅槃）这一表达。此处必须小心。人们可能会误解这段经文，以为证入或证得涅槃的心（citta）超越了五蕴。对这段经文有一种解释，说其意思是心不以有为法（saṅkhāra）为所缘，而是识知或体证涅槃。心“达”到涅槃时，性质发生了转化，虽然这不同于平常缘取所缘的方式，但心并没有变成涅槃，也没有与涅槃合一。这就是此表达的全部含义。
+佛陀曾用“心达离行”（visaṅkhāragataṁ cittaṁ，即心达涅槃）这一表达。此处必须小心。人们可能会误解这段经文，以为证入或证悟涅槃的心（citta）超越了五蕴。对这段经文有一种解释，说其意思是心不以诸行（saṅkhāra）为所缘，而是识知或体证涅槃。心“达”到涅槃时，性质发生了转化，虽然这不同于平常缘取所缘的方式，但心并没有变成涅槃，也没有与涅槃合一。这就是此表达的全部含义。
 
 ## 识界（Viññāṇa-dhātu）与涅槃界（Nibbāna-dhātu）
 
@@ -73,7 +73,7 @@ viññāṇa 一词通常在狭义上使用，专门指了知所缘（ārammaṇ
 > 9.  鼻识界（ghānaviññāṇa-dhātu）
 > 10. 舌界（jivhā-dhātu）
 > 11. 味界（rasa-dhātu）
-> 12. 舌识界（jivhāviññāṇadhātu）
+> 12. 舌识界（jivhāviññāṇa-dhātu）
 > 13. 身界（kāya-dhātu）
 > 14. 触界（phoṭṭhabba-dhātu）
 > 15. 身识界（kāyaviññāṇa-dhātu）
@@ -83,7 +83,7 @@ viññāṇa 一词通常在狭义上使用，专门指了知所缘（ārammaṇ
 >
 > 由于了知和看见这十八种界，比丘便可称为善巧于界。
 >
-> Aṭṭhārasa kho imā ānanda dhātuyo cakkhudhātu rūpadhātu cakkhuviññāṇadhātu sotadhātu saddadhātu sotaviññāṇadhātu ghānadhātu gandhadhātu ghānaviññāṇa-dhātu jivhādhātu rasadhātu jivhāviññāṇadhātu kāyadhātu phoṭṭhabba-dhātu kāyaviññāṇadhātu manodhātu dhammadhātu manoviññāṇadhātu imā kho ānanda aṭṭhārasa dhātuyo yato jānāti passati ettāvatāpi kho ānanda dhātukusalo bhikkhūti alaṁ vacanāyāti.
+> Aṭṭhārasa kho imā ānanda dhātuyo cakkhudhātu rūpadhātu cakkhuviññāṇadhātu sotadhātu saddadhātu sotaviññāṇadhātu ghānadhātu gandhadhātu ghānaviññāṇadhātu jivhādhātu rasadhātu jivhāviññāṇadhātu kāyadhātu phoṭṭhabbadhātu kāyaviññāṇadhātu manodhātu dhammadhātu manoviññāṇadhātu imā kho ānanda aṭṭhārasa dhātuyo yato jānāti passati ettāvatāpi kho ānanda dhātukusalo bhikkhūti alaṁ vacanāyāti.
 > [MN 115 / M iii 62](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-115-bahudhatuka/){: target="_blank" rel="noopener"}, Bahudhātuka Sutta
 
 涅槃，或称为涅槃的自然状态（sabhāva），属于法界（dhamma-dhātu）的范畴，也就是意识（mano-viññāṇa）所缘取的对象，即通过意识而知的事物。这就是识界（viññāṇa-dhātu）和涅槃界（nibbāna-dhātu）这两个术语的全部含义。
@@ -104,7 +104,7 @@ viññāṇa 一词通常在狭义上使用，专门指了知所缘（ārammaṇ
 \[2\] 这段经文在阿毗达摩典籍中经常被引用，例如 Vbh. 144。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
-\[3\] 译者注：关于这个主题的更多内容，请参见第三章“三法印”附录二。[&nbsp;↩&nbsp;](#fr-fn3)
+\[3\] 译者注：关于这个主题的更多内容，请参阅第三章“三法印”附录二。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
 \[4\] 译者注：发音为“poo roo”。[&nbsp;↩&nbsp;](#fr-fn4)

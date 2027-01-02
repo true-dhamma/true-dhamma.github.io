@@ -38,7 +38,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
     
     2.  离不与取（adinnādānā veramaṇī）。
     
-    3.  离欲邪行（kāmesumicchācārā veramaṇī）。
+    3.  离邪淫（kāmesumicchācārā veramaṇī）。
     
 3.  比丘们，什么是正命？以下称为正命：圣弟子舍弃邪命[\[1\]](#fn-fn1){:id="fr-fn1"}，以正命谋生。[\[2\]](#fn-fn2){:id="fr-fn2"}
     
@@ -89,7 +89,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
     
 2.  舍弃不与取（adinnādāna），戒绝不与取。他人的财物，无论放在家中还是林中，他都不起盗心去拿。
     
-3.  舍弃欲邪行（kāmesumicchācāra），戒绝欲邪行。他不侵犯以下女子：受父母、兄弟姐妹或亲属保护的女子；受法保护（例如有法定监护）的女子；有丈夫的女子；法律禁止侵犯的女子；乃至已订婚的女子。
+3.  舍弃邪淫（kāmesumicchācāra），戒绝邪淫。他不侵犯以下女子：受父母、兄弟姐妹或亲属保护的女子；受法保护（例如有法定监护）的女子；有丈夫的女子；法律禁止侵犯的女子；乃至已订婚的女子。
     
 
 二、四种语净化：
@@ -138,7 +138,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 这些学者还说，佛教虽然教导慈与悲，这些品质却只停留在心里。他们引用《巴利三藏》中的段落来支持自己的看法，认为佛教的教导完全是否定性的。例如，他们引用尊者舍利弗（Sāriputta）对正业（sammā-kammanta）所下的定义：
 
-> 贤友们，什么是正业？离杀生、离不与取、离欲邪行，这称为正业。[\[6\]](#fn-fn6){:id="fr-fn6"}  
+> 贤友们，什么是正业？离杀生、离不与取、离邪淫，这称为正业。[\[6\]](#fn-fn6){:id="fr-fn6"}  
 > [MN 141 / M iii 251-252](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-04-vibhanga/mn-141-saccavibhanga/){: target="_blank" rel="noopener"}, Saccavibhaṅga Sutta
 
 只要了解这些道支在实践中的真正含义，比如十善业道对道德行为的阐述，就会看出：这些学者若是出于善意提出批评，他们所掌握的显然只是零散的片段，并没有从整体上理解佛法。很明显，以这些道支为基础的戒行体系，并不只是“否定性的”“消极被动的”“主观的”，也不只是“停留在思想上的伦理”。
@@ -236,7 +236,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 诸道支完全配合而达到的圆满，称为“诸法和合”（dhamma-sāmaggī）。即使到了最高层次，也就是完全觉悟，也必须有诸道支这样的配合。明白了这一点，即使专注于戒行道支，也不会忘记其余的道支，以及它们各自的作用。
 
-十善业道的教导把道支展开，使所有人都能运用，这十项称为人法（manussa-dhamma），即成就真正人性的法。从这项教导中不难看出，戒总是伴随着修心和修慧：前七项属于戒，第八、第九项属于定，第十项属于慧（另一种归法参见附录四）。
+十善业道的教导把道支展开，使所有人都能运用，这十项称为人法（manussa-dhamma），即成就真正人性的法。从这项教导中不难看出，戒总是伴随着修心和修慧：前七项属于戒，第八、第九项属于定，第十项属于慧（另一种归法参阅附录四）。
 
 然而，五戒虽被视为最低限度的戒，却只涵盖戒，不涵盖定和慧。可见单凭五戒，还不足以在佛法之道上真正前进。所以说是最低限度：还做不到别的，至少要远离恶行，使人们能够相安共处，不致过多地互相伤害。
 
@@ -251,7 +251,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 > 1.  女子如何成就信心（saddhā）？……在此，女子具足信心。她信如来的觉悟（tathāgatabodhi-saddhā），如此信解：“世尊是阿罗汉……”
 > 2.  女子如何成就戒行（sīla）？……在此，女子戒绝杀生……戒绝不与取……戒绝邪淫……戒绝妄语……戒绝酒和麻醉品这些放逸之因……
 > 3.  女子如何成就布施（cāga）？……在此，女子居家，心无悭吝垢染，慷慨舍施，随时伸手给予，乐于舍弃，有求必应，乐于施予和分享……
-> 4.  女子如何成就智慧（paññā）？……在此，女子有智慧；她具足洞察生灭的圣慧，能穿透烦恼，正确地导向苦的灭尽……
+> 4.  女子如何成就智慧（paññā）？……在此，女子有智慧；她具备洞察生灭的圣慧，能穿透烦恼，导向苦的彻底灭尽……
 >
 > [AN 8.49 / A iv 269-271](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-041-050-uposatha/#9-an-849-此世胜福之一经-paṭhamaidhalokikasutta){: target="_blank" rel="noopener"}, Paṭhamaidhalokika Sutta
 
@@ -288,7 +288,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
     
     2.  舍弃不与取（adinnādāna），不偷盗；这一项与正命或布施（dāna）相配。
     
-    3.  舍弃欲邪行（kāmesumicchācāra），不邪淫；这一项也包括知足于自己的配偶（sadāra-santosa）。
+    3.  舍弃邪淫（kāmesumicchācāra），不做违背性道德的事；这一项也包括知足于自己的配偶（sadāra-santosa）。
     
     
     
@@ -439,7 +439,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 ## 增进生命与社会的德行
 
-义注说，佛陀在《善生经》（Siṅgālaka Sutta）中所讲的全部内容，都是在家人的律，或者说普遍的道德规范。[\[20\]](#fn-fn20){:id="fr-fn20"}这一教导可以概括如下：
+义注说，佛陀在《善生经》（Siṅgāla Sutta）中所讲的全部内容，都是在家人的律，或者说普遍的道德规范。[\[20\]](#fn-fn20){:id="fr-fn20"}这一教导可以概括如下：
 
 ### 第一节：免于十四种恶行
 
@@ -569,7 +569,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
     
 3.  把技艺学问完整地传授给弟子。
     
-4.  向朋友和同事推荐弟子。
+4.  向朋友和同伴推荐弟子。
     
 5.  在各方面保护弟子，指导他们怎样真正运用所学、谋生立业。
     
@@ -808,11 +808,11 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 国王又说，这些财宝中光金币就有八百万，银子还不算在内。可是这人在世时，只吃碎米配酸粥，穿三件粗布衣，乘一辆破旧的小车，车篷只是一片树叶。佛陀回答：
 
-> 大王，正是如此！非善士得到大量财富后，既不使自己快乐满足，也不使父母……妻儿……仆人、工人和雇员……朋友和同事快乐满足；他也不供养沙门、婆罗门，而这种供养能带来崇高的果报，有助于生天，导向安乐，通往天界。
+> 大王，正是如此！非善士得到大量财富后，既不使自己快乐满足，也不使父母……妻儿……仆人、工人和雇员……朋友和同伴快乐满足；他也不供养沙门、婆罗门，而这种供养能带来崇高的果报，有助于生天，导向安乐，通往天界。
 >
 > 他的财富没有好好使用，国王会没收，盗贼会偷走，火会烧毁，水会冲走，或者不肖子孙会拿走。这样，没有好好使用的财富就白白浪费了，派不上用场。就像无人居住之处的莲花池，池水清澈、凉爽、新鲜、洁净，有好的渡口，令人喜爱，却没有人来取水、饮用、沐浴，或作任何用途。
 >
-> 但善士得到大量财富后，会使自己快乐满足，也使父母……妻儿……仆人、工人和雇员……朋友和同事快乐满足；他也供养沙门、婆罗门，这种供养能带来崇高的果报，有助于生天，导向安乐，通往天界。
+> 但善士得到大量财富后，会使自己快乐满足，也使父母……妻儿……仆人、工人和雇员……朋友和同伴快乐满足；他也供养沙门、婆罗门，这种供养能带来崇高的果报，有助于生天，导向安乐，通往天界。
 >
 > 他的财富好好使用了，国王不会没收，盗贼偷不走，火烧不毁，水冲不走，不肖子孙也拿不走。这样，好好使用的财富就派上了用场，不会白白浪费。就像离村庄或城镇不远的莲花池，池水清澈、凉爽、新鲜、洁净，有好的渡口，令人喜爱；人们来取水、饮用、沐浴，作种种用途。
 >
@@ -911,7 +911,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 佛陀对给孤独长者（Anāthapiṇḍika）的下面这段教导，讲的就是简称“居士四乐”的原则：
 
-> 居士啊，有这四种乐，享受欲乐的居士应根据时机和场合，持续地去追求。哪四种呢？拥有之乐（atthi-sukha）、用财之乐（bhoga-sukha）、无债之乐（anaṇa-sukha）和无过之乐（anavajja-sukha）。
+> 居士啊，有这四种乐，是享受欲乐的居士应当时时获得的。哪四种呢？拥有之乐（atthi-sukha）、用财之乐（bhoga-sukha）、无债之乐（anaṇa-sukha）和无过之乐（anavajja-sukha）。
 >
 > 什么是拥有之乐呢？在此，善男子拥有以勤奋努力获得、以自己的臂力积聚、以自己的汗水挣得、如法正当得来的财富。他想到：“我有以勤奋努力……如法正当得来的财富”，就感到安乐和喜悦。这称为拥有之乐。
 >
@@ -941,7 +941,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 >
 > 在此，圣弟子用以勤奋努力获得、以自己的臂力积聚、以自己的汗水挣得、如法正当得来的财富，使自己快乐满足，好好维持自己的安乐；他使自己的父母……妻儿……仆人、工人和雇员快乐满足，并妥善地维持他们的安乐。这是应从财富中得到的第一种利益。
 >
-> 在此，圣弟子用以勤奋努力……如法正当得来的财富，使自己的朋友和同事快乐满足，并妥善地维持他们的安乐。这是应从财富中得到的第二种利益。
+> 在此，圣弟子用以勤奋努力……如法正当得来的财富，使自己的朋友和同伴快乐满足，并妥善地维持他们的安乐。这是应从财富中得到的第二种利益。
 >
 > 在此，圣弟子用以勤奋努力……如法正当得来的财富，防范火灾、水灾、国王、盗贼以及不肖子孙可能带来的危险，保护自己的财富，使自己安全。这是应从财富中得到的第三种利益。
 >
@@ -1268,7 +1268,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 下面来探讨戒（sīla）的这两种区分：[\[78\]](#fn-fn78){:id="fr-fn78"}
 
-1.  法层面的戒：指依人的行为应有的理想、自然的状态而教导的道德行为原则，涵盖身体行为、言语和生计。人遵循或违反这些原则，会直接得到好或坏的结果，对自然法则负责。这里戒（sīla）的相关定义是：“已成为一个人惯常的、正常的行为方式，或已成为个人素质的道德行为和道德规范。”
+1.  法（dhamma）层面的戒：指依人的行为应有的理想、自然的状态而教导的道德行为原则，涵盖身体行为、言语和生计。人遵循或违反这些原则，会直接得到好或坏的结果，对自然法则负责。这里戒（sīla）的相关定义是：“已成为一个人惯常的、正常的行为方式，或已成为个人素质的道德行为和道德规范。”
     
 2.  律（vinaya）层面的戒：为引导人们的行为合乎特定团体或社会的目标而制定的一套规则和规定，属于社会立法。这套管理和监督体系，还包括惩罚违犯者的手段；这种惩罚，与自然法则带来的后果是两回事。
     
@@ -1319,7 +1319,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
     
 2.  离不与取（adinnādānā veramaṇī）。
     
-3.  离欲邪行（kāmesumicchācārā veramaṇī）。
+3.  离邪淫（kāmesumicchācārā veramaṇī）。
     
 4.  离妄语（musāvādā veramaṇī）。
     
@@ -1343,7 +1343,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 > **附注 17.5　在家人的律**
 > {: id="note-17-5"}
 >
-> 此律又称 āgāriya-vinaya，意思相同。《善生经》（Siṅgālaka Sutta 或 Sigālovāda Sutta）见于《长部》[DN 31 / D iii 180-193](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}，内容包括：
+> 此律又称 āgāriya-vinaya，意思相同。《善生经》（Siṅgāla Sutta，又称 Sigālovāda Sutta）见于《长部》[DN 31 / D iii 180-193](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-31-singala/){: target="_blank" rel="noopener"}，内容包括：
 >
 > 1.  舍弃四种行为垢染（kamma-kilesa）；
 > 2.  戒除四种偏袒；
@@ -1511,7 +1511,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 前一条学处缘起于一次饥荒。当时一群比丘为了不费力地得到食物，商定互相称赞对方的德行，有时属实，有时不实，例如说：“这位比丘已证得禅那”，“这位比丘是须陀洹”，“这位比丘是阿罗汉”，“这位比丘已证得六神通”。结果，虔诚的居士为他们备办了丰盛的饮食。佛陀得知此事，制定了这条学处，说为了果腹而夸耀非凡品质是不得体的；又严厉呵责那些妄称证得的比丘，称他们为世上最卑劣的盗贼。
 
-另有一条类似的学处，禁止比丘向居士显示神通，违者犯恶作（dukkaṭa）罪。[\[105\]](#fn-fn105){:id="fr-fn105"}这条学处缘起于一位富商：他把一只檀香木钵挂在长竹竿的顶端，放话说，谁是阿罗汉、真有神通，只要能腾空取下，这只钵就归谁。尊者宾头卢·颇罗堕（Piṇḍola Bhāradvāja）听说后，为维护佛教的声誉，腾空取下了钵，王舍城（Rājagaha）的居民为之轰动惊叹。佛陀随后制定学处，呵责宾头卢·颇罗堕为了一只不值什么钱的钵而显示神通，把这种行为比作女人为了区区一枚钱币而暴露身体。
+另有一条类似的学处，禁止比丘向居士展示神通，违者犯恶作（dukkaṭa）罪。[\[105\]](#fn-fn105){:id="fr-fn105"}这条学处缘起于一位富商：他把一只檀香木钵挂在长竹竿的顶端，放话说，谁是阿罗汉、真有神通，只要能腾空取下，这只钵就归谁。尊者宾头卢·颇罗堕（Piṇḍola Bhāradvāja）听说后，为维护佛教的声誉，腾空取下了钵，王舍城（Rājagaha）的居民为之轰动惊叹。佛陀随后制定学处，呵责宾头卢·颇罗堕为了一只不值什么钱的钵而展示神通，把这种行为比作女人为了区区一枚钱币而暴露身体。
 
 在制定这些学处之前，佛陀就说过，为了物质利益、恭敬或个人好处而夸耀自己的功德、技能和特殊能力，是不恰当的。到了明确制定具体学处时，他指出，不只是为了求利养恭敬，无论出于什么原因夸耀或显示自己的功德和能力，都是过失。
 
@@ -1605,7 +1605,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 
 佛陀般涅槃后，婆罗门雨行（Vassakāra）问尊者阿难：
 
-> 尊者阿难，乔达摩大师（Gotama）可曾指定哪位比丘，说“我去世后，他就是你们的依止”，而你们现在正依止他呢？
+> 阿难大师，乔达摩大师（Gotama）可曾指定哪位比丘，说“我去世后，他就是你们的依止”，而你们现在正依止他呢？
 
 尊者阿难回答说，没有这样的人；佛陀般涅槃前，也没有哪位比丘是由僧团推选、经多位长老比丘任命的。尽管如此，他说：“婆罗门，我们并非没有依止。我们有依止；我们以法为依止。”他接着解释法如何作为依止：
 
@@ -1888,13 +1888,13 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[3\] [MN 117 / M iii 74-75](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-117-mahacattarisaka/){: target="_blank" rel="noopener"}；对照 Vbh. 106-107, 237。[&nbsp;↩&nbsp;](#fr-fn3)
 {: id="fn-fn3"}
 
-\[4\] 十善业道（又称十种法行）如何归入三学（tisso sikkhā）或八正道，参见附录四。[&nbsp;↩&nbsp;](#fr-fn4)
+\[4\] 十善业道（又称十种法行）如何归入三学（tisso sikkhā）或八正道，参阅附录四。[&nbsp;↩&nbsp;](#fr-fn4)
 {: id="fn-fn4"}
 
 \[5\] 对这十项的类似解释见于许多段落，例如 [AN 10.211 / A v 283](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#1-an-10211-地狱天堂之一-paṭhamanirayasaggasutta){: target="_blank" rel="noopener"}；[AN 10.216 / A v 288-289](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#6-an-10216-蛇行法门经-saṃsappanīyasutta){: target="_blank" rel="noopener"}；[AN 10.217 / A v 292](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#7-an-10217-故思业之一经-paṭhamasañcetanikasutta){: target="_blank" rel="noopener"}；[AN 10.218 / A v 297-298](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#8-an-10218-故思业之二经-dutiyasañcetanikasutta){: target="_blank" rel="noopener"}；[AN 10.220 / A v 301-302](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-211-220-karajakaya/#10-an-10220-非法行为-adhammacariyāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn5)
 {: id="fn-fn5"}
 
-\[6\] 这与前面所举正业的简要定义相同，没有像十善业道（kusala-kammapatha）那样把这一道支展开。关于“佛教是悲观宗教”的看法，参见附录十。[&nbsp;↩&nbsp;](#fr-fn6)
+\[6\] 这与前面所举正业的简要定义相同，没有像十善业道（kusala-kammapatha）那样把这一道支展开。关于“佛教是悲观宗教”的看法，参阅附录十。[&nbsp;↩&nbsp;](#fr-fn6)
 {: id="fn-fn6"}
 
 \[7\] \[本条脚注待删除\]译者注：《牛津词源词典》（The Oxford Dictionary of English Etymology）指出，英语 evil（恶）一词可能源于印欧语系词根 \*up-（与英语 up〔向上〕和 over〔超过〕相关；参见巴利语前缀 upa-），其主要意思是“超出适当界限”。[&nbsp;↩&nbsp;](#fr-fn7)
@@ -1909,7 +1909,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[10\] 加上“闻”，这五项合称圣者五增长（ariyā vaḍḍhi），详见第七章“觉悟者”。[&nbsp;↩&nbsp;](#fr-fn10)
 {: id="fn-fn10"}
 
-\[11\] 参见附录三；义注有时把五戒称为常戒（nicca-sīla），即“恒常的行为”或“始终保持的行为”（例如 SnA. I. 377, 379；Vism. 15）。[&nbsp;↩&nbsp;](#fr-fn11)
+\[11\] 参阅附录三；义注有时把五戒称为常戒（nicca-sīla），即“恒常的行为”或“始终保持的行为”（例如 SnA. I. 377, 379；Vism. 15）。[&nbsp;↩&nbsp;](#fr-fn11)
 {: id="fn-fn11"}
 
 \[12\] 译者注：“损害家族名誉与血统”，指已婚妇女生下并非丈夫亲生的孩子。[&nbsp;↩&nbsp;](#fr-fn12)
@@ -1924,7 +1924,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[15\] \[本条脚注待删除\]译者注：英文译本此处作 karmically，即“从业的角度而言”。[&nbsp;↩&nbsp;](#fr-fn15)
 {: id="fn-fn15"}
 
-\[16\] 更多内容参见附录五。[&nbsp;↩&nbsp;](#fr-fn16)
+\[16\] 更多内容参阅附录五。[&nbsp;↩&nbsp;](#fr-fn16)
 {: id="fn-fn16"}
 
 \[17\] [AN 4.55 / A ii 61-62](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-051-060-punnabhisanda/#5-an-455-更得互遇-paṭhamasamajīvīsutta){: target="_blank" rel="noopener"}, Paṭhamasamajīvī Sutta。[&nbsp;↩&nbsp;](#fr-fn17)
@@ -1942,7 +1942,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[21\] 佛陀在此经中还逐一说明了每种衰败之门（apāya-mukha）的过患。[&nbsp;↩&nbsp;](#fr-fn21)
 {: id="fn-fn21"}
 
-\[22\] 参见第十三章“善友”。[&nbsp;↩&nbsp;](#fr-fn22)
+\[22\] 参阅第十三章“善友”。[&nbsp;↩&nbsp;](#fr-fn22)
 {: id="fn-fn22"}
 
 \[23\] 译者注：如俗语所说“能言者少行”。[&nbsp;↩&nbsp;](#fr-fn23)
@@ -1999,7 +1999,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[40\] 参见 J. IV. 166。[&nbsp;↩&nbsp;](#fr-fn40)
 {: id="fn-fn40"}
 
-\[41\] 七种善士之法（sappurisa-dhamma），参见第十三章“善友”。[&nbsp;↩&nbsp;](#fr-fn41)
+\[41\] 七种善士之法（sappurisa-dhamma），参阅第十三章“善友”。[&nbsp;↩&nbsp;](#fr-fn41)
 {: id="fn-fn41"}
 
 \[42\] J. VI. 287。[&nbsp;↩&nbsp;](#fr-fn42)
@@ -2008,7 +2008,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[43\] 译者注：E.M. Hare 在《渐增说》（The Book of the Gradual Sayings，巴利圣典协会，© 1955，第 189 页）中指出：“义注解释说，人们想吃无花果而摇动果树时，会掉下许多果子，大多被浪费了。”[&nbsp;↩&nbsp;](#fr-fn43)
 {: id="fn-fn43"}
 
-\[44\] 类似段落见 [AN 8.54 / A iv 281](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}；[AN 8.75 / A iv 322](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#5-an-875-具足之一-paṭhamasampadāsutta){: target="_blank" rel="noopener"}；[AN 8.76 / A iv 323](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#6-an-876-具足之二-dutiyasampadāsutta){: target="_blank" rel="noopener"}。有助于后世利益的四法，参见第七章“觉悟者”中关于须陀洹的部分。这四法属于圣者五增长（ariyā vaḍḍhi）之中。[&nbsp;↩&nbsp;](#fr-fn44)
+\[44\] 类似段落见 [AN 8.54 / A iv 281](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-051-060-gotami/#4-an-854-长膝经-dīghajāṇusutta){: target="_blank" rel="noopener"}；[AN 8.75 / A iv 322](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#5-an-875-具足之一-paṭhamasampadāsutta){: target="_blank" rel="noopener"}；[AN 8.76 / A iv 323](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-071-080-yamaka/#6-an-876-具足之二-dutiyasampadāsutta){: target="_blank" rel="noopener"}。有助于后世利益的四法，参阅第七章“觉悟者”中关于须陀洹的部分。这四法属于圣者五增长（ariyā vaḍḍhi）之中。[&nbsp;↩&nbsp;](#fr-fn44)
 {: id="fn-fn44"}
 
 \[45\] 译者注：《增支部义注》（Aṅguttara Nikāya Aṭṭhakathā）：“他把这几种乐分为两部分：前三种为一部分，无过之乐单独为一部分。然后以智慧观察而了知：前三种乐合起来，也不及无过之乐的十六分之一。”《佛陀的数字论述》（The Numerical Discourses of the Buddha），向智长老和菩提比丘翻译，阿尔塔米拉出版社，© 1999，第 292 页。[&nbsp;↩&nbsp;](#fr-fn45)
@@ -2095,13 +2095,13 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[72\] 五戒自古就为人们所奉行，佛教从一开始就认可它、吸纳它。一般来说，在家人没有大量的学处，所以通常不谈“在家人的律”，大家都明白那就是五戒。尽管如此，义注有时也把某些原则或要项归为在家人的律，例如：《吉祥悦意》（Sumaṅgalavilāsinī，即《长部义注》）说《善生经》是“在家人的律”（gihi-vinaya），见 \[DA. 3/151\]；《胜义之光》（Paramatthajotikā）说，戒除十不善业道（akusala-kammapatha）也是“在家人的律”（āgāriya-vinaya），见 \[KhA. 117\]。[&nbsp;↩&nbsp;](#fr-fn72)
 {: id="fn-fn72"}
 
-\[73\] “律”（vinaya）一词与整个社会的关系，参见第五章“业的法则”。[&nbsp;↩&nbsp;](#fr-fn73)
+\[73\] “律”（vinaya）一词与整个社会的关系，参阅第五章“业的法则”。[&nbsp;↩&nbsp;](#fr-fn73)
 {: id="fn-fn73"}
 
 \[74\] 译者注：这里的“法”（Dhamma）指究竟真理，即胜义谛（paramattha-sacca），与世俗谛（sammati-sacca）相对。关于胜义谛，请参阅第二章“六处”。[&nbsp;↩&nbsp;](#fr-fn74)
 {: id="fn-fn74"}
 
-\[75\] 关于开示真理（“宣说法”）和制定行为规范（“制定律”），参见附录一。[&nbsp;↩&nbsp;](#fr-fn75)
+\[75\] 关于开示真理（“宣说法”）和制定行为规范（“制定律”），参阅附录一。[&nbsp;↩&nbsp;](#fr-fn75)
 {: id="fn-fn75"}
 
 \[76\] 译者注：这相当于拉丁语的“malum in se”（“本身为恶”，即本质上就是错的）和“malum prohibitum”（“因禁而恶”，即仅因法规禁止才违法）。[&nbsp;↩&nbsp;](#fr-fn76)
@@ -2110,10 +2110,10 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[77\] 义注把这一组戒称为以正命为第八的戒（ājīvaṭṭhamaka-sīla），或含正命的八支戒。八项为：正语（sammā-vācā），即四种语善行（vacī-sucarita）；正业（sammā-kammanta），即三种身善行（kāya-sucarita）；再加正命（sammā-ājīva）一项。参见 Vism. 11-12。[&nbsp;↩&nbsp;](#fr-fn77)
 {: id="fn-fn77"}
 
-\[78\] 戒（sīla）、律（vinaya）和戒法（sīla-dhamma）这几个词，参见附录二。[&nbsp;↩&nbsp;](#fr-fn78)
+\[78\] 戒（sīla）、律（vinaya）和戒法（sīla-dhamma）这几个词，参阅附录二。[&nbsp;↩&nbsp;](#fr-fn78)
 {: id="fn-fn78"}
 
-\[79\] 以思为戒（sīla）、以心所（cetasika）为戒、以律仪为戒、以不违犯（avītikkama）为戒，见 Ps. I. 44-45；Vism. 6-7 有解释。〔译者注：以上段落引自泰文版《佛法》第 722-723 页。〕[&nbsp;↩&nbsp;](#fr-fn79)
+\[79\] 以思为戒（sīla）、以心所（cetasika）为戒、以律仪为戒、以不违犯（avītikkama）为戒，出自 Ps. I. 44-45，Vism. 6-7 有解释。〔译者注：以上段落引自泰文版《佛法》第 722-723 页。〕[&nbsp;↩&nbsp;](#fr-fn79)
 {: id="fn-fn79"}
 
 \[80\] KhA. 135；SnA. I. 299。[&nbsp;↩&nbsp;](#fr-fn80)
@@ -2131,13 +2131,13 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[84\] [CV 6 / Vin ii 162](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}, Senāsanakkhandhaka。[&nbsp;↩&nbsp;](#fr-fn84)
 {: id="fn-fn84"}
 
-\[85\] 例如 Bu. 21。[&nbsp;↩&nbsp;](#fr-fn85)
+\[85\] 例如 Bv. 21。[&nbsp;↩&nbsp;](#fr-fn85)
 {: id="fn-fn85"}
 
-\[86\] 译者注：五戒和十善业道的名称，参见附录三。[&nbsp;↩&nbsp;](#fr-fn86)
+\[86\] 译者注：五戒和十善业道的名称，参阅附录三。[&nbsp;↩&nbsp;](#fr-fn86)
 {: id="fn-fn86"}
 
-\[87\] “律”（vinaya）一词含义的进一步讨论，参见附录六。[&nbsp;↩&nbsp;](#fr-fn87)
+\[87\] “律”（vinaya）一词含义的进一步讨论，参阅附录六。[&nbsp;↩&nbsp;](#fr-fn87)
 {: id="fn-fn87"}
 
 \[88\] 沙弥（sāmaṇera）、沙弥尼（sāmaṇerī）。[MV 1 / Vin i 83-84](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[PV 7 / Vin v 138](https://aipali.true-dhamma.com/vinaya/pv/pv-07-ekuttarikanaya/){: target="_blank" rel="noopener"}；[Khp 2 / Kh 1](https://aipali.true-dhamma.com/sutta/kn/kn-01-khp/khp-01-09-khuddakapatha/#2-十学处-dasasikkhāpada){: target="_blank" rel="noopener"}。沙弥的这十条学处，后来俗称十戒。律藏对沙弥、沙弥尼的定义很简单：“持守十学处者”（dasasikkhā-padika 或 dasasikkhā-padikā），见 [BV 5.6.9 / Vin iv 122](https://aipali.true-dhamma.com/vinaya/bv/kanda-05-pacittiya/bv-05-06-surapana/#9-单堕五十九净施不舍-vikappanasikkhāpada){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn88)
@@ -2152,16 +2152,16 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[91\] 参见 [MV 1 / Vin i 15-16](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 18](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 23](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 1 / Vin i 36-37](https://aipali.true-dhamma.com/vinaya/mv/mv-01-mahakhandhaka/){: target="_blank" rel="noopener"}；[MV 5 / Vin i 181](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"}；[MV 6 / Vin i 225-226](https://aipali.true-dhamma.com/vinaya/mv/mv-06-bhesajja/){: target="_blank" rel="noopener"}；[CV 6 / Vin ii 156-157](https://aipali.true-dhamma.com/vinaya/cv/cv-06-senasana/){: target="_blank" rel="noopener"}；[DN 3 / D i 109-110](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-03-ambattha/){: target="_blank" rel="noopener"}；[DN 5 / D i 148](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-05-kutadanta/){: target="_blank" rel="noopener"}；[DN 14 / D ii 41](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[DN 14 / D ii 44-45](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-14-mahapadana/){: target="_blank" rel="noopener"}；[MN 56 / M i 379-380](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-01-gahapati/mn-056-upali/){: target="_blank" rel="noopener"}；[MN 91 / M ii 145](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-05-brahmana/mn-091-brahmayu/){: target="_blank" rel="noopener"}；[AN 8.12 / A iv 186-187](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#2-an-812-狮子将军经-sīhasutta){: target="_blank" rel="noopener"}；[AN 8.21 / A iv 209-210](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#1-an-821-郁伽居士经之一-paṭhamauggasutta){: target="_blank" rel="noopener"}；[AN 8.22 / A iv 213-214](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-021-030-gahapati/#2-an-822-郁伽居士经之二-dutiyauggasutta){: target="_blank" rel="noopener"}；[Ud 5.3 / Ud 49](https://aipali.true-dhamma.com/sutta/kn/kn-03-ud/ud-05-sona/#3-ud-53-善觉癞患-suppabuddhakuṭṭhisutta){: target="_blank" rel="noopener"}。这些段落除了听者的名字，内容都相同。[&nbsp;↩&nbsp;](#fr-fn91)
 {: id="fn-fn91"}
 
-\[92\] 例如 [DN 19 / D ii 222](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[DN 23 / D ii 331-332](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-23-payasi/){: target="_blank" rel="noopener"}；[AN 1.170 / A i 22](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#41-an-1170-174-如来出世的稀有与利益){: target="_blank" rel="noopener"}。参见第七章“觉悟者”。这一重要原则的更多例子，参见附录七。[&nbsp;↩&nbsp;](#fr-fn92)
+\[92\] 例如 [DN 19 / D ii 222](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-19-mahagovinda/){: target="_blank" rel="noopener"}；[DN 23 / D ii 331-332](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-23-payasi/){: target="_blank" rel="noopener"}；[AN 1.170 / A i 22](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#41-an-1170-174-如来出世的稀有与利益){: target="_blank" rel="noopener"}。参阅第七章“觉悟者”。这一重要原则的更多例子，参阅附录七。[&nbsp;↩&nbsp;](#fr-fn92)
 {: id="fn-fn92"}
 
-\[93\] 参见附录八。[&nbsp;↩&nbsp;](#fr-fn93)
+\[93\] 参阅附录八。[&nbsp;↩&nbsp;](#fr-fn93)
 {: id="fn-fn93"}
 
-\[94\] 例如尊者大迦叶（Mahākassapa）的修行（[SN 16.5 / S ii 203](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-16-kassapa/sn-16-kassapa/#15-sn-165-老经-jiṇṇasutta){: target="_blank" rel="noopener"}）。戒行（sīla）与禁行（vata）的区别，参见附录十一。[&nbsp;↩&nbsp;](#fr-fn94)
+\[94\] 例如尊者大迦叶（Mahākassapa）的修行（[SN 16.5 / S ii 203](https://aipali.true-dhamma.com/sutta/sn/vagga-2-nidana/samyutta-16-kassapa/sn-16-kassapa/#15-sn-165-老经-jiṇṇasutta){: target="_blank" rel="noopener"}）。戒行（sīla）与禁行（vata）的区别，参阅附录十一。[&nbsp;↩&nbsp;](#fr-fn94)
 {: id="fn-fn94"}
 
-\[95\] 戒禁取（sīlabbata-parāmāsa），参见第七章“觉悟者”中关于各觉悟阶段的描述。[&nbsp;↩&nbsp;](#fr-fn95)
+\[95\] 戒禁取（sīlabbata-parāmāsa），参阅第七章“觉悟者”中关于各觉悟阶段的描述。[&nbsp;↩&nbsp;](#fr-fn95)
 {: id="fn-fn95"}
 
 \[96\] [BV 1.1 / Vin iii 21](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-01-pathama/){: target="_blank" rel="noopener"}；[AN 10.32 / A v 70-71](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-031-040-upali/#2-an-1032-禁止说戒经-pātimokkhaṭṭhapanāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn96)
@@ -2173,7 +2173,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[98\] [Iti 1.19 / It 11-12](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-01-ekaka/#29-iti-119-和合僧经){: target="_blank" rel="noopener"}；对照 [MV 10 / Vin i 358](https://aipali.true-dhamma.com/vinaya/mv/mv-10-kosambaka/){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn98)
 {: id="fn-fn98"}
 
-\[99\] 依戒腊显示恭敬的更多内容，参见附录九。〔译者注：这种次第依受戒的日期和时刻，或受戒后的年数（字面意思是“雨安居”〔vassa〕的次数）来计算。〕[&nbsp;↩&nbsp;](#fr-fn99)
+\[99\] 依戒腊显示恭敬的更多内容，参阅附录九。〔译者注：这种次第依受戒的日期和时刻，或受戒后的年数（字面意思是“雨安居”〔vassa〕的次数）来计算。〕[&nbsp;↩&nbsp;](#fr-fn99)
 {: id="fn-fn99"}
 
 \[100\] 可对照《弥兰王问经》（Miln.）中的教导：Paṇāmitavaggo, Seṭṭhadhammapañho paṭhamo。[&nbsp;↩&nbsp;](#fr-fn100)
@@ -2194,7 +2194,7 @@ title: 第十七章：戒行道支 | 佛法 | Buddhadhamma
 \[105\] [CV 5 / Vin ii 110-112](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}, Khuddakavatthukkhandhaka。[&nbsp;↩&nbsp;](#fr-fn105)
 {: id="fn-fn105"}
 
-\[106\] 参见第九章“神通与天人”。[&nbsp;↩&nbsp;](#fr-fn106)
+\[106\] 参阅第九章“神通与天人”。[&nbsp;↩&nbsp;](#fr-fn106)
 {: id="fn-fn106"}
 
 \[107\] 参见尊者梨师达多（Isidatta）和尊者摩诃迦（Mahaka）的故事：[SN 41.2–4 / S iv 283-291](https://aipali.true-dhamma.com/sutta/sn/vagga-4-salayatana/samyutta-41-citta/sn-41-citta/#12-sn-412-伊西达多经之一-paṭhamaisidattasutta){: target="_blank" rel="noopener"}；AA. I. 387。[&nbsp;↩&nbsp;](#fr-fn107)

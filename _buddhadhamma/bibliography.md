@@ -14,17 +14,17 @@ title: 参考书目 | 佛法 | Buddhadhamma
 
 #### 律藏
 
-*   《律之书》（The Book of the Discipline），I.B. Horner 译，共 6 卷（牛津：巴利圣典协会）。第一卷（1938, 1992, 2014，含 P. Kieffer-Pülz 所译的此前未译段落）；第二卷（1940, 1993）；第三卷（1942, 1993）；第四卷（1951, 1993, 2014）；第五卷（1952, 1993）；第六卷（1966, 1993, 2014）。第一至三卷：《经分别》（Suttavibhaṅga）；第四卷：《大品》（Mahāvagga）；第五卷：《小品》（Cūlavagga）；第六卷：《附随》（Parivāra）。
+*   《律之书》（The Book of the Discipline），I.B. Horner 译，共 6 卷（牛津：巴利圣典协会）。第一卷（1938, 1992, 2014，含 P. Kieffer-Pülz 所译的此前未译段落）；第二卷（1940, 1993）；第三卷（1942, 1993）；第四卷（1951, 1993, 2014）；第五卷（1952, 1993）；第六卷（1966, 1993, 2014）。第一至三卷：《经分别》（Suttavibhaṅga）；第四卷：《大品》（Mahāvagga）；第五卷：《小品》（Cūḷavagga）；第六卷：《附随》（Parivāra）。
 
 #### 经藏
 
-*   《长部》（Dīgha-nikāya），《佛陀的长篇论述》（The Long Discourses of the Buddha），Maurice Walshe 译，1986，智慧出版社。
+*   《长部》（Dīgha-nikāya），《佛陀的长篇论述》（The Long Discourses of the Buddha），Maurice Walshe 译（智慧出版社，1987；1995 年改用今名）。
     
-*   《中部》（Majjhima-nikāya），《佛陀的中篇论述》（Middle Length Discourses of the Buddha），第二版，髻智比丘（Bhikkhu Ñāṇamoli）、菩提比丘（Bhikkhu Bodhi）译，2002。巴利圣典协会；智慧出版社。
+*   《中部》（Majjhima-nikāya），《佛陀的中篇论述》（Middle Length Discourses of the Buddha），第二版，髻智比丘（Bhikkhu Ñāṇamoli）、菩提比丘（Bhikkhu Bodhi）译（巴利圣典协会；智慧出版社，2002）。
     
-*   《相应部》（Saṁyutta-nikāya），《佛陀的相应论述》（The Connected Discourses of the Buddha），菩提比丘译，2002。巴利圣典协会；智慧出版社。
+*   《相应部》（Saṁyutta-nikāya），《佛陀的相应论述》（The Connected Discourses of the Buddha），菩提比丘译（巴利圣典协会；智慧出版社，2002）。
     
-*   《增支部》（Aṅguttara-nikāya），《佛陀的数字论述》（The Numerical Discourses of the Buddha），菩提比丘译，2012。巴利圣典协会；智慧出版社。
+*   《增支部》（Aṅguttara-nikāya），《佛陀的数字论述》（The Numerical Discourses of the Buddha），菩提比丘译（巴利圣典协会；智慧出版社，2012）。
     
 *   《小诵》（Khuddakapāṭha），《小读本与究竟义的阐释者》（The Minor Readings and The Illustrator of Ultimate Meaning），髻智比丘译（牛津：巴利圣典协会，1960, 1991, 2015）。
     
@@ -122,7 +122,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
 *   《藏释》（Peṭakopadesapakaraṇa），相传为尊者大迦旃延所作。《藏经阐释》（Pitaka Disclosure〔Petakopadesa〕），髻智比丘译（牛津：巴利圣典协会，1964, 1979）。
     
-*   《弥兰王问经》（Milindapañha），约佛历 500 年（公元 43 年）由那先长老撰写。
+*   《弥兰王问经》（Milindapañha），约佛历 500 年（公元前 43 年）由那先长老撰写。
     
     *   《弥兰陀的问题》（Milinda’s Questions），I.B. Horner 译，2 卷（牛津：巴利圣典协会，第一卷 1963, 1990；第二卷 1964, 1991）。
     
@@ -159,7 +159,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
 *   《中部》（Majjhima-nikāya）义注为《破除障碍》（Papañcasūdanī Majjhimanikāyaṭṭhakathā），由觉音阿阇梨撰写。尚无已知英译本。
     
-*   《相应部》（Saṁyutta-nikāya）义注为《显露精义》（Sāratthapakāsinī Saṁyutta-nikāyaṭṭhakathā）[\[4\]](#fn-fn4){:id="fr-fn4"}，由觉音阿阇梨撰写。尚无已知英译本。
+*   《相应部》（Saṁyutta-nikāya）义注为《显露精义》（Sāratthapakāsinī Saṁyuttanikāyaṭṭhakathā）[\[4\]](#fn-fn4){:id="fr-fn4"}，由觉音阿阇梨撰写。尚无已知英译本。
     
 *   《增支部》（Aṅguttara-nikāya）义注为《满足希望》（Manorathapūraṇī Aṅguttaranikāyaṭṭhakathā），由觉音阿阇梨撰写。尚无已知英译本。
     
@@ -202,7 +202,7 @@ title: 参考书目 | 佛法 | Buddhadhamma
     
 *   《分别论》（Vibhaṅga）义注为《破除痴迷》（Sammohavinodanī Vibhaṅgavaṇṇanā, Abhidhammaṭṭhakathā），由觉音阿阇梨撰写。《迷误消除者》（Dispeller of Delusion），髻智比丘译，L.S. Cousins、向智大长老（Nyanaponika Mahāthera）和 C.M.M. Shaw 修订（牛津：巴利圣典协会，2 卷，1987, 1991）。
     
-*   《界论》（Dhātukathā）义注为《胜义灯》（Paramatthadīpanī Dhātukathādipañcapakaraṇa-aṭṭhakathā）[\[5\]](#fn-fn5){:id="fr-fn5"}，由觉音阿阇梨撰写。尚无已知英译本。
+*   《界论》（Dhātukathā）义注为《胜义灯》（Paramatthadīpanī Dhātukathādipañcapakaraṇa-aṭṭhakathā）[\[5\]](#fn-fn5){:id="fr-fn5"}，即以《界论》为首的五部论的合注（《五部论义注》），由觉音阿阇梨撰写。尚无已知英译本。
     
 *   《人施设论》（Puggalapaññatti）义注为《五部论义注之〈人施设论〉解释》（Pañcapakaraṇa-aṭṭhakathā Puggalapaññattivaṇṇanā）。《人类类型之指定》（A Designation of Human Types），B.C. Law 从巴利语翻译（牛津：巴利圣典协会，1922）。
     

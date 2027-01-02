@@ -36,5 +36,5 @@ title: 随喜 | 佛法 | Buddhadhamma
 
 我感谢所有帮助本书译本得以问世的人。愿这些努力有助于培育善法与安乐，增进修行，为世人带来智慧，建立稳定而真实的人类文明。
 
-巴育陀比丘（Phra Brahmagunabhorn，P. A. Payutto）  
+巴育陀比丘（Phra Brahmagunabhorn, P. A. Payutto）  
 2015 年 11 月 21 日

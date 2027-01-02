@@ -49,7 +49,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 这四种正勤有时举例说明：[\[4\]](#fn-fn4){:id="fr-fn4"}
 
-1.  律仪勤（saṁvara-padhāna）：比丘眼见色时，不执取其相或随相（不被主要或次要的特征所吸引）。他修习根律仪以防护诸根，因为若不防护诸根，贪欲、嗔恚等不善心所便会侵袭内心。他守护眼根，于眼根自制（耳闻声、鼻嗅香、舌尝味、身觉触、意知法，也是如此）。
+1.  律仪勤（saṁvara-padhāna）：比丘眼见色时，不抓取其相或随相（不被主要或次要的特征所吸引）。他修习根律仪以防护诸根，因为若不防护诸根，贪欲、嗔恚等不善心所便会侵袭内心。他守护眼根，于眼根自制（耳闻声、鼻嗅香、舌尝味、身觉触、意知法，也是如此）。
     
 2.  断勤（pahāna-padhāna）：比丘不容已生的欲思惟、嗔恚思惟、害思惟等恶不善法持续存在，而是舍弃、断除、灭尽它们，不留余地。
     
@@ -116,7 +116,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 > 2.  他少病少恼，消化力调和，不太冷也不太热，适中而堪于精进。
 > 3.  他不夸耀，不欺骗，在导师和明智的梵行同伴面前如实显露自己。
 > 4.  他精进于舍弃不善法和圆满善法，坚定、坚持、恒常，在培育善法上毫不懈怠。
-> 5.  他有智慧，具足洞察生灭的圣慧，能穿透烦恼，导向苦的彻底灭尽。
+> 5.  他有智慧，具备洞察生灭的圣慧，能穿透烦恼，导向苦的彻底灭尽。
 >
 > [DN 34 / D iii 277](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 85 / M ii 95](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-04-raja/mn-085-bodhirajakumara/){: target="_blank" rel="noopener"}；[AN 5.53 / A iii 65](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-051-060-nivarana/#3-an-553-五精勤支经-padhāniyaṅgasutta){: target="_blank" rel="noopener"}；[AN 10.11 / A v 15](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-011-020-natha/#1-an-1011-坐卧处经-senāsanasutta){: target="_blank" rel="noopener"}
 
@@ -159,7 +159,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 阿毗达摩另有一个定义：
 
-> 什么是正念？念是持续的忆念和回忆；〔或〕念是忆念、记忆、不消退、不遗忘的状态。念是念根、念力、正念、念觉支，是道支，包含于道中。这就称为正念。  
+> 什么是正念？念是持续的忆念和回忆；〔或〕念是忆念、记忆、不消退、不忘失的状态。念是念根、念力、正念、念觉支，是道支，包含于道中。这就称为正念。  
 > Vbh. 107, 237
 
 上面经文里的正念定义，是四念住教导的一部分。这一教导里的四项，各有简称：
@@ -188,7 +188,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 念（sati）的含义可理解为“忆持”“持续留意”或“清晰观照”；不放逸（appamāda）的含义则包括“警醒”“认真”“精勤”“热忱”“谨慎”，从反面说，即“不失念”“不懈怠”。
 
-念（sati）通常简译为“忆念”。这能表达它的一个方面，但若只理解为回忆过去，就不足以涵盖它在佛法中的主要含义。从反面说，除了“不遗忘”，念也指“不失神”“不疏忽”“不迷乱”“不飘忽”；简单说，就是心在当下，不走失，也不游离。这些从反面表述的说法，指向正面的含义：谨慎，对职责保持警醒，心在所做的事上，随时准备觉察相关的事物，并清楚该如何对待，由此起到照看和守护的作用。
+念（sati）通常简译为“忆念”。这能表达它的一个方面，但若只理解为回忆过去，就不足以涵盖它在佛法中的主要含义。从反面说，除了“不忘失”，念也指“不失神”“不疏忽”“不迷乱”“不飘忽”；简单说，就是心在当下，不走失，也不游离。这些从反面表述的说法，指向正面的含义：谨慎，对职责保持警醒，心在所做的事上，随时准备觉察相关的事物，并清楚该如何对待，由此起到照看和守护的作用。
 
 念的功能常比作看门人：他持续留意进出城门的人，让该进的进、该出的出，不该进的挡在门外。因此，念在道德上至关重要。它规范人的行为，防止人沉溺于恶行，也防止不善法侵入内心，从而起到守护和约束的作用。简单说，念提醒人行善，不给恶法任何立足之地。
 
@@ -209,10 +209,10 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 > 我没有看见任何其他一法，像不放逸这样，能如此有助于大利益……  
 > [AN 1.83 / A i 16](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-051-097-dutiyapannasaka/#42-an-183-不放逸){: target="_blank" rel="noopener"}
 >
-> 我没有看见任何其他一法，像不放逸这样，能如此有助于正法的安定、不消失、不隐没。  
+> 我没有看见任何其他一法，像不放逸这样，能如此有助于正法的稳定、不混乱、不隐没。  
 > [AN 1.115 / A i 16-17](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#15-an-1114-129-正法的失坏与安住){: target="_blank" rel="noopener"}
 >
-> 就内在的支而言，我没有看见任何其他一支，像不放逸这样，能如此有助于大利益。  
+> 在内在的诸支中，我没有看见任何其他一支，像不放逸这样，能如此有助于大利益。  
 > [AN 1.99 / A i 17-18](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-098-381-tatiyapannasaka/#11-an-198-101-放逸懈怠与精进){: target="_blank" rel="noopener"}
 >
 > 正如黎明是日出的征兆，同样，成就不放逸是比丘生起八正道的先导和征兆……大力助益八正道生起的主要品质，就是成就不放逸……我没有看见任何其他一法，能像成就不放逸这样，使未生的八正道生起，使已生的八正道增长圆满……比丘若不放逸，可以预期他会修习、培育这八正道。  
@@ -321,7 +321,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 “念住”（satipaṭṭhāna）一词可解作“念的建立”，也就是对念的监督或引导。这个词的确切含义，是运用念以收到最好效果的方法，正如佛陀在《大念住经》（Mahāsatipaṭṭhāna Sutta）中所说：
 
-> 比丘们，这是众生清净、超越忧愁和悲叹、止息苦与忧、证得正道、证悟涅槃的唯一之道，那就是四念住。[\[14\]](#fn-fn14){:id="fr-fn14"}  
+> 比丘们，这是众生清净、超越忧愁和悲叹、止息苦与忧、证得正道、亲证涅槃的唯一之道，那就是四念住。[\[14\]](#fn-fn14){:id="fr-fn14"}  
 > [DN 22 / D ii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 55-56](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}
 
 修习四念住，是广为流传、也备受敬重的佛法修法。一般认为，它同时包含止禅（samatha）和观禅（vipassanā）。修行者可以先修止，直到证得禅那（jhāna，参见下一节关于定的内容），再以四念住为基础修观，达到终极目标。也可以主要以修观为法门（同样以四念住为基础），仅借助修观所需的基本定力，达到终极目标。
@@ -775,7 +775,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 >
 > 婆罗门僧伽罗婆（Saṅgārava）走近世尊，对他说：“乔达摩大师，为什么有时即便是长期诵习的颂文，心也无法领会，更不用说那些没有诵习的？为什么有时那些没有长期诵习的颂文，心却能领会，更不用说那些已经诵习的？”
 >
-> 〔佛陀回答说：〕“婆罗门，若有人心被贪欲盖围困，被贪欲盖压倒，并且不能如实理解如何从已生起的贪欲盖中解脱，那时他既不能如实了知，也无法看见自己的利益、他人的利益，或两者的利益。那时即便是长期诵习的颂文，心也无法领会，更不用说那些没有诵习的。”
+> 〔佛陀回答说：〕“婆罗门，若有人心被贪欲盖围困，被贪欲盖压倒，并且不能如实理解如何从已生起的贪欲盖中解脱，那时他既不能如实了知，也无法看见自己的利益、他人的利益，或双方的利益。那时即便是长期诵习的颂文，心也无法领会，更不用说那些没有诵习的。”
 
 被嗔恚盖、昏沉睡眠盖、掉举恶作盖以及疑盖所围困的人，情况也是一样。佛陀接着举出五种譬喻，来形容被五盖所压倒的心：
 
@@ -785,7 +785,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 > 4.  被掉举恶作盖压倒的心，就像一碗被风吹动、摇荡、泛起涟漪、卷起细波的水。若有眼力好的人想在其中审视自己的倒影，他既不能如实了知，也无法看见。
 > 5.  被疑盖压倒的心，就像一碗浑浊、被搅动、成了泥浆、放在暗处的水。若有眼力好的人想在其中审视自己的倒影，他既不能如实了知，也无法看见。
 >
-> “若有人心不被贪欲盖围困……并且如实理解如何从已生起的贪欲盖中解脱，那时他如实了知并看见自己的利益、他人的利益和两者的利益。那时即便是那些没有长期诵习的颂文，心也能领会，更不用说那些已经诵习的。”[\[48\]](#fn-fn48){:id="fr-fn48"}  
+> “若有人心不被贪欲盖围困……并且如实理解如何从已生起的贪欲盖中解脱，那时他如实了知并看见自己的利益、他人的利益和双方的利益。那时即便是那些没有长期诵习的颂文，心也能领会，更不用说那些已经诵习的。”[\[48\]](#fn-fn48){:id="fr-fn48"}  
 > [SN 46.55 / S v 121-126](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#5-sn-4655-伤歌逻水钵喻经-saṅgāravasutta){: target="_blank" rel="noopener"}；[AN 5.193 / A iii 230](https://aipali.true-dhamma.com/sutta/an/nipata-05/an-05-191-200-brahmana/#3-an-5193-桑迦罗婆婆罗门经-saṅgāravasutta){: target="_blank" rel="noopener"}
 >
 > 比丘们，黄金有这五种杂染；被这些杂染染污的黄金既不柔软，也不堪用，不具光泽，而且易碎，不适于打造。哪五种？铁、铜、锡、铅和银……但当黄金没有这五种杂染时，它柔软、堪用，有光泽，不易碎，非常适于打造。无论金匠想制作哪种饰品，无论是戒指、耳环、项链还是金链，都能成功制成。
@@ -796,7 +796,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 > 若比丘没有五盖，并且生起了不懈的精进，确立了不间断的正念，身体轻安而不躁动，心专注而统一，则无论行、住、坐、卧，都称为热忱而具足愧（ottappa）。他作出坚定而持续的努力，并坚决地投入。[\[49\]](#fn-fn49){:id="fr-fn49"}  
 > [AN 4.12 / A ii 14-15](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-011-020-cara/#2-an-412-具戒经-sīlasutta){: target="_blank" rel="noopener"}；[Iti 4.12 / It 118-119](https://aipali.true-dhamma.com/sutta/kn/kn-04-iti/iti-04-catukka/#112-iti-412-律仪经){: target="_blank" rel="noopener"}
 
-如前所述，义注举出了这些有趣的类比：定使心以稳固、一致的方式安住于一个所缘，并促使俱生法聚合，不会分散和消散，就像水把面粉结合成一团面团。同样，定使心的过程变得平静而坚定，就像无风处的烛火：火焰笔直稳定，持续而均匀地发光。[\[50\]](#fn-fn50){:id="fr-fn50"}
+如前所述，义注举出了这些有趣的类比：定使心以稳固、一致的方式安住于一个所缘，并促使俱生法聚合，不会分散和消散，就像水把面粉结合成一团面团。同样，定使心平稳坚定地相续，就像无风处的烛火：火焰笔直稳定，持续而均匀地发光。[\[50\]](#fn-fn50){:id="fr-fn50"}
 
 ### 禅定的总体目标和益处
 
@@ -1082,7 +1082,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
     
 4.  定根（samādhi 或 samādhindriya）：此根在四种禅那的教导中有所说明。有些地方把它定义为等同于四种禅那，另一些地方则把它定义为以舍弃作为专注的所缘，从而生起定和心一境性。定的作用是使心不动摇、不散乱（avikkhepa）。定根通常定义为：“具有坚定不移的觉知，专注于所从事的活动与对象。”
     
-5.  慧根（paññā 或 paññindriya）：此根在四圣谛的教导中有所说明。它被定义为对四圣谛的直接了知：具足洞察生灭的圣慧，能穿透烦恼，导向苦的彻底灭尽。慧的作用是洞察（dassana）真相。慧根通常定义为：“如实知，彻底知，准确知自己正在做什么，洞察事物的本质。”
+5.  慧根（paññā 或 paññindriya）：此根在四圣谛的教导中有所说明。它被定义为对四圣谛的直接了知：具备洞察生灭的圣慧，能穿透烦恼，导向苦的彻底灭尽。慧的作用是洞察（dassana）真相。慧根通常定义为：“如实知，彻底知，准确知自己正在做什么，洞察事物的本质。”
     
 
 佛陀确认了尊者舍利弗的话，指出五根是相互关联的。信心引发精进，精进增强念，稳定的念导向定，坚固的定引生智慧：深刻洞察作为轮回（saṁsāra-vaṭṭa）之因的无明和渴爱的过患。于是对涅槃生起欣慕——那是脱离无明的黑暗和渴爱的扰动、至上寂静的境界。清晰洞察真相时，便会生起大信心，或者说超越一般信心的深信。因此，修行又回到信根（saddhindriya），正如佛陀在结尾段落中所解释的：
@@ -1287,7 +1287,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 > “但我说，念始终是有用的。”  
 > [SN 46.53 / S v 112-115](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-51-56-sakaccha/#3-sn-4653-火喻经-aggisutta){: target="_blank" rel="noopener"}, Aggi Sutta
 
-在《巴利三藏》中，七觉支有几种不同的描述：它们是修勤（bhāvanā-padhāna，即培育善法的精进）；[\[122\]](#fn-fn122){:id="fr-fn122"}是一切精进的顶点；[\[123\]](#fn-fn123){:id="fr-fn123"}是修习力（bhāvanā-bala）；[\[124\]](#fn-fn124){:id="fr-fn124"}是以修习断除诸漏的方法；[\[125\]](#fn-fn125){:id="fr-fn125"}是既非“黑”也非“白”、导向业之止息的业；[\[126\]](#fn-fn126){:id="fr-fn126"}是只增不减的不衰退法（aparihāniya-dhamma）；[\[127\]](#fn-fn127){:id="fr-fn127"}最后，它们是通往无为（涅槃）的道路，与其他菩提分法（bodhipakkhiya-dhamma，即助益觉悟的品质）同类。
+在《巴利三藏》中，七觉支有几种不同的描述：它们是修勤（bhāvanā-padhāna，即培育善法的精进）；[\[122\]](#fn-fn122){:id="fr-fn122"}是一切精进的顶点；[\[123\]](#fn-fn123){:id="fr-fn123"}是修习力（bhāvanā-bala）；[\[124\]](#fn-fn124){:id="fr-fn124"}是以修习断除诸漏的方法；[\[125\]](#fn-fn125){:id="fr-fn125"}是既非“黑”也非“白”、导向业之灭尽的业；[\[126\]](#fn-fn126){:id="fr-fn126"}是只增不减的不衰退法（aparihāniya-dhamma）；[\[127\]](#fn-fn127){:id="fr-fn127"}最后，它们是通往无为（涅槃）的道路，与其他菩提分法（bodhipakkhiya-dhamma，即助益觉悟的品质）同类。
 
 ### 诸道支的和谐齐备
 
@@ -1329,7 +1329,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 > 比丘们，当一个人如实地了知并看到眼，当他了知并看到色……眼识……眼触……以眼触为缘而生起的乐受、苦受或不苦不乐受时，他便不痴迷于眼……色等。
 >
-> 当他安住于不痴迷、不系缚、不迷惑，随观过患时，未来就不会累积五取蕴；他那导致再有、伴随着喜贪（nandi-rāga）并处处寻求欢愉的渴爱也被舍弃了。他的身心忧虑、身心苦恼、身心热恼都被舍弃，他体验到身心安乐。
+> 当他安住于不痴迷、不系缚、不迷惑，随观过患时，未来就不会累积五取蕴；他那导向后有、伴随喜贪（nandi-rāga）、处处寻求欢愉的渴爱也被舍弃了。他的身心忧虑、身心苦恼、身心热恼都被舍弃，他体验到身心安乐。
 >
 > 这样的人，他的见是正见，思惟是正思惟，精进是正精进，念是正念，定是正定；他的身业、语业和活命，先前就已清净。就这样，他所修的八正道得以圆满。
 >
@@ -1390,7 +1390,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 
 ## 培育定的方式
 
-如前所述，佛法修行者可能仅以基本程度的定，即刹那定（khaṇika-samādhi），作为起点，运用智慧，依照修观的教导审察事物的真相，而这种定也随着修观而增长。这种修行最终固然也能培育出足够的定力，使人从苦中解脱、止息一切内心杂染、证悟涅槃，达成修观的目标，却不足以令人获得各种世间神通。
+如前所述，佛法修行者可能仅以基本程度的定，即刹那定（khaṇika-samādhi），作为起点，运用智慧，依照修观的教导审察事物的真相，而这种定也随着修观而增长。这种修行最终固然也能培育出足够的定力，使人从苦中解脱、止息一切内心杂染、亲证涅槃，达成修观的目标，却不足以令人获得各种世间神通。
 
 此外，以薄弱的定力开始修行，好比身体虚弱时启程远行，体力不足以应付旅途。即使此人希望随着旅途的进展逐渐变得更强，也比不上从一开始就身体健康、强壮自信的人。而且若智慧不敏锐，道路会更加艰难。反之，过度强调智慧可能导致不安。[\[137\]](#fn-fn137){:id="fr-fn137"}因此，佛法传统上强调从一开始就培育定力，至少达到一定程度。虽然目的不是获得超凡的神通，但希望能打下足够稳固的心境基础，以便进一步培育智慧。
 
@@ -1820,7 +1820,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 > 4.  人（puggala）
 > 5.  食物（bhojana）
 > 6.  气候、环境（utu）
-> 7.  姿势（iriyāpatha）
+> 7.  威仪（iriyāpatha）
 >
 > 不适宜（asappāya）则指这七方面不合适、不利的情形（Vism. 127-128；VinA. II. 429；MA. IV. 161）。
 
@@ -2423,7 +2423,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 \[75\] 此术语在义注中频繁使用，例如 DA. II. 426；MA. IV. 167；SA. III. 209；Vism. 410。对照《巴利三藏》中使用的术语“镇伏灭”（vikkhambhana-nirodha），见 Ps. II. 220。[&nbsp;↩&nbsp;](#fr-fn75)
 {: id="fn-fn75"}
 
-\[76\] 参见第八章“止与观”的“心解脱与慧解脱”一节。[&nbsp;↩&nbsp;](#fr-fn76)
+\[76\] 参阅第八章“止与观”的“心解脱与慧解脱”一节。[&nbsp;↩&nbsp;](#fr-fn76)
 {: id="fn-fn76"}
 
 \[77\] 参见 Vism. 373-435。[&nbsp;↩&nbsp;](#fr-fn77)
@@ -2495,7 +2495,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 \[99\] 平衡诸根的主题在 Vism. 129-130 中讨论。这些内容大概依据佛陀在 [MV 5 / Vin i 182-183](https://aipali.true-dhamma.com/vinaya/mv/mv-05-camma/){: target="_blank" rel="noopener"} 和 [AN 6.55 / A iii 375](https://aipali.true-dhamma.com/sutta/an/nipata-06/an-06-055-064-maha/#1-an-655-尊者守笼那经-soṇasutta){: target="_blank" rel="noopener"} 中关于平衡诸根的劝诫。[&nbsp;↩&nbsp;](#fr-fn99)
 {: id="fn-fn99"}
 
-\[100\] 这里的“有助于觉悟的法”（bodhipakkhiya-dhamma，又称“菩提分法”）一词指五根。还有许多其他类似的类比，例如大象的足迹比任何其他陆地动物的都大，红檀香是所有香心木中最好的，阎浮树是印度所有树木中最大的，波利遮陀树是忉利天（Tāvatiṁsa）所有树木中最大的，喇叭花树是阿修罗中所有树木中最大的，而木棉树（koṭasimbalī）是金翅鸟（supaṇṇa）诸树中最大的（参见 [SN 48.55 / S v 231-232](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-51-60-sukarakhata/#5-sn-4855-核香经-sārasutta){: target="_blank" rel="noopener"}；[SN 48.67–70 / S v 237-239](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-61-70-bodhipakkhiya/#7-sn-4867-树喻之一-paṭhamarukkhasutta){: target="_blank" rel="noopener"}）。《吉祥义灯》（Maṅgalatthadīpanī）对智慧的重要性有如此优美的描述：确实，在一切有助于证得涅槃的法中，智慧至高无上，其余诸法都是智慧的眷属 \[Mang. 1/152\]。[&nbsp;↩&nbsp;](#fr-fn100)
+\[100\] 这里的“有助于觉悟的法”（bodhipakkhiya-dhamma，又称“菩提分法”）一词指五根。还有许多其他类似的类比，例如大象的足迹比任何其他陆地动物的都大，红檀香是所有香心木中最好的，阎浮树是印度所有树木中最大的，波利遮陀树是忉利天（Tāvatiṁsa）所有树木中最大的，喇叭花树是阿修罗中所有树木中最大的，而木棉树（koṭasimbalī）是金翅鸟（supaṇṇa）诸树中最大的（参见 [SN 48.55 / S v 231-232](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-51-60-sukarakhata/#5-sn-4855-核香经-sārasutta){: target="_blank" rel="noopener"}；[SN 48.67–70 / S v 237-239](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-48-indriya/sn-48-61-70-bodhipakkhiya/#7-sn-4867-树喻之一-paṭhamarukkhasutta){: target="_blank" rel="noopener"}）。《吉祥义灯》（Maṅgalatthadīpanī）对智慧的重要性有如此优美的描述：确实，在一切有助于证悟涅槃的法中，智慧至高无上，其余诸法都是智慧的眷属 \[Mang. 1/152\]。[&nbsp;↩&nbsp;](#fr-fn100)
 {: id="fn-fn100"}
 
 \[101\] [SN 46.5 / S v 72](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-01-10-pabbata/#5-sn-465-比丘经-bhikkhusutta){: target="_blank" rel="noopener"}；[SN 46.21 / S v 83](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-46-bojjhanga/sn-46-21-30-udayi/#1-sn-4621-觉经-bodhāyasutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn101)
@@ -2597,7 +2597,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 \[133\] 三十七道品：四念住、四正勤、四神足、五根、五力、七觉支、八正道。关于这些道品归入八正道的分类，参见 Vism. 511-512；VbhA. 88。[&nbsp;↩&nbsp;](#fr-fn133)
 {: id="fn-fn133"}
 
-\[134\] [AN 4.161–163 / A ii 149-152](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-161-170-patipada/#1-an-4161-简略经-saṃkhittasutta){: target="_blank" rel="noopener"}；[AN 4.167 / A ii 154-155](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-161-170-patipada/#7-an-4167-大目犍连经-mahāmoggallānasutta){: target="_blank" rel="noopener"}；[DN 28 / D iii 106](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-28-sampasadaniya/){: target="_blank" rel="noopener"}；[DN 33 / D iii 229](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 10.29 / A v 63](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}；Vbh. 331-332。《增支部》（Aṅguttara Nikāya）指出，尊者舍利弗（Sāriputta）走的是“修行轻松、迅速获得证智”（sukhā paṭipadā khippābhiññā）之道，而尊者摩诃目犍连（Mahā Moggallāna）走的是“修行艰难、迅速获得证智”（dukkhā paṭipadā khippābhiññā）之道。请注意，《清净道论》（Vism. 688）对摩诃目犍连修行的描述与《巴利三藏》中的解释不一致。[&nbsp;↩&nbsp;](#fr-fn134)
+\[134\] [AN 4.161–163 / A ii 149-152](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-161-170-patipada/#1-an-4161-简略经-saṃkhittasutta){: target="_blank" rel="noopener"}；[AN 4.167 / A ii 154-155](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-161-170-patipada/#7-an-4167-大目犍连经-mahāmoggallānasutta){: target="_blank" rel="noopener"}；[DN 28 / D iii 106](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-28-sampasadaniya/){: target="_blank" rel="noopener"}；[DN 33 / D iii 229](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[AN 10.29 / A v 63](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}；Vbh. 331-332。《增支部》（Aṅguttara Nikāya）指出，尊者舍利弗（Sāriputta）走的是“修行轻松、迅速获得证智”（sukhā paṭipadā khippābhiññā）之道，而尊者摩诃目犍连（Mahāmoggallāna）走的是“修行艰难、迅速获得证智”（dukkhā paṭipadā khippābhiññā）之道。请注意，《清净道论》（Vism. 688）对摩诃目犍连修行的描述与《巴利三藏》中的解释不一致。[&nbsp;↩&nbsp;](#fr-fn134)
 {: id="fn-fn134"}
 
 \[135\] 还有处理耳、鼻、舌、身、意以及相关诸法的相同段落。关于那些应当以证智遍知、断除等法的末尾段落也出现在 [SN 45.159 / S v 51-53](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-45-magga/sn-45-41-181-maggapeyyala/#811-sn-45159-客舍喻经-āgantukasutta){: target="_blank" rel="noopener"}；[AN 4.254 / A ii 247](https://aipali.true-dhamma.com/sutta/an/nipata-04/an-04-254-263-abhinna/#1-an-4254-通慧经-abhiññāsutta){: target="_blank" rel="noopener"}。[&nbsp;↩&nbsp;](#fr-fn135)
@@ -2651,7 +2651,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 \[151\] 出世间定是与“圣道”相关的定，称为“道定”（magga-samādhi）。出世间定的修习是培育智慧的一部分；培育智慧时，道定也同时得到培育，因此不必把它另列为独立的一项（Vism. 89）。[&nbsp;↩&nbsp;](#fr-fn151)
 {: id="fn-fn151"}
 
-\[152\] 参见第十三章“善友”。[&nbsp;↩&nbsp;](#fr-fn152)
+\[152\] 参阅第十三章“善友”。[&nbsp;↩&nbsp;](#fr-fn152)
 {: id="fn-fn152"}
 
 \[153\] 这十遍处（kasiṇa）见于《清净道论》。请注意，《巴利三藏》中没有光明遍处（āloka-kasiṇa），而是把虚空遍处（ākāsa-kasiṇa）列为第九项，识遍处（viññāṇa-kasiṇa）列为第十项（例如 [DN 33 / D iii 268](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-33-sangiti/){: target="_blank" rel="noopener"}；[DN 34 / D iii 290](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-34-dasuttara/){: target="_blank" rel="noopener"}；[MN 77 / M ii 14-15](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-03-paribbajaka/mn-077-mahasakuludayi/){: target="_blank" rel="noopener"}；[AN 1.443–452 / A i 41-42](https://aipali.true-dhamma.com/sutta/an/nipata-01/an-01-382-611-catutthapannasaka/#112-an-1443-452-修十遍等十经){: target="_blank" rel="noopener"}；[AN 10.25 / A v 46](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#5-an-1025-十遍处经-kasiṇasutta){: target="_blank" rel="noopener"}；[AN 10.29 / A v 60-61](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-021-030-maha/#9-an-1029-拘萨罗国之一-paṭhamakosalasutta){: target="_blank" rel="noopener"}；Ps. I. 95）。[&nbsp;↩&nbsp;](#fr-fn153)
@@ -2711,7 +2711,7 @@ title: 第十八章：禅定道支 | 佛法 | Buddhadhamma
 \[171\] 译者注：想受灭尽定（saññāvedayita-nirodha）= 灭尽定（nirodha-samāpatti）。见上文表 18.1“禅修业处、行者类型与成就范围”。请注意，根据义注师的说法，安般念（ānāpānasati）不能导致无色界禅那，因为他们认为无色界禅那依赖于遍处禅（kasiṇa；例如 Vism. 324-325）。[&nbsp;↩&nbsp;](#fr-fn171)
 {: id="fn-fn171"}
 
-\[172\] 安般念（ānāpānasati）作为身念住（kāyānupassanā-satipaṭṭhāna）的一个方面：[DN 22 / D ii 291](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 56](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}。《入出息念经》（Ānāpānasati Sutta）中描述了一种包含所有四念住的修行方式：[MN 118 / M iii 83-84](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-118-anapanassati/){: target="_blank" rel="noopener"}；[SN 54.10–16 / S v 323-340](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#110-sn-5410-金毗罗经-kimilasutta){: target="_blank" rel="noopener"}。其他对安般念十六阶段修行核心的描述：[BV 1.3 / Vin iii 70](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-03-tatiya/){: target="_blank" rel="noopener"}；[MN 62 / M i 425](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-062-maharahulovada/){: target="_blank" rel="noopener"}；[SN 54.1–10 / S v 311-323](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#11-sn-541-一法经-ekadhammasutta){: target="_blank" rel="noopener"}；[AN 10.60 / A v 111-112](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#10-an-1060-耆利摩难经-girimānandasutta){: target="_blank" rel="noopener"}。详细解释参见 Ps. I. 162-196。安般念也频繁出现在随念（anussati）列表和其他地方。[&nbsp;↩&nbsp;](#fr-fn172)
+\[172\] 安般念（ānāpānasati）作为身念住（kāyānupassanā-satipaṭṭhāna）的一个方面：[DN 22 / D ii 291](https://aipali.true-dhamma.com/sutta/dn/vagga-02-maha/dn-22-mahasatipatthana/){: target="_blank" rel="noopener"}；[MN 10 / M i 56](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-01-mulapariyaya/mn-010-mahasatipatthana/){: target="_blank" rel="noopener"}。《入出息念经》（Ānāpānassati Sutta）中描述了一种包含所有四念住的修行方式：[MN 118 / M iii 83-84](https://aipali.true-dhamma.com/sutta/mn/pannasa-3-upari/vagga-02-anupada/mn-118-anapanassati/){: target="_blank" rel="noopener"}；[SN 54.10–16 / S v 323-340](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#110-sn-5410-金毗罗经-kimilasutta){: target="_blank" rel="noopener"}。其他对安般念十六阶段修行核心的描述：[BV 1.3 / Vin iii 70](https://aipali.true-dhamma.com/vinaya/bv/kanda-01-parajika/bv-01-03-tatiya/){: target="_blank" rel="noopener"}；[MN 62 / M i 425](https://aipali.true-dhamma.com/sutta/mn/pannasa-2-majjhima/vagga-02-bhikkhu/mn-062-maharahulovada/){: target="_blank" rel="noopener"}；[SN 54.1–10 / S v 311-323](https://aipali.true-dhamma.com/sutta/sn/vagga-5-maha/samyutta-54-anapana/sn-54-anapana/#11-sn-541-一法经-ekadhammasutta){: target="_blank" rel="noopener"}；[AN 10.60 / A v 111-112](https://aipali.true-dhamma.com/sutta/an/nipata-10/an-10-051-060-sacitta/#10-an-1060-耆利摩难经-girimānandasutta){: target="_blank" rel="noopener"}。详细解释参见 Ps. I. 162-196。安般念也频繁出现在随念（anussati）列表和其他地方。[&nbsp;↩&nbsp;](#fr-fn172)
 {: id="fn-fn172"}
 
 \[173\] 请注意，“梵住”（brahma-vihāra）一词并非总是指慈、悲、喜、舍；那组美德的专门名称是“四无量心”（appamaññā）。[&nbsp;↩&nbsp;](#fr-fn173)

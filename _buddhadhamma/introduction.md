@@ -73,7 +73,7 @@ title: 导论 | 佛法 | Buddhadhamma
 
 1.  导师（satthā）声名卓著、经验丰富、成熟稳重，并且年高德劭。
     
-2.  有长老比丘弟子，他们学识精通，修学有素，无所畏惧，已证得超越束缚的无上安稳，能有效地向他人教导佛法，并能依法正确地驳斥对立的学说；中等资历的比丘和新出家的比丘也具备同样的能力。
+2.  有长老比丘弟子，他们学识精通，修学有素，无所畏惧，已达到离轭安稳，能有效地向他人教导佛法，并能依法正确地驳斥对立的学说；中等资历的比丘和新出家的比丘也具备同样的能力。
     
 3.  有比丘尼[\[8\]](#fn-fn8){:id="fr-fn8"}弟子，包括年长、中等资历和新出家的尼众，她们也具备同样的能力。
     
@@ -109,7 +109,7 @@ title: 导论 | 佛法 | Buddhadhamma
 
 按照佛法，女性和男性同样都能证悟道果涅槃。尽管当时的社会条件不利于女性出家，佛陀在建立比丘僧团后不久，仍建立了比丘尼僧团。佛陀完全清楚，要为女性建立合适的出家生活方式有多么困难。吠陀时期的宗教对女性的修行施加了极端的限制，甚至可以说已对她们关上了大门。佛陀正是在这样的处境下，非常审慎地建立了比丘尼僧团。
 
-佛陀用普通民众日常使用的俗语来教导佛法，使每个人无论社会地位或教育程度如何，都能受益。这与婆罗门教形成对比：婆罗门教坚持吠陀经典的神圣性，并用种种手段把高深的宗教知识保留在一个狭小的精英圈子里。具体地说，婆罗门用只有他们自己阶层才通晓的梵语来传承和守护经典。后来，有人请求佛陀允许用吠陀语言来保存和传播他的教导，但佛陀拒绝了这个提议，让比丘们继续使用普通民众的语言。[\[14\]](#fn-fn14){:id="fr-fn14"}
+佛陀用普通民众日常使用的俗语来教导佛法，使每个人无论社会地位或教育程度如何，都能受益。这与婆罗门教形成对比：婆罗门教坚持《吠陀》的神圣性，并用种种手段把高深的宗教知识保留在一个狭小的精英圈子里。具体地说，婆罗门用只有他们自己阶层才通晓的梵语来传承和守护这些典籍。后来，有人请求佛陀允许用吠陀语言来保存和传播他的教导，但佛陀拒绝了这个提议，让比丘们继续使用普通民众的语言。[\[14\]](#fn-fn14){:id="fr-fn14"}
 
 此外，佛陀坚决不肯把时间浪费在以哲学思辨争论真理问题上，也就是那些无法单凭理性讨论来实证的问题。有人拿这类问题来问他，佛陀会保持沉默，然后把对方引回日常的实际事务上。[\[15\]](#fn-fn15){:id="fr-fn15"}能用言语使人明白的，他就用言语为人解说；能用眼见使人明白的，他就展示给人看。他会根据情况，采用最直接、最恰当的方法。
 
@@ -150,7 +150,7 @@ title: 导论 | 佛法 | Buddhadhamma
 \[1\] 本书最初是应邀为一部文集的哲学类目撰写的一篇佛法论文。[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}
 
-\[2\] 例如参见 [Snp 35 / Sn 115-116](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}, Vāseṭṭha Sutta 和 [Snp 19 / Sn 52-55](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#19-snp-19-婆罗门法经-brāhmaṇadhammikasutta){: target="_blank" rel="noopener"}, Brāhmaṇadhammika Sutta。[&nbsp;↩&nbsp;](#fr-fn2)
+\[2\] 例如参见 [Snp 35 / Sn 115-116](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-27-38-maha/#35-snp-35-婆悉吒经-vāseṭṭhasutta){: target="_blank" rel="noopener"}, Vāseṭṭha Sutta；[Snp 19 / Sn 52-55](https://aipali.true-dhamma.com/sutta/kn/kn-05-snp/snp-13-26-cula/#19-snp-19-婆罗门法经-brāhmaṇadhammikasutta){: target="_blank" rel="noopener"}, Brāhmaṇadhammika Sutta。[&nbsp;↩&nbsp;](#fr-fn2)
 {: id="fn-fn2"}
 
 \[3\] 根据经典中的证据，沙门和婆罗门的教义可分为六十二种不同的见解或信仰体系（[DN 1 / D i 13-45](https://aipali.true-dhamma.com/sutta/dn/vagga-01-silakkhandha/dn-01-brahmajala/){: target="_blank" rel="noopener"}）。[&nbsp;↩&nbsp;](#fr-fn3)
@@ -183,7 +183,7 @@ title: 导论 | 佛法 | Buddhadhamma
 \[12\] 例如参见 [AN 8.19 / A iv 202-203](https://aipali.true-dhamma.com/sutta/an/nipata-08/an-08-011-020-maha/#9-an-819-波呵罗阿修罗王经-pahārādasutta){: target="_blank" rel="noopener"}, Pahārāda Sutta；[DN 27 / D iii 97-98](https://aipali.true-dhamma.com/sutta/dn/vagga-03-pathika/dn-27-agganna/){: target="_blank" rel="noopener"}, Aggañña Sutta。[&nbsp;↩&nbsp;](#fr-fn12)
 {: id="fn-fn12"}
 
-\[13\] 例如参见 B. V. Bapat，《佛教两千五百年》（2500 Years of Buddhism；1959 年），第 335 页；另参见 S. Dutt，《印度佛教僧侣和寺院》（Buddhist Monks and Monasteries of India；1962 年），第 210 页。[&nbsp;↩&nbsp;](#fr-fn13)
+\[13\] 例如参见 P. V. Bapat，《佛教两千五百年》（2500 Years of Buddhism；1959 年），第 335 页；另参见 S. Dutt，《印度佛教僧侣和寺院》（Buddhist Monks and Monasteries of India；1962 年），第 210 页。[&nbsp;↩&nbsp;](#fr-fn13)
 {: id="fn-fn13"}
 
 \[14\] 参见 [CV 5 / Vin ii 139](https://aipali.true-dhamma.com/vinaya/cv/cv-05-khuddakavatthu/){: target="_blank" rel="noopener"}, Khuddakavatthukkhandhaka。[&nbsp;↩&nbsp;](#fr-fn14)
@@ -201,5 +201,5 @@ title: 导论 | 佛法 | Buddhadhamma
 \[18\] 译者注：泰文原著中，作者从不用第一人称代词自称，以期尽可能客观地呈现佛陀的教法，让读者忘掉作者本人的存在（参见“作者后记”）。中文版依原著体例，正文不用第一人称。[&nbsp;↩&nbsp;](#fr-fn18)
 {: id="fn-fn18"}
 
-\[19\] 关于“教法次第”（desanānukkama），参见 MA II 219, Mahāhatthipadopama Sutta Vaṇṇanā（所释经文为 [MN 28 / M i 184-191](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-028-mahahatthipadopama/){: target="_blank" rel="noopener"}）。〔译者注：最后这句话，即阐述方式与四圣谛一致，尤其值得注意。关于这个主题，可以看看目录中是如何涵盖苦（dukkha）、集（samudaya）、灭（nirodha）、道（magga）这四个圣谛的。另参见第十九章“四圣谛”。〕[&nbsp;↩&nbsp;](#fr-fn19)
+\[19\] 关于“教法次第”（desanānukkama），参见 MA. II. 219, Mahāhatthipadopama Sutta Vaṇṇanā（所释经文为 [MN 28 / M i 184-191](https://aipali.true-dhamma.com/sutta/mn/pannasa-1-mula/vagga-03-opamma/mn-028-mahahatthipadopama/){: target="_blank" rel="noopener"}）。〔译者注：最后这句话，即阐述方式与四圣谛一致，尤其值得注意。关于这个主题，可以看看目录中是如何涵盖苦（dukkha）、集（samudaya）、灭（nirodha）、道（magga）这四个圣谛的。另参见第十九章“四圣谛”。〕[&nbsp;↩&nbsp;](#fr-fn19)
 {: id="fn-fn19"}

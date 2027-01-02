@@ -184,7 +184,7 @@ title: 巴育陀 | 佛法 | Buddhadhamma
     
 *   如何应对当前的国家危机
     
-*   正确修习佛法：培养善行，证得涅槃
+*   正确修习佛法：培养善行，证悟涅槃
     
 *   世俗之爱固然美好，但真爱更胜一筹
     
@@ -256,5 +256,5 @@ title: 巴育陀 | 佛法 | Buddhadhamma
 
 附注：尽管许多大学和机构曾邀请尊者作者接受荣誉博士学位、勋章和奖项，但由于健康欠佳，又住在外府，自 2004 年获世界佛教大学授予“最杰出学者”荣誉起，尊者巴育陀便已请求不再亲自出席相关颁授典礼。他转而向各方致谢，感谢他们的好意以及对求知事业的赞赏与支持。
 
-\[1\] 全称：Somdet Phra Buddhaghosacariya Ñāṇa-adulyasundaranāyaka Pāvacanatilaka Varānusāsana Arayangkoon Vilāsanāmānukkama Gambhīrañāṇa-uttamavisiṭṭha Tipiṭaka-paṇḍita Mahāgaṇissara Bowonsaṅghārāma Gāmavāsī Araññavāsī。〔译者注：以上依巴利语转写，泰语实际读音与此差别很大，因为泰语常采用词的梵语形式，且常将巴利语和梵语词缩略。僧衔中的“菩陀构萨迦利雅”意为“觉音阿阇梨”，名称仿照公元五世纪的大义注师觉音长老。〕[&nbsp;↩&nbsp;](#fr-fn1)
+\[1\] 全称：Somdet Phra Buddhaghosacariya Ñāṇa-adulyasundaranāyaka Pāvacanatilaka Varānusāsana Arayangkoon Vilāsanāmānukkama Gambhīrañāṇa-uttamavisiṭṭha Tipiṭaka-paṇḍita Mahāgaṇissara Bowonsaṅghārāma Gāmavāsī Araññavāsī。〔译者注：以上依巴利语转写，泰语实际读音与此差别很大，因为泰语常采用词的梵语形式，且常将巴利语和梵语词缩略。僧衔中的“菩陀构萨迦利雅”意为“觉音阿阇梨”，名称仿照公元五世纪的大义注师觉音阿阇梨。〕[&nbsp;↩&nbsp;](#fr-fn1)
 {: id="fn-fn1"}

@@ -8,7 +8,7 @@ title: 佛法基金会主席 | 佛法 | Buddhadhamma
 
 姓名：永育·塔纳普拉（Yongyut Thanapura）
 
-出生：1951 年 3 月 10 日，生于乌隆他尼府乌隆他尼市，父亲是隆阮（Ruengrung）先生，母亲是古拉（Kurab）夫人。
+出生：1951 年 3 月 10 日，生于乌隆他尼府乌隆他尼市，父亲是隆阮（Rung Rueng）先生，母亲是古拉（Kulap）夫人。
 
 ### 教育经历
 
